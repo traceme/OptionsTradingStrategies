@@ -1,0 +1,27 @@
+{
+ "script": "src/cc_overvalued/options/select_calls.py",
+ "script_sha256": "ddd7ba73d57583de48bb803bc86bce586f9c3ae00c49701ba7856c580ecbb042",
+ "generated_at_utc": "2026-09-28T07:23:51Z",
+ "inputs": {
+  "data/prices_close.csv": "376641a51708c2191ce44a0be7f0f3b5a8c8c50f231f9e917a36cc7f29296c1b",
+  "data/earnings_dates.csv": "8d016a99b374b7f19af49d7ce04ff7be2f0836d72a260d7b3e1c4c618c872613",
+  "data/aux/dtb3_daily.csv": "1f156b45bfe9ff1279542015b82ce016ff3e6cc9bdc8570c17a5410e1e7d210f",
+  "data/portfolio_weights.csv": "08cd3ea93c3448bd8337cb92ebbc5964c53a6d8aeb9550a23aadb5c3b493da98",
+  "data/options/premium_panel_dolthub.csv": "b6c7c12a330a2af105bd9e5c5bd2444850a9806d4b3d3c76a1098df0804795a0",
+  "data/options/chains/INTC_2026-09-27.parquet": "27b1e579d051b12abc0f5be7932090bd32a97f68ddeb4ce79b225816c5ed942e",
+  "data/options/chains/NBIS_2026-09-27.parquet": "be638409724a9db20a6c6978fc2012dfb90cab0d3881639282f792134aea0010",
+  "data/options/chains/LITE_2026-09-27.parquet": "57bc5b2c2784f5d7921f21c2cb564062732f48bd6f6db1f443d09c77085204ff",
+  "data/options/chains/CBRS_2026-09-27.parquet": "e2183c0e42e9afa10e8347af30ddb4d62bf33c1938db7a80ac67b8c5e9237f72"
+ },
+ "outputs": [
+  "SCREEN.md",
+  "candidates_CBRS.csv",
+  "candidates_INTC.csv",
+  "candidates_LITE.csv",
+  "candidates_NBIS.csv",
+  "inputs.csv",
+  "screen_sensitivity.csv",
+  "screen_vol_forecast_check.csv",
+  "selection.csv"
+ ]
+}

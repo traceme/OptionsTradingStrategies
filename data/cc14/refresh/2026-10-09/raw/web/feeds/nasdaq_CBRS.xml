@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>CBRS Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic CBRS</description>
+  <language>en</language>
+  <item>
+   <title>Cerebras Systems vs. IonQ: Which Technology Stock Is a Better Buy in 2026?</title>
+   <link>https://www.nasdaq.com/articles/cerebras-systems-vs-ionq-which-technology-stock-better-buy-2026-0</link>
+   <description>
+        Key PointsCerebras Systems is revolutionizing artificial intelligence workloads with its massive wafer-scale engine architecture.
+    </description>
+   <pubDate>Fri, 09 Oct 2026 15:58:14 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/cerebras-systems-vs-ionq-which-technology-stock-better-buy-2026-0?time=1791561494</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CBRS,CBRS,IONQ</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Cerebras Systems vs. Nebius Group: Which Technology Stock Is a Better Buy in 2026?</title>
+   <link>https://www.nasdaq.com/articles/cerebras-systems-vs-nebius-group-which-technology-stock-better-buy-2026</link>
+   <description>
+        Key PointsCerebras Systems utilizes a unique wafer-scale chip design to accelerate massive AI training workloads.
+    </description>
+   <pubDate>Fri, 09 Oct 2026 15:07:27 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/cerebras-systems-vs-nebius-group-which-technology-stock-better-buy-2026?time=1791558447</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CBRS,CBRS,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Should You Forget Nvidia and Buy These 2 Artificial Intelligence (AI) Chip Stocks Instead?</title>
+   <link>https://www.nasdaq.com/articles/should-you-forget-nvidia-and-buy-these-2-artificial-intelligence-ai-chip-stocks-instead</link>
+   <description>
+        Key PointsNvidia remains a great stock, but smaller semiconductor stocks could outperform over the next decade.
+    </description>
+   <pubDate>Fri, 09 Oct 2026 10:35:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/should-you-forget-nvidia-and-buy-these-2-artificial-intelligence-ai-chip-stocks-instead?time=1791542100</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA,AMD,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Front-Running the AI Hardware Shift with Cerebras</title>
+   <link>https://www.nasdaq.com/articles/front-running-ai-hardware-shift-cerebras</link>
+   <description>
+        Investors evaluating the artificial intelligence (AI) hardware sector often find themselves cornered into a single, dominant trade. Finding a credible, publicly traded alternative to established GPU leaders is a persistent challenge for investors seeking more exposure to AI inf
+    </description>
+   <pubDate>Thu, 08 Oct 2026 13:20:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/front-running-ai-hardware-shift-cerebras?time=1791465600</guid>
+   <dc:creator>MarketBeat</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>CBRS</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.marketbeat.com/">Stock Market News from MarketBeat</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.earlybirdpublishing.com/">MarketBeat's Pre-Market Newsletter</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.dividendstocks.com/">Dividend Investing Tools</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Stocks Settle Higher as Big Tech Rallies</title>
+   <link>https://www.nasdaq.com/articles/stocks-settle-higher-big-tech-rallies</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed up by +0.66% on Monday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up by +0.18%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.87%.  December E-mini S&amp;P futures (ESZ26 ) rose +0.67%, and December E-mini...
+    </description>
+   <pubDate>Tue, 06 Oct 2026 17:47:55 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-settle-higher-big-tech-rallies?time=1791308875</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,GPI,AAPL,INTU,RXO,MSFT,TSLA,S,SPY,DIA,INSM,PANW,NVDA,META,VYLR,HOG,CRWD,ADSK,OKTA,WDAY,BMY,QQQ,GEN,LEN,FTNT,CHRW,NOW,ZS,TEAM,NET,AMZN,PTC,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Mostly Higher as Crude Prices Fall</title>
+   <link>https://www.nasdaq.com/articles/stocks-mostly-higher-crude-prices-fall</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up by +0.44% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down by -0.13%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.63%.  December E-mini S&amp;P futures (ESZ26 ) are up +0.41%, and December E-mini...
+    </description>
+   <pubDate>Mon, 05 Oct 2026 22:55:07 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-mostly-higher-crude-prices-fall?time=1791240907</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,GPI,AAPL,RXO,MSFT,TSLA,SPY,DIA,INSM,META,NVDA,HOG,ADSK,ORCL,NKE,QQQ,LEN,CHRW,CDNS,TEAM,AMZN,PTC,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Supported by M&amp;A Activity and Lower Crude Oil Prices</title>
+   <link>https://www.nasdaq.com/articles/stocks-supported-ma-activity-and-lower-crude-oil-prices</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up by +0.16% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down by -0.51%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.37%.  December E-mini S&amp;P futures (ESZ26 ) are up +0.14%, and December E-mini...
+    </description>
+   <pubDate>Mon, 05 Oct 2026 22:08:47 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-supported-ma-activity-and-lower-crude-oil-prices?time=1791238127</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,GPI,AAPL,INTU,RXO,MSFT,TSLA,SPY,DIA,INSM,PLTR,NVDA,META,HOG,ADSK,ORCL,NKE,QQQ,CHRW,NOW,ADBE,CDNS,TEAM,AMZN,PTC,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Cerebras Systems vs. Innodata: Which AI Infrastructure Stock Is a Better Buy in 2026?</title>
+   <link>https://www.nasdaq.com/articles/cerebras-systems-vs-innodata-which-ai-infrastructure-stock-better-buy-2026</link>
+   <description>
+        Key PointsCerebras Systems specializes in massive wafer-scale AI chips designed to handle the heavy computational demands of large language models.
+    </description>
+   <pubDate>Sun, 04 Oct 2026 18:00:18 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/cerebras-systems-vs-innodata-which-ai-infrastructure-stock-better-buy-2026?time=1791136818</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CBRS,CBRS,INOD</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Freedom Capital Markets Upgrades Cerebras Systems to Buy from Hold</title>
+   <link>https://www.nasdaq.com/articles/freedom-capital-markets-upgrades-cerebras-systems-buy-hold</link>
+   <description>
+        Fintel reports that on October 2, 2026, Freedom Capital Markets upgraded their outlook for Cerebras Systems (NASDAQGS:CBRS) from Hold to Buy.The pre-action close for Cerebras Systems on October 1, 2026, was $169.52, which also represents the latest close on that date. This price
+    </description>
+   <pubDate>Fri, 02 Oct 2026 18:11:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/freedom-capital-markets-upgrades-cerebras-systems-buy-hold?time=1790964660</guid>
+   <dc:creator>Fintel</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>CBRS</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://fintel.io/n/us/cbrs">Check out our Unique Analysis of Insider Sentiment for Cerebras Systems Inc.</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://fintel.io/sopt/us/cbrs">Find out what the Options Markets think of Cerebras Systems Inc.</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://fintel.io/seps/us/cbrs">See our take on Cerebras Systems Inc. Upcoming Earnings</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Cerebras Systems vs. Nebius: What Revenue Growth Trends Reveal to Investors About These Artificial Intelligence Companies</title>
+   <link>https://www.nasdaq.com/articles/cerebras-systems-vs-nebius-what-revenue-growth-trends-reveal-investors-about-these</link>
+   <description>
+        Key PointsNebius currently exhibits a larger overall revenue profile, as its top-line results initially surpassed and then continued to outpace Cerebras Systems across recent quarterly reporting periods.
+    </description>
+   <pubDate>Tue, 29 Sep 2026 18:33:11 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/cerebras-systems-vs-nebius-what-revenue-growth-trends-reveal-investors-about-these?time=1790706791</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CBRS,CBRS,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Tuesday's ETF Movers: WTAI, CRAK  </title>
+   <link>https://www.nasdaq.com/articles/tuesdays-etf-movers-wtai-crak</link>
+   <description>
+        In trading on Tuesday, the WisdomTree Artificial Intelligence and Innovation Fund ETF is outperforming other ETFs, up about 1.9% on the day.  Components of that ETF showing particular strength include shares of Bloom Energy, up about 12.3% and shares of Cerebras Systems, up abou
+    </description>
+   <pubDate>Tue, 29 Sep 2026 16:20:22 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/tuesdays-etf-movers-wtai-crak?time=1790698822</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,ETFs</category>
+   <nasdaq:tickers>BE,BE,CBRS,VLO,PSX,CRAK,WTAI</nasdaq:tickers>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/cheaper-stocks-than-insiders/">10 Bargains You Can Buy Cheaper Than Insiders Did</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-stocks-below-book/">10 Stocks Crossing Below Book Value</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-oversold-stocks/">10 Oversold Stocks You Need To Know About</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>CBRS' Backlog Rides on Strong AI Demand: Can it Outpace NVDA &amp; AMD?</title>
+   <link>https://www.nasdaq.com/articles/cbrs-backlog-rides-strong-ai-demand-can-it-outpace-nvda-amd</link>
+   <description>
+        Cerebras Systems' $25.4B backlog, expanding data-center capacity and improving margins strengthen its AI push against NVIDIA and AMD.
+    </description>
+   <pubDate>Tue, 29 Sep 2026 15:15:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/cbrs-backlog-rides-strong-ai-demand-can-it-outpace-nvda-amd?time=1790694900</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>CBRS,AMD,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Cerebras Systems vs. IonQ: Which Technology Stock Is a Better Buy in 2026?</title>
+   <link>https://www.nasdaq.com/articles/cerebras-systems-vs-ionq-which-technology-stock-better-buy-2026</link>
+   <description>
+        Key PointsCerebras Systems offers massive wafer-scale chips designed specifically to accelerate artificial intelligence workloads.
+    </description>
+   <pubDate>Tue, 29 Sep 2026 01:19:52 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/cerebras-systems-vs-ionq-which-technology-stock-better-buy-2026?time=1790644792</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CBRS,CBRS,IONQ</nasdaq:tickers>
+  </item>
+  <item>
+   <title>BigBear.ai vs. Cerebras Systems: Which Technology Stock Is a Better Buy in 2026?</title>
+   <link>https://www.nasdaq.com/articles/bigbearai-vs-cerebras-systems-which-technology-stock-better-buy-2026</link>
+   <description>
+        Key PointsBigBear.ai provides critical decision intelligence for the U.S. federal government but faces significant customer concentration.
+    </description>
+   <pubDate>Tue, 29 Sep 2026 00:41:09 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/bigbearai-vs-cerebras-systems-which-technology-stock-better-buy-2026?time=1790642469</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>BBAI,BBAI,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Prediction: Cerebras' Revenue Will More Than Double in 2027</title>
+   <link>https://www.nasdaq.com/articles/prediction-cerebras-revenue-will-more-double-2027</link>
+   <description>
+        Key PointsCerebras raised its 2026 outlook in mid-August to $880 million to $890 million of core revenue.
+    </description>
+   <pubDate>Sat, 26 Sep 2026 08:58:01 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/prediction-cerebras-revenue-will-more-double-2027?time=1790413081</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CBRS,CBRS</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

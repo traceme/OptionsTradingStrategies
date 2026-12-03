@@ -1,0 +1,20 @@
+{
+  "asof": "2026-11-13",
+  "inputs": {
+    "research/cc14/sell/cards/cards_2026-11-13-r3.html": "47724e9d53ac2af94efec0c5ad4423c19c4124795b801d7bcb18abae0751a535",
+    "research/cc14/sell/cards/classic_2026-11-15/run_manifest.json": "bcf91396eaebb3466d392a67c43c24a8ffff26db680b4a5a384a52bd15e02f66",
+    "research/valuation/six_review_2026-11-14/assumptions.json": "f0f9c492635176083c9888a563aab0f6a9d07b66c8a169a8ae334536e6fe191b",
+    "src/valuation/six_review/model.py": "5817f52602fa7be25d0e8a6804d859f30baa9c913adf58a863a8d1c8d0390ecf"
+  },
+  "code": {
+    "src/cc14/sell/card_methods.py": "06f89aa253aa6d18744c3704142362438093d626f8c2590d1a215a43de5a3ace",
+    "src/cc14/sell/cards.py": "18cee180ce106636589f34603984df9c1d985f15d3d395234807d7a9508e9e21"
+  },
+  "outputs": {
+    "research/cc14/sell/cards/methods_2026-11-15/methods.csv": "525adfab8d99552f550bfcf8f074fa54edaa9af6f94ffcb2d8988584f8a79a8f",
+    "research/cc14/sell/cards/methods_2026-11-15/layout_check.json": "5a7d785b7c1287bcfb3350312c33029bb746627687ab9a53ae8095ebaf398c1c",
+    "research/cc14/sell/cards/methods_2026-11-15/README.md": "c1dfecba7ff23f379bc5a5e1a8134884f4937b22132568a8b1a41b0e3635ab45",
+    "research/cc14/sell/cards/cards_2026-11-13-r4.html": "f94a99aab044cb87eef8e2f08176a5aca58318f86ae9115500ea46501afda0d6",
+    "research/cc14/sell/cards/cards_2026-11-13-r4.png": "a973c1df5fd773d1f32b2605c3aec36f6295b7adb94359bc6dffc358b04d655c"
+  }
+}

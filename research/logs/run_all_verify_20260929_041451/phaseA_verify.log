@@ -1,0 +1,105 @@
+NVDA x=12% T=21: BE wait=0.2034  imm(expiry-priced)=0.0289  imm(terminal-priced)=0.0548  share_from_wait_rule: 0.86 vs 0.73
+NVDA x=10% T=21: BE wait=0.2386  imm(expiry-priced)=0.0353  imm(terminal-priced)=0.0666  share_from_wait_rule: 0.85 vs 0.72
+MU x=10% T=21: BE wait=0.2309  imm(expiry-priced)=0.0233  imm(terminal-priced)=0.0632  share_from_wait_rule: 0.90 vs 0.73
+LITE x=10% T=21: BE wait=0.5014  imm(expiry-priced)=0.0267  imm(terminal-priced)=0.0963  share_from_wait_rule: 0.95 vs 0.81
+TSM x=10% T=21: BE wait=0.0757  imm(expiry-priced)=0.0141  imm(terminal-priced)=0.0211  share_from_wait_rule: 0.81 vs 0.72
+INTC x=10% T=42: BE wait=0.0066  imm(expiry-priced)=0.0090  imm(terminal-priced)=0.0101  share_from_wait_rule: -0.38 vs -0.53
+C MU ret21>=80% T=42 {'n_exp': 636, 'n_not': 2000, 'fwd_mean_exp': np.float64(0.08763297793546808), 'fwd_mean_not': np.float64(0.10089038039735818), 'hit12_exp': np.float64(0.3867924528301887), 'hit12_not': np.float64(0.3895), 'first': Timestamp('2016-02-02 00:00:00')}
+C MU ret21>=80% T=21 {'n_exp': 636, 'n_not': 2021, 'fwd_mean_exp': np.float64(0.060831330876463134), 'fwd_mean_not': np.float64(0.04277757342491005), 'hit12_exp': np.float64(0.2720125786163522), 'hit12_not': np.float64(0.24542305789213262), 'first': Timestamp('2016-02-02 00:00:00')}
+C NVDA ret21>=80% T=42 {'n_exp': 536, 'n_not': 2100, 'fwd_mean_exp': np.float64(0.10773226096395258), 'fwd_mean_not': np.float64(0.11555383107990316), 'hit12_exp': np.float64(0.5485074626865671), 'hit12_not': np.float64(0.4519047619047619), 'first': Timestamp('2016-02-02 00:00:00')}
+NVDA C base(2015+) 0.4656 B(2018+) 0.4245
+MU C base(2015+) 0.3556 B(2018+) 0.3562
+                                                                                     check     reported   recomputed      abs_diff  match
+0                                                            B NVDA x=12% T=21 P(assigned)     0.267709     0.267709  5.551115e-17   True
+1                                                        B NVDA x=12% T=21 P(touched_high)     0.444802     0.444802  0.000000e+00   True
+2                                                               B NVDA x=12% T=21 P(re252)     0.584670     0.584670  0.000000e+00   True
+3                                                                B NVDA x=12% T=21 n_re252   561.000000   561.000000  0.000000e+00   True
+4                                                                  B NVDA x=12% T=21 n_pnl  1922.000000  1922.000000  0.000000e+00   True
+5                                                   B NVDA x=12% T=21 BE monthly (overlap)     0.203441     0.203441  8.326673e-17   True
+6                                                B NVDA x=12% T=21 rel|assigned,no-reentry    -1.731897    -1.731897  2.220446e-16   True
+7                                                   B NVDA x=12% T=21 BE monthly 2018-2024     0.206167     0.206167  2.775558e-17   True
+8                               B NVDA x=12% T=21 BE imm (fixed: terminal-priced, has_end)     0.054772     0.054772  3.469447e-17   True
+9                            B NVDA x=12% T=21 BE imm old def (expiry-priced, all has_exp)     0.025998     0.025998  6.591949e-17   True
+10  [info] B NVDA x=12% T=21 BE imm expiry-priced vs terminal-priced (same has_end sample)     0.028860     0.054772  2.591204e-02   True
+11                                                           B NVDA x=10% T=21 P(assigned)     0.323827     0.323827  5.551115e-17   True
+12                                                       B NVDA x=10% T=21 P(touched_high)     0.523919     0.523919  0.000000e+00   True
+13                                                              B NVDA x=10% T=21 P(re252)     0.577211     0.577211  0.000000e+00   True
+14                                                               B NVDA x=10% T=21 n_re252   667.000000   667.000000  0.000000e+00   True
+15                                                                 B NVDA x=10% T=21 n_pnl  1922.000000  1922.000000  0.000000e+00   True
+16                                                  B NVDA x=10% T=21 BE monthly (overlap)     0.238639     0.238639  8.326673e-17   True
+17                                               B NVDA x=10% T=21 rel|assigned,no-reentry    -1.680669    -1.680669  0.000000e+00   True
+18                                                  B NVDA x=10% T=21 BE monthly 2018-2024     0.242932     0.242932  5.551115e-17   True
+19                              B NVDA x=10% T=21 BE imm (fixed: terminal-priced, has_end)     0.066629     0.066629  4.163336e-17   True
+20                           B NVDA x=10% T=21 BE imm old def (expiry-priced, all has_exp)     0.031933     0.031933  3.469447e-17   True
+21  [info] B NVDA x=10% T=21 BE imm expiry-priced vs terminal-priced (same has_end sample)     0.035270     0.066629  3.135938e-02   True
+22                                                             B MU x=10% T=21 P(assigned)     0.295768     0.295768  0.000000e+00   True
+23                                                         B MU x=10% T=21 P(touched_high)     0.524379     0.524379  0.000000e+00   True
+24                                                                B MU x=10% T=21 P(re252)     0.830986     0.830986  0.000000e+00   True
+25                                                                 B MU x=10% T=21 n_re252   497.000000   497.000000  0.000000e+00   True
+26                                                                   B MU x=10% T=21 n_pnl  1922.000000  1922.000000  0.000000e+00   True
+27                                                    B MU x=10% T=21 BE monthly (overlap)     0.230945     0.230945  5.551115e-17   True
+28                                                 B MU x=10% T=21 rel|assigned,no-reentry    -5.478237    -5.478237  0.000000e+00   True
+29                                                    B MU x=10% T=21 BE monthly 2018-2024     0.004972     0.004972  8.673617e-19   True
+30                                B MU x=10% T=21 BE imm (fixed: terminal-priced, has_end)     0.063180     0.063180  8.326673e-17   True
+31                             B MU x=10% T=21 BE imm old def (expiry-priced, all has_exp)     0.038732     0.038732  6.938894e-17   True
+32    [info] B MU x=10% T=21 BE imm expiry-priced vs terminal-priced (same has_end sample)     0.023325     0.063180  3.985517e-02   True
+33                                                           B LITE x=10% T=21 P(assigned)     0.310948     0.310948  0.000000e+00   True
+34                                                       B LITE x=10% T=21 P(touched_high)     0.526679     0.526679  0.000000e+00   True
+35                                                              B LITE x=10% T=21 P(re252)     0.747191     0.747191  0.000000e+00   True
+36                                                               B LITE x=10% T=21 n_re252   534.000000   534.000000  0.000000e+00   True
+37                                                                 B LITE x=10% T=21 n_pnl  1922.000000  1922.000000  0.000000e+00   True
+38                                                  B LITE x=10% T=21 BE monthly (overlap)     0.501437     0.501437  0.000000e+00   True
+39                                               B LITE x=10% T=21 rel|assigned,no-reentry    -7.321953    -7.321953  0.000000e+00   True
+40                                                  B LITE x=10% T=21 BE monthly 2018-2024     0.006287     0.006287  8.413409e-17   True
+41                              B LITE x=10% T=21 BE imm (fixed: terminal-priced, has_end)     0.096251     0.096251  2.775558e-17   True
+42                           B LITE x=10% T=21 BE imm old def (expiry-priced, all has_exp)     0.040808     0.040808  2.081668e-17   True
+43  [info] B LITE x=10% T=21 BE imm expiry-priced vs terminal-priced (same has_end sample)     0.026740     0.096251  6.951029e-02   True
+44                                                            B TSM x=10% T=21 P(assigned)     0.223091     0.223091  2.775558e-17   True
+45                                                        B TSM x=10% T=21 P(touched_high)     0.392364     0.392364  0.000000e+00   True
+46                                                               B TSM x=10% T=21 P(re252)     0.607656     0.607656  0.000000e+00   True
+47                                                                B TSM x=10% T=21 n_re252   418.000000   418.000000  0.000000e+00   True
+48                                                                  B TSM x=10% T=21 n_pnl  1922.000000  1922.000000  0.000000e+00   True
+49                                                   B TSM x=10% T=21 BE monthly (overlap)     0.075662     0.075662  8.326673e-17   True
+50                                                B TSM x=10% T=21 rel|assigned,no-reentry    -0.927252    -0.927252  1.110223e-16   True
+51                                                   B TSM x=10% T=21 BE monthly 2018-2024     0.048972     0.048972  4.163336e-17   True
+52                               B TSM x=10% T=21 BE imm (fixed: terminal-priced, has_end)     0.021109     0.021109  2.081668e-17   True
+53                            B TSM x=10% T=21 BE imm old def (expiry-priced, all has_exp)     0.014106     0.014106  7.979728e-17   True
+54   [info] B TSM x=10% T=21 BE imm expiry-priced vs terminal-priced (same has_end sample)     0.014107     0.021109  7.001677e-03   True
+55                                                           B INTC x=10% T=42 P(assigned)     0.299118     0.299118  5.551115e-17   True
+56                                                       B INTC x=10% T=42 P(touched_high)     0.575012     0.575012  0.000000e+00   True
+57                                                              B INTC x=10% T=42 P(re252)     0.964948     0.964948  0.000000e+00   True
+58                                                               B INTC x=10% T=42 n_re252   485.000000   485.000000  0.000000e+00   True
+59                                                                 B INTC x=10% T=42 n_pnl  1901.000000  1901.000000  0.000000e+00   True
+60                                                  B INTC x=10% T=42 BE monthly (overlap)     0.006568     0.006568  3.209238e-17   True
+61                                               B INTC x=10% T=42 rel|assigned,no-reentry    -2.342765    -2.342765  0.000000e+00   True
+62                                                  B INTC x=10% T=42 BE monthly 2018-2024     0.000000     0.000000  0.000000e+00   True
+63                              B INTC x=10% T=42 BE imm (fixed: terminal-priced, has_end)     0.010082     0.010082  7.459311e-17   True
+64                           B INTC x=10% T=42 BE imm old def (expiry-priced, all has_exp)     0.026935     0.026935  9.020562e-17   True
+65  [info] B INTC x=10% T=42 BE imm expiry-priced vs terminal-priced (same has_end sample)     0.009049     0.010082  1.033026e-03   True
+66                                                              C MU ret21>=80% T=42 n_exp   636.000000   636.000000  0.000000e+00   True
+67                                                       C MU ret21>=80% T=42 fwd_mean_exp     0.087633     0.087633  2.206453e-08   True
+68                                                       C MU ret21>=80% T=42 fwd_mean_not     0.100890     0.100890  3.803974e-07   True
+69                                                          C MU ret21>=80% T=42 hit12_exp     0.386792     0.386792  4.528302e-07   True
+70                                                            C MU ret21>=80% T=42 d_hit12    -0.002708    -0.002708  4.528302e-07   True
+71                                                              C MU ret21>=80% T=21 n_exp   636.000000   636.000000  0.000000e+00   True
+72                                                       C MU ret21>=80% T=21 fwd_mean_exp     0.060831     0.060831  3.308765e-07   True
+73                                                       C MU ret21>=80% T=21 fwd_mean_not     0.042778     0.042778  4.265751e-07   True
+74                                                          C MU ret21>=80% T=21 hit12_exp     0.272013     0.272013  4.213836e-07   True
+75                                                            C MU ret21>=80% T=21 d_hit12     0.026590     0.026590  4.792758e-07   True
+76                                                            C NVDA ret21>=80% T=42 n_exp   536.000000   536.000000  0.000000e+00   True
+77                                                     C NVDA ret21>=80% T=42 fwd_mean_exp     0.107732     0.107732  2.609640e-07   True
+78                                                     C NVDA ret21>=80% T=42 fwd_mean_not     0.115554     0.115554  1.689201e-07   True
+79                                                        C NVDA ret21>=80% T=42 hit12_exp     0.548507     0.548507  4.626866e-07   True
+80                                                          C NVDA ret21>=80% T=42 d_hit12     0.096603     0.096603  2.992182e-07   True
+81                                                         C base NVDA T42 P(>=+12%) 2015起     0.465612     0.465612  1.045392e-07   True
+82                                     B NVDA x=12% T=42 P(assigned) 2018起 (vs C base 同定义)     0.424524     0.424524  0.000000e+00   True
+83                                                           C base MU T42 P(>=+12%) 2015起     0.355571     0.355571  1.609354e-07   True
+84                                       B MU x=12% T=42 P(assigned) 2018起 (vs C base 同定义)     0.356247     0.356247  5.551115e-17   True
+85                                                      C POOL6 dist52w>=80% T42 dP(hit12)     0.070140     0.070140  5.220842e-08   True
+86                                                          C POOL6 dist52w>=80% T42 n_exp  3535.000000  3535.000000  0.000000e+00   True
+87                                                       C POOL6 ret21>=+20% T42 dP(hit12)     0.152807     0.152807  2.035867e-07   True
+88                                                           C POOL6 ret21>=+20% T42 n_exp  1360.000000  1360.000000  0.000000e+00   True
+89                                                  NVDA 2024-06-07→06-10 复权日收益 (应≈+0.75%)     0.007500     0.007461  3.853445e-05   True
+
+mismatches: 0
+[V_status] passed: phaseA_verify 90/90 checks -> research/phaseA/V_status_phaseA_verify.json

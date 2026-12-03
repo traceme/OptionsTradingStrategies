@@ -1,0 +1,134 @@
+check,ticker,item,mine,other,rel_diff,note
+对 snapshot.csv,ENTG,price,153.080002,153.08,1.306506392e-08,
+对 snapshot.csv,ENTG,mktcap,2.339062431e+10,2.3390624e+10,1.306506414e-08,
+对 snapshot.csv,ENTG,ev,2.649302431e+10,2.6493024e+10,1.15351122e-08,
+对 snapshot.csv,ENTG,rev,3326100000,3326100000,0,
+对 snapshot.csv,ENTG,net_income,305500000,305500000,0,
+对 snapshot.csv,ENTG,op_income,533700000,533700000,0,
+对 snapshot.csv,ENTG,fcf,575200000,575200000,0,
+对 snapshot.csv,ENTG,ev_sales,7.965191758,7.965191666,1.153511153e-08,
+对 snapshot.csv,ENTG,pe_gaap,76.56505501,76.56505401,1.30650637e-08,
+对 snapshot.csv,ENTG,pe_ntm,31.80645393,31.80645351,1.306506525e-08,
+对 snapshot.csv,ENTG,ev_sales_ntm,6.72552974,6.725529662,1.153511198e-08,
+对 snapshot.csv,ENTG,ebitda,891000000,706300000,0.2615036104,"EBITDA 本复核按 max(DDA 标签, 折旧 + 摊销)，snapshot 只用 DDA 标签"
+对 snapshot.csv,FORM,price,119.709999,119.71,-8.353520986e-09,
+对 snapshot.csv,FORM,mktcap,9351831912,9351831990,-8.353521097e-09,
+对 snapshot.csv,FORM,ev,9017835912,9017835990,-8.662912721e-09,
+对 snapshot.csv,FORM,rev,902225000,902225000,0,
+对 snapshot.csv,FORM,net_income,115465000,115465000,0,
+对 snapshot.csv,FORM,op_income,115942000,115942000,0,
+对 snapshot.csv,FORM,fcf,136121000,136121000,0,
+对 snapshot.csv,FORM,ev_sales,9.995107553,9.995107639,-8.662912721e-09,
+对 snapshot.csv,FORM,pe_gaap,80.99278493,80.9927856,-8.353520542e-09,
+对 snapshot.csv,FORM,pe_ntm,32.89783539,32.89783567,-8.353520875e-09,
+对 snapshot.csv,FORM,ev_sales_ntm,7.688899648,7.688899714,-8.662912054e-09,
+对 snapshot.csv,FORM,ebitda,157338000,157338000,0,"EBITDA 本复核按 max(DDA 标签, 折旧 + 摊销)，snapshot 只用 DDA 标签"
+5 年分位对 lenses.csv（V1 同法复算）,ENTG,ev_sales 分位,90.03831418,90.03831418,0,差为分位点
+5 年中位数对 lenses.csv（V1 同法复算）,ENTG,ev_sales 中位数,6.08168729,6.08168729,0,
+5 年分位对 lenses.csv（V1 同法复算）,ENTG,pe_gaap 分位,71.48594378,71.48594378,0,差为分位点
+5 年中位数对 lenses.csv（V1 同法复算）,ENTG,pe_gaap 中位数,56.32183807,56.32183807,0,
+5 年分位对 lenses.csv（V1 同法复算）,FORM,ev_sales 分位,93.10344828,93.10344828,0,差为分位点
+5 年中位数对 lenses.csv（V1 同法复算）,FORM,ev_sales 中位数,3.84560661,3.84560661,0,
+5 年分位对 lenses.csv（V1 同法复算）,FORM,pe_gaap 分位,75.53648069,75.53648069,0,差为分位点
+5 年中位数对 lenses.csv（V1 同法复算）,FORM,pe_gaap 中位数,42.14900259,42.14900259,0,
+日线 close_raw 对刷新目录,ENTG,最大相对差,0,,0,2513 个交易日；最大差在 2016-10-14
+日线 close_raw 对刷新目录,FORM,最大相对差,0,,0,2513 个交易日；最大差在 2016-10-14
+日线 close_raw 对刷新目录,AMAT,最大相对差,0,,0,2513 个交易日；最大差在 2016-10-14
+日线 close_raw 对刷新目录,LRCX,最大相对差,5.205622355e-08,,5.205622355e-08,2513 个交易日；最大差在 2016-11-01
+日线 close_raw 对刷新目录,KLAC,最大相对差,5.873370479e-08,,5.873370479e-08,2513 个交易日；最大差在 2018-10-29
+对 yfinance info,ENTG,mktcap,2.339062431e+10,2.331408384e+10,0.003283014084,
+对 yfinance info,ENTG,ev,2.649302431e+10,2.659702374e+10,-0.003910190832,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,ENTG,pe_gaap,76.56505501,80.56842,-0.04968900954,
+对 yfinance info,ENTG,ev_ebitda,29.73403401,29.077,0.02259634808,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+对 yfinance info,FORM,mktcap,9351831912,9331964928,0.00212891752,
+对 yfinance info,FORM,ev,9017835912,9036103680,-0.002021642183,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,FORM,pe_gaap,80.99278493,82.55862,-0.01896634261,
+对 yfinance info,FORM,ev_ebitda,57.31505365,48.382,0.1846358905,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+对 yfinance info,AEHR,mktcap,2332035905,2334830848,-0.001197064337,
+对 yfinance info,AEHR,ev,2215677905,2225560064,-0.004440301972,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,AEHR,pe_gaap,,,,
+对 yfinance info,AEHR,ev_ebitda,,-196.188,,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+对 yfinance info,AMAT,mktcap,3.544444299e+11,3.544444436e+11,-3.868849696e-08,
+对 yfinance info,AMAT,ev,3.529544299e+11,3.525574328e+11,0.001126049449,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,AMAT,pe_gaap,38.24802309,40.056503,-0.04514822261,
+对 yfinance info,AMAT,ev_ebitda,36.50749172,34.718,0.0515436292,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+对 yfinance info,CAMT,mktcap,6333805029,6333805056,-4.245761076e-09,
+对 yfinance info,CAMT,ev,6191938029,6970559488,-0.1117014295,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,CAMT,pe_gaap,168.157092,208.8,-0.1946499423,
+对 yfinance info,CAMT,ev_ebitda,47.7033153,50.318,-0.05196320802,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+对 yfinance info,COHU,mktcap,2756990433,2756990464,-1.139036743e-08,
+对 yfinance info,COHU,ev,2555054433,2590068224,-0.01351848229,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,COHU,pe_gaap,,,,
+对 yfinance info,COHU,ev_ebitda,286.666042,205.203,0.3969875783,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+对 yfinance info,ICHR,mktcap,1792559437,1792559360,4.317526692e-08,
+对 yfinance info,ICHR,ev,1656661437,1690245376,-0.01986926814,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,ICHR,pe_gaap,,,,
+对 yfinance info,ICHR,ev_ebitda,198.9983709,45.937,3.331984476,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+对 yfinance info,KLAC,mktcap,2.336236277e+11,2.333482025e+11,0.001180318323,
+对 yfinance info,KLAC,ev,2.346554067e+11,2.348729303e+11,-0.0009261333291,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,KLAC,pe_gaap,48.36156126,50.227528,-0.0371502802,
+对 yfinance info,KLAC,ev_ebitda,38.68256574,38.791,-0.002795345766,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+对 yfinance info,LRCX,mktcap,3.590290376e+11,3.590587023e+11,-8.261810293e-05,
+对 yfinance info,LRCX,ev,3.571719276e+11,3.575714284e+11,-0.001117261428,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,LRCX,pe_gaap,49.41630678,49.8125,-0.007953690815,
+对 yfinance info,LRCX,ev_ebitda,41.33299044,41.379,-0.001111906111,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+对 yfinance info,MKSI,mktcap,1.585631735e+10,1.585631744e+10,-5.612904808e-09,
+对 yfinance info,MKSI,ev,1.934531735e+10,1.94313175e+10,-0.004425852904,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,MKSI,pe_gaap,36.03708489,37.2814,-0.03337629787,
+对 yfinance info,MKSI,ev_ebitda,18.92888195,18.383,0.02969493272,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+对 yfinance info,NVMI,mktcap,1.053992579e+10,1.05399255e+10,2.724979442e-08,
+对 yfinance info,NVMI,ev,1.025251479e+10,1.032038298e+10,-0.006576130454,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,NVMI,pe_gaap,38.98218713,41.4225,-0.05891273758,
+对 yfinance info,NVMI,ev_ebitda,34.70652184,34.835,-0.003688191708,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+对 yfinance info,ONTO,mktcap,1.184701416e+10,1.18470144e+10,-1.987277165e-08,
+对 yfinance info,ONTO,ev,1.143659516e+10,1.14365952e+10,-3.098213353e-09,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,ONTO,pe_gaap,89.34062942,90.75564,-0.01559143407,
+对 yfinance info,ONTO,ev_ebitda,52.37327602,37.01,0.4151114839,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+对 yfinance info,PLAB,mktcap,1673159715,1673159680,2.098853291e-08,
+对 yfinance info,PLAB,ev,1467249715,1467249664,3.483876543e-08,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,PLAB,pe_gaap,10.13514078,10.092527,0.004222309901,
+对 yfinance info,PLAB,ev_ebitda,5.364892136,5.358,0.001286326207,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+对 yfinance info,Q,mktcap,2.544394363e+10,2.545983488e+10,-0.0006241695121,
+对 yfinance info,Q,ev,2.878794363e+10,2.92969431e+10,-0.01737380842,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,Q,pe_gaap,40.84100101,43.90614,-0.06981116976,
+对 yfinance info,Q,ev_ebitda,18.98940873,19.199,-0.01091678082,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+对 yfinance info,TER,mktcap,5.619511949e+10,5.619512115e+10,-2.952780365e-08,
+对 yfinance info,TER,ev,5.608173249e+10,5.597656678e+10,0.001878745245,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,TER,pe_gaap,48.85601741,49.373627,-0.01048352366,
+对 yfinance info,TER,ev_ebitda,37.84419745,37.196,0.01742653655,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+对 yfinance info,UCTT,mktcap,2571282522,2545802240,0.01000874372,
+对 yfinance info,UCTT,ev,2992082522,3168582400,-0.0557031049,yfinance 的 EV 含租赁负债等口径差
+对 yfinance info,UCTT,pe_gaap,,,,
+对 yfinance info,UCTT,ev_ebitda,26.7867728,22.779,0.1759415604,yfinance 的 EBITDA 剔除部分一次性项目，本复核为 GAAP 营业利润 + 折旧摊销
+营业利润推导公式验证,KLAC,营收 − 营业成本 − 研发 − 销售及管理费用 对 已有营业利润,0,28,0,28 个两者都有的季度，最大相对差
+一致预期 EPS：10-03 存档对本次抓取,ENTG,0y,3.92636,3.92636,0,
+一致预期 EPS：10-03 存档对本次抓取,ENTG,+1y,5.05379,5.05379,0,
+一致预期 EPS：10-03 存档对本次抓取,FORM,0y,3.05661,3.05661,0,
+一致预期 EPS：10-03 存档对本次抓取,FORM,+1y,3.7869,3.7869,0,
+一致预期 EPS：10-03 存档对本次抓取,AMAT,0y,12.78556,12.78556,0,
+一致预期 EPS：10-03 存档对本次抓取,AMAT,+1y,18.46723,18.46723,0,
+一致预期 EPS：10-03 存档对本次抓取,KLAC,0y,5.43753,5.43753,0,
+一致预期 EPS：10-03 存档对本次抓取,KLAC,+1y,6.74039,6.74039,0,
+一致预期 EPS：10-03 存档对本次抓取,LRCX,0y,9.47647,9.47647,0,
+一致预期 EPS：10-03 存档对本次抓取,LRCX,+1y,11.76569,11.76569,0,
+历史周度：债务无标签的周,AEHR,按 0 计 / 取 yfinance / 沿用上期,158,0,97,共 523 周；其中前后都有正债务标签、EV 类倍数记缺失 0 周
+历史周度：债务无标签的周,AMAT,按 0 计 / 取 yfinance / 沿用上期,0,0,0,共 523 周；其中前后都有正债务标签、EV 类倍数记缺失 0 周
+历史周度：债务无标签的周,COHU,按 0 计 / 取 yfinance / 沿用上期,126,0,0,共 523 周；其中前后都有正债务标签、EV 类倍数记缺失 44 周
+历史周度：债务无标签的周,ENTG,按 0 计 / 取 yfinance / 沿用上期,0,0,0,共 523 周；其中前后都有正债务标签、EV 类倍数记缺失 0 周
+历史周度：债务无标签的周,FORM,按 0 计 / 取 yfinance / 沿用上期,0,0,0,共 523 周；其中前后都有正债务标签、EV 类倍数记缺失 0 周
+历史周度：债务无标签的周,ICHR,按 0 计 / 取 yfinance / 沿用上期,0,0,0,共 515 周；其中前后都有正债务标签、EV 类倍数记缺失 0 周
+历史周度：债务无标签的周,KLAC,按 0 计 / 取 yfinance / 沿用上期,0,0,0,共 523 周；其中前后都有正债务标签、EV 类倍数记缺失 0 周
+拆股（yfinance 日线 Stock Splits）,KLAC,2026-06-12 ×10,10,,,全部为整数拆股
+历史周度：债务无标签的周,LRCX,按 0 计 / 取 yfinance / 沿用上期,0,0,0,共 523 周；其中前后都有正债务标签、EV 类倍数记缺失 0 周
+拆股（yfinance 日线 Stock Splits）,LRCX,2024-10-03 ×10,10,,,全部为整数拆股
+历史周度：债务无标签的周,MKSI,按 0 计 / 取 yfinance / 沿用上期,0,0,0,共 523 周；其中前后都有正债务标签、EV 类倍数记缺失 0 周
+历史周度：债务无标签的周,ONTO,按 0 计 / 取 yfinance / 沿用上期,300,0,0,共 311 周；其中前后都有正债务标签、EV 类倍数记缺失 0 周
+历史周度：债务无标签的周,PLAB,按 0 计 / 取 yfinance / 沿用上期,0,0,0,共 523 周；其中前后都有正债务标签、EV 类倍数记缺失 0 周
+历史周度：债务无标签的周,TER,按 0 计 / 取 yfinance / 沿用上期,46,0,77,共 523 周；其中前后都有正债务标签、EV 类倍数记缺失 26 周
+历史周度：债务无标签的周,UCTT,按 0 计 / 取 yfinance / 沿用上期,198,0,219,共 523 周；其中前后都有正债务标签、EV 类倍数记缺失 42 周
+周期注记（SEC companyfacts）,ENTG,ProceedsFromDivestitureOfBusinessesNetOfCashDivested 财年 2022-12-31,0,,,出售业务所得现金（营收高点含其后剥离的业务）
+周期注记（SEC companyfacts）,ENTG,ProceedsFromDivestitureOfBusinessesNetOfCashDivested 财年 2023-12-31,814960000,,,出售业务所得现金（营收高点含其后剥离的业务）
+周期注记（SEC companyfacts）,ENTG,ProceedsFromDivestitureOfBusinessesNetOfCashDivested 财年 2024-12-31,250789000,,,出售业务所得现金（营收高点含其后剥离的业务）
+周期注记（SEC companyfacts）,FORM,GainLossOnDispositionOfAssets1 财年 2023-12-30,72953000,,,处置资产收益（计入营业利润）
+周期注记（SEC companyfacts）,FORM,GainLossOnDispositionOfAssets1 财年 2024-12-28,20581000,,,处置资产收益（计入营业利润）
+周期注记（SEC companyfacts）,FORM,GainLossOnDispositionOfAssets1 财年 2025-12-27,103000,,,处置资产收益（计入营业利润）

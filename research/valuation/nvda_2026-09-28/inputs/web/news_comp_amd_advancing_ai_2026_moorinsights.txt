@@ -1,0 +1,36 @@
+URL: https://moorinsightsstrategy.com/field-notes/amd-advancing-ai-2026-helios-ships-venice-swings-and-the-software-moat-narrows/ | Published: 2026-07-24 | Retrieved: 2026-09-28T05:44:17Z
+Title: AMD Advancing AI 2026: Helios Ships, Venice Swings, and the Software Moat Narrows - Moor Insights & Strategy
+Verbatim excerpt(s) of page text (line numbers refer to extracted page text):
+
+[lines 64-80]
+AMD Advancing AI 2026: Helios Ships, Venice Swings, and the Software Moat Narrows
+July 24, 2026
+Patrick Moorhead
+AMD CEO Lisa Su takes the stage at Advancing AI 2026
+AMD threw everything it had at Advancing AI 2026 in San Francisco this week, and I was there for all of it: the two-hour-plus keynote from CEO Lisa Su, the pre-briefings, the exec 1:1s, the NDA roadmap sessions, and the press conference afterward. I’ve been in and around the AMD ecosystem for over 30 years, first as an OEM adding AMD to my products, then a chip executive (at AMD) and now running Moor Insights & Strategy analyzing AMD. I had a lot of questions going into the event. The short version is that AMD answered most of them, moved the burden of proof on a few others, and left two or three open. That’s a very good day for a company that, eighteen months ago, was still fighting the perception that it couldn’t compete in data center AI at all. A big win. The confidence and aura was at a different level. This wasn’t an AMD just happy to be at the AI party, but an AMD that knew it deserved to be there front and center yet dissatisfied where they are at the same time.
+First, some context on what was announced. AMD
+launched the Instinct MI400 series
+, put its Helios rack-scale platform into full production with revenue shipments starting at the end of the third quarter, launched 6th Gen EPYC “Venice” CPUs, introduced ROCm.ai for AI-assisted GPU development, launched the air-cooled Instinct MI350P for enterprises, expanded into physical AI with the Kria AI robotics platform, and put Anthropic, OpenAI, Meta, Cisco, Cerebras, and AT&T executives on stage to vouch for it. Su also raised AMD’s market calls again: a $1.4 trillion AI accelerator TAM by 2030, a server CPU market growing from roughly $25 billion today to more than $200 billion by 2030, and a total high-performance and adaptive computing opportunity approaching $2 trillion. Let’s dig into what matters most.
+Helios Is Real, and That Settles the Biggest Argument
+The single most important sentence of the keynote was Su declaring Helios in full production, with shipments starting at the end of Q3 and ramping through Q4. That sentence had a specific audience. Back in February, a
+widely circulated SemiAnalysis report
+claimed manufacturing delays would push the Helios mass production ramp and first production tokens to Q2 2027. AMD
+denied it forcefully at the time
+, and I needled the timing question again in my
+analysis of Monday’s Microsoft announcement
+; shipments were always going to be the referee. Microsoft’s Azure commitment on Monday specified 2H26, Anthropic’s deal followed Wednesday, and the production declaration on Thursday closed the loop. On this one, AMD’s say/do ratio held and the skeptics look wrong.
+I put the ramp question to Su directly at the post-keynote press conference: what did it take to get Helios here, and how does AMD define second-half deployment? Her answer was as specific as I’ve heard her get on execution. “Declaring production means we are ready to ship,” she told me, with the ramp running through the fourth quarter into the first half of 2027 and the exact data centers receiving the first racks already planned. She also made a point I think matters more than the dates: OpenAI, Meta, and Anthropic are co-developing Helios with AMD rather than taking delivery of a finished ODM design, on top of the ZT Systems and Pensando integrations that made a rack-scale product possible in the first place. Confidence backed by named destination data centers and aligned supply chain partners is a different animal than confidence backed by a roadmap slide.
+
+[lines 104-111]
+The CUDA Moat Question Just Changed Shape
+At Computex in June, I wrote
+that ROCm progress was real but that NVIDIA’s CUDA moat was the gap that still had to close. What I saw this week convinced me the gap is closing faster than I expected, and for a reason that was predictable: AI is writing the software. Anthropic co-founder and Chief Compute Officer Tom Brown told the story on stage of a single engineer who connected Claude to an MI355X rack, left it running over a weekend, and came back to a working performance graph of Anthropic’s leading model. That anecdote goes right at the software maturity questions that reportedly held up Anthropic’s evaluation of AMD in the first place, and it explains why
+Anthropic committed to up to 2 gigawatts of Helios
+with AMD investing up to $5 billion in return. Note the deal structure inversion, by the way.
+OpenAI and Meta got AMD warrants
+; with Anthropic, AMD is writing the check. Vendor financing keeps evolving.
+AMD is productizing this dynamic with ROCm.ai, which brings AMD Skills into the coding agents developers already use, including Claude, Cursor, and Codex, plus the open-source Hyperloom system that automates end-to-end inference optimization. AMD says AI-driven optimization of kernels, memory management, and scheduling delivered an average 3.3x inference and 2.4x training improvement over ROCm 7 on the same MI355X hardware. Software gains of that size on installed silicon are worth more than a hardware refresh. Throw in OpenAI’s Philippe Tillet, creator of Triton, describing agents generating optimized kernels down to instruction scheduling against AMD’s open compiler stack, and the strategic picture sharpens: openness, which I once called less of a clear winner for AMD, has become the surface area that lets AI agents program AMD hardware. The moat hasn’t disappeared. But porting cost, the mechanism that made it a moat, is collapsing.
+
+[lines 127-128]
+Finally, the ramp itself is the test; hyperscalers don’t wait, and every quarter of Helios execution now carries a customer milestone attached to it.
+Longer-term, if AMD wants to get to share parity like it is in CPUs with GPUs, it will need to address some of the structural disadvantages it has versus an NVIDIA like capital, neoclouds, important software stacks above CUDA, models, and the full stack maturity on the industrial edge. AMD’s strategy of open source, working with partners works at the 5-10% GPU share levels, but not 40-50% levels without NVIDIA making major mistakes like Intel did with CPUs. I’m sure AMD’s corporate strategy folks are hard at work on this.

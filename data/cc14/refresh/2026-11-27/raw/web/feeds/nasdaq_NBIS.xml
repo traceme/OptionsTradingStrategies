@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>NBIS Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic NBIS</description>
+  <language>en</language>
+  <item>
+   <title>Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound</title>
+   <link>https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed up +1.60% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.18%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +2.61%.  December E-mini S&amp;P futures (ESZ26 ) rose +1.57%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 27 Nov 2026 23:01:31 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound?time=1795820491</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MPC,ANET,SNDK,HL,CDE,SLB,LITE,CRWV,FANG,STX,WDC,AMD,SCCO,SPY,MU,BKR,ORCL,QQQ,AU,PSX,FTNT,XOM,ZS,MCHP,FCX,ARM,MRVL,AMAT,B,AVGO,CVX,TXN,S,QCOM,LRCX,VLO,DIA,PANW,KLAC,CRWD,COP,NXPI,VRTX,OKTA,HAL,APA,INTC,NEM,APLD,SOXX,NBIS,NET,DVN,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stock Indices Finish Off Their Lows as Dip Buyers Step In</title>
+   <link>https://www.nasdaq.com/articles/stock-indices-finish-their-lows-dip-buyers-step</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down by -0.25% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.33%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.64%.  December E-mini S&amp;P futures (ESZ26 ) fell -0.27%, and December E-mini Nasdaq...
+    </description>
+   <pubDate>Fri, 27 Nov 2026 18:10:43 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-indices-finish-their-lows-dip-buyers-step?time=1795803043</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MDLZ,ANET,SNDK,DHI,BLDR,KHC,HPQ,ADM,LITE,URBN,ASML,KBH,CRWV,PHM,STX,LRCX,AMD,SPY,DIA,NVDA,MKC,MU,ORCL,HSY,QQQ,TOL,GIS,LEN,SOXX,NBIS,HD</nasdaq:tickers>
+  </item>
+  <item>
+   <title>EFA, AER, CCEP, NBIS: Large Inflows Detected at ETF</title>
+   <link>https://www.nasdaq.com/articles/efa-aer-ccep-nbis-large-inflows-detected-etf</link>
+   <description>
+        Looking today at week-over-week shares outstanding changes among the universe of ETFs covered at ETF Channel, one standout is the iShares MSCI EAFE ETF (Symbol: EFA) where we have detected an approximate $595.1 million dollar inflow -- that's a 0.8% increase week over week in ou
+    </description>
+   <pubDate>Fri, 27 Nov 2026 17:15:37 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/efa-aer-ccep-nbis-large-inflows-detected-etf?time=1795799737</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,ETFs</category>
+   <nasdaq:tickers>EFA,EFA,AER,CCEP,NBIS</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.marketcaphistory.com/efa/">EFA market cap history</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.marketnewsvideo.com/symbol/efa/">EFA Videos</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.holdingschannel.com/13f/latest-filings/">Latest 13F Filings</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>IREN Ramps Up AI Cloud: Can It Capitalize on Rising Demand?</title>
+   <link>https://www.nasdaq.com/articles/iren-ramps-ai-cloud-can-it-capitalize-rising-demand</link>
+   <description>
+        IREN accelerates its AI Cloud expansion, backed by surging revenues, a growing $20.3 billion backlog and rising GPU pricing as AI computing demand strengthens.
+    </description>
+   <pubDate>Fri, 27 Nov 2026 17:14:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/iren-ramps-ai-cloud-can-it-capitalize-rising-demand?time=1795799640</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>IREN,NBIS,CRWV</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Sharply Lower on AI Angst</title>
+   <link>https://www.nasdaq.com/articles/stocks-sharply-lower-ai-angst</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -2.54% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -1.48%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -4.16%.  December E-mini S&amp;P futures (ESZ26 ) are down -2.68%, and December E-mini Nasdaq...
+    </description>
+   <pubDate>Wed, 25 Nov 2026 23:52:42 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-sharply-lower-ai-angst?time=1795650762</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,GOOGL,AAPL,ANET,SNDK,GLXY,KHC,ADM,LITE,COIN,URBN,CRWV,TSLA,STX,WDC,AMD,SPY,META,ADSK,MU,ORCL,HSY,QQQ,IREN,GIS,NOW,ARM,HOOD,MRVL,AMAT,MDLZ,AVGO,INTU,DDOG,HPQ,ASML,MSFT,BMNR,LRCX,DIA,PLTR,KLAC,MARA,NVDA,MKC,WDAY,INTC,APLD,CDNS,SOXX,NBIS,RIOT,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Slump as Tech Selloff Deepens</title>
+   <link>https://www.nasdaq.com/articles/stocks-slump-tech-selloff-deepens</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -2.88% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -2.04%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -4.29%.  December E-mini S&amp;P futures (ESZ26 ) are down -2.26%, and December E-mini Nasdaq...
+    </description>
+   <pubDate>Wed, 25 Nov 2026 22:44:33 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-slump-tech-selloff-deepens?time=1795646673</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,GOOGL,AAPL,ANET,SNDK,GLXY,KHC,ADM,LITE,COIN,URBN,CRWV,TSLA,STX,WDC,AMD,SPY,META,ADSK,MU,ORCL,HSY,QQQ,IREN,GIS,NOW,ARM,HOOD,MRVL,CRM,INTU,DDOG,HPQ,ASML,MSFT,BMNR,LRCX,DIA,PLTR,KLAC,MARA,NVDA,MKC,WDAY,INTC,APLD,SOXX,TEAM,NBIS,RIOT,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Settle Mostly Lower on a Rout in Chipmakers and AI Stocks</title>
+   <link>https://www.nasdaq.com/articles/stocks-settle-mostly-lower-rout-chipmakers-and-ai-stocks</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down by -0.50% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.85%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.99%.  December E-mini S&amp;P futures (ESZ26 ) fell -0.52%, and December E-mini Nasdaq...
+    </description>
+   <pubDate>Wed, 25 Nov 2026 18:57:57 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-settle-mostly-lower-rout-chipmakers-and-ai-stocks?time=1795633077</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,ANET,SNDK,RARE,ADI,GLXY,LITE,AMGN,COIN,PFE,CRWV,JAZZ,AMD,SPY,INSM,DLTR,MU,ALNY,ORCL,NKE,DKS,QQQ,IREN,ARM,HPE,HOOD,MRVL,BIIB,MRK,IONS,TXN,BMNR,LLY,DIA,KLAC,MARA,NVDA,VRTX,KSS,SMTC,INTC,APLD,SOXX,NBIS,RIOT,GILD,REGN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Nebius Stock Fell Despite 571% Revenue Growth. Here's Why.</title>
+   <link>https://www.nasdaq.com/articles/nebius-stock-fell-despite-571-revenue-growth-heres-why</link>
+   <description>
+        Nebius (NASDAQ:NBIS) delivered 571% revenue growth, yet its stock fell as management raised planned 2026 capital expenditures to about $27 billion and trimmed revenue guidance. Data center delays have pushed some capacity into 2027, while major customer contracts and substantial
+    </description>
+   <pubDate>Wed, 25 Nov 2026 18:20:03 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nebius-stock-fell-despite-571-revenue-growth-heres-why?time=1795630803</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NBIS,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Cloud Cover: How Nebius Group Is Filling the Gaps Left by Hyperscalers</title>
+   <link>https://www.nasdaq.com/articles/cloud-cover-how-nebius-group-filling-gaps-left-hyperscalers</link>
+   <description>
+        The race to build artificial intelligence models requires an unprecedented volume of computing power. Major cloud providers are currently directing most of their advanced semiconductor allocations to their largest enterprise clients. This dynamic leaves thousands of smaller tech
+    </description>
+   <pubDate>Wed, 25 Nov 2026 17:45:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/cloud-cover-how-nebius-group-filling-gaps-left-hyperscalers?time=1795628700</guid>
+   <dc:creator>MarketBeat</dc:creator>
+   <category>Gold,Stocks</category>
+   <nasdaq:tickers>NBIS</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.marketbeat.com/">Stock Market News from MarketBeat</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.earlybirdpublishing.com/">MarketBeat's Pre-Market Newsletter</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.dividendstocks.com/">Dividend Investing Tools</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Weakness in Tech Stocks Weighs on the Broader Market</title>
+   <link>https://www.nasdaq.com/articles/weakness-tech-stocks-weighs-broader-market</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -1.05% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.05%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -2.56%.  December E-mini S&amp;P futures (ESZ26 ) are down -1.10%, and December E-mini Nasdaq...
+    </description>
+   <pubDate>Wed, 25 Nov 2026 00:38:59 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/weakness-tech-stocks-weighs-broader-market?time=1795567139</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,ANET,SNDK,RARE,ADI,GLXY,TRI,LITE,AMGN,COIN,PFE,CRWV,JAZZ,WDC,AMD,SPY,INSM,ADSK,DLTR,MU,ALNY,ORCL,DKS,QQQ,IREN,ADBE,MCHP,ARM,HPE,HOOD,MRVL,CRM,BIIB,AMAT,INTU,IONS,TXN,BMNR,LLY,DIA,KLAC,MARA,NVDA,VRTX,KSS,WDAY,SMTC,INTC,APLD,SOXX,NBIS,RIOT,TEAM,GILD,REGN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Mostly Lower on Weakness in Chipmakers and Renewed Trade Tensions</title>
+   <link>https://www.nasdaq.com/articles/stocks-mostly-lower-weakness-chipmakers-and-renewed-trade-tensions</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -0.48% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.36%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.58%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.47%, and December E-mini Nasdaq...
+    </description>
+   <pubDate>Wed, 25 Nov 2026 00:33:45 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-mostly-lower-weakness-chipmakers-and-renewed-trade-tensions?time=1795566825</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,ANET,SNDK,RARE,ADI,GLXY,TRI,LITE,AMGN,COIN,PFE,CRWV,JAZZ,AMD,SPY,INSM,ADSK,DLTR,MU,ALNY,ORCL,DKS,QQQ,IREN,ADBE,ARM,HPE,HOOD,MRVL,CRM,BIIB,AMAT,INTU,IONS,TXN,LLY,DIA,KLAC,MARA,NVDA,VRTX,KSS,WDAY,SMTC,INTC,APLD,SOXX,NBIS,RIOT,TEAM,GILD,REGN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Can AI Cloud Expansion Anchor NBIS' Ambitious 2027 Growth Expectation?</title>
+   <link>https://www.nasdaq.com/articles/can-ai-cloud-expansion-anchor-nbis-ambitious-2027-growth-expectation</link>
+   <description>
+        Nebius bets big on AI infrastructure, targeting fourfold revenue growth in 2027 as rising customer demand and data center expansion fuel its ambitious plans.
+    </description>
+   <pubDate>Tue, 24 Nov 2026 12:11:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/can-ai-cloud-expansion-anchor-nbis-ambitious-2027-growth-expectation?time=1795522260</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>NBIS,MSFT,CRWV</nasdaq:tickers>
+  </item>
+  <item>
+   <title>From Resignation to Reinstatement: Huang's Market Impact</title>
+   <link>https://www.nasdaq.com/articles/resignation-reinstatement-huangs-market-impact</link>
+   <description>
+        Jensen Huang's sudden exit and swift reinstatement underscore how closely the global AI trade, infrastructure supply chains, and major equity benchmarks are tied to his leadership at Nvidia.
+    </description>
+   <pubDate>Mon, 23 Nov 2026 21:56:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/resignation-reinstatement-huangs-market-impact?time=1795470960</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Investing,How to Invest,Stocks</category>
+   <nasdaq:tickers>DELL,MU,NVDA,TSM,NBIS,ANT</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Meltdown as AI Trade Unravels</title>
+   <link>https://www.nasdaq.com/articles/stocks-meltdown-ai-trade-unravels</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -3.70% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -1.93%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -5.61%.  December E-mini S&amp;P futures (ESZ26 ) fell -3.34%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Mon, 23 Nov 2026 18:53:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-meltdown-ai-trade-unravels?time=1795459982</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,AAPL,ANET,HRL,SNDK,HL,GPN,CDE,ADI,KHC,LITE,ELV,CRWV,TSLA,STX,WDC,AMD,SCCO,SPY,META,UHS,HCA,MU,ORCL,CAH,TSN,HSY,QQQ,GIS,AU,GAP,ZS,FCX,ARM,MRVL,AMAT,CVS,MDLZ,B,AVGO,INTU,ANT,TXN,UNH,MSFT,S,QCOM,SJM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,MKC,CI,OKTA,INTC,NEM,ROST,APLD,SOXX,NBIS,NET,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Nasdaq 100 Movers: CRWD, NVDA  </title>
+   <link>https://www.nasdaq.com/articles/nasdaq-100-movers-crwd-nvda</link>
+   <description>
+        In early trading on Monday, shares of NVIDIA topped the list of the day's best performing components of the Nasdaq 100 index, trading up 26.8%.  Year to date, NVIDIA has lost about 14.6% of its value.
+
+And the worst performing Nasdaq 100 component thus far on the day is CrowdStr
+    </description>
+   <pubDate>Mon, 23 Nov 2026 15:29:46 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nasdaq-100-movers-crwd-nvda?time=1795447786</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks</category>
+   <nasdaq:tickers>CRWD,CRWD,NVDA,TTWO,NBIS</nasdaq:tickers>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/cheaper-stocks-than-insiders/">10 Bargains You Can Buy Cheaper Than Insiders Did</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-stocks-below-book/">10 Stocks Crossing Below Book Value</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-oversold-stocks/">10 Oversold Stocks You Need To Know About</nasdaq:partnerlink>
+  </item>
+ </channel>
+</rss>

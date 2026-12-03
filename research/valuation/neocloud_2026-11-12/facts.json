@@ -1,0 +1,171 @@
+{
+  "NBIS": {
+    "revenue_q3": 0.9808,
+    "revenue_ytd": 1.9621,
+    "cash": 7.4256,
+    "ppe": 19.341900000000003,
+    "ar": 4.0399,
+    "dr_current": 1.4455,
+    "dr_long": 7.9637,
+    "da_q3": 0.3547,
+    "da_ytd": 0.8264,
+    "cfo_q3": -0.273,
+    "cfo_ytd": 4.2311000000000005,
+    "capex_cash_ytd": -15.4307,
+    "dr_flow_ytd": 7.829,
+    "sbc_q3": 0.0587,
+    "debt_current": 0.1875,
+    "debt_long": 14.0033,
+    "investments": 1.6039,
+    "ap": 0.779,
+    "shares": 292902405,
+    "warrants": 21065936,
+    "one_off_q3": 0.325,
+    "capex_2026_guidance": 27,
+    "revenue_2027_guidance_low": 12,
+    "revenue_2027_guidance_high": 13,
+    "capex_2027_guidance_low": 40,
+    "capex_2027_guidance_high": 45,
+    "prepaid": 0.152,
+    "vat": 0.16240000000000002,
+    "notes": [
+      {
+        "name": "2029",
+        "principal": 0.1,
+        "redemption": 0.12,
+        "conversion_shares_m": 1.94363,
+        "cap": null
+      },
+      {
+        "name": "2031-old",
+        "principal": 0.1,
+        "redemption": 0.125,
+        "conversion_shares_m": 1.94363,
+        "cap": null
+      },
+      {
+        "name": "2030-Sep",
+        "principal": 1.58125,
+        "redemption": 1.8184375,
+        "conversion_shares_m": 11.396385,
+        "cap": null
+      },
+      {
+        "name": "2032-Sep",
+        "principal": 1.58125,
+        "redemption": 1.8184375,
+        "conversion_shares_m": 11.396385,
+        "cap": null
+      },
+      {
+        "name": "2031-Mar",
+        "principal": 2.5875,
+        "redemption": 3.105,
+        "conversion_shares_m": 14.12231625,
+        "cap": null
+      },
+      {
+        "name": "2033-Mar",
+        "principal": 1.75,
+        "redemption": 2.1,
+        "conversion_shares_m": 9.7055,
+        "cap": null
+      },
+      {
+        "name": "2030-Aug",
+        "principal": 3.45,
+        "redemption": 3.7950000000000004,
+        "conversion_shares_m": 11.00619,
+        "cap": null
+      },
+      {
+        "name": "2034-Aug",
+        "principal": 2.3,
+        "redemption": 2.875,
+        "conversion_shares_m": 7.08446,
+        "cap": null
+      }
+    ],
+    "close": 128.63999938964844,
+    "dr": 9.4092,
+    "working_prepaid": 0.3144,
+    "working_payables": 0.779,
+    "prepayment_liabilities": 9.4092,
+    "debt_book": 14.1908
+  },
+  "CRWV": {
+    "revenue_q3": 3.661,
+    "revenue_ytd": 8.314,
+    "cash": 4.122,
+    "ppe": 56.778,
+    "ar": 4.28,
+    "dr_current": 2.269,
+    "dr_long": 7.733,
+    "da_q3": 1.889,
+    "da_ytd": 4.429,
+    "cfo_q3": 1.975,
+    "cfo_ytd": 5.638,
+    "capex_cash_ytd": -23.558,
+    "dr_flow_ytd": 3.492,
+    "sbc_q3": 0.16,
+    "securities": 0.062,
+    "recourse_current": 9.183,
+    "recourse_long": 32.417,
+    "nonrecourse_current": 1.389,
+    "nonrecourse_long": 3.884,
+    "financelease_current": 0.296,
+    "financelease_long": 0.353,
+    "restricted_current": 1.405,
+    "restricted_long": 0.877,
+    "ap": 2.928,
+    "accrued": 5.641,
+    "revenue_2026_guidance_low": 13,
+    "revenue_2026_guidance_high": 13.3,
+    "capex_2026_guidance_low": 37,
+    "capex_2026_guidance_high": 39,
+    "prepayments_3m_outlook": 9,
+    "shares_A": 465847732,
+    "shares_B": 90277992,
+    "debt_face": 47.505,
+    "debt_due_2027": 10.974,
+    "existing_options": 23000000,
+    "existing_warrants": 4000000,
+    "prepaid": 0.937,
+    "accrued_purchases": 4.476,
+    "accrued_interest": 0.618,
+    "other_accrued": 0.547,
+    "customer_liabilities": 1.915,
+    "notes": [
+      {
+        "name": "2031",
+        "principal": 2.5875,
+        "redemption": 2.5875,
+        "conversion_shares_m": 24.002685,
+        "cap": 215.6
+      },
+      {
+        "name": "2032",
+        "principal": 4,
+        "redemption": 4,
+        "conversion_shares_m": 33.4448,
+        "cap": 230
+      },
+      {
+        "name": "2033",
+        "principal": 4.2,
+        "redemption": 4.2,
+        "conversion_shares_m": 42.92148,
+        "cap": 199.7
+      }
+    ],
+    "close": 56.599998474121094,
+    "dr": 10.001999999999999,
+    "working_prepaid": 0.937,
+    "working_payables": 7.951,
+    "prepayment_liabilities": 11.916999999999998,
+    "shares": 556125724,
+    "debt_book": 46.873000000000005,
+    "financelease": 0.649,
+    "investments": 0
+  }
+}

@@ -1,0 +1,658 @@
+{
+ "schema": "cc14-recheck-multiples-manifest/1",
+ "script": "src/cc14/sell/recheck/multiples.py",
+ "asof": "2026-10-14",
+ "started_at_utc": "2026-10-15T08:16:29+00:00",
+ "finished_at_utc": "2026-10-15T08:17:01+00:00",
+ "python": "3.12.0",
+ "pandas": "2.3.3",
+ "numpy": "2.4.2",
+ "targets": [
+  "ENTG",
+  "FORM"
+ ],
+ "groups": {
+  "FORM": [
+   "TER",
+   "COHU",
+   "ONTO",
+   "CAMT",
+   "NVMI",
+   "KLAC",
+   "AEHR"
+  ],
+  "ENTG": [
+   "Q",
+   "MKSI",
+   "UCTT",
+   "ICHR",
+   "PLAB",
+   "AMAT",
+   "LRCX",
+   "KLAC"
+  ]
+ },
+ "core": {
+  "FORM": [
+   "TER",
+   "COHU",
+   "ONTO",
+   "CAMT",
+   "NVMI",
+   "AEHR"
+  ],
+  "ENTG": [
+   "Q",
+   "MKSI",
+   "UCTT",
+   "ICHR",
+   "PLAB"
+  ]
+ },
+ "no_history": {
+  "Q": "2025-11 分拆上市，不足两年",
+  "CAMT": "20-F 申报人，SEC XBRL 只有全年数，季度 TTM 无法时点一致重建",
+  "NVMI": "20-F 申报人，SEC XBRL 只有全年数，季度 TTM 无法时点一致重建"
+ },
+ "hist_start": {
+  "ONTO": "2020-11-01"
+ },
+ "parameters": {
+  "hist_years": 10,
+  "short_years": 5,
+  "freq": "W-FRI",
+  "stale_q_days": 200,
+  "stale_fy_days": 460,
+  "min_points": 104,
+  "peak_year": 2021,
+  "peer_min_n": 3,
+  "hist_rule_pct": 80.0,
+  "peer_premium": 0.25,
+  "adj_eps_span_max_days": 330,
+  "debt_carry_days": 400,
+  "debt_gap_window_days": 800,
+  "base_peak_lag_days": 100,
+  "yf_history_start": "2015-06-01",
+  "yf_history_end": "2026-10-15",
+  "yf_earnings_limit": 100
+ },
+ "yf_archive": "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z",
+ "sec_archive": "data/cc14/valuation/recheck/raw/multiples/sec",
+ "yf_http_note": "yfinance 库默认会话（yfinance 1.x 以 curl_cffi 浏览器指纹访问 Yahoo 非官方接口），本脚本未另设 User-Agent；公开数据，无登录、无付费",
+ "sec_user_agent": "OptionsTradingStrategies research <email from config/sec_contact.local, redacted>",
+ "readings": {
+  "ENTG": {
+   "ticker": "ENTG",
+   "hist_high": [
+    "ev_sales",
+    "ev_ebitda",
+    "pe_adj"
+   ],
+   "n_hist_high": 3,
+   "g_adj": {
+    "peg": 0.39695070248728404,
+    "ev_sales_ntm_per_g": 1.2670965702560655
+   },
+   "g_adj_core": {
+    "peg": 2.1178287416048622,
+    "ev_sales_ntm_per_g": 2.954946870351635
+   },
+   "g_adj_detrough": {
+    "peg": 0.1799503740491888,
+    "ev_sales_ntm_per_g": 0.7205538504760653
+   },
+   "g_adj_core_detrough": {
+    "peg": 0.05709857600311796,
+    "ev_sales_ntm_per_g": 0.4063676197737809
+   },
+   "drivers": {
+    "全组": [
+     "peg",
+     "ev_sales_ntm_per_g"
+    ],
+    "核心": [
+     "peg",
+     "ev_sales_ntm_per_g"
+    ],
+    "去低谷": [
+     "ev_sales_ntm_per_g"
+    ],
+    "核心去低谷": [
+     "ev_sales_ntm_per_g"
+    ]
+   },
+   "norm_hi": true,
+   "norm_hi_gaap": true,
+   "own": "贵",
+   "verdict_full": "支持偏贵",
+   "verdict_detrough": "支持偏贵",
+   "verdict": "支持偏贵",
+   "peer_full": "贵",
+   "peer_detrough": "不一致或持平",
+   "peer": "贵（全组），不一致或持平（去低谷同业）",
+   "rel_hist": "低于往常",
+   "rel_hist_detail": {
+    "有历史的全部同业": {
+     "ev_sales": {
+      "ratio": 1.7898227226209087,
+      "median_10y": 1.6991333244652358,
+      "pct_10y": 55.3639846743295
+     },
+     "ev_ebitda": {
+      "ratio": 0.8144638980469682,
+      "median_10y": 1.3506252068828846,
+      "pct_10y": 10.53639846743295
+     },
+     "pe_adj": {
+      "ratio": 1.0559949040532075,
+      "median_10y": 1.666213062747119,
+      "pct_10y": 8.42911877394636
+     }
+    },
+    "核心组": {
+     "ev_sales": {
+      "ratio": 4.788414202726311,
+      "median_10y": 4.426922682621376,
+      "pct_10y": 58.620689655172406
+     },
+     "ev_ebitda": {
+      "ratio": 1.300825031352821,
+      "median_10y": 1.7553837906579117,
+      "pct_10y": 21.775898520084567
+     },
+     "pe_adj": {
+      "ratio": 1.5620387350336375,
+      "median_10y": 1.8770857956974882,
+      "pct_10y": 34.48275862068966
+     }
+    },
+    "去低谷": {
+     "ev_sales": {
+      "ratio": 0.6959046194158448,
+      "median_10y": 1.2501799423785636,
+      "pct_10y": 5.938697318007663
+     },
+     "ev_ebitda": {
+      "ratio": 0.8144638980469682,
+      "median_10y": 1.351793489535052,
+      "pct_10y": 7.662835249042145
+     },
+     "pe_adj": {
+      "ratio": 1.0559949040532075,
+      "median_10y": 1.5972909492541953,
+      "pct_10y": 4.597701149425287
+     }
+    }
+   },
+   "rel_n_below_median": {
+    "有历史的全部同业": 2,
+    "核心组": 2,
+    "去低谷": 3
+   }
+  },
+  "FORM": {
+   "ticker": "FORM",
+   "hist_high": [
+    "ev_sales"
+   ],
+   "n_hist_high": 1,
+   "g_adj": {
+    "peg": -0.3152895324323177,
+    "ev_sales_ntm_per_g": 0.3686510955331457
+   },
+   "g_adj_core": {
+    "peg": 0.02881678799844778,
+    "ev_sales_ntm_per_g": 0.7349403617424672
+   },
+   "g_adj_detrough": {
+    "peg": -0.48690380427942326,
+    "ev_sales_ntm_per_g": 0.25608519875022306
+   },
+   "g_adj_core_detrough": {
+    "peg": -0.3514930808310731,
+    "ev_sales_ntm_per_g": 0.3099543653941348
+   },
+   "drivers": {
+    "全组": [
+     "ev_sales_ntm_per_g"
+    ],
+    "核心": [
+     "ev_sales_ntm_per_g"
+    ],
+    "去低谷": [
+     "ev_sales_ntm_per_g"
+    ],
+    "核心去低谷": [
+     "ev_sales_ntm_per_g"
+    ]
+   },
+   "norm_hi": true,
+   "norm_hi_gaap": true,
+   "own": "不贵",
+   "verdict_full": "不支持偏贵",
+   "verdict_detrough": "不支持偏贵",
+   "verdict": "不支持偏贵",
+   "peer_full": "不一致或持平",
+   "peer_detrough": "不一致或持平",
+   "peer": "不一致或持平",
+   "rel_hist": "与往常相当或口径间不一致",
+   "rel_hist_detail": {
+    "有历史的全部同业": {
+     "ev_sales": {
+      "ratio": 0.7955972110684635,
+      "median_10y": 0.6678694282219646,
+      "pct_10y": 72.79693486590038
+     },
+     "ev_ebitda": {
+      "ratio": 1.2588989908558592,
+      "median_10y": 1.131787202538459,
+      "pct_10y": 60.29411764705882
+     },
+     "pe_adj": {
+      "ratio": 1.1600233733525593,
+      "median_10y": 1.0864867814348664,
+      "pct_10y": 60.629921259842526
+     }
+    },
+    "核心组": {
+     "ev_sales": {
+      "ratio": 0.877802489608629,
+      "median_10y": 0.7648070207271529,
+      "pct_10y": 63.38912133891213
+     },
+     "ev_ebitda": {
+      "ratio": 1.0943568554200742,
+      "median_10y": 1.0371681894142921,
+      "pct_10y": 54.1044776119403
+     },
+     "pe_adj": {
+      "ratio": 0.10843752466160854,
+      "median_10y": 1.0608265724211254,
+      "pct_10y": 1.929260450160772
+     }
+    },
+    "去低谷": {
+     "ev_sales": {
+      "ratio": 0.7955972110684635,
+      "median_10y": 0.5903869161664129,
+      "pct_10y": 92.6056338028169
+     },
+     "ev_ebitda": {
+      "ratio": 1.4816766301008886,
+      "median_10y": 1.1789941335119933,
+      "pct_10y": 65.84507042253522
+     },
+     "pe_adj": {
+      "ratio": 1.1787060301744545,
+      "median_10y": 1.140498290013416,
+      "pct_10y": 54.19354838709678
+     }
+    }
+   },
+   "rel_n_below_median": {
+    "有历史的全部同业": 0,
+    "核心组": 1,
+    "去低谷": 0
+   }
+  }
+ },
+ "onto_8k": {
+  "cb_file": "ONTO_0001193125-26-234610_d17904d8k.htm",
+  "cb_date": "2026-05-21",
+  "cb_principal": 1500000000.0,
+  "cb_coupon": 0.0,
+  "cb_due": "2031",
+  "cb_option_included": 200000000.0,
+  "bb_amount": 204979372.25,
+  "bb_shares": 805325.0,
+  "bb_price": 254.53,
+  "rg_file": "ONTO_0001193125-26-341337_d125405d8k.htm",
+  "rg_date": "2026-08-10",
+  "rg_shares": 61123436.0,
+  "rg_pct": 27.0,
+  "rg_price": 720000000.0
+ },
+ "trough_rule": "TTM 调整后 P/E 超过 100 倍或无；或两年 EPS 增速超过 100%；或上一完整财年调整后 EPS 不到此前最高 TTM 调整后 EPS 的 50%",
+ "trough_peers": {
+  "ENTG": {
+   "UCTT": [
+    "两年 EPS 增速 +144%",
+    "上一财年 EPS 为此前最高的 25%"
+   ],
+   "ICHR": [
+    "两年 EPS 增速 +278%",
+    "上一财年 EPS 为此前最高的 6%"
+   ]
+  },
+  "FORM": {
+   "COHU": [
+    "TTM 调整后 P/E 971 倍",
+    "上一财年 EPS 为此前最高的 -7%"
+   ],
+   "AEHR": [
+    "TTM 调整后 P/E 2,383 倍",
+    "两年 EPS 增速 +579%",
+    "上一财年 EPS 为此前最高的 2%"
+   ]
+  }
+ },
+ "code": {
+  "src/cc14/sell/recheck/multiples.py": "12960388e6d8c2b1fa4290b47a967eae7f6051bb67b62be6709afaaecf3fab06",
+  "src/cc14/sell/fundamentals.py": "5b596bf2f409dba134dc3e39bdb4e120d3c769d0f01ff0cc788911f525a114f0",
+  "src/cc14/sell/valuation.py": "b03822299907cdf32b168e3560351bd2fdf91ec36f38eefe30961fda61898662",
+  "src/cc14/sell/data.py": "94afc1482f150027214f17789dd2ce216378628fb4e87c91aa1923032b2d7f7a",
+  "src/cc_overvalued/options/sec_client.py": "9c0b7054c5d11379d9998494708aed8a79c972d3f15aa5a03e14fa54a611bc79"
+ },
+ "inputs": {
+  "data/cc14/valuation/fundamentals_long.csv": "cc3b8f73ba540cfe5d0ee94fa4ce9ca29b842568da754ebb1d4a7c2d56e543d7",
+  "data/cc14/valuation/snapshot.csv": "992dd402885fa2d60ea467c2131e284ce3ff9b35ae087f420f0d2fb9b6213b87",
+  "research/cc14/sell/valuation/lenses.csv": "43573602d7bf8d76eaf9f6c056d5cea5d5d96e3ecb6a59a6c708cc16bdaaa147",
+  "research/cc14/sell/valuation/composite.csv": "5be7ea4882f3f3a7becd5473bc40855ab0325dd92773471b50332f368c4a9a17",
+  "data/cc14/refresh/2026-10-14/prices_daily.csv": "9c67f82dc216703bc9471d4fdd525bfbed8afa25561bc7d775f4c7da8d51a56c",
+  "data/cc14/valuation/raw/yf/20261015T075356Z/AMAT_earnings_estimate.csv": "09af5247fdd9b600f8a0a4d05394d09987b3695451f8ff738c10c89cc5589ba2",
+  "data/cc14/valuation/raw/yf/20261015T075356Z/ENTG_earnings_estimate.csv": "97d3b0edb2b925cca9d380ecdb4c136983cf7fa97fa7788fab3634fb7be64bf6",
+  "data/cc14/valuation/raw/yf/20261015T075356Z/FORM_earnings_estimate.csv": "31cfa214cfac692fb6af030d6b7f9b5f07fb8dee51087399234f5c7202e78218",
+  "data/cc14/valuation/raw/yf/20261015T075356Z/KLAC_earnings_estimate.csv": "55269e1810987fc619d53577ab2a912c8da8f157f7fa49d550254cb0dfd1699b",
+  "data/cc14/valuation/raw/yf/20261015T075356Z/LRCX_earnings_estimate.csv": "4059757a9963bd30d51f4921bc31cefebbd07a95a5f638c0b735cc0d9a831e1e",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AEHR_analyst_price_targets.json": "c44ecf5c4e7ea34f7b6be0e300e3c5627cb7132e0e7866c75d4581591bb75c47",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AEHR_balance_sheet.csv": "6c8964228d70b274c0b64322ef34ae64b802ded6b06329991eef172ef0db0f85",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AEHR_cashflow.csv": "ac90a4963df919181af8d85ff178bebfce3a1ca5169f7fdfbf3d1294dcafcf71",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AEHR_earnings_dates.csv": "a97f1bacf06b474d1859697c4c38f36b54db1b6c931ae250539862cb3e5d6930",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AEHR_earnings_estimate.csv": "63e0af12117b0b4087676a0e5ad0c3d93638ad41d381607690489ffe99898d31",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AEHR_growth_estimates.csv": "64c637eebeeec077e4f0780bef81b5d87ddea4fad69833ef1fb88cd654c9d639",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AEHR_history.csv": "5eee437ce82de2ade95dca9e088f7957952ef4863864f7d206b38380ba54b668",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AEHR_income_stmt.csv": "4339487fbd4ed7624b5df4eb5da5bc2601929c15db7bf9264cce279038ffe9cb",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AEHR_info.json": "1f0b51106bca62a17e2a520a8a2df09b477bfe48790634b5c170416237724e68",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AEHR_quarterly_balance_sheet.csv": "78d074d7385c27d948654d9cf3fba6092f3ba1205ea6867739ccda0daa0f863f",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AEHR_quarterly_cashflow.csv": "b4601db1511e76efd6ed671eaf9d66954194e8a3a4d0e138f4daf59a168eefd2",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AEHR_quarterly_income_stmt.csv": "64c20b3832e3abcaa23152defd6cccf5c3632c944cb146a07fffea1b6ef580c3",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AEHR_revenue_estimate.csv": "a1fb095f66662a44a2832d3cfcc49983c5210144377b089563c4c325bfce7532",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AMAT_analyst_price_targets.json": "b8ec47d878449dd9a88855db59d51e4bbdddb03ed42d36022fed7f871fab432f",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AMAT_balance_sheet.csv": "a980169bafff099cb53b6986ddd8a64ed2765065a1c5c430a877a05e9db3060a",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AMAT_cashflow.csv": "7f421f6895190d28afa955dccecc3789ef28e19cc66a58083b6d9007fc3e1b60",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AMAT_earnings_dates.csv": "e2cc323c93f547cdf5be9961f51c4c40078d4a5af9bb0853830a70fc250d76b8",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AMAT_earnings_estimate.csv": "09af5247fdd9b600f8a0a4d05394d09987b3695451f8ff738c10c89cc5589ba2",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AMAT_growth_estimates.csv": "3669a3e497c75946ef2987ff62b96b2df1a0910794104540ccf5e14f1ec0588b",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AMAT_history.csv": "f1e569bb1ce4d93f2808c181494f20b2dd417fb05368b93e021a7052f79044c6",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AMAT_income_stmt.csv": "b92fe084047efa55237300d4afc5065b1a95eb77a8c00866e961dc4c02499175",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AMAT_info.json": "b50f8e839c0952439447ba1b79418d825533168e748f09a529f5ee2b9a449584",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AMAT_quarterly_balance_sheet.csv": "745ca7a2e343aed6be56a68c384f006c7da0779bba04701bf1170bb267fea5d5",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AMAT_quarterly_cashflow.csv": "5beb6216c8b5e60be6bcd8c9769782b02bf576728385658b99317496ad470153",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AMAT_quarterly_income_stmt.csv": "0cf9ac4dba710b6ae7edabcc4bd6605e059ad2e5d36d08751359a391a05501ac",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/AMAT_revenue_estimate.csv": "65d0bbaa2bcdf36dd600f1fb48a5c0f6f03e9a5bb3fba724e0b8fb3cfe155605",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/CAMT_analyst_price_targets.json": "bff7ac74359b174130d9de93758734fd49393c17fd0dc289368f526c97696b7d",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/CAMT_balance_sheet.csv": "077b006d52b32657b2c023128b3df072e9977223e64c76684e982ed77fc913b6",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/CAMT_cashflow.csv": "5bd5eb6082d46d82a425cef2662994ffed0a0f399013ad8ecc0e44abc5580fc6",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/CAMT_earnings_dates.csv": "fe89fe791819da0225573cc74cb53928dc4c088978ce91ae06917c9a2dfa10b7",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/CAMT_earnings_estimate.csv": "ec99737ec08d5508184655cabdcba796481e447a661da35a9ae89e45a38551a1",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/CAMT_growth_estimates.csv": "7a0ca28e05050ec53fc2cd98a0ee29fab1816982053bfc5db5e2b14efa0c2b0a",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/CAMT_history.csv": "b13aba58a241af9f16e35e97c3c53524448023ae5fe14a75755140c428e45db0",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/CAMT_income_stmt.csv": "51fa0553eba16b204de1757196c6129b003a91aa57bfcbc30d2a2b196d91779e",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/CAMT_info.json": "a0829cbb93d4d590bd710d52be1c714043e4d482a0b7183a5bf5b697e4244c5c",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/CAMT_quarterly_balance_sheet.csv": "005f720744ba3a1f9012f84e9ec6d7de5dcad2219b2f7ea4247d52a59f50f997",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/CAMT_quarterly_cashflow.csv": "bd85bcdb8d4e613a79cb62d0903946ad10c83e63dc75f67614c159c0dbf4d184",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/CAMT_quarterly_income_stmt.csv": "a88af7d2e512f6ee3e64aee079bc7d533eb543e9ec82c18eab95ef16799957a6",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/CAMT_revenue_estimate.csv": "8fd500d3e32349fc717131426a6fb9f32cd8b84faa8942821495ac78ec80be4a",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/COHU_analyst_price_targets.json": "59fb2ca4a6462101a97d0ac0fb51a138b4120b9742646567b2374fc6e11271c6",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/COHU_balance_sheet.csv": "fdd972bee168d378bf88885380865c0530af56d3c2be16e7b875e6740ff6978c",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/COHU_cashflow.csv": "f258c96a65f196e83e2d4a13e023ca76999552cb339aeb6fe69035e75fa38a19",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/COHU_earnings_dates.csv": "ad01222d8daf98a0554edce3933388a2839c17d0c785fb19faa9972b56d32825",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/COHU_earnings_estimate.csv": "4fea37fa435fe274b59cd13a80b5ad8d918b10814033fd145f0bde1668460b27",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/COHU_growth_estimates.csv": "a82ef3ad42c61d449749d882b32f391017f7c9890089ad024ae03afee10508cc",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/COHU_history.csv": "c503abbdc210726d799e52d00d8810a297066f68ff4f0cf0e87f17e74a14e64d",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/COHU_income_stmt.csv": "339626f2f21aee0a5aab12fe6c7f03c6e18db5b13f66fd005050ab6c3b3d2db9",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/COHU_info.json": "48cbd957ca9a64b54a284e562edfef5bb865c6cbfcf1003bc34feb52ce7c29a7",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/COHU_quarterly_balance_sheet.csv": "4763dfe92b540bb18549913eefe82c47233ecc1f1fe8feb533357ea72bd2f817",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/COHU_quarterly_cashflow.csv": "0441f38bcb4626ccb02c6f83f56d7201f6a295a7bde45dbea5a265111dabdfeb",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/COHU_quarterly_income_stmt.csv": "5cec4edcb135c5b64b0b297d40236dcd641c430407715aa059d4f940b991eaa1",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/COHU_revenue_estimate.csv": "3914ba2d6ffe0552229ab029cd340a2f299655d8e5db1af42ceb3064a3ea2114",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ENTG_analyst_price_targets.json": "d53af279e99c3ef6513d636b328beaa8a87ea437204a05bfd5d8ede0bb31b5ab",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ENTG_balance_sheet.csv": "8fd474ea1782ccd86fe7c37ac8b92c61c0b26b8302a58881b1380aea33586468",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ENTG_cashflow.csv": "21316edf1130efcb7bc3cbd67d7aa80efced6e748362ccb8194329aca15d8017",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ENTG_earnings_dates.csv": "8209347ce8169ea7293e21b905443c84032ff58318ea45486fbe4b60e73acd9d",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ENTG_earnings_estimate.csv": "97d3b0edb2b925cca9d380ecdb4c136983cf7fa97fa7788fab3634fb7be64bf6",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ENTG_growth_estimates.csv": "65c64138c27d1cf1d8bb4aa0fb6d4a576ae1f5323570001900f8a6b4908d70a6",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ENTG_history.csv": "92884ec729e840ff6e20ca8173f6b047d426a84e1d6cdfc7c1ba7f1a0d995a9c",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ENTG_income_stmt.csv": "8296ea1c43ef68dc354e58ae301c8348ae39cc61ea3900b3feb3299f661e2a39",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ENTG_info.json": "f2f8098d29c0ae6a1dc3d04007d33e4b06b6e30112db6110fe2d6837366b729f",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ENTG_quarterly_balance_sheet.csv": "a98b516a65996ea1a62f3c1c86f92a861c5b73d75f1c5b8995eadaf2570378bc",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ENTG_quarterly_cashflow.csv": "7f369ef8aab18d26d93b61032ecba66046725a1022990649205ee44e1cca85cd",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ENTG_quarterly_income_stmt.csv": "23a28a373594c842b3987aa313e20c421d2c61f63271b3c1b32a02ab1168a208",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ENTG_revenue_estimate.csv": "d9ac5ac4375cc740e512fc5f067d3b7eb87eb7dd782acf54d138418c492660e7",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/FORM_analyst_price_targets.json": "5fd85f6dcdbac42d9e78f5faae7b43ff6e9e5205594650ba52c2f714d7f83b90",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/FORM_balance_sheet.csv": "07e319c74706fad62e897f388d20595e7cb7a06a58e19e89dd6b0816c690d009",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/FORM_cashflow.csv": "bd24531a48819a10fd3d0741207a20258887948381c3f6872aebc620fb3fabf6",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/FORM_earnings_dates.csv": "06efca474ac1065a4088f86b8c427a30b805bdb1134fd551474ed5cbc7d21392",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/FORM_earnings_estimate.csv": "31cfa214cfac692fb6af030d6b7f9b5f07fb8dee51087399234f5c7202e78218",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/FORM_growth_estimates.csv": "c2072709c38f815cf0b4cf1e4db67638ccd677d420a02cb93f55fd6406428a85",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/FORM_history.csv": "6a8e3104672a305c135bb0f37ba59a8cf7452e6b685407336a88a2ddcb446275",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/FORM_income_stmt.csv": "221abb2beafd93938adecc21dc6fcb40097d09289e4355d59eef042816814c70",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/FORM_info.json": "34bd455531e7fcc824a8ef7db97d300dd31ae85b43971dc89823e7ea65c1c9f7",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/FORM_quarterly_balance_sheet.csv": "8c7f0a7c8202c42352065ccb1213e8625a52e2d7b39cacdfb44ff758a498e315",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/FORM_quarterly_cashflow.csv": "431cf96ae98a9e7b36d6738991dff30311283692f5089ad1fb1205867f4a423a",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/FORM_quarterly_income_stmt.csv": "5e8da5103cca2bcb75f6511dd45ff779db8b00340e7aceeffc0a74ca4d5f5537",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/FORM_revenue_estimate.csv": "e4dedac50197bfaf0b4c1a7dc4ebacb6b1489c818f42947b120eff11098f2612",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ICHR_analyst_price_targets.json": "93698ea44a2ec2687e794c7bf5c311c377284f85504a8903a8d8bb6c7d586842",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ICHR_balance_sheet.csv": "66b0bfc49be7d2157b1b6a6be3a141ae7a26d8f3595994e718bfd8bfec671b13",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ICHR_cashflow.csv": "d006bf86e60e3c9c1b7d68e433db370ac07174d3d6dd3f2bc337cfcb628cb5c3",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ICHR_earnings_dates.csv": "3a840b814d801b811f3c3868a09dcbf160d05eb62b672dd834b5784f7adea23b",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ICHR_earnings_estimate.csv": "061698c8b03905b919fc3e70c0f5ae0d4bf8cf3bed7c694be668f37da99c6d9f",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ICHR_growth_estimates.csv": "2e8c6797c4695e4c4b295b3f516fa26d93f11d0d5ea41bb67aa11d5ff5fc134c",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ICHR_history.csv": "a7a225bf336e4943466f75fd0c2b9ee427cf7cf63dc50e46a82cf83c2b7af71c",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ICHR_income_stmt.csv": "73c3bfd0ce3f27215197c064c2b1fa2bb3ea8553d66e919a33b89d6353a85e4f",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ICHR_info.json": "91cec00a95e3bf194dc94605ccaff571778ad20eec391dd336e2088a9d0af7bb",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ICHR_quarterly_balance_sheet.csv": "2bcb44151acd185b9a8cbe59cee154fd5b661cf60af31527a3b1a6ae5a28f7d1",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ICHR_quarterly_cashflow.csv": "083261a7a0411bfd7d5c382bffc129924e035050f1cac1f367b248dba55a48d0",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ICHR_quarterly_income_stmt.csv": "352e8e08fbdfe5b45c13f0aefdd2212a8a5ae11fbf3baadb6fe7c879577509e6",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ICHR_revenue_estimate.csv": "c44ee4f9ae2bcffbb25a8dd838d36cf065f932e784df77fdb5b4c0db8be8599e",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/KLAC_analyst_price_targets.json": "6448aee92fe3b1b0552403663cb9aff4537a590783bea9bef1bfb17b6954559e",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/KLAC_balance_sheet.csv": "b12e86b85bb5e012a96670ee3b15eda3ae59d37c779807d470583805ab70db8d",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/KLAC_cashflow.csv": "72d8fd7b190109469c00dae10a9699b43823940d4290348858da7a046cfe9bc1",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/KLAC_earnings_dates.csv": "658b8aa70de25dd36ea420bc8b63e02c2342e1d35b56bce5641288afda8c869f",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/KLAC_earnings_estimate.csv": "55269e1810987fc619d53577ab2a912c8da8f157f7fa49d550254cb0dfd1699b",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/KLAC_growth_estimates.csv": "c7d0b823888e12f061c0f1030687a969421deb69a0af3628bfd928531adc8a5d",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/KLAC_history.csv": "10b0588ae157ef101295f7de4e77ca9fddadd405a533e542fc929cf95dad8c00",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/KLAC_income_stmt.csv": "f82912a189a135a947f36756a7e15b606466a7f858bded83474c3e90ac6de49b",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/KLAC_info.json": "bb3f6573d4089d446f0d46cc15328f9be189e7d1f6b128ba8bc793a0cd27d109",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/KLAC_quarterly_balance_sheet.csv": "0aa4bfd24367168684357896dd5b986c3bf2cc696946a2aafe2e71272d8849e9",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/KLAC_quarterly_cashflow.csv": "1eae72eb4f9aa7ac62d355344a75aca73edf32da87c3498a4c1b97be473fa3fd",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/KLAC_quarterly_income_stmt.csv": "f0ca7acd62e4ca69e7ed6b7bcaca3e21e5dbb18a343f621f514b0bbd8d208501",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/KLAC_revenue_estimate.csv": "4a22d412abc797da59a214747f839872b3437f165d6efb1f03531ea68ec61971",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/LRCX_analyst_price_targets.json": "42f8729c2b656e475397727d915a26f11c3124e4aa351710d8d6f386e3b4526f",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/LRCX_balance_sheet.csv": "7a7de8efe3f14eb92ce4274bbb8fc37f7a56d941246873506179585af849c00b",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/LRCX_cashflow.csv": "bf2688f2d81d8f26e953824a57f65d44cc800f365db24cefcba5270910c2ea40",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/LRCX_earnings_dates.csv": "a22f19deb32ca627ccbd8129e40656a1e557d7f3800f1b1c171caad3a6aee84d",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/LRCX_earnings_estimate.csv": "4059757a9963bd30d51f4921bc31cefebbd07a95a5f638c0b735cc0d9a831e1e",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/LRCX_growth_estimates.csv": "a9994cb1cc8b779f35875c9f97c556c4e8a3331ad6eeda7a83aa456f3caae156",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/LRCX_history.csv": "f9ae5194e64c8ff09034d7deec8c10fd7565462380fba107c3dcf3d4cb868b19",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/LRCX_income_stmt.csv": "1afb272713203d50f22824f1075240a9a34826c2de176b1edbbad2a1503dbad0",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/LRCX_info.json": "fd6ef533e8377b4e58ba55876d3a6e3190ed54c8b785947f245251aaea5cca4f",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/LRCX_quarterly_balance_sheet.csv": "53559f4de2352fae1fe67a1268269bae270851beeec6f22e3f5768effe2f09f8",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/LRCX_quarterly_cashflow.csv": "8f1e3935b19c7c55036bfec9fe65e73cf71aa1cf95086ed7e0b45bf8c961763c",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/LRCX_quarterly_income_stmt.csv": "985f15826732245ebd3ff0e7ad61e9d843681a683e4364abeb9f50ba92f3f715",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/LRCX_revenue_estimate.csv": "4860800048c62b5db0402179b7f9b1cf6178dd270a54e514d192167969d8f913",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/MKSI_analyst_price_targets.json": "da7054f368136b7152644550a668ca24c0da0716c00e4d3dc01acb614cd2cb9b",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/MKSI_balance_sheet.csv": "d7c441345e6a9bdfcf99adcf0a340fa212be0dc6cb33431335537bbc2ab144c7",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/MKSI_cashflow.csv": "17c801350024515556eaac88c4a0b1bb9dfa41b148c1aac42396aeda9389ddd6",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/MKSI_earnings_dates.csv": "1190484a3d5eb9a7f528941d444f3fd44231d65d4553a46b595ecf3a22d9be8f",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/MKSI_earnings_estimate.csv": "e9d3f0c8176a4ff65da8261159883a3b1143580a596352f372f50b9166e514d2",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/MKSI_growth_estimates.csv": "f5b8fa6ddbdf9bef0ec53fa8a26e0ef09ac2969b84f4218abb5bf93b25678c51",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/MKSI_history.csv": "3ad304328291582d9a69783c9aeecd62f63302119fc204bf52065ccd209f7bbb",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/MKSI_income_stmt.csv": "b5a2fcbd80afd21a13f59a2bc73f4ba8c7d239217cbc726a6f088132bdca927e",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/MKSI_info.json": "82b3a8342e058d369e66f3a4dabbf065d66e4371138e9a00314b9261440b6d36",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/MKSI_quarterly_balance_sheet.csv": "db8bdf41b62957907d3f8307aeba8ccd278f4a39a236138ccb037f068d910828",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/MKSI_quarterly_cashflow.csv": "b0c0a4c705e231d7d9f945240b2245ec4a863d47e8634f61734de186f75eca25",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/MKSI_quarterly_income_stmt.csv": "957ea8ebc430bfa90ceb6b26533754b539d0fb8f9b3b48bdfb5c6cc3754883b2",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/MKSI_revenue_estimate.csv": "6ce927825208d1e0b9bb3bdf02d050b8808421bccba98f8e9ec4781ab6e78c6b",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/NVMI_analyst_price_targets.json": "ee38937b585c2422ab00778a113831f0bbf44ff9707e5aaa29c1f11360387024",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/NVMI_balance_sheet.csv": "9918de4f8703fe66cf84a003e8fa04a2031b0df37369f541f694d2302f1c077a",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/NVMI_cashflow.csv": "47c3ad6c278a4d6370546d9b3bf50d964a17f2de61a9d0f795ea09691ebb4cd5",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/NVMI_earnings_dates.csv": "184f191b55e78d42d688879caa96cd4c036d032008cd76fea738a5530b31f936",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/NVMI_earnings_estimate.csv": "51749a654061a9706c6b2ff6a50a21ddc1601e55f3d5657d01f6175dc3ba83f8",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/NVMI_growth_estimates.csv": "10d4ff895a9936101334b3feaaa6ec05556ff1eb66f5313cbc8b899214709bb3",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/NVMI_history.csv": "c6342dca498e757ef3ee8ad05ac1bf93e8a84202d746dbe1025aafd6d6b0b8f8",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/NVMI_income_stmt.csv": "8cb9f75adbab7039b2d318db1a98fe318d6be06081197b5bce2604c68b56f23d",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/NVMI_info.json": "f003a6fb09500a972431b54452834d798022e3c98b94ab5f0e90b7b40533cdcf",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/NVMI_quarterly_balance_sheet.csv": "32998dd0169a5eb38211e7b6c9b5c84c53c5a31af5987da17d4c1c2f81fba881",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/NVMI_quarterly_cashflow.csv": "99457f9a769424b3fe3d041cf750c1e8ea11286bc09db7efc3300966d48ec3a0",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/NVMI_quarterly_income_stmt.csv": "4226590eaf2a1afa0287e773dac67bf47e3f25622fd729628ed73bb4b47f3219",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/NVMI_revenue_estimate.csv": "2c87ba18f528c9d7920b3824bbbbd09b194e80d30562e8d88480133e082efd5a",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ONTO_analyst_price_targets.json": "df3fb6497c5e4e5e9e66b577a191a836ab3c7bb49829b232327685395afa57b0",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ONTO_balance_sheet.csv": "e1c229bfff4ca05e686b09c26a208c877e019f84fc206100cdd560c2a7ff0fc4",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ONTO_cashflow.csv": "715b0e3274989d35969fa26e68e1a065f68b3ed02c8e531dc081046f9f67b7c5",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ONTO_earnings_dates.csv": "3cfb75838076ec3cc9027be278f2bbcb8f39e69de7d57cb3d2bac37e152e0f84",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ONTO_earnings_estimate.csv": "032c454d53711bd61643b1edf0f4d5ed66478c114169fe1d2ea3c9e904cf334d",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ONTO_growth_estimates.csv": "44293fe0bd368974104435e25ff32c3fb764532279498c76c4f9bf950a2645be",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ONTO_history.csv": "8359551871e4a9ce6a820d15c2f034976b6f27e615296493f2ab669c8b4465a7",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ONTO_income_stmt.csv": "de3db83fd12f9d14d618a3aafccb4b0ede9bb9252e124ad834ff3b39e8d3c2cc",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ONTO_info.json": "0b6c3a4822a20ecb7b8adede8520f6145ade95574b2e548aebf278a0dae41707",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ONTO_quarterly_balance_sheet.csv": "303a910633a652a119f59e8df5ba9759186f357e8f1e47e9fc308cbce0d67802",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ONTO_quarterly_cashflow.csv": "d6356d4eaca190472422b82c8f51a4662fc5cfe37bc9795e15b9ffe90d561f2f",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ONTO_quarterly_income_stmt.csv": "8dc5f0e2490d0106fede3e93c260894745ef15be3fcb404dc4972c3e8d72e78b",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/ONTO_revenue_estimate.csv": "81e43f03ebe87128ffaa02216c0278a4258fc494a62b9d6bdd0df6222f324cac",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/PLAB_analyst_price_targets.json": "86ba217fe7e454cfd2386f517fc38999dfb3bef611d98dcb8536194736d9b32c",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/PLAB_balance_sheet.csv": "12d3e6a6e848ead3b0ff7210067805b045024c0505b3f1b3b1304163b9cecceb",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/PLAB_cashflow.csv": "ba090154c790aa568e3713638013ed830b86642d176def8949bf793c350f4fcf",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/PLAB_earnings_dates.csv": "8d45ee7b671417cd8f614e57adae13cea99392177b746c7111897234b3bdfe57",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/PLAB_earnings_estimate.csv": "ffeb551440b164dbea966f87179250fb1361d3d04f94c685607efae751627f7e",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/PLAB_growth_estimates.csv": "0b559667e8a61c5af4d45bf704f84fb552ce30e4af8632301169b616855c84d5",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/PLAB_history.csv": "c0034973eab6ab8dd79e40da105719f290b07c81319c57d08353ab70e3668ae2",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/PLAB_income_stmt.csv": "f244b06f85b4fe4533e3899d982ea03aedbc0a357ef7d7237d7ea62f50c2c7ad",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/PLAB_info.json": "4189f2ca1e4cbdf2dad47856bfb0603bc5794b674fa9d0567d9176553ba0d04a",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/PLAB_quarterly_balance_sheet.csv": "fccd28b529940312a2466c05a1d7f89521ca066a44a086090622e7b10e99f67e",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/PLAB_quarterly_cashflow.csv": "b1817c9f65003c6912c5ce4d93ffc1f74453e126038416b9ebf02b700e7f79fa",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/PLAB_quarterly_income_stmt.csv": "303d5b499ecae48111658dd20ed7a743c8334a823f63b3390171661e8eaccf36",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/PLAB_revenue_estimate.csv": "1d5d2c925724c837e4da27429e9a654835b457ab8e2075e8dc251b82aff30862",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/Q_analyst_price_targets.json": "715e4881dfa18f0ccabc0d61df1e866c412579bcf73e3df767bc12e026587e1f",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/Q_balance_sheet.csv": "3bea9e3e41e0895f5a3e05b1e8dc7a00af811dffc2c7594c5b3e5048443297d1",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/Q_cashflow.csv": "fc7591bf46c5212b1062664187b45050726226ef99f14196d43a854be9d44003",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/Q_earnings_dates.csv": "37a134ba0eb50c9f51aad02b7e5747aff078bf8b4979aee39d86f8b16cc44a4b",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/Q_earnings_estimate.csv": "19cd407a395751f557bee334f63e242ccf51743d6e5dfa4cff3fb75e3cfe4843",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/Q_growth_estimates.csv": "e402ac5954ea231b63054a77fe9c7608abcd7b0d2c88a6c1183c0e1b6ebe5fc5",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/Q_history.csv": "683ccb020df0b041ef468494ba0454c7fdb80bd15bad093d4bc8d2ffeea3f366",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/Q_income_stmt.csv": "3ad7ae71330ae53494816a28d5922c7828603383bcfb3a45ff45e42ff13dd07a",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/Q_info.json": "fcdfa836bd813bd6668d4c037ed259777fc19c93c09b330ed9e263e937d8409d",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/Q_quarterly_balance_sheet.csv": "e49e6047cf07e98b630484eee0bc5644268be7b48bcb3ababd09b5c4880fad1b",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/Q_quarterly_cashflow.csv": "7acb537c15e614205a135d305059c071864bf790606d713729a85d8ae9500502",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/Q_quarterly_income_stmt.csv": "3da41c84eba9c76f5ce8aea72ea2e4bc2431eb4733d801219916d99d19990f25",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/Q_revenue_estimate.csv": "14a469e5d92d65b48a75cc0a87accf38e65a6f63fc0273e999ddc8569ebdab65",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/TER_analyst_price_targets.json": "89ffaabdd4e4520ff76e61c5eecb4a6e25ed49f7e97f6661511fe29b3181d6de",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/TER_balance_sheet.csv": "d0af46ca74bc0420e42880797e891cb9cc07a314c596341007ab02f2ed293e3f",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/TER_cashflow.csv": "d82e0ff129f00355d26d9010fcfee4f87e24db49b7bd859900acd7b77ab0bda4",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/TER_earnings_dates.csv": "7753eb6ebbf01b66f7ff0964f99a6e039ab842b6c910815a6ec99fd8d797fdc0",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/TER_earnings_estimate.csv": "40d827f8afc561aa4f76d86e4d0b5b0fbb9b8ef0dd09f80ff5524e421ec4f799",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/TER_growth_estimates.csv": "f47686ae60dc1f5158dc947d395bb7d26bc8c00c46e0c3f947c589c02dd01a54",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/TER_history.csv": "30d2edee76a7822cc5be808285c1ad9fa53fda41a3e1682e034720068924c287",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/TER_income_stmt.csv": "5cf894ac1b5d59de54b9ec62cf22bd21aa6edb2d773a0b8881f5872d60ea5dd3",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/TER_info.json": "14a32c5a1fda996ca57ae2bddfbc5398af2643b8ebb8d3910353633be98a587e",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/TER_quarterly_balance_sheet.csv": "520c5423f75d530a0fa6e52de0b826e766029e99cf432685831b2394f82b5882",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/TER_quarterly_cashflow.csv": "b148ddcfd879e863dfcee24f5dbaa5387d95eca017d5736d699781c4c7fc3a04",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/TER_quarterly_income_stmt.csv": "4a70b3baf36cab8b576dce1a03647c3bdfca02d57d96cd40620f93256003363e",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/TER_revenue_estimate.csv": "251877d66623ccad932b61b08b55684dcce2bded336796b436040cc699d66b48",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/UCTT_analyst_price_targets.json": "6f99fdaba2763092dae03084e6b94c6d36421f4e41ae82e4303ed59ccb6027c6",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/UCTT_balance_sheet.csv": "fd08597ee6e18534635f1c1c0cc20390bb18466ff4b7e412753a3976ea397460",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/UCTT_cashflow.csv": "83f0cffd26c0e926ff55b332d78b84dbb502c85931dfbfac3576a02571901615",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/UCTT_earnings_dates.csv": "9fc17978a611a4c9724d277d564b8058c81c64e65aa6a1256b6316b62335d596",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/UCTT_earnings_estimate.csv": "0f4d805df0d6680a9a0eabbb501659195710310c581c0dbc326719f26069c7cd",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/UCTT_growth_estimates.csv": "8aad9691e60838446cb3d58a3c60d8c551b053c49ce4f6717a0e977a5e882371",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/UCTT_history.csv": "32cd26f6b7b011c425c538b1f51375082a20a01936dd1d07cf60e480e1f7f5c1",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/UCTT_income_stmt.csv": "5cf6a6ae6d3175a0fe10ad2b44178fe062a7c2259fc1c8fdd8dfc6b076441465",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/UCTT_info.json": "18dd703985e6ea0f84c337ed381c2e585347b2c2790e48a1aefb1c499eeff3c6",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/UCTT_quarterly_balance_sheet.csv": "ea33205bccdc9c0d461794efba354fc4d3adf52aafc8fcad6e9d0eed84209c9d",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/UCTT_quarterly_cashflow.csv": "159d71b36be02856a6347e95e373ef60dbceec99c3cb4a6baf65cab64c64acbb",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/UCTT_quarterly_income_stmt.csv": "ae9fc42521349dd510b168bb0867561d4ee3514e74c1071ffddea98a4fb77be1",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/UCTT_revenue_estimate.csv": "de9d80b5bac395aa0d0d021aa5f48f76eeb3f4c05f5ec8db8818b8d1cac4a1b2",
+  "data/cc14/valuation/recheck/raw/multiples/yf/20261015T075932Z/_manifest.json": "787d218ce35830015c793978636e5935b7a8ebcf5f51580aa5ff96e5004c759c",
+  "data/cc14/valuation/recheck/raw/multiples/sec/AEHR_companyfacts.json": "d1ac26cb77318717f762ac36f6f4a5d2a2b31aa0ccdd121b2ab6b2b828e5589a",
+  "data/cc14/valuation/recheck/raw/multiples/sec/AEHR_submissions.json": "73a9a1267a1d1b4a2a34a14605085d54aca359f094d3ddd2eb8dd5aa92e36779",
+  "data/cc14/valuation/recheck/raw/multiples/sec/CAMT_companyfacts.json": "a66db0e34f942fc8015b5a58ac41c0c57a6d924f803c702c6aa268670963b664",
+  "data/cc14/valuation/recheck/raw/multiples/sec/CAMT_submissions.json": "59fba212b8a9039d4665716da5ca2ba0510ed9a213fead0d22789cbf40ebfe5f",
+  "data/cc14/valuation/recheck/raw/multiples/sec/COHU_companyfacts.json": "4e32308702cfd7998ed593e3f0e275669e2d01c2b748d1dc86e011d09a5ad360",
+  "data/cc14/valuation/recheck/raw/multiples/sec/COHU_submissions.json": "6a8efa0f52b4c282bf58a294c8d8c3a68a587b5bd1abd72cee565ddf03d610cf",
+  "data/cc14/valuation/recheck/raw/multiples/sec/ICHR_companyfacts.json": "8b2d15933e8091bff706ac9054fdb3977f247c63e103d22e7da9def0db9b30dd",
+  "data/cc14/valuation/recheck/raw/multiples/sec/ICHR_submissions.json": "e1b7992965789715f044c9fe2b8626ed1c9f7ee4d393ee298d5a4bbbfdaff54b",
+  "data/cc14/valuation/recheck/raw/multiples/sec/MKSI_companyfacts.json": "a739a40eb6d4de20981c81db57789cefb8efc1e23f587350f7e6a0bf2eea1510",
+  "data/cc14/valuation/recheck/raw/multiples/sec/MKSI_submissions.json": "f9ec7980af54929d6d6ad636781b097ab5694b743f422716d724cf6c3d38a0cd",
+  "data/cc14/valuation/recheck/raw/multiples/sec/NVMI_companyfacts.json": "f13e710a49d955cabc897bcc6600c11bb8b08b5dedf79fbf58722945d46f99ed",
+  "data/cc14/valuation/recheck/raw/multiples/sec/NVMI_submissions.json": "a68f69a2c37ef5aa2c296b1a02bc0ff17d51d2dabeb1137b8d1d84d0c65a22ea",
+  "data/cc14/valuation/recheck/raw/multiples/sec/ONTO_companyfacts.json": "179011789e2789effc4665568bbff21dd7c7af9d497081745d0aaf7894e4708f",
+  "data/cc14/valuation/recheck/raw/multiples/sec/ONTO_submissions.json": "b9b8c06164800dacaea0bc7751ceae751a9d1dcfe5aaf240b8c9208a60b4052f",
+  "data/cc14/valuation/recheck/raw/multiples/sec/PLAB_companyfacts.json": "d5be2991411bc641e8aa7927cb0e1493ce5d2a881d09bcbfbf0bc3ad262750a2",
+  "data/cc14/valuation/recheck/raw/multiples/sec/PLAB_submissions.json": "b2a63f07e8e5f2d64548ad3dc9d239890ea24c329397e4eca8265367902a2c01",
+  "data/cc14/valuation/recheck/raw/multiples/sec/Q_companyfacts.json": "57e52a0690411ce3e2401a272b17f47bc37a04e8fa7ad457b7a2cfbcf2fd0847",
+  "data/cc14/valuation/recheck/raw/multiples/sec/Q_submissions.json": "4db54687fc2dffbfce542ba3053ddfe2abfee21ce72cb2c778dad095dbcac0f7",
+  "data/cc14/valuation/recheck/raw/multiples/sec/TER_companyfacts.json": "e63938f59166b737c6c5aec9f42095752ee968c24e9c7f8c2fd4053f51572e41",
+  "data/cc14/valuation/recheck/raw/multiples/sec/TER_submissions.json": "b344237439eca1fdabbee1227e6546476c2f05e9b7013b450272f8ae0a533221",
+  "data/cc14/valuation/recheck/raw/multiples/sec/UCTT_companyfacts.json": "3979fe8f54d0f3583ca3cb73d173f726c862fc3587c75996a9d80d5ae10c4c43",
+  "data/cc14/valuation/recheck/raw/multiples/sec/UCTT_submissions.json": "2bb499720202ac72c7e12a878a626294b8ef7f1286294dc03b8c54dfb80fecc2",
+  "data/cc14/valuation/recheck/raw/multiples/sec/_manifest.json": "3eef648dda174b1dfac89c99b08f1a4899c575617382f8fc26f4eb8305b8109c",
+  "data/cc14/valuation/recheck/raw/multiples/sec/company_tickers.json": "31a807ba3f3c0b3340008aba9c3b487734d5b2d8dd5751c2a1b3667696cfa315",
+  "data/cc14/valuation/recheck/raw/multiples/sec/filings/ONTO_0001193125-26-227915_d147805d8k.htm": "ecb1afdbc1dc4399d0cb36a97441a9634a980202b677c59733ca44c24578a723",
+  "data/cc14/valuation/recheck/raw/multiples/sec/filings/ONTO_0001193125-26-232522_onto-20260520.htm": "d1b471fd754ce92dcb2494aa0e2ebc97e1ba32ff87cd8a5234723d35341ef070",
+  "data/cc14/valuation/recheck/raw/multiples/sec/filings/ONTO_0001193125-26-234610_d17904d8k.htm": "aade2319a439a4ce0454d25f0c0db4d11f89453566a4b4b7298f78ef697a7b83",
+  "data/cc14/valuation/recheck/raw/multiples/sec/filings/ONTO_0001193125-26-337990_onto-20260806.htm": "34fac4dd13384affd81f6f14dcdcdb0bdd953c1b600510f4947c9ba577541fcb",
+  "data/cc14/valuation/recheck/raw/multiples/sec/filings/ONTO_0001193125-26-341337_d125405d8k.htm": "2131082638fc40edc9dbb91d6ec4a8dd22f556d46106aa79ab01161c03fcda48",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/AEHR_companyfacts.json": "d1ac26cb77318717f762ac36f6f4a5d2a2b31aa0ccdd121b2ab6b2b828e5589a",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/AEHR_submissions.json": "249bf1829f3a9ccbfaebeede4b4a439ffdeec5fec4f98bed31911b05f4f66178",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/CAMT_companyfacts.json": "a66db0e34f942fc8015b5a58ac41c0c57a6d924f803c702c6aa268670963b664",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/CAMT_submissions.json": "59fba212b8a9039d4665716da5ca2ba0510ed9a213fead0d22789cbf40ebfe5f",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/COHU_companyfacts.json": "4e32308702cfd7998ed593e3f0e275669e2d01c2b748d1dc86e011d09a5ad360",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/COHU_submissions.json": "fdfe32e9894a8edf979c38471771fed6b038b89d2e619000d900dc5fa1c915b5",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/ICHR_companyfacts.json": "8b2d15933e8091bff706ac9054fdb3977f247c63e103d22e7da9def0db9b30dd",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/ICHR_submissions.json": "b3bbf7a0e82abecef9ca9a64558fc87b4e3843dd2583eb6cbb56e8f0cbecdd55",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/MKSI_companyfacts.json": "a739a40eb6d4de20981c81db57789cefb8efc1e23f587350f7e6a0bf2eea1510",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/MKSI_submissions.json": "f9ec7980af54929d6d6ad636781b097ab5694b743f422716d724cf6c3d38a0cd",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/NVMI_companyfacts.json": "f13e710a49d955cabc897bcc6600c11bb8b08b5dedf79fbf58722945d46f99ed",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/NVMI_submissions.json": "a68f69a2c37ef5aa2c296b1a02bc0ff17d51d2dabeb1137b8d1d84d0c65a22ea",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/ONTO_companyfacts.json": "179011789e2789effc4665568bbff21dd7c7af9d497081745d0aaf7894e4708f",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/ONTO_submissions.json": "b9b8c06164800dacaea0bc7751ceae751a9d1dcfe5aaf240b8c9208a60b4052f",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/PLAB_companyfacts.json": "d5be2991411bc641e8aa7927cb0e1493ce5d2a881d09bcbfbf0bc3ad262750a2",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/PLAB_submissions.json": "b2a63f07e8e5f2d64548ad3dc9d239890ea24c329397e4eca8265367902a2c01",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/Q_companyfacts.json": "57e52a0690411ce3e2401a272b17f47bc37a04e8fa7ad457b7a2cfbcf2fd0847",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/Q_submissions.json": "4db54687fc2dffbfce542ba3053ddfe2abfee21ce72cb2c778dad095dbcac0f7",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/TER_companyfacts.json": "e63938f59166b737c6c5aec9f42095752ee968c24e9c7f8c2fd4053f51572e41",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/TER_submissions.json": "b344237439eca1fdabbee1227e6546476c2f05e9b7013b450272f8ae0a533221",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/UCTT_companyfacts.json": "3979fe8f54d0f3583ca3cb73d173f726c862fc3587c75996a9d80d5ae10c4c43",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/UCTT_submissions.json": "2bb499720202ac72c7e12a878a626294b8ef7f1286294dc03b8c54dfb80fecc2",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-09/company_tickers.json": "bb1521ff938ce1217343362f335aae521d9978b105229eabef69124ac24bbb1c",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/AEHR_companyfacts.json": "d1ac26cb77318717f762ac36f6f4a5d2a2b31aa0ccdd121b2ab6b2b828e5589a",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/AEHR_submissions.json": "8eba604b74712cd3cb2ed04ea46bfbf9570ad03dfe55f66b731d78b4b88a7ef9",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/CAMT_companyfacts.json": "a66db0e34f942fc8015b5a58ac41c0c57a6d924f803c702c6aa268670963b664",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/CAMT_submissions.json": "b5b7270141dbd63e20932739320da3aadd9183e8ed8e4104e56a739935a7f181",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/COHU_companyfacts.json": "4e32308702cfd7998ed593e3f0e275669e2d01c2b748d1dc86e011d09a5ad360",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/COHU_submissions.json": "fdfe32e9894a8edf979c38471771fed6b038b89d2e619000d900dc5fa1c915b5",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/ICHR_companyfacts.json": "8b2d15933e8091bff706ac9054fdb3977f247c63e103d22e7da9def0db9b30dd",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/ICHR_submissions.json": "b3bbf7a0e82abecef9ca9a64558fc87b4e3843dd2583eb6cbb56e8f0cbecdd55",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/MKSI_companyfacts.json": "a739a40eb6d4de20981c81db57789cefb8efc1e23f587350f7e6a0bf2eea1510",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/MKSI_submissions.json": "f9ec7980af54929d6d6ad636781b097ab5694b743f422716d724cf6c3d38a0cd",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/NVMI_companyfacts.json": "f13e710a49d955cabc897bcc6600c11bb8b08b5dedf79fbf58722945d46f99ed",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/NVMI_submissions.json": "a68f69a2c37ef5aa2c296b1a02bc0ff17d51d2dabeb1137b8d1d84d0c65a22ea",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/ONTO_companyfacts.json": "179011789e2789effc4665568bbff21dd7c7af9d497081745d0aaf7894e4708f",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/ONTO_submissions.json": "b9b8c06164800dacaea0bc7751ceae751a9d1dcfe5aaf240b8c9208a60b4052f",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/PLAB_companyfacts.json": "d5be2991411bc641e8aa7927cb0e1493ce5d2a881d09bcbfbf0bc3ad262750a2",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/PLAB_submissions.json": "b2a63f07e8e5f2d64548ad3dc9d239890ea24c329397e4eca8265367902a2c01",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/Q_companyfacts.json": "57e52a0690411ce3e2401a272b17f47bc37a04e8fa7ad457b7a2cfbcf2fd0847",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/Q_submissions.json": "4db54687fc2dffbfce542ba3053ddfe2abfee21ce72cb2c778dad095dbcac0f7",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/TER_companyfacts.json": "e63938f59166b737c6c5aec9f42095752ee968c24e9c7f8c2fd4053f51572e41",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/TER_submissions.json": "b344237439eca1fdabbee1227e6546476c2f05e9b7013b450272f8ae0a533221",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/UCTT_companyfacts.json": "3979fe8f54d0f3583ca3cb73d173f726c862fc3587c75996a9d80d5ae10c4c43",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/UCTT_submissions.json": "2bb499720202ac72c7e12a878a626294b8ef7f1286294dc03b8c54dfb80fecc2",
+  "data/cc14/valuation/recheck/raw/multiples/sec/snap/2026-10-14/company_tickers.json": "f7df07ad6f7b145fd2e26392d08ed9c7e55445cf64eb3d7cefca6ef7e8531ff1"
+ },
+ "outputs": {
+  "research/cc14/sell/recheck/multiples/peers.csv": "ec2d07e108ceb6669aa402ed0a932011c7f588103ca44f20b2a2eaaf9d377fed",
+  "research/cc14/sell/recheck/multiples/current_multiples.csv": "e9c6dd54c996a24bc67c2bedeac901cbbfd37b79aa4898e7afe7aa5eaecad19d",
+  "research/cc14/sell/recheck/multiples/peer_compare.csv": "816271f8881f3c98ec47f7ba102946d5a8cafd0b84df369624e10b528e13c90f",
+  "research/cc14/sell/recheck/multiples/history_weekly.csv": "455cdf38af3d4bb12e869ce42887b243cbafeed7335d96e3dc1aa48fcfd2f1cc",
+  "research/cc14/sell/recheck/multiples/history_stats.csv": "192634e63fae769471abd3f83ec5a43f4c0ec96e6475e4c020d4a62eef1f79cd",
+  "research/cc14/sell/recheck/multiples/relative_history.csv": "201d167198f785fbe6b8eaf14905955694d26a4ed2469c55dc988d754271e8e8",
+  "research/cc14/sell/recheck/multiples/relative_stats.csv": "2454dee339622966c327599e63658d165e12d83dd999051de27b713d9199a57c",
+  "research/cc14/sell/recheck/multiples/cycle_quarterly.csv": "c94a5b8a7e9dfd11a57a6a6d7204ed11fe06a6b254c038214ecd36fef7873c88",
+  "research/cc14/sell/recheck/multiples/cycle.csv": "6c864299cfb48a46183338238cde882bbfa32856329923c5af3822f67f5e9f42",
+  "research/cc14/sell/recheck/multiples/spec_variants.csv": "eaf9a3b5cd41032715ac2ec3bb09da49dbce558995f5ef6d7403395c04376fb3",
+  "research/cc14/sell/recheck/multiples/peer_history_position.csv": "3b499d22fe8f50073d28fbdd3031f54a00529f0b5eeda6e49841411bec7f2a24",
+  "research/cc14/sell/recheck/multiples/checks.csv": "435026f480673f51637ac177a92c796a74bbb39f65280b9591d0ec2752b0334d",
+  "research/cc14/sell/recheck/multiples/peer_fundamentals_long.csv": "47ec83475a6ecc0fc5da1a447c76ccc08298b73a678b7efb2dce682a7738765d",
+  "research/cc14/sell/recheck/multiples/REPORT.md": "5690014cb2a02e44ed784cb02cbc20d991bf2d90dcd21ffbdc8ef1e7b058f466"
+ }
+}

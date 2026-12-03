@@ -1,0 +1,146 @@
+[
+  {
+    "field": "book_equity",
+    "value": 4.025,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "excerpt": "Total stockholders' equity | | 4,025 | | | | 3,335 |",
+    "sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "field": "goodwill",
+    "value": 1.101,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "excerpt": "Goodwill | | 1,101 | | | | 1,101 |",
+    "sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "field": "intangibles",
+    "value": 0.233,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "excerpt": "Intangible assets, net | | 233 | | | | 235 |",
+    "sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "field": "adj_ebit_ytd",
+    "value": 0.528,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "excerpt": "Adjusted operating income | $ | 379 | | | $ | 217 | | | $ | 528 | | | $ | 580",
+    "sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "field": "adj_ebit_2026_guidance_low",
+    "value": 1.275,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "excerpt": "guidance to a range of $1.275 billion to $1.375 billion",
+    "sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "field": "adj_ebit_2026_guidance_high",
+    "value": 1.375,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "excerpt": "guidance to a range of $1.275 billion to $1.375 billion",
+    "sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "field": "interest_q4_guidance_midpoint",
+    "value": 1.1,
+    "unit": "十亿美元，指引中点",
+    "path": "research/valuation/crwv_alt_2026-11-13/raw/call_2026q3/source.txt",
+    "excerpt": "For the fourth quarter, we expect interest expense of $1.05 billion to $1.15 billion",
+    "sha256": "027228dae8f6788c5c57a6e23c2c56be54fb1ffb6e1549bc88d3735baffa7e4d"
+  },
+  {
+    "field": "adj_ebitda_q3",
+    "value": 2.256,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "excerpt": "Adjusted EBITDA | | $ | 2,256 | | | $ | 838",
+    "sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "field": "deployment_capex_ytd",
+    "value": 30.65,
+    "unit": "十亿美元，投产指标非现金购买",
+    "path": "research/valuation/crwv_alt_2026-11-13/raw/slides_2026q3/source.txt",
+    "excerpt": "Capital expenditures1 $1,850 $14,511 $6,645 $30,650",
+    "sha256": "9abda54895000546c3084592f85b606949a852c49d33610bf614088ebd567597"
+  },
+  {
+    "field": "cip",
+    "value": 9.339,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.txt",
+    "excerpt": "Construction in progress | 9,339 | | | 9,376",
+    "sha256": "f324f469aa7147f2de141cfa662706b3936ec5e46ab7cb0f21a0a6a91a258115"
+  },
+  {
+    "field": "rpo",
+    "value": 132.3,
+    "unit": "十亿美元，已签履约义务非估值",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.txt",
+    "excerpt": "$ 132.3 billion of unsatisfied RPO, of which 36 % was expected to be recognized over the initial 24 months ending September 30, 2028, 38 % between months 25 and 48, and the remaining balance recognized between months 49 and 86. The Company has certain arrangements that are accounted for under ASC 842, Leases with the Company as less",
+    "sha256": "f324f469aa7147f2de141cfa662706b3936ec5e46ab7cb0f21a0a6a91a258115"
+  },
+  {
+    "field": "rpo_24m_fraction",
+    "value": 0.36,
+    "unit": "比例",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.txt",
+    "excerpt": "132.3 billion of unsatisfied RPO, of which 36 % was expected to be recognized over the initial 24 months ending September 30, 2028, 38 % between months 25 and 48, and the remaining balance recogniz",
+    "sha256": "f324f469aa7147f2de141cfa662706b3936ec5e46ab7cb0f21a0a6a91a258115"
+  },
+  {
+    "field": "renewal_2027_annual",
+    "value": 4,
+    "unit": "十亿美元，接近值／当前定价潜力",
+    "path": "research/valuation/crwv_alt_2026-11-13/raw/call_2026q3/source.txt",
+    "excerpt": "2027 renewals would generate approaching $4 billion of incremental annualized revenue, with no additional CapEx required. This grows to nearly $10 billion of annualized incremental ",
+    "sha256": "027228dae8f6788c5c57a6e23c2c56be54fb1ffb6e1549bc88d3735baffa7e4d"
+  },
+  {
+    "field": "renewal_combined_annual",
+    "value": 10,
+    "unit": "十亿美元，接近值／含次年批次",
+    "path": "research/valuation/crwv_alt_2026-11-13/raw/call_2026q3/source.txt",
+    "excerpt": "This grows to nearly $10 billion of annualized incremental revenue when including 2028 renewals. Furthermore, if data center construction across the sector were to slow, installed co",
+    "sha256": "027228dae8f6788c5c57a6e23c2c56be54fb1ffb6e1549bc88d3735baffa7e4d"
+  },
+  {
+    "field": "historical_ebit_multiple_low",
+    "value": 20,
+    "unit": "倍，历史2025分析",
+    "path": "research/valuation/crwv_alt_2026-11-13/raw/proxy_2025/source.txt",
+    "excerpt": "TEV / Adjusted EBIT multiples for CoreWeave of 20.0x to 24.0x for 2027E",
+    "sha256": "7900a09c9f33bae32ef5bb9a69bfeddfc0834ea6027d161284f91bc9418b03e0"
+  },
+  {
+    "field": "historical_ebit_multiple_high",
+    "value": 24,
+    "unit": "倍，历史2025分析",
+    "path": "research/valuation/crwv_alt_2026-11-13/raw/proxy_2025/source.txt",
+    "excerpt": "TEV / Adjusted EBIT multiples for CoreWeave of 20.0x to 24.0x for 2027E",
+    "sha256": "7900a09c9f33bae32ef5bb9a69bfeddfc0834ea6027d161284f91bc9418b03e0"
+  },
+  {
+    "field": "historical_ebitda_multiple_low",
+    "value": 9,
+    "unit": "倍，历史2025分析",
+    "path": "research/valuation/crwv_alt_2026-11-13/raw/proxy_2025/source.txt",
+    "excerpt": "12.0x to 18.0x for 2026E and 9.0x to 13.0x for 2027E",
+    "sha256": "7900a09c9f33bae32ef5bb9a69bfeddfc0834ea6027d161284f91bc9418b03e0"
+  },
+  {
+    "field": "historical_ebitda_multiple_high",
+    "value": 13,
+    "unit": "倍，历史2025分析",
+    "path": "research/valuation/crwv_alt_2026-11-13/raw/proxy_2025/source.txt",
+    "excerpt": "12.0x to 18.0x for 2026E and 9.0x to 13.0x for 2027E",
+    "sha256": "7900a09c9f33bae32ef5bb9a69bfeddfc0834ea6027d161284f91bc9418b03e0"
+  }
+]

@@ -1,0 +1,27 @@
+{
+ "script": "src/cc14/sell/user_band.py",
+ "generated_utc": "2026-11-14T00:57:57+00:00",
+ "band": 0.1,
+ "decision": "CLAUDE.md 登记表 2026-10-04：±10%；ENTG 偏贵；TSM 不计 ADR 溢价",
+ "inputs": {
+  "fair_values": {
+   "path": "research/cc14/sell/recheck/method/fair_values.csv",
+   "sha256": "b203c20733f5edc4c28f471ff70484aa77b58681bcd3d0359deee2c06dfeb337"
+  },
+  "recheck": {
+   "path": "research/cc14/sell/recheck/recheck.csv",
+   "sha256": "da8bf06ddba974464063ef16c54feb405ae51f683ba92b3bd406139eebcb26e8"
+  },
+  "composite": {
+   "path": "research/cc14/sell/valuation/composite.csv",
+   "sha256": "9147c88b639d843aeb5865a2f505dc055526a26f28814af18ece96f66dc880c2"
+  },
+  "special": {
+   "path": "research/cc14/sell/special/2026-11-13/summary.csv",
+   "sha256": "c83dcd400183d000205422a181fe5ec888a0f9149ab3d87666073dec075ea2cb"
+  }
+ },
+ "outputs": [
+  "research/cc14/sell/user_band/user_band.csv"
+ ]
+}

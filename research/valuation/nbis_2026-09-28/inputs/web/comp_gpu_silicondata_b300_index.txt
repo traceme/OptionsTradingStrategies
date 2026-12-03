@@ -1,0 +1,157 @@
+https://www.silicondata.com/products/silicon-index/b300 | published live index page, as of 2026-09-27 (embedded JSON: b300-neo 6.80 down 2.2% 7D) | retrieved 2026-09-28T06:52:38Z
+Silicon Data Raises $30.5M Series A — Bringing Transparency to the Compute EconomyRead the announcement
+Products
+Indices
+All Silicon IndicesEvery GPU, token & memory index at a glance
+H100 IndexNeocloud & Hyperscaler · SDH100RT
+H200 IndexDaily H200 rental price index
+A100 IndexNeocloud & Hyperscaler · SDA100RT
+B200 IndexDaily B200 rental price index · SDB200RT
+B300 IndexDaily B300 rental price index
+MI300X IndexDaily MI300X rental price index
+RAM IndexDaily GDDR6 price updates
+LLM Token IndexDaily blended LLM inference token prices
+Web Tools
+SiliconMark™Instant, accurate GPU performance benchmarking
+SiliconSiteIQ™Underwrite any AI data center’s deployable GPU capacity
+SiliconPriceIQ™Predictive intelligence for GPU pricing
+SiliconCarbon™Carbon insights for compute
+Datasets
+GPU Pricing DatasetInstance & country-level GPU rental pricing
+Token Market PulseDaily updates of model pricing, usage and trending
+Token PricebookFinancial standard for AI model economics
+Index & Curve DatasetsIndex, forward & residual value series
+Implied Forward CurveSee where GPU rental prices are heading
+GPU Residual ValueMarket-calibrated GPU resale value
+Pricing
+Company
+About usWho we are and what we're building.
+CareersOpen roles — help build the price layer for compute.
+Data PartnershipsContribute data and power the GPU economy's price layer.
+MediaPress releases, coverage, videos & brand kit.
+Resources
+BlogPerspectives from inside the GPU economy.
+Use CasesOur customers best practises
+EventsVisit our exhibitions
+Market ResearchDeep research on the GPU economy
+Access PortalGetting Started
+GPU Indices/B300
+B300 Rental Price Index
+Silicon Data B300 Rental Price Index
+Daily benchmark for NVIDIA B300 hourly rental pricing — a single standardized reading across the GPU rental market. Published every day.
+Getting StartedTalk to sales
+Neo-Cloud
+As of Sep 27, 2026
+6.80
+USD / GPU-hour
+2.2% (7D)
+Rental price trends of B300
+We are constantly updating our indices. For announcements, please visit Index announcements.
+B300 rental price trend
+Daily readings — Silicon Data's benchmark for B300 GPU hourly rental prices.
+B300 rental price trend, neo-cloud segment, 7-day view. Source: Silicon Data, updated Sep 27, 2026.
+ABOUT THIS INDEX
+What the B300 Silicon Index tracks
+The B300 Rental Price Index is the Silicon Data benchmark for NVIDIA B300 GPU rental pricing. It is published daily as a standardized, like-for-like hourly rate expressed in USD per GPU-hour, drawn from observations across neo-cloud providers, hyperscalers, colocation markets, and private rental platforms. The B300 pairs the Blackwell compute of the B200 with 288GB of HBM3e memory and higher inference throughput, making it the preferred choice for frontier reasoning and long-context serving.
+The index blends neo-cloud, hyperscaler, colocation, and private-market observations into a single standardized reading. Every observation entering the calculation is standardized for rental term length, cluster scale, and interconnect — the index reflects the underlying compute cost, not the headline rate on any single provider's website.
+Investors and operators planning B300 deployments pair index access with SiteIQ — the Silicon Data data center capacity-planning platform — to feed live B300 prices into deployable-power, climate-adjusted PUE, and GPU payback models before committing capex.
+95%
+Neo-cloud GPU providers tracked
+100%
+Major hyperscalers covered
+B300 shares the Blackwell platform with B200, so provider coverage tracks closely as data centers bring Blackwell Ultra capacity online.
+PRICE DRIVERS
+What drives B300 rental prices
+B300 rental prices sit above B200 and move with the value of memory capacity and inference throughput. Its 288GB of HBM3e makes it the preferred choice for frontier reasoning and long-context serving, sustaining a premium over B200 wherever model size or KV-cache is the binding constraint. As Blackwell Ultra supply broadens, that premium is expected to compress, while frontier training and inference demand keeps a durable floor under B300 rates. Because the index reports a standardized hourly rate, these forces show up as movements in a like-for-like benchmark rather than in any single provider's list price.
+Methodology
+How the B300 index is calculated
+The B300 Silicon Index is calculated daily from observations across cloud providers, colocation markets, brokered cluster sales, and private rental platforms. Observations are standardized for machine specs, rental terms, platform performance, and geolocation, then filtered for outliers and independently validated before publication.
+Read the full Silicon Data methodology
+RELATED INDICES
+Other Silicon Indices
+H100
+Bloomberg ticker: SDH100RT
+View
+$2.703.8% (7D)
+H200
+Bloomberg ticker: --
+View
+$3.331.8% (7D)
+A100
+Bloomberg ticker: SDA100RT
+View
+$1.570.0% (7D)
+B200
+Bloomberg ticker: SDB200RT
+View
+$5.872.3% (7D)
+MI300X
+Bloomberg ticker: --
+View
+$2.620.0% (7D)
+LLM Token Expenditure
+Bloomberg ticker: SDLLMTK
+View
+$0.990.4% (7D)
+Frequently Asked Questions (FAQ)
+What is the current B300 rental price?
+The current B300 rental price is $6.95 per GPU-hour, based on the Silicon Data B300 Rental Price Index. The reading is a standardized, like-for-like rate across neo-cloud and hyperscaler providers.
+What drives B300 rental price changes?
+New cluster availability and provider capacity additions, substitution pressure as other accelerators come online, and contract length (on-demand vs reserved). Every observation is standardized before it enters the index.
+What does the B300 Silicon Index track?
+The realized, standardized hourly rental price of NVIDIA B300 capacity in USD per GPU-hour, drawn from neo-cloud providers, hyperscalers, colocation markets, and private rental platforms.
+How does B300 pricing compare to B200 and H200?
+B300 typically rents at a premium to B200 and well above H200, reflecting its larger 288GB HBM3e memory and higher inference throughput on the Blackwell platform. The spread over B200 is widest for frontier reasoning and long-context workloads, while H200 remains the value option for memory-bound Hopper deployments. All indices are published on the same standardized, like-for-like basis, so the differences reflect real market pricing rather than methodology.
+Get access to Silicon Data
+Full access to every Silicon Index, the complete portal, and historical pricing — distributed via web and API.
+Silicon Data Portal Access
+7-day trial →
+Daily GPU and LLM market intelligence, built for institutional use.
+Silicon Index™ Dashboard — GPU, RAM & Token indices, full history
+GPU Residual Value — market-calibrated hardware valuation
+Forward Curve — 36 months forward
+PriceIQ predictive modeling — unlimited
+NeoCloud vs Hyperscaler comparison
+SiliconMark™ Dashboard & SiliconCarbon™
+Getting StartedTalk to sales
+Products
+H100 Index
+H200 Index
+A100 Index
+B200 Index
+B300 Index
+MI300X Index
+SiliconMark™
+SiliconSiteIQ™
+SiliconPriceIQ™
+SiliconCarbon™
+GPU Pricing Dataset
+Token Market Pulse
+Token Pricebook
+Index & Curve Datasets
+GPU Forward Curve
+GPU Residual Value
+Indices
+GPU Rental Price Indices
+H100 Index
+H200 Index
+A100 Index
+B200 Index
+B300 Index
+MI300X Index
+RAM Index
+LLM Token Index
+Company
+About us
+Media
+Pricing
+Contact Us
+Resources
+Blog
+Use Cases
+Events
+Market Research
+Documentation
+Terms of UseCalifornia Privacy NoticePrivacy NoticeReport a ConcernResources
+© 2026 Silicon Data® is a registered trademark of Silicon Data Inc. All rights reserved.
+Ask AI for a summary of Silicon Data

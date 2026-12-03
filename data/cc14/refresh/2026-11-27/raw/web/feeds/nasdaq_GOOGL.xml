@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>GOOGL Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic GOOGL</description>
+  <language>en</language>
+  <item>
+   <title>Stocks Supported by a Recovery in the AI Trade</title>
+   <link>https://www.nasdaq.com/articles/stocks-supported-recovery-ai-trade</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.77% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.75%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.90%.  December E-mini S&amp;P futures (ESZ26 ) are up +0.70%, and December E-mini Nasdaq 2futures...
+    </description>
+   <pubDate>Fri, 27 Nov 2026 22:34:39 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-supported-recovery-ai-trade?time=1795818879</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,MPC,AAPL,SNDK,HL,CDE,ADI,SLB,OXY,TSLA,FANG,STX,WDC,SCCO,SPY,META,MO,MU,BKR,QQQ,AU,PSX,XOM,FCX,MRVL,B,AVGO,CVX,MSFT,QCOM,VLO,DIA,PANW,NVDA,COP,NXPI,VRTX,APA,HAL,INTC,NEM,SOXX,DVN,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Black Friday Stock Deals: 7 Bargains Our Analysts Are Watching Now</title>
+   <link>https://www.nasdaq.com/articles/black-friday-stock-deals-7-bargains-our-analysts-are-watching-now</link>
+   <description>
+        Key PointsDemand pushed GE Vernova's backlog to $197 billion in the third quarter.
+    </description>
+   <pubDate>Fri, 27 Nov 2026 19:15:01 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/black-friday-stock-deals-7-bargains-our-analysts-are-watching-now?time=1795806901</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>GEV,GEV,GOOG,GOOGL,AMZN,NU,ANT,KLAC,BLLN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Top Stock Reports for Alphabet, Meta &amp; Bank of America</title>
+   <link>https://www.nasdaq.com/articles/top-stock-reports-alphabet-meta-bank-america</link>
+   <description>
+        Top stock reports for Alphabet, Meta and Bank of America spotlight AI-driven growth, advertising gains and rising interest income amid mounting cost pressures.
+    </description>
+   <pubDate>Fri, 27 Nov 2026 18:41:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/top-stock-reports-alphabet-meta-bank-america?time=1795804860</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>BAC,GOOGL,CHCI,META,XPON,CEG,FTI,DOCU</nasdaq:tickers>
+  </item>
+  <item>
+   <title>For a Little While, Nvidia Faced a Future Without Jensen Huang</title>
+   <link>https://www.nasdaq.com/articles/little-while-nvidia-faced-future-without-jensen-huang</link>
+   <description>
+        Editor's note: This podcast was recorded before Jensen Huang returned to the CEO role at Nvidia.
+    </description>
+   <pubDate>Fri, 27 Nov 2026 18:31:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/little-while-nvidia-faced-future-without-jensen-huang?time=1795804262</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA,TGT,GOOGL,GOOG</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Tech Stock Sell-Off: Down 32%, Is Alphabet a Buy Now?</title>
+   <link>https://www.nasdaq.com/articles/tech-stock-sell-down-32-alphabet-buy-now</link>
+   <description>
+        Key PointsGoogle's advertising business is still growing, with Search revenue up 12% and query growth at a five-year high.
+    </description>
+   <pubDate>Fri, 27 Nov 2026 17:51:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/tech-stock-sell-down-32-alphabet-buy-now?time=1795801862</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>GOOG,GOOG,GOOGL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>PLTR vs. ARM: Which AI-Tech Stock is Better Positioned Now?</title>
+   <link>https://www.nasdaq.com/articles/pltr-vs-arm-which-ai-tech-stock-better-positioned-now</link>
+   <description>
+        Palantir and Arm Holdings stand to benefit from accelerating AI adoption, but stronger revenue growth, profitability and liquidity give one stock an edge over the other.
+    </description>
+   <pubDate>Fri, 27 Nov 2026 16:52:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/pltr-vs-arm-which-ai-tech-stock-better-positioned-now?time=1795798320</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ARM,PLTR,AMZN,MSFT,NVDA,GOOGL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Can Microsoft Stock Sustain Margins as AI Data Center Spending Climbs?</title>
+   <link>https://www.nasdaq.com/articles/can-microsoft-stock-sustain-margins-ai-data-center-spending-climbs</link>
+   <description>
+        Microsoft's AI data center spending is set to exceed $50 billion in fiscal Q2 as cloud margin pressure builds. Can strong revenue growth sustain profitability?
+    </description>
+   <pubDate>Fri, 27 Nov 2026 12:03:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/can-microsoft-stock-sustain-margins-ai-data-center-spending-climbs?time=1795780980</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSFT,AMZN,GOOGL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>SpaceX's AI Business Is Now Nearly Half of Revenue. Here's What Happens to the Stock if Google and Anthropic Both Renew.</title>
+   <link>https://www.nasdaq.com/articles/spacexs-ai-business-now-nearly-half-revenue-heres-what-happens-stock-if-google-and</link>
+   <description>
+        Key PointsAnthropic and Alphabet are key SpaceX customers that are at the heart of its incredible AI sales growth.
+    </description>
+   <pubDate>Fri, 27 Nov 2026 10:26:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/spacexs-ai-business-now-nearly-half-revenue-heres-what-happens-stock-if-google-and?time=1795775160</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>GOOGL,GOOG</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Black Friday Is Here: 2 AI Stocks to Buy While They’re on Sale </title>
+   <link>https://www.nasdaq.com/articles/black-friday-here-2-ai-stocks-buy-while-theyre-sale</link>
+   <description>
+        Key PointsThese AI players are well-established tech companies with a solid track record in their specialty areas.
+    </description>
+   <pubDate>Fri, 27 Nov 2026 09:30:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/black-friday-here-2-ai-stocks-buy-while-theyre-sale?time=1795771802</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>META,META,GOOG,GOOGL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Billionaire David Tepper of Appaloosa Management Has 65% of His Portfolio Invested in These 7 Artificial Intelligence (AI) Stocks. Here Are the 3 I’d Buy Hand Over Fist Right Now</title>
+   <link>https://www.nasdaq.com/articles/billionaire-david-tepper-appaloosa-management-has-65-his-portfolio-invested-these-7</link>
+   <description>
+        Key PointsSeven of Appaloosa&amp;rsquo;s nine largest holdings are AI stocks.
+    </description>
+   <pubDate>Fri, 27 Nov 2026 08:20:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/billionaire-david-tepper-appaloosa-management-has-65-his-portfolio-invested-these-7?time=1795767602</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>AMZN,AMZN,NVDA,GOOGL,GOOG</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Alphabet Could Be the Safest Way to Own Anthropic. Here’s the Math.</title>
+   <link>https://www.nasdaq.com/articles/alphabet-could-be-safest-way-own-anthropic-heres-math</link>
+   <description>
+        Key PointsAlphabet's 13.7% stake in Anthropic is worth about $137 billion at the AI lab's current $1 trillion valuation.
+    </description>
+   <pubDate>Thu, 26 Nov 2026 17:47:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/alphabet-could-be-safest-way-own-anthropic-heres-math?time=1795715222</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>GOOG,GOOG,GOOGL,ANT</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Should You Buy Nvidia After Its Sharp Decline? Warren Buffett’s Long-Held Investment Philosophy Provides a Clear Answer</title>
+   <link>https://www.nasdaq.com/articles/should-you-buy-nvidia-after-its-sharp-decline-warren-buffetts-long-held-investment</link>
+   <description>
+        Key PointsNvidia has faced multiple setbacks over the last few weeks, but earnings remain strong.
+    </description>
+   <pubDate>Thu, 26 Nov 2026 17:35:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/should-you-buy-nvidia-after-its-sharp-decline-warren-buffetts-long-held-investment?time=1795714502</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA,AVGO,GOOGL,GOOG</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Alphabet Drops 15% in a Year: Buy, Sell or Hold the Stock?</title>
+   <link>https://www.nasdaq.com/articles/alphabet-drops-15-year-buy-sell-or-hold-stock</link>
+   <description>
+        GOOGL shares have plunged 15% in a year as soaring AI spending and weakening cash flow overshadow robust Cloud growth. Is it time to buy, sell or hold?
+    </description>
+   <pubDate>Thu, 26 Nov 2026 13:48:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/alphabet-drops-15-year-buy-sell-or-hold-stock?time=1795700880</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,AMZN,AAPL,MSFT</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Tesla's Self-Driving Expansion in Europe Faces a Crucial Test</title>
+   <link>https://www.nasdaq.com/articles/teslas-self-driving-expansion-europe-faces-crucial-test</link>
+   <description>
+        TSLA's European self-driving expansion faces a crucial Dec. 15 EU vote that could unlock a larger market or jeopardize existing national approvals.
+    </description>
+   <pubDate>Thu, 26 Nov 2026 13:44:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/teslas-self-driving-expansion-europe-faces-crucial-test?time=1795700640</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>TSLA,GOOGL,RIVN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>2 Ways Anthropic's IPO Pays Off for Alphabet Investors</title>
+   <link>https://www.nasdaq.com/articles/2-ways-anthropics-ipo-pays-alphabet-investors</link>
+   <description>
+        Key PointsAlphabet owns about 14% of Anthropic's stock, which is now worth about $149 billion.
+    </description>
+   <pubDate>Thu, 26 Nov 2026 05:20:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/2-ways-anthropics-ipo-pays-alphabet-investors?time=1795670402</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>ANT,ANT,GOOGL,GOOG</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

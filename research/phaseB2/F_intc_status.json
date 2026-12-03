@@ -1,0 +1,90 @@
+{
+ "signal_date": "2026-09-25",
+ "close": 123.0,
+ "spot_parity_signal": 126.15,
+ "iv30": 0.7279,
+ "iv30_pct_252obs": 63.4921,
+ "iv_over_rv63": 0.96534,
+ "H1_trigger": false,
+ "H3_trigger": false,
+ "iv30_needed_next_day_for_pct80": 0.8166,
+ "last_H1_trigger_date": "2026-08-04",
+ "next_earnings_knowable": "2026-10-22",
+ "next_earnings_kind": "estimated",
+ "next_earnings_timing": "AMC",
+ "next_earnings_raw": [
+  {
+   "ticker": "INTC",
+   "date": "2026-10-22",
+   "timing": "AMC",
+   "source": "yfinance(estimate, unconfirmed)",
+   "confirmed": false
+  }
+ ],
+ "snapshot": {
+  "file": "INTC_2026-09-27.parquet",
+  "quote_date": "2026-09-27",
+  "underlying_price": 122.9498,
+  "spot_parity": 123.0
+ },
+ "reference_contract_H1": {
+  "asof_signal_date": {
+   "expiry": "2026-11-20",
+   "dte": 56,
+   "strike": 135.0,
+   "bid": 9.6,
+   "ask": 9.8,
+   "mid": 9.7,
+   "iv": 0.7289,
+   "delta": 0.4378,
+   "oi": 9257.0,
+   "moneyness_parity": 0.09756097560975618,
+   "valid": true,
+   "bid_over_spot": 0.07804878048780488,
+   "bid_over_close": 0.07804878048780488,
+   "earnings_in_window": true
+  },
+  "next_trading_day": {
+   "expiry": "2026-11-20",
+   "dte": 53,
+   "strike": 135.0,
+   "bid": 9.6,
+   "ask": 9.8,
+   "mid": 9.7,
+   "iv": 0.7289,
+   "delta": 0.4378,
+   "oi": 9257.0,
+   "moneyness_parity": 0.09756097560975618,
+   "valid": true,
+   "bid_over_spot": 0.07804878048780488,
+   "bid_over_close": 0.07804878048780488,
+   "earnings_in_window": true
+  }
+ },
+ "seqsim_end_state": {
+  "H1": {
+   "date": "2026-09-25",
+   "state": "CASH_WAIT",
+   "W": 0.834512,
+   "last_open": "2026-03-06",
+   "last_K": 49.0,
+   "settle": "2026-04-24",
+   "close_exp": 82.540001,
+   "assigned": 1,
+   "reentry": null,
+   "cash_wait_days": 106
+  },
+  "H3": {
+   "date": "2026-09-25",
+   "state": "CASH_WAIT",
+   "W": 1.061652,
+   "last_open": "2026-07-29",
+   "last_K": 90.0,
+   "settle": "2026-09-18",
+   "close_exp": 108.599998,
+   "assigned": 1,
+   "reentry": null,
+   "cash_wait_days": 5
+  }
+ }
+}

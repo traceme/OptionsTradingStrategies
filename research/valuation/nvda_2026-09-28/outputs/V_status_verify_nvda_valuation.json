@@ -1,0 +1,130 @@
+{
+ "script": "src/valuation/nvda/verify_report.py",
+ "ran_at": "2026-09-28T14:27:43",
+ "passed": true,
+ "n_checks": 24,
+ "n_failed": 0,
+ "checks": [
+  {
+   "check": "报告与脚本渲染结果逐字一致",
+   "ok": true,
+   "detail": "33192 字符"
+  },
+  {
+   "check": "报告中没有未替换的占位符",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "web_facts 原文片段逐字核对",
+   "ok": true,
+   "detail": "web_facts: 154 条，失败 0"
+  },
+  {
+   "check": "悲观：股权价值 = EV + 非经营净资产 − 额外扣减",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "悲观：每股 = 股权价值 / 稀释股数",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "基础：股权价值 = EV + 非经营净资产 − 额外扣减",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "基础：每股 = 股权价值 / 稀释股数",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "乐观：股权价值 = EV + 非经营净资产 − 额外扣减",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "乐观：每股 = 股权价值 / 稀释股数",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "概率加权 = Σ 概率 × 每股价值",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "情景概率之和 = 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "综合中值 = Σ 权重 × 各法中值",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "区间 = 各法中值的最小–最大",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "打分 = 规则(综合中值相对现价)",
+   "ok": true,
+   "detail": "score=6"
+  },
+  {
+   "check": "FY29 反解后 EPS = 一致预期",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "反向 DCF：隐含折现率下价值 = 现价",
+   "ok": true,
+   "detail": "225.07"
+  },
+  {
+   "check": "Q2 FY27 收入（XBRL）= 新闻稿 96,221",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Q2 FY27 净利润（XBRL）= 新闻稿 59,688",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "FY2026 收入（四季相加）= CFO 解读全年 215,938",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "单季经营现金流：XBRL 派生 vs 新闻稿，差 ≤ 300 万美元",
+   "ok": true,
+   "detail": "最大差 2 百万"
+  },
+  {
+   "check": "资本开支：XBRL vs 原文现金流量表逐期一致",
+   "ok": true,
+   "detail": "21 期"
+  },
+  {
+   "check": "估值用价格 = 2026-09-25 收盘",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "无风险利率 = 财政部 2026-09-25 10 年期",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "NVDA EV/EBITDA 自算 vs Yahoo 字段（差 < 1%）",
+   "ok": true,
+   "detail": "26.86 vs 26.83"
+  }
+ ],
+ "caveat": "只证明报告与脚本输出、一手原文一致，不证明假设或结论正确。"
+}

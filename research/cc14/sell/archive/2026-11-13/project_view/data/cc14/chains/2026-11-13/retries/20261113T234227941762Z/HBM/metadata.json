@@ -1,0 +1,7 @@
+{
+  "url": "https://cdn-api.cboe.com/api/global/delayed_quotes/options/HBM.json",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-11-13T23:42:31.328850+00:00",
+  "status": "rejected",
+  "error": "last_trade_time '2026-11-12T15:59:59' 不在 2026-11-13，close 字段不是 ASOF 收盘"
+}

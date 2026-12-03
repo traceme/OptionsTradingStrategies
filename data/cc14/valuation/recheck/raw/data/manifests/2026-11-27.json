@@ -1,0 +1,207 @@
+{
+ "files": {
+  "data/cc14/valuation/recheck/raw/data/sec/snap/2026-11-27/ENTG_companyfacts_20261128T001055Z.json": {
+   "bytes": 3719270,
+   "content_type": "application/json",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-28T00:10:57+00:00",
+   "sha256": "68f4e00450f6b5c2988009b493649978afc5388ca2d9cfa85fff996a95deb068",
+   "source": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001101302.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/snap/2026-11-27/ENTG_submissions_20261128T001055Z.json": {
+   "bytes": 160949,
+   "content_type": "application/json",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-28T00:10:56+00:00",
+   "sha256": "34b37017665a09691ce81fc14fb448bcd123eb83567c66a5e209780a1017167d",
+   "source": "SEC EDGAR",
+   "url": "https://data.sec.gov/submissions/CIK0001101302.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/snap/2026-11-27/FORM_companyfacts_20261128T001055Z.json": {
+   "bytes": 3621823,
+   "content_type": "application/json",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-28T00:10:59+00:00",
+   "sha256": "fd39f674324c89b97da488ac1e992b5f4fd8c70448a158183032c7608974fe97",
+   "source": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001039399.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/snap/2026-11-27/FORM_submissions_20261128T001055Z.json": {
+   "bytes": 162827,
+   "content_type": "application/json",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-28T00:10:58+00:00",
+   "sha256": "a86c43c07d40264fd8bfc6ff01aa6cd736d01e58065cdb95b00f6be9894a96a4",
+   "source": "SEC EDGAR",
+   "url": "https://data.sec.gov/submissions/CIK0001039399.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/snap/2026-11-27/filings_fetched_20261128T001059Z.csv": {
+   "bytes": 4306,
+   "derived_from": "SEC submissions JSON（同目录）",
+   "note": "本次取回的申报清单",
+   "sha256": "bd056623e564b3e36ef8f600afbf09c6cc71470811b3d4eb3907530de04c3a97",
+   "written_at_utc": "2026-11-28T00:10:59+00:00"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/ENTG_analyst_price_targets.json": {
+   "bytes": 91,
+   "retrieved_at_utc": "2026-11-28T00:11:02+00:00",
+   "sha256": "79e8111eaa62fdf62bfd1d4828de029c22c9a3327f4efa2d8ea3fd62d5386072",
+   "source": "yfinance 1.2.0 Ticker('ENTG').analyst_price_targets"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/ENTG_earnings_estimate.csv": {
+   "bytes": 216,
+   "retrieved_at_utc": "2026-11-28T00:11:03+00:00",
+   "sha256": "ddaf7970cee7016e55c8fb38b060fea64b12742269d79107c17c8295bafd623a",
+   "source": "yfinance 1.2.0 Ticker('ENTG').earnings_estimate"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/ENTG_eps_revisions.csv": {
+   "bytes": 112,
+   "retrieved_at_utc": "2026-11-28T00:11:03+00:00",
+   "sha256": "5eec0f3ec3bc10f079aa995efe7c1eea175cdc75137cb5e4071e1368a5c01688",
+   "source": "yfinance 1.2.0 Ticker('ENTG').eps_revisions"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/ENTG_eps_trend.csv": {
+   "bytes": 223,
+   "retrieved_at_utc": "2026-11-28T00:11:03+00:00",
+   "sha256": "b5de3cef4b3f4a68d5e5a1a21d0ebfbac274230a57598c1f2ec2835427748f1e",
+   "source": "yfinance 1.2.0 Ticker('ENTG').eps_trend"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/ENTG_growth_estimates.csv": {
+   "bytes": 119,
+   "retrieved_at_utc": "2026-11-28T00:11:03+00:00",
+   "sha256": "7a4d72193d0775d93a37d5fd87664fca87520a355c78a4276f866717b92fc2fc",
+   "source": "yfinance 1.2.0 Ticker('ENTG').growth_estimates"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/ENTG_history.csv": {
+   "bytes": 95449,
+   "retrieved_at_utc": "2026-11-28T00:11:04+00:00",
+   "sha256": "c08505f83095428b059536ba89bff7d6b90994f586933c8c0ec64ee9e9c2b97d",
+   "source": "yfinance 1.2.0 Ticker('ENTG').history"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/ENTG_info.json": {
+   "bytes": 9359,
+   "retrieved_at_utc": "2026-11-28T00:11:02+00:00",
+   "sha256": "f6aa711ce2b628c2fafa5b497ef0d84d985766e2414e84bfc0c0e37cb395798a",
+   "source": "yfinance 1.2.0 Ticker('ENTG').info"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/ENTG_quarterly_balance_sheet.csv": {
+   "bytes": 5981,
+   "retrieved_at_utc": "2026-11-28T00:11:06+00:00",
+   "sha256": "abc6fd1cc67c84d6f8a4abe93442327ecbf63f19a7da6d235c82055dc67b0d02",
+   "source": "yfinance 1.2.0 Ticker('ENTG').quarterly_balance_sheet"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/ENTG_quarterly_cashflow.csv": {
+   "bytes": 4211,
+   "retrieved_at_utc": "2026-11-28T00:11:05+00:00",
+   "sha256": "ebc3aa6f1a0783ebacf5fe0973941e7db4a82242f24d56b591b771165104cd69",
+   "source": "yfinance 1.2.0 Ticker('ENTG').quarterly_cashflow"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/ENTG_quarterly_income_stmt.csv": {
+   "bytes": 4519,
+   "retrieved_at_utc": "2026-11-28T00:11:05+00:00",
+   "sha256": "4051968a92d92c2277ebd853d2bf36c3a213e77583eac46b73fb96e33e66b8f9",
+   "source": "yfinance 1.2.0 Ticker('ENTG').quarterly_income_stmt"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/ENTG_recommendations.csv": {
+   "bytes": 108,
+   "retrieved_at_utc": "2026-11-28T00:11:03+00:00",
+   "sha256": "69d4f5ea1e4888288f66bc3a80499b5f5ce727cfbeea39397c9368ce2a2100c8",
+   "source": "yfinance 1.2.0 Ticker('ENTG').recommendations"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/ENTG_revenue_estimate.csv": {
+   "bytes": 291,
+   "retrieved_at_utc": "2026-11-28T00:11:03+00:00",
+   "sha256": "f14b0c892542e4602c3a02e06b357423046e3a2d81910363b4556d8a2963d4fa",
+   "source": "yfinance 1.2.0 Ticker('ENTG').revenue_estimate"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/ENTG_upgrades_downgrades.csv": {
+   "bytes": 11658,
+   "retrieved_at_utc": "2026-11-28T00:11:04+00:00",
+   "sha256": "5945e12e33d1282573ab3680874032da06112b36c71a141b81b3b4d0695a93e4",
+   "source": "yfinance 1.2.0 Ticker('ENTG').upgrades_downgrades"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/FORM_analyst_price_targets.json": {
+   "bytes": 86,
+   "retrieved_at_utc": "2026-11-28T00:11:07+00:00",
+   "sha256": "afbec07323005f969cbcce0510bccf8f19441b07811b93ba9c98c43208352100",
+   "source": "yfinance 1.2.0 Ticker('FORM').analyst_price_targets"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/FORM_earnings_estimate.csv": {
+   "bytes": 198,
+   "retrieved_at_utc": "2026-11-28T00:11:07+00:00",
+   "sha256": "8ecba2271e8f4ccb61cfbea0ff68e2ef41c008bed1a311d4c95b74efe6345ba8",
+   "source": "yfinance 1.2.0 Ticker('FORM').earnings_estimate"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/FORM_eps_revisions.csv": {
+   "bytes": 107,
+   "retrieved_at_utc": "2026-11-28T00:11:08+00:00",
+   "sha256": "643ee07c097aa8c0d4bc79e04124b361b19f0b7c5525484c8681e49dd392d3d8",
+   "source": "yfinance 1.2.0 Ticker('FORM').eps_revisions"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/FORM_eps_trend.csv": {
+   "bytes": 217,
+   "retrieved_at_utc": "2026-11-28T00:11:08+00:00",
+   "sha256": "eb4d57cc0b8e69e4ad11ad244ec6439e1c75762e63c1df375a9ed924e5c4d4fb",
+   "source": "yfinance 1.2.0 Ticker('FORM').eps_trend"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/FORM_growth_estimates.csv": {
+   "bytes": 117,
+   "retrieved_at_utc": "2026-11-28T00:11:08+00:00",
+   "sha256": "10ae18df3252b2549f7674e15e418e96b3b5e575048246bf270da8b3d01a3712",
+   "source": "yfinance 1.2.0 Ticker('FORM').growth_estimates"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/FORM_history.csv": {
+   "bytes": 94147,
+   "retrieved_at_utc": "2026-11-28T00:11:09+00:00",
+   "sha256": "5d9dfbf7511045cdf8c272bec9a51344a6c4297483b9c76e2c2403afd1211cc2",
+   "source": "yfinance 1.2.0 Ticker('FORM').history"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/FORM_info.json": {
+   "bytes": 9370,
+   "retrieved_at_utc": "2026-11-28T00:11:07+00:00",
+   "sha256": "8ad4ffb3e6e940f6b39d94b2074ec6cc06214aadca192330a914281648da00ee",
+   "source": "yfinance 1.2.0 Ticker('FORM').info"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/FORM_quarterly_balance_sheet.csv": {
+   "bytes": 6108,
+   "retrieved_at_utc": "2026-11-28T00:11:11+00:00",
+   "sha256": "78053fb439a80ceaca18ab952f33754d7f286bf5ad62d0282cf76a765890d6dd",
+   "source": "yfinance 1.2.0 Ticker('FORM').quarterly_balance_sheet"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/FORM_quarterly_cashflow.csv": {
+   "bytes": 4645,
+   "retrieved_at_utc": "2026-11-28T00:11:10+00:00",
+   "sha256": "d0683a14a09502a09c9f07d37315c025775aa17719ebe5197fbfbf67fd4b933d",
+   "source": "yfinance 1.2.0 Ticker('FORM').quarterly_cashflow"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/FORM_quarterly_income_stmt.csv": {
+   "bytes": 3565,
+   "retrieved_at_utc": "2026-11-28T00:11:10+00:00",
+   "sha256": "04e7f1381e9ce3dd6fabb5da0631d5f9c536e54a85d78f9c1fd13f20d3148d98",
+   "source": "yfinance 1.2.0 Ticker('FORM').quarterly_income_stmt"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/FORM_recommendations.csv": {
+   "bytes": 106,
+   "retrieved_at_utc": "2026-11-28T00:11:08+00:00",
+   "sha256": "b3c119474d6a1dd197902f63bc4d1ffd64685da8a236bd8ac4dccb369b1906ba",
+   "source": "yfinance 1.2.0 Ticker('FORM').recommendations"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/FORM_revenue_estimate.csv": {
+   "bytes": 283,
+   "retrieved_at_utc": "2026-11-28T00:11:07+00:00",
+   "sha256": "16836bb8098706a6b30504f6dd82811c045428ecfdea1f6f365437125031e42b",
+   "source": "yfinance 1.2.0 Ticker('FORM').revenue_estimate"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-27/20261128T001059Z/FORM_upgrades_downgrades.csv": {
+   "bytes": 9377,
+   "retrieved_at_utc": "2026-11-28T00:11:08+00:00",
+   "sha256": "34f4c9db383fcb5c911476356d2a516e8045fa38915ba878d415eeaf891bbf98",
+   "source": "yfinance 1.2.0 Ticker('FORM').upgrades_downgrades"
+  }
+ },
+ "rate_limit": "SEC：两次请求间隔 >= 0.25s（<= 4 次/秒）",
+ "schema": "cc14-recheck-data-raw/1",
+ "user_agent": "OptionsTradingStrategies research <email from config/sec_contact.local, redacted>",
+ "yf_note": "yfinance 1.x 用 curl_cffi 以 Chrome 浏览器指纹访问 Yahoo 非官方接口（与项目既有用法相同）；数值为抓取时点的版本。"
+}

@@ -1,0 +1,26 @@
+URL: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ratings.html | retrieved: 2026-09-28T06:43:36Z
+NOTE: Left block = large non-financial service firms (interest coverage > / <= , rating, spread); right block = financial service firms. Cross-check: Wayback capture 2025-07-17 of same URL says 'Data used is as of January 2025' and shows different spreads (e.g., BBB 1.20%, A- 0.95%), so the Jan-2026 table is a genuine update.
+
+Ratings, Interest Coverage Ratios and Default Spread
+Date of Analysis : Data used is as of January 2026
+What is this? This is a table that relates the interest coverage ratio of a firm to a "synthetic" rating and a default spread that goes with that rating. The link between interest coverage ratios and ratings was developed by looking at all rated companies in the United States. The default spreads are obtained from traded bonds. Adding that number to a riskfree rate should yield the pre-tax cost of
+
+If you want to update the spreads listed below, please visit http://www.bondsonline.com				
+For large non-financial service firms			For financial service firms (default spreads are slighty different)
+If interest coverage ratio is					If long term interest coverage ratio is	
+>	≤ to	Rating is	Spread is		greater than	≤ to	Rating is	Spread is
+-100000	0.199999	D2/D	19.00%		-100000	0.049999	D2/D	19.00%
+0.2	0.649999	C2/C	16.00%		0.05	0.099999	C2/C	16.00%
+0.65	0.799999	Ca2/CC	12.61%		0.1	0.199999	Ca2/CC	12.61%
+0.8	1.249999	Caa/CCC	8.85%		0.2	0.299999	Caa/CCC	8.85%
+1.25	1.499999	B3/B-	5.09%		0.3	0.399999	B3/B-	5.09%
+1.5	1.749999	B2/B	3.21%		0.4	0.499999	B2/B	3.21%
+1.75	1.999999	B1/B+	2.75%		0.5	0.599999	B1/B+	2.75%
+2	2.2499999	Ba2/BB	1.84%		0.6	0.749999	Ba2/BB	1.84%
+2.25	2.49999	Ba1/BB+	1.38%		0.75	0.899999	Ba1/BB+	1.38%
+2.5	2.999999	Baa2/BBB	1.11%		0.9	1.199999	Baa2/BBB	1.11%
+3	4.249999	A3/A-	0.89%		1.2	1.49999	A3/A-	0.89%
+4.25	5.499999	A2/A	0.78%		1.5	1.99999	A2/A	0.78%
+5.5	6.499999	A1/A+	0.70%		2	2.49999	A1/A+	0.70%
+6.5	8.499999	Aa2/AA	0.55%		2.5	2.99999	Aa2/AA	0.55%
+8.50	100000	Aaa/AAA	0.40%		3	100000	Aaa/AAA	0.40%

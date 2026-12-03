@@ -1,0 +1,53 @@
+{
+ "script": "src/cc14/screen/portfolio.py",
+ "asof": "2026-09-25",
+ "started_utc": "2026-09-28T23:18:54.388270+00:00",
+ "finished_utc": "2026-09-28T23:19:13.225921+00:00",
+ "parameters": {
+  "basket_h": 42,
+  "n_boot": 2000,
+  "seed": 20260925,
+  "horizons": {
+   "1y": 252,
+   "3y": 756
+  },
+  "block": "日历季度",
+  "sets": [
+   "final_limited",
+   "final_split",
+   "option_a_all20",
+   "user_top_20",
+   "max_yield_20"
+  ],
+  "sim_sets": [
+   "final_limited",
+   "option_a_all20",
+   "user_top_20",
+   "max_yield_20"
+  ],
+  "xi_column": "xi",
+  "cycles": "每只 round(H/N) 期，每期复制当前合约"
+ },
+ "inputs": {
+  "research/cc14/screen/inputs.csv": "30e8ff42461c7fb000910e773f702677554b858483936002c1ee78b3471074e5",
+  "research/cc14/screen/selection.csv": "917487bd3ffc2a44c7dae827e5ea6e37021a3369c4a454d5bdbc778318cca3ef",
+  "research/cc14/screen/stress_limits.csv": "25bdbd8aaabd444f7a3c1f788aed929bc3fec91dd2f2cc8132013f56dffec45e",
+  "research/cc14/screen/split_plan.csv": "7a26d5302e0a9d60308b893354d297652965679808c699a0282dea689cf9b6b4",
+  "research/cc14/screen/candidates_TEM.csv": "0560b9d8fa1195ca4f5fc56eba46f18821ff9b3b53d7ccc4d59d9ef15df4760c",
+  "research/cc14/screen/candidates_WDC.csv": "41aeacbda24caec05f524d384220670ef897b8656423d35122f66d71dcd456d7",
+  "research/cc14/screen/candidates_MRVL.csv": "a11e60d8bc60977c639b25631c44370323f73f93a00961a083c63b6030e9b425",
+  "research/cc14/screen/candidates_MU.csv": "f746319022d6df76f311564cb21a68f60f148a9ce747f8cf2366ff5a5807241e",
+  "research/cc14/screen/candidates_HBM.csv": "c64a8f870aa24f33aaff10fb3218ed1a38b24711617d79ddacf30e10943ce761",
+  "research/cc14/screen/candidates_INTC.csv": "ca920e2d8d115195cfccca9233013a5b573923120f680cd285d5edd9e71f985f",
+  "research/cc14/screen/candidates_NBIS.csv": "894497e41373c93b2ade381b4b3fa5213738ba991bd3b0664ade0f4eafc63dbe",
+  "research/cc14/screen/candidates_LITE.csv": "a3bab9fcdc3936b7339859c713f2017f2ea3cb15b3e0017b8e8568a7420c8047",
+  "research/cc14/screen/candidates_CBRS.csv": "5785481ce517be6fcf3748575e98f4e8c94d6159a2d6abcd6f45b2f9e3644183",
+  "data/cc14/model/xi_pool.parquet": "8b3f1d03a4941eca96d86ac4db7d72b065070f58adf5be2c2c1acaf8311d6c6c",
+  "data/cc14/prices_daily.csv": "5e12830acb6658db5f22c1cd8eadcc611473db1ca6a8999518411ce98e10bfc5",
+  "src/cc14/screen/portfolio.py": "cae94d71f4d759d0fdce8649e3fff112cb855c311ede9af8619f3b73e5e26a59"
+ },
+ "outputs": [
+  "portfolio_stress.csv",
+  "portfolio_sim.csv"
+ ]
+}

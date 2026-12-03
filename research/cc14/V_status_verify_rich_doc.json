@@ -1,0 +1,109 @@
+{
+ "status": "passed",
+ "script": "src/cc14/rich/verify_rich_doc.py",
+ "spec": "research/cc14/rich/SPEC.md v0.3 §6",
+ "doc": "research/STRATEGY_CC14_RICH.md",
+ "doc_sha256": "b7a78b6c841e2ddad90bf6900aa106c6f7a364f6c6ecd31bf6ce98219d112a28",
+ "registry": "research/cc14/rich/doc_numbers.md",
+ "registry_sha256": "7df70d1155ac36e1cf9acb0b51050b41d4ccbcf4700a108624d38cb7e4ada4f8",
+ "sources_sha256": {
+  "data/cc14/prices_daily.csv": "5e12830acb6658db5f22c1cd8eadcc611473db1ca6a8999518411ce98e10bfc5",
+  "data/cc14/rich/models/a6_selection.parquet": "e62cd822d5b71d96c0593057e9cd95fcfea227d180407bcba4af58ef12601806",
+  "data/cc14/rich/models/fit_own.json": "fea3455270f904a6941df6c6a5865b2a26dceead7a4b38858c6e1969ada53bcc",
+  "data/cc14/rich/models/fit_own_nola.json": "205e2ee5372b902adb9e94e77f38b1cd30b6a14f5042ddee7c98f2d7a4cf6210",
+  "data/cc14/rich/models/fit_pooled.json": "4c47c9f50bb33d07b99d6d39a69f1a6c662b5838cbe7f1ee549c544d5767b58a",
+  "data/cc14/rich/models/fit_pooled_nola.json": "ab6a219695780da4d73d3eb95e7cb0c9d5dc64f8a71218fa419e5a2c709cfd98",
+  "data/cc14/rich/models/predictions.parquet": "ee0d78865f2b934e1658eac5fb48d9682e75fb8a4faa2da1a608d08fdedcf447",
+  "data/cc14/rich/panel.parquet": "87efdcfdd578d481c8f1066a0be948e8c442bc6fb5f4cdd28a342942198d4c25",
+  "research/RESEARCH_FINDINGS.md": "380d5b81e72388bb828eb6bff86bdb9e8874e92f39012bbf1e7dddee26a163b0",
+  "research/cc14/rich/SPEC.md": "6bf6f7a5277c8063eb93eaeed5dcb0b30f6c3c57101f6adfc35fc9d05e14fead",
+  "research/cc14/rich/current/CURRENT.md": "35f6456dd5d06258db6e9de80928d14fa6326d190a1b9164694de46aa5447d45",
+  "research/cc14/rich/current/breakeven_iv_AXTI.csv": "126c6995d9226e92e6fae95aa61827f98c6ca8b55bcdedd0a3dc829b8c0d2e5d",
+  "research/cc14/rich/current/breakeven_iv_BE.csv": "b2c662f0f15242c21c13f20a525f76bb1859baad257a8dd375de3ccee3015da0",
+  "research/cc14/rich/current/breakeven_iv_CBRS.csv": "b7cc243042622e571feacb8959001a65f90fa1f918387e64c3088ce06cd201eb",
+  "research/cc14/rich/current/breakeven_iv_INTC.csv": "ad379798892efcc51a09c30929df1e3c679d3a5c7775ddd5e022d74794a23fda",
+  "research/cc14/rich/current/breakeven_iv_LITE.csv": "ca1a7eb48c6c2ad2062417576c0f74755ad5d97a2a95d59fb8e8dcfa1af2a875",
+  "research/cc14/rich/current/breakeven_iv_MRVL.csv": "7e6cbcceb089cefdf7476964b28a25f2bfee16f992f48247ae795f4912760755",
+  "research/cc14/rich/current/breakeven_iv_MU.csv": "f904d882b49d9afd131efb6bfee15d28ee2cb3e7792306a6a8679f15029c85d6",
+  "research/cc14/rich/current/breakeven_iv_NBIS.csv": "fc2a9823a7a57228adc655da5ce616168120205d11c0f7f7d2b04ee42950871e",
+  "research/cc14/rich/current/breakeven_iv_TEM.csv": "ec6dad45d00b02ec622959bd98b94c64f465d5039cb53c9f27d6f17bfb56a139",
+  "research/cc14/rich/current/breakeven_iv_WDC.csv": "e72fb0b064b99d9caa7f5e2a5e1631e9b7f12bac59c3b0d34b5aec196df107e8",
+  "research/cc14/rich/current/decisions.csv": "98dadd27fe04759218def9a131678274488fc071a7a6c65d9c4bfc9096d32ba9",
+  "research/cc14/rich/current/quotes_example_scored.csv": "80cf44d86362aa4984255aaede27e353427ecced32c4394a0c67228df2c3a9dc",
+  "research/cc14/rich/current/run_manifest_current.json": "405622e4453094eaa50898dfde113323664cc51adc00960b6e797658427e1b10",
+  "research/cc14/rich/model/MODEL.md": "e78611603243ca088cad8fdb1f30c53370a870a6cd831456244bc3a8135bf0ea",
+  "research/cc14/rich/model/a3_gate_by_year.csv": "30435333580663e551a7200c874c17c711290445531d92d79931005157f9dbe4",
+  "research/cc14/rich/model/a3_lookahead.csv": "a70e1c8e80c31d574b5d561da964ea18c05465deec204603fcdcf5c2524937df",
+  "research/cc14/rich/model/a3_r2.csv": "c6e2cfd4d2d7b9b0f782b09a5bc8ee8653df7ce974bb02f0d5eb341a1f8fa659",
+  "research/cc14/rich/model/a3_spearman.csv": "0a7b0db8db3aa678e0c912cb0cb25c4fe8fd17b031971d64004852f6cf7bdacf",
+  "research/cc14/rich/model/a3_train.csv": "37d12f211f11148fc67f2f0b3eb19baf2281559eace8fbcf7b28832be84fb269",
+  "research/cc14/rich/model/a6_summary.csv": "8c54c6b896608bea76b94762f832b1f61337217ddc2abf64bd503b1e33045332",
+  "research/cc14/rich/model/run_manifest_model.json": "ed231638097c89b75ccfed2711d481c79bf5b05fb7cd0fbe71157025621582d7",
+  "research/cc14/rich/model/t3_matrix.csv": "ef25e7466a45899289c992e26c26d69282a57dfc2ba452dfa6b7f71803aab2b0",
+  "research/cc14/rich/model/t3_robust.csv": "c41ac97789981367ff755d629a48741a60c7a9c3f5e51f67df992ec1da777e71",
+  "research/cc14/rich/model/t3_vs_T_trim.csv": "04c29a7c305218cc21e423e0fcc94ea5686e80d523de2240538f872e8f041619",
+  "research/cc14/rich/panel/PANEL.md": "af671568ac74bcd0715cdc91631fb14015421ce9a4ada5449f76594a77ea47e3",
+  "research/cc14/rich/panel/run_manifest_panel.json": "364247e5fe38a4ee3f5a5271b2900940c018b8e97e3e344a8abe81d0607778e8",
+  "research/cc14/rich/study/a1_cells.csv": "a44e284d2e230aa4a374e028416a7591e198d6c269f1fe8c3e3b81e039b2eaae",
+  "research/cc14/rich/study/a1_family.csv": "769cd213c676e9cee74684824fce902abe3dbe955a8bfb6811089bea784d5223",
+  "research/cc14/rich/study/a1_tercile.csv": "afd36ff055bee028eaafadbf51d26c627d78ed63d466825121e473e5aafcc7d8",
+  "research/cc14/rich/study/a2_hypotheses.csv": "b4abd7cf24578f324aa948e4809e89cc505624c85f23348d3182aadd8a7e1fa6",
+  "research/cc14/rich/study/a2_lookahead.csv": "cc4898aab61f8e1e56afb59905e344262eef49771dc630da8c6b3013528cd756",
+  "research/cc14/rich/study/a2_spearman.csv": "6fd7741c5b48d9f927acec89e7a0d9cd4841b40cb4c192161a1949ab450eae2c",
+  "research/cc14/rich/study/a4_bins.csv": "2d9ebf700d62885c75fb5f3e21d1706e97fafe3ec29a9fbf505630e68ceedb4e",
+  "research/cc14/rich/study/a4_paired.csv": "aba0cd411def9cb81ce8b8c9211b6d17b396f6b3c885d11e7262fe26ccd4ee72",
+  "research/cc14/rich/study/a5_names.csv": "98ae270a8086d604bfaf244c57b29cb893df169bad9b56e6b8c9a4b167f82f6d",
+  "research/cc14/rich/study/a5_tenor.csv": "0e701472bd7bb72a5b23ee63ba1b6a81a4d28f6159907edf0b6ed2d42b792bc7",
+  "research/cc14/rich/study/run_manifest_study.json": "3b521ac028f415b3e2ae2a90bd413e9ab3d5cfe3a7655bd4e438cea35f27f0d0",
+  "research/cc14/screen/decisions.csv": "b1ba82f45be57d20e8fc4ce48e805a3ce8bb4cb6f58c4a93c625a3352488b260",
+  "research/strategy/T_trim_execution.md": "ef825b1337927cd1f6757b18d8ac699a3ce92dca17deddedb2520d91f595b443",
+  "src/cc14/rich/current.py": "cebc073773e81d19319191a9091ff1eb035e0f7675f3e30a9b04eceedc833971",
+  "src/cc14/rich/doc/refit_share.py": "45ba72a7a0492ba1639793fad484e63034f7666b2a997100c54322403326836d",
+  "src/cc14/rich/rule.py": "862b3396292753f0f610d9260b6852f52e54ccc52e2ecdee13c1e6e415f189cd",
+  "src/cc14/rich/score_quotes.py": "89c53f218435c2bd6cefc899d3e3d64d5254c1bf134472bb43e6e145cd6a26e9"
+ },
+ "n_registry_rows": 2004,
+ "n_tables": 15,
+ "n_checks": 5499,
+ "checks": [
+  {
+   "name": "来源复核",
+   "n": 2004,
+   "failed": 0
+  },
+  {
+   "name": "位置查找：表格",
+   "n": 1620,
+   "failed": 0
+  },
+  {
+   "name": "位置查找：章节",
+   "n": 497,
+   "failed": 0
+  },
+  {
+   "name": "未登记数字",
+   "n": 1330,
+   "failed": 0
+  },
+  {
+   "name": "结构",
+   "n": 7,
+   "failed": 0
+  },
+  {
+   "name": "反引号路径",
+   "n": 33,
+   "failed": 0
+  },
+  {
+   "name": "用语",
+   "n": 8,
+   "failed": 0
+  }
+ ],
+ "n_failures": 0,
+ "failures": [],
+ "caveat": "只证明文档中的数字与登记来源（CSV、JSON、原文）现场重算一致、没有未登记的数字、路径存在、用语符合规格；不证明上游数据或结论正确，也不预测未来收益。",
+ "generated_at": "2026-11-28T00:43:44+00:00"
+}

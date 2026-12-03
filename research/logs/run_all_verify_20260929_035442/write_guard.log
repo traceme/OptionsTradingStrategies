@@ -1,0 +1,10 @@
+[write_guard] failed: 21331 files watched; 39 verify records rewritten; 9 unexpected change(s)
+  UNEXPECTED: data/cc14/backtest/trades.parquet
+  UNEXPECTED: research/cc14/backtest/coverage.csv
+  UNEXPECTED: research/cc14/backtest/direction_checks.csv
+  UNEXPECTED: research/cc14/backtest/evidence.csv
+  UNEXPECTED: research/cc14/backtest/metrics_by_name.csv
+  UNEXPECTED: research/cc14/backtest/metrics_pooled.csv
+  UNEXPECTED: research/cc14/backtest/rule_sensitivity.csv
+  UNEXPECTED: research/cc14/backtest/run_manifest_strategies.json
+  UNEXPECTED: research/cc14/backtest/wording_checks.csv

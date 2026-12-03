@@ -1,0 +1,113 @@
+--- INTC T42 x10
+  [OK] be_R0_cc                 独立重算    0.6568%   CSV    0.6568%
+  [OK] be_R0_cens               独立重算    7.4857%   CSV    7.4857%
+  [OK] be_R1_cc                 独立重算    1.0082%   CSV    1.0082%
+  [OK] be_R1_cens               独立重算    4.2442%   CSV    4.2442%
+  [OK] P_re63_km                独立重算   61.6963%   CSV   61.6963%
+  [OK] P_re126_km               独立重算   74.9200%   CSV   74.9200%
+  [OK] P_re252_km               独立重算   84.0799%   CSV   84.0799%
+  [OK] P_re63_samecohort        独立重算   73.8144%   CSV   73.8144%
+  [OK] P_re252_samecohort       独立重算   96.4948%   CSV   96.4948%
+  [OK] n_assigned               独立重算       644    CSV       644 
+  [OK] n_not_reentered_to_date  独立重算       133    CSV       133 
+  [OK] n_pnl_cc                 独立重算      1901    CSV      1901 
+  [OK] n_pnl_cens               独立重算      2152    CSV      2152 
+  [OK] n_cohort252              独立重算       485    CSV       485 
+  [OK] PLAN 目标 be_R0_cens 7.49% → 独立重算 7.49%
+--- INTC T21 x10
+  [OK] be_R0_cc                 独立重算    3.0690%   CSV    3.0690%
+  [OK] be_R0_cens               独立重算    9.4278%   CSV    9.4278%
+  [OK] be_R1_cc                 独立重算    1.3678%   CSV    1.3678%
+  [OK] be_R1_cens               独立重算    4.1110%   CSV    4.1110%
+  [OK] P_re63_km                独立重算   65.4170%   CSV   65.4170%
+  [OK] P_re126_km               独立重算   76.2101%   CSV   76.2101%
+  [OK] P_re252_km               独立重算   80.8981%   CSV   80.8981%
+  [OK] P_re63_samecohort        独立重算   76.1438%   CSV   76.1438%
+  [OK] P_re252_samecohort       独立重算   93.1373%   CSV   93.1373%
+  [OK] n_assigned               独立重算       414    CSV       414 
+  [OK] n_not_reentered_to_date  独立重算        92    CSV        92 
+  [OK] n_pnl_cc                 独立重算      1922    CSV      1922 
+  [OK] n_pnl_cens               独立重算      2173    CSV      2173 
+  [OK] n_cohort252              独立重算       306    CSV       306 
+  [OK] PLAN 目标 be_R0_cens 9.43% → 独立重算 9.43%
+  [OK] PLAN 目标 P_re252_km 80.90% → 独立重算 80.90%
+--- NVDA T21 x10
+  [OK] be_R0_cc                 独立重算   23.8639%   CSV   23.8639%
+  [OK] be_R0_cens               独立重算   21.1229%   CSV   21.1229%
+  [OK] be_R1_cc                 独立重算    6.6629%   CSV    6.6629%
+  [OK] be_R1_cens               独立重算    5.9701%   CSV    5.9701%
+  [OK] P_re63_km                独立重算   53.3025%   CSV   53.3025%
+  [OK] P_re126_km               独立重算   56.4384%   CSV   56.4384%
+  [OK] P_re252_km               独立重算   59.3232%   CSV   59.3232%
+  [OK] P_re63_samecohort        独立重算   51.5742%   CSV   51.5742%
+  [OK] P_re252_samecohort       独立重算   57.7211%   CSV   57.7211%
+  [OK] n_assigned               独立重算       704    CSV       704 
+  [OK] n_not_reentered_to_date  独立重算       269    CSV       269 
+  [OK] n_pnl_cc                 独立重算      1922    CSV      1922 
+  [OK] n_pnl_cens               独立重算      2174    CSV      2174 
+  [OK] n_cohort252              独立重算       667    CSV       667 
+  [OK] PLAN 目标 be_R0_cens 21.12% → 独立重算 21.12%
+--- MU T21 x10
+  [OK] be_R0_cc                 独立重算   23.0945%   CSV   23.0945%
+  [OK] be_R0_cens               独立重算   34.4935%   CSV   34.4935%
+  [OK] be_R1_cc                 独立重算    6.3180%   CSV    6.3180%
+  [OK] be_R1_cens               独立重算   10.2400%   CSV   10.2400%
+  [OK] P_re63_km                独立重算   59.1607%   CSV   59.1607%
+  [OK] P_re126_km               独立重算   67.6205%   CSV   67.6205%
+  [OK] P_re252_km               独立重算   74.4428%   CSV   74.4428%
+  [OK] P_re63_samecohort        独立重算   65.7948%   CSV   65.7948%
+  [OK] P_re252_samecohort       独立重算   83.0986%   CSV   83.0986%
+  [OK] n_assigned               独立重算       643    CSV       643 
+  [OK] n_not_reentered_to_date  独立重算       150    CSV       150 
+  [OK] n_pnl_cc                 独立重算      1922    CSV      1922 
+  [OK] n_pnl_cens               独立重算      2173    CSV      2173 
+  [OK] n_cohort252              独立重算       497    CSV       497 
+  [OK] PLAN 目标 P_re252_km 74.40% → 独立重算 74.44%
+--- NBIS T21 x10
+  [OK] be_R0_cc                 独立重算  249.7310%   CSV  249.7310%
+  [OK] be_R0_cens               独立重算  103.9487%   CSV  103.9487%
+  [OK] be_R1_cc                 独立重算   79.0533%   CSV   79.0533%
+  [OK] be_R1_cens               独立重算   40.4121%   CSV   40.4121%
+  [OK] P_re63_km                独立重算   44.4243%   CSV   44.4243%
+  [OK] P_re126_km               独立重算   49.5808%   CSV   49.5808%
+  [OK] P_re252_km               独立重算   49.5808%   CSV   49.5808%
+  [OK] P_re63_samecohort        独立重算    7.4074%   CSV    7.4074%
+  [OK] P_re252_samecohort       独立重算   18.5185%   CSV   18.5185%
+  [OK] n_assigned               独立重算       204    CSV       204 
+  [OK] n_not_reentered_to_date  独立重算       105    CSV       105 
+  [OK] n_pnl_cc                 独立重算       151    CSV       151 
+  [OK] n_pnl_cens               独立重算       402    CSV       402 
+  [OK] n_cohort252              独立重算        81    CSV        81 
+  [OK] PLAN 目标 P_re252_km 49.60% → 独立重算 49.58%
+--- LITE T21 x10
+  [OK] be_R0_cc                 独立重算   50.1437%   CSV   50.1437%
+  [OK] be_R0_cens               独立重算   55.3639%   CSV   55.3639%
+  [OK] be_R1_cc                 独立重算    9.6251%   CSV    9.6251%
+  [OK] be_R1_cens               独立重算   12.3833%   CSV   12.3833%
+  [OK] P_re63_km                独立重算   59.4608%   CSV   59.4608%
+  [OK] P_re126_km               独立重算   65.2740%   CSV   65.2740%
+  [OK] P_re252_km               独立重算   68.2414%   CSV   68.2414%
+  [OK] P_re63_samecohort        独立重算   65.5431%   CSV   65.5431%
+  [OK] P_re252_samecohort       独立重算   74.7191%   CSV   74.7191%
+  [OK] n_assigned               独立重算       676    CSV       676 
+  [OK] n_not_reentered_to_date  独立重算       193    CSV       193 
+  [OK] n_pnl_cc                 独立重算      1922    CSV      1922 
+  [OK] n_pnl_cens               独立重算      2174    CSV      2174 
+  [OK] n_cohort252              独立重算       534    CSV       534 
+--- GOOGL T21 x15
+  [OK] be_R0_cc                 独立重算    0.8413%   CSV    0.8413%
+  [OK] be_R0_cens               独立重算    0.7436%   CSV    0.7436%
+  [OK] be_R1_cc                 独立重算    0.2137%   CSV    0.2137%
+  [OK] be_R1_cens               独立重算    0.2866%   CSV    0.2866%
+  [OK] P_re63_km                独立重算   72.5806%   CSV   72.5806%
+  [OK] P_re126_km               独立重算   75.8621%   CSV   75.8621%
+  [OK] P_re252_km               独立重算   75.8621%   CSV   75.8621%
+  [OK] P_re63_samecohort        独立重算   67.8161%   CSV   67.8161%
+  [OK] P_re252_samecohort       独立重算   68.9655%   CSV   68.9655%
+  [OK] n_assigned               独立重算       124    CSV       124 
+  [OK] n_not_reentered_to_date  独立重算        21    CSV        21 
+  [OK] n_pnl_cc                 独立重算      1922    CSV      1922 
+  [OK] n_pnl_cens               独立重算      2174    CSV      2174 
+  [OK] n_cohort252              独立重算        87    CSV        87 
+
+独立核对通过：7 个格子

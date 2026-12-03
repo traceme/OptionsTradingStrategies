@@ -1,0 +1,1511 @@
+{
+ "_readme": "网页与申报原文里的文字性事实（手工转录）。每条的 snippet 必须能在 file 里找到（空白、弯引号、破折号归一后逐字匹配），由 src/valuation/nvda/check_web_facts.py 校验。value 为转录值，as_of 为来源自身标注的日期。",
+ "facts": [
+  {
+   "key": "spx_fwd_pe",
+   "value": 19.2,
+   "unit": "x",
+   "as_of": "2026-09-25",
+   "source": "FactSet Earnings Insight 2026-09-25 p.1/p.15",
+   "file": "web/bench_factset.txt",
+   "snippet": "forward 12-month P/E ratio for the S&P 500 is 19.2"
+  },
+  {
+   "key": "spx_fwd_pe_5y",
+   "value": 19.8,
+   "unit": "x",
+   "as_of": "2026-09-25",
+   "source": "FactSet Earnings Insight 2026-09-25 p.15",
+   "file": "web/bench_factset.txt",
+   "snippet": "5-year average of 19.8"
+  },
+  {
+   "key": "spx_fwd_pe_10y",
+   "value": 19.0,
+   "unit": "x",
+   "as_of": "2026-09-25",
+   "source": "FactSet Earnings Insight 2026-09-25 p.15",
+   "file": "web/bench_factset.txt",
+   "snippet": "10-year average of 19.0"
+  },
+  {
+   "key": "spx_ttm_pe",
+   "value": 25.8,
+   "unit": "x",
+   "as_of": "2026-09-25",
+   "source": "FactSet Earnings Insight 2026-09-25 p.15",
+   "file": "web/bench_factset.txt",
+   "snippet": "trailing 12-month P/E ratio is 25.8"
+  },
+  {
+   "key": "spx_eps_growth_cy26",
+   "value": 0.32,
+   "unit": "ratio",
+   "as_of": "2026-09-25",
+   "source": "FactSet Earnings Insight 2026-09-25 p.15",
+   "file": "web/bench_factset.txt",
+   "snippet": "earnings growth of 32.0%"
+  },
+  {
+   "key": "spx_eps_growth_cy27",
+   "value": 0.154,
+   "unit": "ratio",
+   "as_of": "2026-09-25",
+   "source": "FactSet Earnings Insight 2026-09-25 p.15",
+   "file": "web/bench_factset.txt",
+   "snippet": "earnings growth of 15.4%"
+  },
+  {
+   "key": "it_fwd_pe",
+   "value": 21.6,
+   "unit": "x",
+   "as_of": "2026-09-25",
+   "source": "FactSet Earnings Insight 2026-09-25 p.32（图表转录）",
+   "file": "web/bench_factset.txt",
+   "snippet": "21.6",
+   "note": "取自图表图片，按 400dpi 渲染后读数；同图 S&P 500 列与正文一致"
+  },
+  {
+   "key": "soxx_pe",
+   "value": 67.99,
+   "unit": "x",
+   "as_of": "2026-09-25",
+   "source": "iShares SOXX 产品页（每只持仓最近财年 EPS，剔除负值）",
+   "file": "web/bench_ishares_soxx.txt",
+   "snippet": "\"formattedValue\":\"67.99\",\"label\":\"P/E Ratio\""
+  },
+  {
+   "key": "soxx_pb",
+   "value": 11.78,
+   "unit": "x",
+   "as_of": "2026-09-25",
+   "source": "iShares SOXX 产品页",
+   "file": "web/bench_ishares_soxx.txt",
+   "snippet": "\"formattedValue\":\"11.78\",\"label\":\"P/B Ratio\""
+  },
+  {
+   "key": "soxx_nvda_weight",
+   "value": 0.0722,
+   "unit": "ratio",
+   "as_of": "2026-09-25",
+   "source": "iShares SOXX 持仓 CSV",
+   "file": "web/bench_ishares_soxx.txt",
+   "snippet": "\"NVDA\",\"NVIDIA\",\"Information Technology\",\"Equity\",\"3,562,887,359.10\",\"7.22\""
+  },
+  {
+   "key": "smh_pe_ltm",
+   "value": 37.21,
+   "unit": "x",
+   "as_of": "2026-08-31",
+   "source": "VanEck SMH 产品页（LTM EPS，加权调和平均）",
+   "file": "web/bench_vaneck_smh.txt",
+   "snippet": "37.21"
+  },
+  {
+   "key": "smh_pb_ltm",
+   "value": 11.12,
+   "unit": "x",
+   "as_of": "2026-08-31",
+   "source": "VanEck SMH 产品页",
+   "file": "web/bench_vaneck_smh.txt",
+   "snippet": "11.12"
+  },
+  {
+   "key": "smh_nvda_weight",
+   "value": 0.1928,
+   "unit": "ratio",
+   "as_of": "2026-09-24",
+   "source": "VanEck SMH 每日持仓",
+   "file": "web/bench_vaneck_smh.txt",
+   "snippet": "NVDA | Nvidia Corp | 19.28"
+  },
+  {
+   "key": "erp_implied_20260901",
+   "value": 0.0414,
+   "unit": "ratio",
+   "as_of": "2026-09-01",
+   "source": "Damodaran Online 首页（隐含 ERP，TTM 调整派息）",
+   "file": "web/bench_damodaran.txt",
+   "snippet": "Implied ERP on September 1, 2026 = 4.14% (Trailing 12 month, with adjusted payout)"
+  },
+  {
+   "key": "erp_tbond_20260901",
+   "value": 0.0475,
+   "unit": "ratio",
+   "as_of": "2026-09-01",
+   "source": "Damodaran Online 首页",
+   "file": "web/bench_damodaran.txt",
+   "snippet": "with the US treasury rate of 4.75% used as the riskfree rate"
+  },
+  {
+   "key": "semis_beta_levered",
+   "value": 1.5181994029054893,
+   "unit": "x",
+   "as_of": "2026-01",
+   "source": "Damodaran wacc.xls（美国半导体 66 家）",
+   "file": "web/bench_damodaran.txt",
+   "snippet": "Beta=1.5181994029054893"
+  },
+  {
+   "key": "semis_beta_unlevered_cashcorr",
+   "value": 1.5,
+   "unit": "x",
+   "as_of": "2026-01",
+   "source": "Damodaran Betas.html（美国半导体，现金修正无杠杆 β）",
+   "file": "web/bench_damodaran.txt",
+   "snippet": "Semiconductor | 66 | 1.52 | 2.59% | 5.11% | 1.49 | 1.02% | 1.50"
+  },
+  {
+   "key": "semis_coe_jan26",
+   "value": 0.1072,
+   "unit": "ratio",
+   "as_of": "2026-01",
+   "source": "Damodaran wacc.html",
+   "file": "web/bench_damodaran.txt",
+   "snippet": "Semiconductor | 66 | 1.52 | 10.72%"
+  },
+  {
+   "key": "semis_wacc_jan26",
+   "value": 0.1055,
+   "unit": "ratio",
+   "as_of": "2026-01",
+   "source": "Damodaran wacc.html",
+   "file": "web/bench_damodaran.txt",
+   "snippet": "2.53% | 10.55%"
+  },
+  {
+   "key": "spx_semis_fwd_pe_yardeni",
+   "value": 16.5,
+   "unit": "x",
+   "as_of": "2026-09-25",
+   "source": "Yardeni Research（LSEG Datastream），S&P 500 Semiconductors 远期 P/E",
+   "file": "web/bench_yardeni.txt",
+   "snippet": "Forward P/E* (Sep 25 = 16.5)"
+  },
+  {
+   "key": "mgmt_fy28_rev_growth_guide",
+   "value": 0.7,
+   "unit": "ratio",
+   "as_of": "2026-08-26",
+   "source": "CNBC 2026-08-26（Q2 FY27 电话会，CFO Kress）",
+   "file": "web/cons_cnbc.txt",
+   "snippet": "CFO Colette Kress said on a call with analysts that Nvidia expects fiscal 2028 revenue growth of 70%, while analysts were expecting 44%."
+  },
+  {
+   "key": "mgmt_demand_doubling",
+   "value": null,
+   "unit": "text",
+   "as_of": "2026-08-26",
+   "source": "CNBC 2026-08-26",
+   "file": "web/cons_cnbc.txt",
+   "snippet": "Kress said that customer forecasts \"point to our growth doubling next year,\" but she said guidance reflects supply constraints."
+  },
+  {
+   "key": "bofa_gm_reset",
+   "value": null,
+   "unit": "text",
+   "as_of": "2026-08-27",
+   "source": "BofA（经 CNBC 转引）",
+   "file": "web/cons_cnbc.txt",
+   "snippet": "Reduction in GM towards 72-73% from 75% due to rising memory costs"
+  },
+  {
+   "key": "bofa_fy29_eps",
+   "value": 23.17,
+   "unit": "USD",
+   "as_of": "2026-08-27",
+   "source": "BofA（经 CNBC 转引）",
+   "file": "web/cons_cnbc.txt",
+   "snippet": "raise FY28/CY27E by 19% to $15.72 and FY29/CY28E to $23.17"
+  },
+  {
+   "key": "jefferies_fy29_1t",
+   "value": null,
+   "unit": "text",
+   "as_of": "2026-08-27",
+   "source": "Jefferies（经 CNBC 转引）",
+   "file": "web/cons_cnbc.txt",
+   "snippet": "Off that base we see a clear path to $1T of revenue in FY29"
+  },
+  {
+   "key": "jefferies_fy28_700b",
+   "value": 700,
+   "unit": "USD bn",
+   "as_of": "2026-08-27",
+   "source": "Jefferies（经 CNBC 转引）",
+   "file": "web/cons_cnbc.txt",
+   "snippet": "$700B versus consensus of $570B"
+  },
+  {
+   "key": "zacks_fy27_rev",
+   "value": 406.05,
+   "unit": "USD bn",
+   "as_of": "2026-09-28 取回（页面无日期）",
+   "source": "Zacks detailed estimates",
+   "file": "web/cons_zacks.txt",
+   "snippet": "| # of Estimates | 10 | 11 | 15 | 14 |"
+  },
+  {
+   "key": "zacks_fy28_rev",
+   "value": 671.95,
+   "unit": "USD bn",
+   "as_of": "2026-09-28 取回",
+   "source": "Zacks detailed estimates（n=14；高 727.24，低 502.17）",
+   "file": "web/cons_zacks.txt",
+   "snippet": "| Low Estimate | 108.00B | 115.87B | 367.92B | 502.17B |"
+  },
+  {
+   "key": "zacks_eps_now",
+   "value": [
+    2.47,
+    2.71,
+    9.25,
+    15.33
+   ],
+   "unit": "USD",
+   "as_of": "2026-09-28 取回",
+   "source": "Zacks EPS 趋势（Q3FY27, Q4FY27, FY27, FY28）",
+   "file": "web/cons_zacks.txt",
+   "snippet": "| Current | 2.47 | 2.71 | 9.25 | 15.33 |"
+  },
+  {
+   "key": "zacks_eps_90d",
+   "value": [
+    2.3,
+    2.55,
+    8.75,
+    12.14
+   ],
+   "unit": "USD",
+   "as_of": "2026-09-28 取回",
+   "source": "Zacks EPS 趋势 90 天前",
+   "file": "web/cons_zacks.txt",
+   "snippet": "| 90 Days Ago | 2.30 | 2.55 | 8.75 | 12.14 |"
+  },
+  {
+   "key": "zacks_abr",
+   "value": 1.14,
+   "unit": "score",
+   "as_of": "2026-09-28 取回",
+   "source": "Zacks ABR（1=强烈买入，5=强烈卖出）",
+   "file": "web/cons_zacks.txt",
+   "snippet": "average brokerage recommendation (ABR) of 1.14"
+  },
+  {
+   "key": "nq_fy29_eps",
+   "value": 21.64,
+   "unit": "USD",
+   "as_of": "2026-09-28 取回（asOf 为空）",
+   "source": "Nasdaq.com 分析师接口（EPS 数据源 Zacks）",
+   "file": "web/cons_nasdaq.txt",
+   "snippet": "\"fiscalEnd\":\"Jan 2029\",\"consensusEPSForecast\":21.64,\"highEPSForecast\":24.16,\"lowEPSForecast\":19.21,\"noOfEstimates\":7"
+  },
+  {
+   "key": "nq_fy30_eps",
+   "value": 26.35,
+   "unit": "USD",
+   "as_of": "2026-09-28 取回",
+   "source": "Nasdaq.com 分析师接口（Zacks）",
+   "file": "web/cons_nasdaq.txt",
+   "snippet": "\"fiscalEnd\":\"Jan 2030\",\"consensusEPSForecast\":26.35,\"highEPSForecast\":30.37,\"lowEPSForecast\":22.33,\"noOfEstimates\":2"
+  },
+  {
+   "key": "zacks_fwd_pe_now_and_5y_median",
+   "value": [
+    16.4,
+    37.7
+   ],
+   "unit": "x",
+   "as_of": "2026-09-18",
+   "source": "Zacks 文章（经 The Globe and Mail 转载）",
+   "file": "web/cons_zacks_article.txt",
+   "snippet": "16.4X forward 12-month earnings multiple, reflecting a high discount relative to the 37.7X five-year median"
+  },
+  {
+   "key": "bloomberg_decade_low",
+   "value": null,
+   "unit": "text",
+   "as_of": "2026-09-22",
+   "source": "Quartz 转引 Bloomberg",
+   "file": "web/cons_quartz_bloomberg.txt",
+   "snippet": "lowest valuation in more than a decade"
+  },
+  {
+   "key": "sa_price_targets",
+   "value": {
+    "avg": 327.7,
+    "median": 315,
+    "low": 180,
+    "high": 515,
+    "n": 59
+   },
+   "unit": "USD",
+   "as_of": "2026-09-21",
+   "source": "stockanalysis.com（S&P Global）",
+   "file": "web/cons_stockanalysis.txt",
+   "snippet": "priceTargets:{source:\"spg\",currency:\"USD\",avg:327.7,median:315,low:180,high:515,numPriceTargets:59}"
+  },
+  {
+   "key": "sa_ratings",
+   "value": {
+    "strongBuy": 48,
+    "buy": 10,
+    "hold": 2,
+    "sell": 0,
+    "strongSell": 1,
+    "n": 61
+   },
+   "unit": "count",
+   "as_of": "2026-09-21",
+   "source": "stockanalysis.com（S&P Global）",
+   "file": "web/cons_stockanalysis.txt",
+   "snippet": "currentRatings:{source:\"spg\",consensus:\"Strong Buy\",score:8.5246,count:61,strongBuy:48,buy:10,hold:2,sell:0,strongSell:1}"
+  },
+  {
+   "key": "sa_ratings_oct25",
+   "value": {
+    "strongBuy": 48,
+    "buy": 10,
+    "hold": 4,
+    "sell": 0,
+    "strongSell": 1,
+    "n": 63
+   },
+   "unit": "count",
+   "as_of": "2025-10-31",
+   "source": "stockanalysis.com 月度评级历史",
+   "file": "web/cons_stockanalysis.txt",
+   "snippet": "{buy:10,date:\"2025-10-31\",hold:4,sell:0,month:\"Oct '25\""
+  },
+  {
+   "key": "mb_price_target",
+   "value": {
+    "avg": 324.14,
+    "high": 515,
+    "low": 218,
+    "n": 55
+   },
+   "unit": "USD",
+   "as_of": "2026-09-28",
+   "source": "MarketBeat（12 个月窗口）",
+   "file": "web/cons_marketbeat.txt",
+   "snippet": "According to the 55 analysts' twelve-month price targets for NVIDIA, the average price target is $324.14."
+  },
+  {
+   "key": "tr_price_target",
+   "value": {
+    "avg": 324.32,
+    "high": 465,
+    "low": 275,
+    "n": 31
+   },
+   "unit": "USD",
+   "as_of": "2026-09-28 取回",
+   "source": "TipRanks（3 个月窗口）",
+   "file": "web/cons_tipranks.txt",
+   "snippet": "The average price target is $324.32 with a high forecast of $465.00 and a low forecast of $275.00"
+  },
+  {
+   "key": "lseg_q2_consensus",
+   "value": {
+    "rev_bn": 92.17
+   },
+   "unit": "USD bn",
+   "as_of": "2026-08-26",
+   "source": "CNBC（LSEG）",
+   "file": "web/cons_cnbc.txt",
+   "snippet": "beating the $92.17 expected by analysts polled by LSEG"
+  },
+  {
+   "key": "call_fy28_70pct",
+   "value": 0.7,
+   "unit": "ratio",
+   "as_of": "2026-08-26",
+   "source": "NVIDIA Q2 FY27 电话会实录（NVIDIA IR 托管的 FactSet CallStreet 校订稿，2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "We expect to grow revenue by approximately 70% in fiscal 2028. This is a supply-constrained outlook."
+  },
+  {
+   "key": "call_supply_bottleneck",
+   "value": null,
+   "unit": "text",
+   "as_of": "2026-08-26",
+   "source": "NVIDIA Q2 FY27 电话会实录（NVIDIA IR 托管的 FactSet CallStreet 校订稿，2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "we expect supply to remain a bottleneck at least through the end of fiscal year 2028"
+  },
+  {
+   "key": "call_gm_path",
+   "value": null,
+   "unit": "text",
+   "as_of": "2026-08-26",
+   "source": "NVIDIA Q2 FY27 电话会实录（NVIDIA IR 托管的 FactSet CallStreet 校订稿，2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "We expect margins to bottom in Q4 in the 71% to 72% range before settling at 72% to 73% in fiscal year 2028 as executed price increases take effect in Q1."
+  },
+  {
+   "key": "call_labs_quarter_of_business",
+   "value": 0.25,
+   "unit": "ratio",
+   "as_of": "2026-08-26",
+   "source": "NVIDIA Q2 FY27 电话会实录（NVIDIA IR 托管的 FactSet CallStreet 校订稿，2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "we expect demand from the AI labs for which we expect to leverage our balance sheet to contribute toward roughly a quarter of our business next year"
+  },
+  {
+   "key": "call_rubin_20pct_q3",
+   "value": 0.2,
+   "unit": "ratio",
+   "as_of": "2026-08-26",
+   "source": "NVIDIA Q2 FY27 电话会实录（NVIDIA IR 托管的 FactSet CallStreet 校订稿，2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "We see Vera Rubin accounting for about 20% of data center revenue in Q3."
+  },
+  {
+   "key": "call_per_gw",
+   "value": [
+    18,
+    25,
+    40
+   ],
+   "unit": "USD bn/GW",
+   "as_of": "2026-08-26",
+   "source": "NVIDIA Q2 FY27 电话会实录（NVIDIA IR 托管的 FactSet CallStreet 校订稿，2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "our revenue opportunity has grown from roughly $18 billion per gigawatt to $25 billion with Blackwell, to $40 billion with Vera Rubin"
+  },
+  {
+   "key": "call_hyperscaler_capex",
+   "value": [
+    800,
+    1300
+   ],
+   "unit": "USD bn",
+   "as_of": "2026-08-26",
+   "source": "NVIDIA Q2 FY27 电话会实录（NVIDIA IR 托管的 FactSet CallStreet 校订稿，2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "CapEx by the top-five hyperscalers is expected to reach nearly $800 billion in 2026 and $1.3 trillion in 2027"
+  },
+  {
+   "key": "call_customer_forecasts_double",
+   "value": null,
+   "unit": "text",
+   "as_of": "2026-08-26",
+   "source": "NVIDIA Q2 FY27 电话会实录（NVIDIA IR 托管的 FactSet CallStreet 校订稿，2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "Customers' forecasts point to our growth doubling next year."
+  },
+  {
+   "key": "call_labs_balance_sheets",
+   "value": null,
+   "unit": "text",
+   "as_of": "2026-08-26",
+   "source": "NVIDIA Q2 FY27 电话会实录（NVIDIA IR 托管的 FactSet CallStreet 校订稿，2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "they are growing faster than what their balance sheets and credit profiles can support"
+  },
+  {
+   "key": "call_capital_return",
+   "value": 0.6,
+   "unit": "ratio",
+   "as_of": "2026-08-26",
+   "source": "NVIDIA Q2 FY27 电话会实录（NVIDIA IR 托管的 FactSet CallStreet 校订稿，2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "Relative to our plan to return 50% or more of free cash flow, we returned 60% on a year-to-date basis."
+  },
+  {
+   "key": "call_neocloud_gw",
+   "value": [
+    3,
+    8
+   ],
+   "unit": "GW",
+   "as_of": "2026-08-26",
+   "source": "NVIDIA Q2 FY27 电话会实录（NVIDIA IR 托管的 FactSet CallStreet 校订稿，2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "They are expected to exit the year with 8 gigawatts in total installed capacity, up from approximately 3 gigawatts at the end of 2025."
+  },
+  {
+   "key": "call_cpu_double",
+   "value": null,
+   "unit": "text",
+   "as_of": "2026-08-26",
+   "source": "NVIDIA Q2 FY27 电话会实录（NVIDIA IR 托管的 FactSet CallStreet 校订稿，2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "our preliminary expectation is for CPU revenue to more than double in fiscal 2028"
+  },
+  {
+   "key": "call_memory_extreme",
+   "value": null,
+   "unit": "text",
+   "as_of": "2026-08-26",
+   "source": "NVIDIA Q2 FY27 电话会实录（NVIDIA IR 托管的 FactSet CallStreet 校订稿，2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "we are experiencing extreme pricing conditions in memory"
+  },
+  {
+   "key": "capex_googl_2026",
+   "value": [
+    195,
+    205
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Alphabet Q2 2026 电话会（2026-07-22）",
+   "file": "web/news_comp_alphabet_q2_2026_call.txt",
+   "snippet": "guidance range to $195 billion-$205 billion, up from our previous estimate of $180 billion-$190 billion"
+  },
+  {
+   "key": "capex_msft_cy2026",
+   "value": 175,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Microsoft Q4 FY26 电话会（2026-07-29）",
+   "file": "web/news_comp_microsoft_q4fy26_call.txt",
+   "snippet": "the shift from finance to operating leases adjusts our expectation to approximately $175 billion"
+  },
+  {
+   "key": "capex_amzn_2026",
+   "value": 220,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Amazon Q2 2026 电话会（2026-07-30）",
+   "file": "web/news_comp_amazon_q2_2026_call.txt",
+   "snippet": "We now believe we will spend approximately $220 billion in cash CapEx in 2026"
+  },
+  {
+   "key": "capex_meta_2026",
+   "value": [
+    130,
+    145
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Meta Q2 2026 新闻稿（2026-07-29）",
+   "file": "web/news_comp_meta_q2_2026_release.txt",
+   "snippet": "in the range of $130-145 billion"
+  },
+  {
+   "key": "capex_orcl_fy27",
+   "value": [
+    90,
+    95
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Oracle Q1 FY27 电话会（2026-09-10）",
+   "file": "web/news_comp_oracle_q1fy27_call_fool.txt",
+   "snippet": "$90 billion to $95 billion in CapEx for the full year"
+  },
+  {
+   "key": "capex_moodys",
+   "value": [
+    785,
+    1000
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Moody's（CNBC 2026-07-24，含 CoreWeave 的 6 家）",
+   "file": "web/news_comp_capex_aggregate_moodys_cnbc.txt",
+   "snippet": "will hit $785 billion in 2026 before reaching about $1 trillion next year"
+  },
+  {
+   "key": "capex_spglobal_2027",
+   "value": 1300,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "S&P Global Ratings（2026-08-27，含 SpaceX 的 6 家）",
+   "file": "web/news_comp_capex_aggregate_spglobal.txt",
+   "snippet": "Combined hyperscaler capital expenditure is projected to exceed $1.3 trillion by 2027"
+  },
+  {
+   "key": "amd_dc_q2",
+   "value": 6.7,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "AMD Q2 2026 新闻稿（2026-08-04）",
+   "file": "web/news_comp_amd_q2_2026_release.txt",
+   "snippet": "Data Center segment revenue was $6.7 billion, up 107% year-over-year"
+  },
+  {
+   "key": "amd_helios_ramp",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "AMD Q2 2026 电话会（2026-08-04）",
+   "file": "web/news_comp_amd_q2_2026_call.txt",
+   "snippet": "Helios is now in production with initial shipments on track to begin later this quarter and ramp through the fourth quarter and into 2027"
+  },
+  {
+   "key": "amd_openai_6gw",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "AMD 新闻稿（2025-10-06）",
+   "file": "web/news_comp_amd_openai_6gw_pr.txt",
+   "snippet": "The first 1 gigawatt deployment of AMD Instinct MI450 GPUs is set to begin in the second half of 2026"
+  },
+  {
+   "key": "amd_meta_warrant",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "AMD 新闻稿（2026-02-24）",
+   "file": "web/news_comp_amd_meta_6gw_pr.txt",
+   "snippet": "AMD has issued Meta a performance-based warrant for up to 160 million shares"
+  },
+  {
+   "key": "amd_anthropic_2gw",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "AMD 新闻稿（2026-07-22）",
+   "file": "web/news_comp_amd_anthropic_2gw_pr.txt",
+   "snippet": "with deployment of the first gigawatt beginning in the first half of 2027"
+  },
+  {
+   "key": "amd_tens_of_billions_2027",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "AMD Q4 2025 电话会（2026-02-03）",
+   "file": "web/news_comp_amd_q4_2025_call_fool.txt",
+   "snippet": "scale our AI business to tens of billions in annual revenue in 2027"
+  },
+  {
+   "key": "avgo_ai_q3",
+   "value": 16.7,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Broadcom FQ3 FY26 8-K（2026-09-02）",
+   "file": "web/news_comp_broadcom_q3fy26_release_8k.txt",
+   "snippet": "Q3 AI semiconductor revenue of $16.7 billion grew 221% year-over-year"
+  },
+  {
+   "key": "avgo_ai_fy27",
+   "value": 115,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Broadcom FQ3 FY26 电话会",
+   "file": "web/news_comp_broadcom_q3fy26_call.txt",
+   "snippet": "secured the supply to again double AI revenue to approximately $115 billion"
+  },
+  {
+   "key": "avgo_per_gw",
+   "value": [
+    20,
+    30
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Broadcom FQ3 FY26 电话会",
+   "file": "web/news_comp_broadcom_q3fy26_call.txt",
+   "snippet": "$20 billion-$30 billion per gigawatt"
+  },
+  {
+   "key": "avgo_anthropic_tpu",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Broadcom FQ3 FY26 电话会",
+   "file": "web/news_comp_broadcom_q3fy26_call.txt",
+   "snippet": "another 5 GW of TPU v8i in 2027"
+  },
+  {
+   "key": "avgo_six_xpu",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Broadcom FQ3 FY26 电话会",
+   "file": "web/news_comp_broadcom_q3fy26_call.txt",
+   "snippet": "Our six XPU customers"
+  },
+  {
+   "key": "aws_chips_runrate",
+   "value": 25,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Amazon Q2 2026 电话会",
+   "file": "web/news_comp_amazon_q2_2026_call.txt",
+   "snippet": "over $25 billion"
+  },
+  {
+   "key": "openai_jalapeno",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "OpenAI（2026-08-25）",
+   "file": "web/news_comp_openai_jalapeno_first_results.txt",
+   "snippet": "1.5 to 1.9 times more AI work per watt"
+  },
+  {
+   "key": "bi_share_2030",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Bloomberg Intelligence（2026-01-12）",
+   "file": "web/news_comp_share_bloomberg_intelligence_deepdive.txt",
+   "snippet": "Nvidia will command 70-75% of the AI accelerator market through 2030"
+  },
+  {
+   "key": "trendforce_2026_units",
+   "value": [
+    0.697,
+    0.278
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "TrendForce（2026-01-20，AI 服务器出货量口径）",
+   "file": "web/news_comp_share_trendforce_ai_server_2026.txt",
+   "snippet": "69.7%"
+  },
+  {
+   "key": "digitimes_asic_2027",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "DIGITIMES Research（2026-08-24，出货量口径）",
+   "file": "web/news_comp_share_digitimes_asic_gpu_2027.txt",
+   "snippet": "15.3 million units"
+  },
+  {
+   "key": "counterpoint_asic_2028",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Counterpoint（2026-01-26，出货量口径）",
+   "file": "web/news_comp_share_counterpoint_asic.txt",
+   "snippet": "surpassing data center GPU shipments"
+  },
+  {
+   "key": "ms_cowos_share",
+   "value": [
+    0.534,
+    0.456
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Morgan Stanley（经 Wccftech，2026-08-25）",
+   "file": "web/news_comp_cowos_morganstanley_wccftech.txt",
+   "snippet": "its allocation can drop to 45.6% of the overall share from the earlier 53.4%"
+  },
+  {
+   "key": "tsmc_packaging_tight",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "TSMC Q2 2026 电话会（2026-07-16）",
+   "file": "web/news_comp_tsmc_q2_2026_call.txt",
+   "snippet": "our packaging capacity is so tight that now it's limiting my customers' growth"
+  },
+  {
+   "key": "huawei_ai_rev_2026",
+   "value": 12,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "FT 经 Tom's Hardware（2026-05-01）",
+   "file": "web/news_comp_huawei_ascend_ft_via_toms.txt",
+   "snippet": "expects AI chip revenue to surge to $12bn, up from $7.5bn in 2025"
+  },
+  {
+   "key": "semianalysis_amd",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "SemiAnalysis InferenceX v2（2026-02-16）",
+   "file": "web/news_comp_cuda_moat_semianalysis_inferencex_v2.txt",
+   "snippet": "AMD's performance is currently not competitive with Nvidia's"
+  },
+  {
+   "key": "moor_porting_cost",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Moor Insights（2026-07-24）",
+   "file": "web/news_comp_amd_advancing_ai_2026_moorinsights.txt",
+   "snippet": "porting cost, the mechanism that made it a moat, is collapsing"
+  },
+  {
+   "key": "anthropic_multi_hw",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Anthropic（2026-04-06）",
+   "file": "web/news_comp_anthropic_google_broadcom_tpu.txt",
+   "snippet": "We train and run Claude on a range of AI hardware"
+  },
+  {
+   "key": "sec_cust_q2",
+   "value": 0.16,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA 10-Q（Q2 FY27，2026-08-26 提交）",
+   "file": "sec/10q_q2fy27.txt",
+   "snippet": "For the second quarter of fiscal year 2027, one direct customer represented 16% of total revenue"
+  },
+  {
+   "key": "sec_cust_h1",
+   "value": [
+    0.16,
+    0.15,
+    0.13
+   ],
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA 10-Q（Q2 FY27，2026-08-26 提交）",
+   "file": "sec/10q_q2fy27.txt",
+   "snippet": "For the first half of fiscal year 2027, three direct customers represented 16%, 15%, and 13% of total revenue"
+  },
+  {
+   "key": "sec_ai_lab_indirect",
+   "value": null,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA 10-Q（Q2 FY27，2026-08-26 提交）",
+   "file": "sec/10q_q2fy27.txt",
+   "snippet": "We estimate that one AI research and deployment company contributed a meaningful amount of our revenue by purchasing cloud services from our customers"
+  },
+  {
+   "key": "sec_ar_conc",
+   "value": [
+    0.22,
+    0.14,
+    0.13,
+    0.11,
+    0.1
+   ],
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA 10-Q（Q2 FY27，2026-08-26 提交）",
+   "file": "sec/10q_q2fy27.txt",
+   "snippet": "Five direct customers accounted for 22 %, 14 %, 13 %, 11 %, and 10 % of our accounts receivable balance as of July 26, 2026."
+  },
+  {
+   "key": "sec_supply_commit",
+   "value": [
+    119,
+    279
+   ],
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA Q2 FY27 CFO 解读（8-K EX-99.2，2026-08-26）",
+   "file": "sec/q2fy27_cfo.txt",
+   "snippet": "Our commitments increased from $119 billion last quarter to $279 billion, primarily related to the procurement of memory."
+  },
+  {
+   "key": "sec_total_commit",
+   "value": 366,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA Q2 FY27 CFO 解读（8-K EX-99.2，2026-08-26）",
+   "file": "sec/q2fy27_cfo.txt",
+   "snippet": "Total | $ | 120 | $ | 100 | $ | 98 | $ | 16 | $ | 10 | $ | 22 | $ | 366"
+  },
+  {
+   "key": "sec_ai_cloud_commit",
+   "value": 36,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA 10-Q（Q2 FY27，2026-08-26 提交）",
+   "file": "sec/10q_q2fy27.txt",
+   "snippet": "Our commitments, which are typically six years in duration, totaled $36 billion as of July 26, 2026"
+  },
+  {
+   "key": "sec_sb_energy_cap",
+   "value": 105,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA Q2 FY27 CFO 解读（8-K EX-99.2，2026-08-26）",
+   "file": "sec/q2fy27_cfo.txt",
+   "snippet": "Our guarantee obligations are capped at a total of $105 billion"
+  },
+  {
+   "key": "sec_guarantee_total",
+   "value": 108.5,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA Q2 FY27 CFO 解读（8-K EX-99.2，2026-08-26）",
+   "file": "sec/q2fy27_cfo.txt",
+   "snippet": "SB Energy Corp. guarantees | 105.0"
+  },
+  {
+   "key": "sec_ports_pike_rev",
+   "value": null,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA Q2 FY27 CFO 解读（8-K EX-99.2，2026-08-26）",
+   "file": "sec/q2fy27_cfo.txt",
+   "snippet": "Each generation of NVIDIA infrastructure deployed at PORTS-Pike could represent approximately 1.5 million NVIDIA GPUs, or approximately $150 billion to $200 billion in NVIDIA revenue."
+  },
+  {
+   "key": "sec_dso",
+   "value": [
+    60,
+    45
+   ],
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA Q2 FY27 CFO 解读（8-K EX-99.2，2026-08-26）",
+   "file": "sec/q2fy27_cfo.txt",
+   "snippet": "Accounts receivable was $63.1 billion with 60 days sales outstanding (DSO), up from 45 days sequentially"
+  },
+  {
+   "key": "sec_h200_charge",
+   "value": 0.4,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA 10-Q（Q2 FY27，2026-08-26 提交）",
+   "file": "sec/10q_q2fy27.txt",
+   "snippet": "we incurred a $0.4 billion charge associated with H200 for excess inventory and purchase obligations"
+  },
+  {
+   "key": "sec_china_foreclosed",
+   "value": null,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA 10-Q（Q2 FY27，2026-08-26 提交）",
+   "file": "sec/10q_q2fy27.txt",
+   "snippet": "we were effectively foreclosed from competing in China’s data center computing/compute market"
+  },
+  {
+   "key": "sec_samr",
+   "value": null,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA 10-Q（Q2 FY27，2026-08-26 提交）",
+   "file": "sec/10q_q2fy27.txt",
+   "snippet": "On September 15, 2025, China’s antitrust regulators published their preliminary finding"
+  },
+  {
+   "key": "sec_notes_25b",
+   "value": 25.0,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA 10-Q（Q2 FY27，2026-08-26 提交）",
+   "file": "sec/10q_q2fy27.txt",
+   "snippet": "In June 2026, we issued an aggregate of $ 25.0 billion of senior unsecured notes"
+  },
+  {
+   "key": "sec_debt_fv",
+   "value": 31.4,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA 10-Q（Q2 FY27，2026-08-26 提交）",
+   "file": "sec/10q_q2fy27.txt",
+   "snippet": "the estimated fair value of debt was $ 31.4 billion"
+  },
+  {
+   "key": "sec_hf_price",
+   "value": 11.9,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA 8-K（2026-09-02，收购 Hugging Face）",
+   "file": "sec/8k_20260902_huggingface.txt",
+   "snippet": "The transaction includes an approximately $11.9 billion purchase price payable to Hugging Face stockholders"
+  },
+  {
+   "key": "sec_equity_inv_commit",
+   "value": 25,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA Q2 FY27 CFO 解读（8-K EX-99.2，2026-08-26）",
+   "file": "sec/q2fy27_cfo.txt",
+   "snippet": "Equity investments | 18 | 3 | 2 | 2 | — | — | 25"
+  },
+  {
+   "key": "sec_nonmkt",
+   "value": 51.157,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA Q2 FY27 新闻稿（8-K EX-99.1）",
+   "file": "sec/q2fy27_pr.txt",
+   "snippet": "Non-marketable securities | 51,157 | 22,251"
+  },
+  {
+   "key": "sec_mkt_eq",
+   "value": 42.783,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA Q2 FY27 新闻稿（8-K EX-99.1）",
+   "file": "sec/q2fy27_pr.txt",
+   "snippet": "Marketable equity securities | 42,783 | 12,886"
+  },
+  {
+   "key": "sec_rubin_prod",
+   "value": null,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA 10-Q（Q2 FY27，2026-08-26 提交）",
+   "file": "sec/10q_q2fy27.txt",
+   "snippet": "Vera Rubin, began production shipments in the third quarter of fiscal year 2027"
+  },
+  {
+   "key": "sec_ext_terms",
+   "value": null,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA Q2 FY27 CFO 解读（8-K EX-99.2，2026-08-26）",
+   "file": "sec/q2fy27_cfo.txt",
+   "snippet": "extended payment terms on large, multi-quarter agreements with certain investment-grade customers"
+  },
+  {
+   "key": "sec_labs_financing",
+   "value": null,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA Q2 FY27 CFO 解读（8-K EX-99.2，2026-08-26）",
+   "file": "sec/q2fy27_cfo.txt",
+   "snippet": "many are growing faster than their balance sheets and long-term credit profiles can support"
+  },
+  {
+   "key": "sec_q3_no_china",
+   "value": null,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA Q2 FY27 新闻稿（8-K EX-99.1）",
+   "file": "sec/q2fy27_pr.txt",
+   "snippet": "NVIDIA is not assuming any Data Center compute revenue from China in its outlook."
+  },
+  {
+   "key": "sec_q3_guide",
+   "value": 108.0,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA Q2 FY27 新闻稿（8-K EX-99.1）",
+   "file": "sec/q2fy27_pr.txt",
+   "snippet": "Revenue is expected to be $108.0 billion, plus or minus 2%."
+  },
+  {
+   "key": "sec_ai_cloud_revshare",
+   "value": null,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA Q2 FY27 CFO 解读（8-K EX-99.2，2026-08-26）",
+   "file": "sec/q2fy27_cfo.txt",
+   "snippet": "we will participate in revenue share generated by the AI clouds from their third-party customers"
+  },
+  {
+   "key": "sec_intl_share",
+   "value": 0.38,
+   "unit": "",
+   "as_of": "2026-07-26 / 2026-08-26",
+   "source": "NVIDIA 10-Q（Q2 FY27，2026-08-26 提交）",
+   "file": "sec/10q_q2fy27.txt",
+   "snippet": "accounted for 38% and 30% of total revenue for the second quarter and first half of fiscal year 2027"
+  },
+  {
+   "key": "call_labs_50b",
+   "value": 50,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "NVIDIA Q2 FY27 电话会实录（2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "we've invested nearly $50 billion in the frontier AI labs"
+  },
+  {
+   "key": "call_circular_rebuttal",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "NVIDIA Q2 FY27 电话会实录（2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "some will call this circular financing. We see it differently."
+  },
+  {
+   "key": "call_not_loans",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "NVIDIA Q2 FY27 电话会实录（2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "We're not making loans."
+  },
+  {
+   "key": "call_sovereign",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "NVIDIA Q2 FY27 电话会实录（2026-08-26）",
+   "file": "web/news_nvda_q2fy27_call_transcript.txt",
+   "snippet": "grew 35% sequentially and more than tripled year-over-year in Q2"
+  },
+  {
+   "key": "openai_100b_not",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CNBC（2026-03-04，黄仁勋）",
+   "file": "web/news_nvda_cnbc_openai_30b_huang.txt",
+   "snippet": "not in the cards"
+  },
+  {
+   "key": "openai_30b",
+   "value": 30,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CNBC（2026-03-31）",
+   "file": "web/news_nvda_cnbc_openai_round_close_2026-03.txt",
+   "snippet": "Nvidia invested $30 billion"
+  },
+  {
+   "key": "ms_credit_200b",
+   "value": 200,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Morgan Stanley 信用研究（经 Investing.com，2026-08-24/25）",
+   "file": "web/news_nvda_morganstanley_credit_initiation.txt",
+   "snippet": "$200 billion of all-in credit exposure by the end of calendar 2028"
+  },
+  {
+   "key": "gtc_1t",
+   "value": 1000,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "NVIDIA 博客（GTC 2026，2026-03-16）",
+   "file": "web/news_nvda_gtc2026_nvidia_blog.txt",
+   "snippet": "Huang said he now sees at least $1 trillion in revenue from 2025 through 2027"
+  },
+  {
+   "key": "kyber_delay",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CNBC（2026-07-06，引 SemiAnalysis）",
+   "file": "web/news_nvda_cnbc_kyber_delay.txt",
+   "snippet": "Kyber NVL144 rack architecture has been delayed to 2028"
+  },
+  {
+   "key": "kyber_rebuttal",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CNBC（2026-07-06，NVIDIA 回应）",
+   "file": "web/news_nvda_cnbc_kyber_delay.txt",
+   "snippet": "Our roadmap is intact"
+  },
+  {
+   "key": "doj_groq",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "TechTarget（2026-09-11，引 NYT）",
+   "file": "web/news_nvda_techtarget_doj_groq_probe_2026-09.txt",
+   "snippet": "formal demand for information"
+  },
+  {
+   "key": "groq_13b",
+   "value": 13,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "TechTarget（2026-09-11，引 NVIDIA 申报）",
+   "file": "web/news_nvda_techtarget_doj_groq_probe_2026-09.txt",
+   "snippet": "$13 billion in cash consideration at closing"
+  },
+  {
+   "key": "groq_not_acq",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CNBC（2025-12-24）",
+   "file": "web/news_nvda_cnbc_groq_deal_2025-12.txt",
+   "snippet": "we are not acquiring Groq as a company"
+  },
+  {
+   "key": "h200_no_delivery",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Reuters（经 CNBC，2026-05-14）",
+   "file": "web/news_nvda_reuters_h200_10_china_firms_2026-05.txt",
+   "snippet": "but not a single delivery has been made"
+  },
+  {
+   "key": "china_share_zero",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Reuters（经 CNBC，2026-05-14）",
+   "file": "web/news_nvda_reuters_h200_10_china_firms_2026-05.txt",
+   "snippet": "effectively fallen to zero"
+  },
+  {
+   "key": "h200_bytedance_tencent",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "FT 经 Tom's Hardware（2026-08-19）",
+   "file": "web/news_nvda_toms_h200_china_deliveries_2026-08.txt",
+   "snippet": "each taken delivery of roughly 10,000"
+  },
+  {
+   "key": "france_probe",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Reuters（2026-07-09）",
+   "file": "web/news_nvda_reuters_france_probe_2026-07.txt",
+   "snippet": "We are nearing the end of the investigation"
+  },
+  {
+   "key": "eu_probe",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Capitol Forum（2026-02-11）",
+   "file": "web/news_nvda_capitolforum_eu_probe_2026-02.txt",
+   "snippet": "as part of an antitrust investigation into Nvidia"
+  },
+  {
+   "key": "fin_platforms_500b",
+   "value": 500,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "NVIDIA 新闻稿（2026-08-10）",
+   "file": "web/news_nvda_financing_platforms_press_release.txt",
+   "snippet": "to mobilize over $500 billion of third-party capital"
+  },
+  {
+   "key": "intel_stake",
+   "value": [
+    22,
+    30
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CNBC（2026-08-14）",
+   "file": "web/news_nvda_cnbc_spacex_xai_intel_stakes.txt",
+   "snippet": "worth about $22 billion, down from $30 billion when the quarter ended"
+  },
+  {
+   "key": "bernstein_circular",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Fortune（2025-09，Bernstein）",
+   "file": "web/news_nvda_fortune_circular_2025-09.txt",
+   "snippet": "The action will clearly fuel"
+  },
+  {
+   "key": "burry",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Benzinga（2026-07-29）",
+   "file": "web/news_nvda_burry_circular_cds.txt",
+   "snippet": "circular spending to biblical proportions"
+  },
+  {
+   "key": "gs_offtake_100b",
+   "value": 100,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Goldman Sachs Communacopia 会议实录（2026-09-10）",
+   "file": "web/news_nvda_gs_communacopia_2026-09-10_transcript.txt",
+   "snippet": "that offtake is $100 billion"
+  },
+  {
+   "key": "q1call_1t",
+   "value": 1000,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "NVIDIA Q1 FY27 电话会实录（2026-05-20）",
+   "file": "web/news_nvda_q1fy27_call_transcript.txt",
+   "snippet": "full confidence in the $1 trillion in Blackwell and Rubin revenue we foresee from 2025 through calendar 2027"
+  },
+  {
+   "key": "memo_small_fraction",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CNBC（2025-11，NVIDIA 致分析师备忘录）",
+   "file": "web/news_nvda_cnbc_memo_rebuttal_2025-11.txt",
+   "snippet": "strategic investments represent a small fraction of revenue"
+  },
+  {
+   "key": "damodaran_rf_jan26",
+   "value": 0.0395,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Damodaran wacc.xls（2026-01-05）",
+   "file": "web/bench_damodaran.txt",
+   "snippet": "Long Term Treasury bond rate = 0.0395"
+  },
+  {
+   "key": "zacks_most_recent",
+   "value": [
+    2.38,
+    2.68,
+    9.24,
+    15.78
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Zacks（Q3FY27, Q4FY27, FY27, FY28 最新一致预期）",
+   "file": "web/cons_zacks.txt",
+   "snippet": "| Most Recent Consensus | 2.38 | 2.68 | 9.24 | 15.78 |"
+  },
+  {
+   "key": "sec_buyback_auth",
+   "value": 99.0,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "NVIDIA Q2 FY27 新闻稿",
+   "file": "sec/q2fy27_pr.txt",
+   "snippet": "the company had approximately $99.0 billion remaining"
+  },
+  {
+   "key": "sec_opex_guide",
+   "value": [
+    9.2,
+    9.0
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "NVIDIA Q2 FY27 新闻稿",
+   "file": "sec/q2fy27_pr.txt",
+   "snippet": "GAAP and non-GAAP operating expenses are expected to be approximately $9.2 billion and $9.0 billion, respectively."
+  },
+  {
+   "key": "sec_lps_guarantee",
+   "value": 3.5,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "NVIDIA Q2 FY27 CFO 解读",
+   "file": "sec/q2fy27_cfo.txt",
+   "snippet": "The maximum gross exposure under all agreements is $3.5 billion"
+  },
+  {
+   "key": "sec_tax_guide",
+   "value": [
+    0.16,
+    0.18
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "NVIDIA Q2 FY27 新闻稿",
+   "file": "sec/q2fy27_pr.txt",
+   "snippet": "tax rates to be between 16.0% and 18.0%"
+  },
+  {
+   "key": "sec_note_2036",
+   "value": 0.0501,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "NVIDIA 10-Q Note 9",
+   "file": "sec/10q_q2fy27.txt",
+   "snippet": "4.95 % Notes Due 2036 | 9.9 | 5.01 %"
+  },
+  {
+   "key": "sa_q_gm",
+   "value": [
+    74.02778,
+    71.72059
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "stockanalysis.com（S&P Global 季度毛利率一致预期：Q3 FY27、Q4 FY27）",
+   "file": "web/cons_stockanalysis.txt",
+   "snippet": "74.97531723844068,74.02778,71.72059"
+  },
+  {
+   "key": "cowos_capacity",
+   "value": [
+    130,
+    260
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "TrendForce（2026-09-14）",
+   "file": "web/news_comp_cowos_trendforce_2027_2028.txt",
+   "snippet": "roughly 130,000 wafers per month by end-2026 to 260,000 by end-2028"
+  },
+  {
+   "key": "nq_fy29_detail",
+   "value": {
+    "n": 7,
+    "lo": 19.21,
+    "hi": 24.16
+   },
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nasdaq.com（Zacks）",
+   "file": "web/cons_nasdaq.txt",
+   "snippet": "\"highEPSForecast\":24.16,\"lowEPSForecast\":19.21,\"noOfEstimates\":7"
+  },
+  {
+   "key": "nq_fy30_n",
+   "value": 2,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nasdaq.com（Zacks）",
+   "file": "web/cons_nasdaq.txt",
+   "snippet": "\"highEPSForecast\":30.37,\"lowEPSForecast\":22.33,\"noOfEstimates\":2"
+  },
+  {
+   "key": "lseg_fy28_44",
+   "value": 0.44,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CNBC（2026-08-26，LSEG）",
+   "file": "web/cons_cnbc.txt",
+   "snippet": "while analysts were expecting 44%"
+  },
+  {
+   "key": "amd_openai_6gw_title",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "AMD 新闻稿（2025-10-06）",
+   "file": "web/news_comp_amd_openai_6gw_pr.txt",
+   "snippet": "AMD and OpenAI Announce Strategic Partnership to Deploy 6 Gigawatts of AMD GPUs"
+  },
+  {
+   "key": "amd_meta_6gw_title",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "AMD 新闻稿（2026-02-24）",
+   "file": "web/news_comp_amd_meta_6gw_pr.txt",
+   "snippet": "AMD and Meta Announce Expanded Strategic Partnership to Deploy 6 Gigawatts of AMD GPUs"
+  },
+  {
+   "key": "amd_anthropic_2gw_title",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "AMD 新闻稿（2026-07-22）",
+   "file": "web/news_comp_amd_anthropic_2gw_pr.txt",
+   "snippet": "AMD and Anthropic Announce Strategic Partnership to Deploy Up to 2 Gigawatts of AMD Instinct MI450 Series GPUs"
+  },
+  {
+   "key": "counterpoint_2028",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Counterpoint（2026-01-26）",
+   "file": "web/news_comp_share_counterpoint_asic.txt",
+   "snippet": "will cross the 15-million mark in 2028, surpassing data center GPU shipments"
+  },
+  {
+   "key": "q1call_gm_mid70s",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "NVIDIA Q1 FY27 电话会实录（2026-05-20）",
+   "file": "web/news_nvda_q1fy27_call_transcript.txt",
+   "snippet": "For the full year, we are still expecting to be in the mid-70s."
+  },
+  {
+   "key": "it_fwd_pe_hist",
+   "value": [
+    25.6,
+    23.1
+   ],
+   "unit": "x",
+   "as_of": "2026-09-25",
+   "source": "FactSet Earnings Insight 2026-09-25 p.32（图表转录：5 年均值、10 年均值）",
+   "file": "web/bench_factset.txt",
+   "snippet": "Info. Technology:  21.6 | 25.6 | 23.1"
+  }
+ ]
+}

@@ -1,0 +1,1372 @@
+{
+  "asof": "2026-11-27",
+  "baseline_asof": "2026-11-13",
+  "capital_measurement_dates": {
+    "MRVL": "2026-10-30",
+    "LITE": "2026-10-29"
+  },
+  "capital_measurement_source": {
+    "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+    "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f"
+  },
+  "filings": {
+    "0000050863-26-000197": {
+      "ticker": "INTC",
+      "form": "13F-HR",
+      "filed": "2026-11-16",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/INTC_000005086326000197_index-headers.html",
+          "sha256": "bfa3a232d0a9ac6620d451c5ba206dfe36b9339797dc07a02aeb7e7c2fc2d30d"
+        }
+      ],
+      "reason": "季度机构投资持仓申报，非发行人新增融资；仍用原财报权益投资账面值及既定折价，不把13F持仓再加一次。"
+    },
+    "0001193125-26-465823": {
+      "ticker": "BE",
+      "form": "4",
+      "filed": "2026-11-17",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/BE_0001193125-26-465823/ownership.xml",
+          "sha256": "ebf649a6f9ceab3168358f84969857bc0a2274c6400ba289f37a73e0343e81f6"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "已读原始Form4与脚注：二级市场买卖或卖股缴税，不是发行人增发/回购；不对公司资本桥作无依据调整。"
+    },
+    "0001193125-26-465821": {
+      "ticker": "BE",
+      "form": "4",
+      "filed": "2026-11-17",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/BE_0001193125-26-465821/ownership.xml",
+          "sha256": "ac01fff98b58e55158866bd00966409d0f4e13dc32de1cddccec8f27b1516370"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "已读原始Form4与脚注：二级市场买卖或卖股缴税，不是发行人增发/回购；不对公司资本桥作无依据调整。"
+    },
+    "0001193125-26-465814": {
+      "ticker": "BE",
+      "form": "4",
+      "filed": "2026-11-17",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/BE_0001193125-26-465814/ownership.xml",
+          "sha256": "88eba521d0833e396d7126c725460f3ab386aef86d1aa5c6f67886e694814412"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "已读原始Form4与脚注：二级市场买卖或卖股缴税，不是发行人增发/回购；不对公司资本桥作无依据调整。"
+    },
+    "0001950047-26-011173": {
+      "ticker": "BE",
+      "form": "144",
+      "filed": "2026-11-16",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/BE_000195004726011173_index-headers.html",
+          "sha256": "74050d58d459a4771e2a5ee6589cf6d1e4dfc5ed3e996415fe2579132909d27e"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001950047-26-011172": {
+      "ticker": "BE",
+      "form": "144",
+      "filed": "2026-11-16",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/BE_000195004726011172_index-headers.html",
+          "sha256": "28dd76cd738b5fafcb0d3b2c9d60d239ae36c0a92b62e9e8a8ec659b5f0404d0"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001950047-26-011113": {
+      "ticker": "BE",
+      "form": "144",
+      "filed": "2026-11-16",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/BE_000195004726011113_index-headers.html",
+          "sha256": "0e90f04e0c8ea7e9fc4f0668ca6af9ee486a4b3e95d42a7895ce86d85b573a1d"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0002024169-26-000027": {
+      "ticker": "TEM",
+      "form": "4",
+      "filed": "2026-11-27",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-27/TEM_0002024169-26-000027/form4-11272026_041101.xml",
+          "sha256": "bcbd590ae580906a7542988d3ac1f6f2801be9bf1087420e8d068d0a466d7f56"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "已读原始Form4与脚注：二级市场买卖或卖股缴税，不是发行人增发/回购；不对公司资本桥作无依据调整。"
+    },
+    "0001193125-26-478570": {
+      "ticker": "TEM",
+      "form": "425",
+      "filed": "2026-11-25",
+      "decision": "pending_transaction",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-27/raw/sec/filings/TEM_000119312526478570_d51820d425.htm",
+          "sha256": "ce0cb030b47f8894d67d464b2d5105e8fde73e3e6bcf7003c74756d9bb1a3f64"
+        }
+      ],
+      "reason": "已选择现金对价并签Ares融资；初始提款仍以交割/预计一个工作日内交割为条件，额度不作已提款债务或现款。仍待股东批准；8-K与425同项披露只记录一次。",
+      "transaction_facts": {
+        "cash_share_number": 36923077.0,
+        "assumed_total_common_shares": 108740631.0,
+        "cash_consideration_usd_m": 600.0,
+        "term_loan_commitment_usd_m": 385.0,
+        "revolver_commitment_usd_m": 115.0,
+        "minimum_revolver_interest_principal_usd_m": 57.5,
+        "funded_amount_confirmed": false,
+        "limitation": "提款金额/费用和交割股册未定；未把承诺当现款，亦未把融资利息成本当零。实际融资、税务现金比例约束及奖励转换尚未完整计价，跨表决/交割合约须拦截。"
+      }
+    },
+    "0001193125-26-478564": {
+      "ticker": "TEM",
+      "form": "8-K",
+      "filed": "2026-11-25",
+      "decision": "pending_transaction",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-27/raw/sec/filings/TEM_000119312526478564_d51820d8k.htm",
+          "sha256": "6eaccb63ae5a85ef0f10cfc6bf92fd761cb604100dfa1f915f8a68fbf7a9d800"
+        }
+      ],
+      "reason": "已选择现金对价并签Ares融资；初始提款仍以交割/预计一个工作日内交割为条件，额度不作已提款债务或现款。仍待股东批准；8-K与425同项披露只记录一次。",
+      "transaction_facts": {
+        "cash_share_number": 36923077.0,
+        "assumed_total_common_shares": 108740631.0,
+        "cash_consideration_usd_m": 600.0,
+        "term_loan_commitment_usd_m": 385.0,
+        "revolver_commitment_usd_m": 115.0,
+        "minimum_revolver_interest_principal_usd_m": 57.5,
+        "funded_amount_confirmed": false,
+        "limitation": "提款金额/费用和交割股册未定；未把承诺当现款，亦未把融资利息成本当零。实际融资、税务现金比例约束及奖励转换尚未完整计价，跨表决/交割合约须拦截。"
+      }
+    },
+    "0001950047-26-011497": {
+      "ticker": "TEM",
+      "form": "144",
+      "filed": "2026-11-24",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-27/raw/sec/filings/TEM_000195004726011497_index-headers.html",
+          "sha256": "8cf661e30cdb46cdae41da281171740c82323151a44861ab12788d295fd942ee"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001114357-26-000050": {
+      "ticker": "TEM",
+      "form": "4",
+      "filed": "2026-11-23",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-27/TEM_0001114357-26-000050/form4-11232026_091138.xml",
+          "sha256": "8433fd35e9769f4e321e18d6181c045bc08a984b413dd350a880fac6eb2be5b0"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "受30行限制拆成第二份的持仓续表，不含新增交易；不把持有人期末余额当公司增发。"
+    },
+    "0001114357-26-000048": {
+      "ticker": "TEM",
+      "form": "4",
+      "filed": "2026-11-23",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-27/TEM_0001114357-26-000048/form4-11232026_091158.xml",
+          "sha256": "d0a46866314e869dff58da899316322408f97c3e4e9338789b69bd620099674d"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "已读原始Form4与脚注：二级市场买卖或卖股缴税，不是发行人增发/回购；不对公司资本桥作无依据调整。"
+    },
+    "0002024169-26-000025": {
+      "ticker": "TEM",
+      "form": "4",
+      "filed": "2026-11-19",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/TEM_0002024169-26-000025/form4-11192026_111115.xml",
+          "sha256": "d798afef99492440d186babcf84667d412d6ff0bde09704589189bd8ade5dc2f"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "已读原始Form4与脚注：二级市场买卖或卖股缴税，不是发行人增发/回购；不对公司资本桥作无依据调整。"
+    },
+    "0001114357-26-000046": {
+      "ticker": "TEM",
+      "form": "4",
+      "filed": "2026-11-19",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/TEM_0001114357-26-000046/form4-11192026_111124.xml",
+          "sha256": "7b4172679d61716854f8db435f8916e0f054963c8b679491c9dddf921ee8c0ce"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "已读原始Form4与脚注：二级市场买卖或卖股缴税，不是发行人增发/回购；不对公司资本桥作无依据调整。"
+    },
+    "0002024630-26-000029": {
+      "ticker": "TEM",
+      "form": "4",
+      "filed": "2026-11-19",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/TEM_0002024630-26-000029/form4-11192026_061107.xml",
+          "sha256": "996b7b8ec695a22f6c73487e9654b50602b2e803b2f564387011be95ef28f08a"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "已读原始Form4与脚注：二级市场买卖或卖股缴税，不是发行人增发/回购；不对公司资本桥作无依据调整。"
+    },
+    "0002024250-26-000044": {
+      "ticker": "TEM",
+      "form": "4",
+      "filed": "2026-11-19",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/TEM_0002024250-26-000044/form4-11192026_061105.xml",
+          "sha256": "f5307c5d47dd46651ce5856853ee01029af496f18351647d4ddb3e6443f31242"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "已读原始Form4与脚注：二级市场买卖或卖股缴税，不是发行人增发/回购；不对公司资本桥作无依据调整。"
+    },
+    "0001754464-26-000023": {
+      "ticker": "TEM",
+      "form": "4",
+      "filed": "2026-11-19",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/TEM_0001754464-26-000023/form4-11192026_061102.xml",
+          "sha256": "ccdf9501c0fa45e0a5c49ce337a50a2d499e264304560eba09ae9bf91d7fc76d"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "已读原始Form4与脚注：二级市场买卖或卖股缴税，不是发行人增发/回购；不对公司资本桥作无依据调整。"
+    },
+    "0001968582-26-001161": {
+      "ticker": "TEM",
+      "form": "144",
+      "filed": "2026-11-19",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000196858226001161_index-headers.html",
+          "sha256": "de068fd16f1a99501f446193c5fe28d18d00a5f07ef2018f1e6491e7af4d5dff"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001193125-26-466240": {
+      "ticker": "TEM",
+      "form": "8-K",
+      "filed": "2026-11-18",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000119312526466240_d138111d8k.htm",
+          "sha256": "12e84c520b35e8eb1c3c42848aea1c63b27af148e515ec685f31db652d7db0b5"
+        },
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000119312526466240_d138111dex101.htm",
+          "sha256": "81e3dcf7817e2b9f58a4bdbac7b9026d492e76fd4c0d0a541d602e78e40669aa"
+        }
+      ],
+      "reason": "AstraZeneca续约是经营合同而非融资或Personalis交割；未来多年承诺不作当期现金资产，不机械叠加收入，共识已反映程度不明。"
+    },
+    "0001114357-26-000044": {
+      "ticker": "TEM",
+      "form": "144",
+      "filed": "2026-11-17",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000111435726000044_index-headers.html",
+          "sha256": "9f06407d360533b74713c314145ed9d799cc94ceb906f6d696345a2b2ca04e51"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0002024630-26-000027": {
+      "ticker": "TEM",
+      "form": "144",
+      "filed": "2026-11-17",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000202463026000027_index-headers.html",
+          "sha256": "6cc1c315099da81d09783da202dbf13cde920e58d9f68cf6c32169ecd913587e"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0002024250-26-000042": {
+      "ticker": "TEM",
+      "form": "144",
+      "filed": "2026-11-17",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000202425026000042_index-headers.html",
+          "sha256": "07faa12a62f6c01aa3ed72a7259a5f164ae18ce3957ef07b06b79484335af602"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001754464-26-000021": {
+      "ticker": "TEM",
+      "form": "144",
+      "filed": "2026-11-17",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000175446426000021_index-headers.html",
+          "sha256": "1e852a744f85149d78cf74c609f7b83fd90e883f7cbec03bd7cf7d958cd44ca5"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0002024169-26-000023": {
+      "ticker": "TEM",
+      "form": "144",
+      "filed": "2026-11-17",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000202416926000023_index-headers.html",
+          "sha256": "d5f301aa141d30feb32d82ff7a428039c7bb9870c82453820d7846c6e0105aa3"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001628280-26-075833": {
+      "ticker": "MRVL",
+      "form": "4",
+      "filed": "2026-11-24",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-27/MRVL_0001628280-26-075833/wk-form4_1795563420.xml",
+          "sha256": "fa84b56b810a3d9b696a0fe609ccc95728d9259083dd9b0aecb07b08e4e315e2"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 77000.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 77000.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001628280-26-074618": {
+      "ticker": "MRVL",
+      "form": "4",
+      "filed": "2026-11-17",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074618/wk-form4_1794960225.xml",
+          "sha256": "86154b247a2fa4ce1fa7470e76605a479643cdc72d69a94376bb264bfbe031e9"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "已读原始Form4与脚注：二级市场买卖或卖股缴税，不是发行人增发/回购；不对公司资本桥作无依据调整。"
+    },
+    "0001628280-26-074462": {
+      "ticker": "MRVL",
+      "form": "4",
+      "filed": "2026-11-17",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074462/wk-form4_1794947404.xml",
+          "sha256": "0f16b7850eb7ad16f6a62818a5ca77e6156a9906bf18c71ca5604a90206f2144"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 393.0,
+        "tax_claim_proxy_usd": 61606.67999999999,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": -393.0,
+        "rsu_conversion_no_double_count": 791.0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001958244-26-000721": {
+      "ticker": "MRVL",
+      "form": "144",
+      "filed": "2026-11-16",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/MRVL_000195824426000721_index-headers.html",
+          "sha256": "790631eab7d69a51dded056baefb3e72969ea00f329c83c58d9b09a9f5468479"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001628280-26-074228": {
+      "ticker": "MRVL",
+      "form": "4",
+      "filed": "2026-11-16",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074228/wk-form4_1794865144.xml",
+          "sha256": "3f7df608839e9b497839029032c02d02b9fa72d70209234f6704c49178e28a3f"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 687.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 687.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001628280-26-074226": {
+      "ticker": "MRVL",
+      "form": "4",
+      "filed": "2026-11-16",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074226/wk-form4_1794865102.xml",
+          "sha256": "7e4e59220137ba043d076b70561350227d9fe2f7efe21c0d9ff71d23c6c21ce4"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 687.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 687.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001628280-26-074222": {
+      "ticker": "MRVL",
+      "form": "4",
+      "filed": "2026-11-16",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074222/wk-form4_1794865053.xml",
+          "sha256": "5a3926cb2fec64ad040b8f52b9e91553eed8eb28d9d5416c18a040e9cfdc4320"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 687.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 687.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001489550-26-000018": {
+      "ticker": "LITE",
+      "form": "4",
+      "filed": "2026-11-25",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-27/LITE_0001489550-26-000018/form4-11252026_111157.xml",
+          "sha256": "3e53b94b100a685501c320f7e613250adfa5a7fe9101ced34c562170894221cb"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "已读原始Form4与脚注：二级市场买卖或卖股缴税，不是发行人增发/回购；不对公司资本桥作无依据调整。"
+    },
+    "0001950047-26-011518": {
+      "ticker": "LITE",
+      "form": "144",
+      "filed": "2026-11-25",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-27/raw/sec/filings/LITE_000195004726011518_index-headers.html",
+          "sha256": "55afc59d26ff92c02fe6e215186bfc74aef89be8ea070bd8b1730cb8dc0641df"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001193125-26-476165": {
+      "ticker": "LITE",
+      "form": "425",
+      "filed": "2026-11-24",
+      "decision": "pending_transaction",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-27/raw/sec/filings/LITE_000119312526476165_d157120d425.htm",
+          "sha256": "5e765ac8f3926d26cbf1df26c4c8854ce34ac0d1a5f6188c588e2fb2787050cd"
+        }
+      ],
+      "reason": "11月24日重刊11月19日访谈；S-4仍拟提交且交易待审批，不是交割、对价修订或新已实现业绩。不凭管理层表态上调长期预测。"
+    },
+    "0001950047-26-011478": {
+      "ticker": "LITE",
+      "form": "144",
+      "filed": "2026-11-24",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-27/raw/sec/filings/LITE_000195004726011478_index-headers.html",
+          "sha256": "12a68d10a04f58ce41b8bd0581dba26d6b93d37fe065a46228fa7197183fef3f"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001628280-26-075535": {
+      "ticker": "LITE",
+      "form": "8-K",
+      "filed": "2026-11-23",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-27/raw/sec/filings/LITE_000162828026075535_lite-20261118.htm",
+          "sha256": "c776c257ec3ab138db3a4c1df83a71e6a2f043c01a09de0953d351c8adbb8990"
+        }
+      ],
+      "reason": "年度股东会董事/薪酬/审计师表决，非并购批准；9月24日投票登记股数不替换10月29日已核资本桥。"
+    },
+    "0001950047-26-011424": {
+      "ticker": "LITE",
+      "form": "144",
+      "filed": "2026-11-23",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-27/raw/sec/filings/LITE_000195004726011424_index-headers.html",
+          "sha256": "644056dcb2c71d422eb975bb448787c1409e741746fe11b0b0cee516e1fff22c"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001489550-26-000017": {
+      "ticker": "LITE",
+      "form": "4",
+      "filed": "2026-11-20",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/LITE_0001489550-26-000017/form4-11212026_121109.xml",
+          "sha256": "0500501e8e883ccded4635ecb898e8e51c91aec5ef36d23c99b2108903071198"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "已读原始Form4与脚注：二级市场买卖或卖股缴税，不是发行人增发/回购；不对公司资本桥作无依据调整。"
+    },
+    "0001607990-26-000002": {
+      "ticker": "LITE",
+      "form": "4",
+      "filed": "2026-11-20",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/LITE_0001607990-26-000002/form4-11212026_121148.xml",
+          "sha256": "f1c4c260c81508b47c12b72d99835ffbf9d8f9765afab33e4732693ce7ba0f54"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 256.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 256.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001714910-26-000004": {
+      "ticker": "LITE",
+      "form": "4",
+      "filed": "2026-11-20",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/LITE_0001714910-26-000004/form4-11212026_121147.xml",
+          "sha256": "d484719448147ca6593b27f50bb6bdc6f65dac99342581929b71e865f1e0a702"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 256.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 256.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001688179-26-000001": {
+      "ticker": "LITE",
+      "form": "4",
+      "filed": "2026-11-20",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/LITE_0001688179-26-000001/form4-11212026_121146.xml",
+          "sha256": "701f7adb20af7f85732cc6b8f9cdc043bc771088382ab68467a5233b68471982"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 256.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 256.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001648231-26-000005": {
+      "ticker": "LITE",
+      "form": "4",
+      "filed": "2026-11-20",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/LITE_0001648231-26-000005/form4-11212026_121133.xml",
+          "sha256": "e32b213e5e4f51e0c229aaa2f8b98b050b3b6ddc287b0e5dfef99d7672b4e61f"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 256.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 256.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001232019-26-000006": {
+      "ticker": "LITE",
+      "form": "4",
+      "filed": "2026-11-20",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/LITE_0001232019-26-000006/form4-11212026_121107.xml",
+          "sha256": "b3fa2bb98952671830fb1007e328727f1b0dabb1507de4a593df4f590421c117"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 256.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 256.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001866503-26-000007": {
+      "ticker": "LITE",
+      "form": "4",
+      "filed": "2026-11-20",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/LITE_0001866503-26-000007/form4-11212026_121149.xml",
+          "sha256": "87da8bf38ccbad278d737eb172b4ca8959652e62b403b6e12c8fad0457f63a3c"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 256.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 256.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001711035-26-000003": {
+      "ticker": "LITE",
+      "form": "4",
+      "filed": "2026-11-20",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/LITE_0001711035-26-000003/form4-11212026_121142.xml",
+          "sha256": "951ac79081227d9e6d68c3eba8336b811a5c12202c43c012747ace08d0e8aaa4"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 256.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 256.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001950047-26-011395": {
+      "ticker": "LITE",
+      "form": "144",
+      "filed": "2026-11-20",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-27/raw/sec/filings/LITE_000195004726011395_index-headers.html",
+          "sha256": "15d7c88dc838ea282f0c29fb0feb474dcd69b93710f027ae527f443f211ec7fe"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001950047-26-011361": {
+      "ticker": "LITE",
+      "form": "144",
+      "filed": "2026-11-19",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011361_index-headers.html",
+          "sha256": "d9e08b97bafef902342a2d0081662123f51f91d62884bc258fabd40957ec8d15"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001950047-26-011294": {
+      "ticker": "LITE",
+      "form": "144",
+      "filed": "2026-11-18",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011294_index-headers.html",
+          "sha256": "0285c92a25c553a6d771104624000e55ada7a94b61ca4c85adbd990c5db53452"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001950047-26-011281": {
+      "ticker": "LITE",
+      "form": "144",
+      "filed": "2026-11-18",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011281_index-headers.html",
+          "sha256": "ccd6094ffb24e957e206dd0d0dcc76dafffadbd5b711e31b71fb3a8e433adb97"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001489550-26-000016": {
+      "ticker": "LITE",
+      "form": "4",
+      "filed": "2026-11-17",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/LITE_0001489550-26-000016/form4-11172026_101146.xml",
+          "sha256": "5ed3789a899e6d7f213b7cb1db85ef13e7eefc7ea031f047d03084352b14ed87"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 2420.0,
+        "tax_claim_proxy_usd": 1443820.4,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": -2420.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001570465-26-000008": {
+      "ticker": "LITE",
+      "form": "4",
+      "filed": "2026-11-17",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/LITE_0001570465-26-000008/form4-11172026_101121.xml",
+          "sha256": "3c13fafb404ef235ff4d35e73612a157789babaf6fb2101c0dc74191ade3db4b"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 1910.0,
+        "tax_claim_proxy_usd": 1139544.2,
+        "espp_shares_price_unknown": 22.0,
+        "net_economic_shares": -1888.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001573338-26-000022": {
+      "ticker": "LITE",
+      "form": "4",
+      "filed": "2026-11-17",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/LITE_0001573338-26-000022/form4-11172026_101159.xml",
+          "sha256": "60720b6c1381c709219da81be39ec8b1128291e2b80c6d28774d84657f7bf192"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 6985.0,
+        "tax_claim_proxy_usd": 4167390.7,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": -6985.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001561100-26-000010": {
+      "ticker": "LITE",
+      "form": "4",
+      "filed": "2026-11-17",
+      "decision": "capital_update",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/LITE_0001561100-26-000010/form4-11172026_101119.xml",
+          "sha256": "f62c38efec4833e2b2c913705e2becef13832f3706d470c49daae3ce77bd83a2"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 2463.0,
+        "tax_claim_proxy_usd": 1469475.06,
+        "espp_shares_price_unknown": 25.0,
+        "net_economic_shares": -2438.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "新授奖励/发行人代扣股票逐项进入资本桥；已计奖励归属不重复加股，二级市场售股不扣公司现金。"
+    },
+    "0001950047-26-011207": {
+      "ticker": "LITE",
+      "form": "144",
+      "filed": "2026-11-17",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011207_index-headers.html",
+          "sha256": "62de582792149add3085f173c372c0ba2332a83e9de53469b6263d1f363a989f"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001950047-26-011206": {
+      "ticker": "LITE",
+      "form": "144",
+      "filed": "2026-11-17",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011206_index-headers.html",
+          "sha256": "fc20c62ee736da15873a6260fa708396ab7a0d5d8eb42b2aa7a3504a46c0f3d8"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001950047-26-011124": {
+      "ticker": "LITE",
+      "form": "144",
+      "filed": "2026-11-16",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011124_index-headers.html",
+          "sha256": "b7db44ab81dac8ad46bc10d4826411e27119ec878e4f13261a432d403aa12d0b"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001950047-26-011108": {
+      "ticker": "LITE",
+      "form": "144",
+      "filed": "2026-11-16",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011108_index-headers.html",
+          "sha256": "7cd4f366f54acd97b1ba11ee13b93aaf8579c87d368b6e552424b856d1a7c0e8"
+        }
+      ],
+      "reason": "受限股拟售通知，非发行人融资，不等于交易已完成。"
+    },
+    "0001046179-26-000807": {
+      "ticker": "TSM",
+      "form": "6-K",
+      "filed": "2026-11-25",
+      "decision": "capital_measurement_limit",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-27/raw/sec/filings/TSM_000104617926000807_tsm-dividendadjustmentx202.htm",
+          "sha256": "3b6ae4e58f3c8ea224f74fc59bac987bd40b8ff4f797ea7df68e5440867148a6"
+        }
+      ],
+      "reason": "限制股收回确已使普通股数微变，但本文件无精确收回股数/最新完整股册；总股息不变。不能从四舍五入每股股息伪造精确股数，量化资本桥沿用注明日期的股数，明确保留该测量限制。",
+      "capital_measurement_limit": {
+        "field": "shares_bn",
+        "exact_current_share_count_disclosed": false,
+        "total_dividend_twd": 181526590469.0,
+        "dividend_per_common_share_twd": 7.00000137,
+        "payment_date": "2027-01-07",
+        "treatment": "disclosed_share_reclamation_not_quantified"
+      }
+    },
+    "0001046179-26-000805": {
+      "ticker": "TSM",
+      "form": "6-K",
+      "filed": "2026-11-25",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-27/raw/sec/filings/TSM_000104617926000805_tsm-monthend6kx20261125.htm",
+          "sha256": "14bb21f4e5758338ce0d2370d0355f19dc3d5a83b1b3e5ca2eba86976d91146c"
+        }
+      ],
+      "reason": "10月设施取得不是11月现款余额；当月无发债/注销，股东个人持仓变化不等于增发。不在DCF资本开支之外再次扣设施取得额。",
+      "operating_fact": {
+        "period": "2026-10",
+        "buildings_acquisitions_twd_bn": 38.8
+      }
+    },
+    "0002114032-26-000002": {
+      "ticker": "TSM",
+      "form": "4",
+      "filed": "2026-11-20",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/valuation/six_weekly_2026-11-20/TSM_0002114032-26-000002/wk-form4_1795172790.xml",
+          "sha256": "819fd89de0dbfbf10a020f32a413ad4d690dc10f9b07631b5b51bb5f263ede77"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "已读原始Form4与脚注：二级市场买卖或卖股缴税，不是发行人增发/回购；不对公司资本桥作无依据调整。"
+    },
+    "0001046179-26-000803": {
+      "ticker": "TSM",
+      "form": "4",
+      "filed": "2026-11-18",
+      "decision": "no_capital_change",
+      "evidence": [
+        {
+          "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/TSM_000104617926000803_wk-form4_1794999834.xml",
+          "sha256": "b83d3795829b282e867e20be21a7e94fff73687e8e13197f648720acb1e58d9f"
+        }
+      ],
+      "capital_movements": {
+        "new_rsu_shares": 0.0,
+        "withheld_shares": 0.0,
+        "tax_claim_proxy_usd": 0.0,
+        "espp_shares_price_unknown": 0.0,
+        "net_economic_shares": 0.0,
+        "rsu_conversion_no_double_count": 0
+      },
+      "reason": "已读原始Form4与脚注：二级市场买卖或卖股缴税，不是发行人增发/回购；不对公司资本桥作无依据调整。"
+    }
+  },
+  "companyfacts": {},
+  "capital_updates": [
+    {
+      "ticker": "MRVL",
+      "field": "shares_bn",
+      "before": 0.925665822,
+      "after": 0.925742822,
+      "accession": "0001628280-26-075833",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": 7.7e-05,
+      "source_path": "data/valuation/six_weekly_2026-11-27/MRVL_0001628280-26-075833/wk-form4_1795563420.xml"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "shares_bn",
+      "before": 0.925742822,
+      "after": 0.925742429,
+      "accession": "0001628280-26-074462",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": -3.93e-07,
+      "source_path": "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074462/wk-form4_1794947404.xml"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "fixed_claims_bn",
+      "before": 5.849399999999999,
+      "after": 5.849461606679999,
+      "accession": "0001628280-26-074462",
+      "reason": "新增扣税结算索偿代理，保留原财报现金；未证明银行实际付款或当前应付余额。未核员工购股价格不加现金",
+      "delta": 6.160668e-05,
+      "source_path": "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074462/wk-form4_1794947404.xml"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "shares_bn",
+      "before": 0.925742429,
+      "after": 0.925743116,
+      "accession": "0001628280-26-074228",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": 6.87e-07,
+      "source_path": "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074228/wk-form4_1794865144.xml"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "shares_bn",
+      "before": 0.925743116,
+      "after": 0.925743803,
+      "accession": "0001628280-26-074226",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": 6.87e-07,
+      "source_path": "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074226/wk-form4_1794865102.xml"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "shares_bn",
+      "before": 0.925743803,
+      "after": 0.92574449,
+      "accession": "0001628280-26-074222",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": 6.87e-07,
+      "source_path": "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074222/wk-form4_1794865053.xml"
+    },
+    {
+      "ticker": "LITE",
+      "field": "shares_bn",
+      "before": 0.096022391,
+      "after": 0.096022647,
+      "accession": "0001607990-26-000002",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": 2.56e-07,
+      "source_path": "data/valuation/six_weekly_2026-11-20/LITE_0001607990-26-000002/form4-11212026_121148.xml"
+    },
+    {
+      "ticker": "LITE",
+      "field": "shares_bn",
+      "before": 0.096022647,
+      "after": 0.096022903,
+      "accession": "0001714910-26-000004",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": 2.56e-07,
+      "source_path": "data/valuation/six_weekly_2026-11-20/LITE_0001714910-26-000004/form4-11212026_121147.xml"
+    },
+    {
+      "ticker": "LITE",
+      "field": "shares_bn",
+      "before": 0.096022903,
+      "after": 0.09602315900000001,
+      "accession": "0001688179-26-000001",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": 2.56e-07,
+      "source_path": "data/valuation/six_weekly_2026-11-20/LITE_0001688179-26-000001/form4-11212026_121146.xml"
+    },
+    {
+      "ticker": "LITE",
+      "field": "shares_bn",
+      "before": 0.09602315900000001,
+      "after": 0.09602341500000001,
+      "accession": "0001648231-26-000005",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": 2.56e-07,
+      "source_path": "data/valuation/six_weekly_2026-11-20/LITE_0001648231-26-000005/form4-11212026_121133.xml"
+    },
+    {
+      "ticker": "LITE",
+      "field": "shares_bn",
+      "before": 0.09602341500000001,
+      "after": 0.09602367100000002,
+      "accession": "0001232019-26-000006",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": 2.56e-07,
+      "source_path": "data/valuation/six_weekly_2026-11-20/LITE_0001232019-26-000006/form4-11212026_121107.xml"
+    },
+    {
+      "ticker": "LITE",
+      "field": "shares_bn",
+      "before": 0.09602367100000002,
+      "after": 0.09602392700000002,
+      "accession": "0001866503-26-000007",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": 2.56e-07,
+      "source_path": "data/valuation/six_weekly_2026-11-20/LITE_0001866503-26-000007/form4-11212026_121149.xml"
+    },
+    {
+      "ticker": "LITE",
+      "field": "shares_bn",
+      "before": 0.09602392700000002,
+      "after": 0.09602418300000003,
+      "accession": "0001711035-26-000003",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": 2.56e-07,
+      "source_path": "data/valuation/six_weekly_2026-11-20/LITE_0001711035-26-000003/form4-11212026_121142.xml"
+    },
+    {
+      "ticker": "LITE",
+      "field": "shares_bn",
+      "before": 0.09602418300000003,
+      "after": 0.09602176300000002,
+      "accession": "0001489550-26-000016",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": -2.42e-06,
+      "source_path": "data/valuation/six_weekly_2026-11-20/LITE_0001489550-26-000016/form4-11172026_101146.xml"
+    },
+    {
+      "ticker": "LITE",
+      "field": "fixed_claims_bn",
+      "before": 0.34429999999999994,
+      "after": 0.34574382039999996,
+      "accession": "0001489550-26-000016",
+      "reason": "新增扣税结算索偿代理，保留原财报现金；未证明银行实际付款或当前应付余额。未核员工购股价格不加现金",
+      "delta": 0.0014438203999999999,
+      "source_path": "data/valuation/six_weekly_2026-11-20/LITE_0001489550-26-000016/form4-11172026_101146.xml"
+    },
+    {
+      "ticker": "LITE",
+      "field": "shares_bn",
+      "before": 0.09602176300000002,
+      "after": 0.09601987500000002,
+      "accession": "0001570465-26-000008",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": -1.888e-06,
+      "source_path": "data/valuation/six_weekly_2026-11-20/LITE_0001570465-26-000008/form4-11172026_101121.xml"
+    },
+    {
+      "ticker": "LITE",
+      "field": "fixed_claims_bn",
+      "before": 0.34574382039999996,
+      "after": 0.34688336459999997,
+      "accession": "0001570465-26-000008",
+      "reason": "新增扣税结算索偿代理，保留原财报现金；未证明银行实际付款或当前应付余额。未核员工购股价格不加现金",
+      "delta": 0.0011395442,
+      "source_path": "data/valuation/six_weekly_2026-11-20/LITE_0001570465-26-000008/form4-11172026_101121.xml"
+    },
+    {
+      "ticker": "LITE",
+      "field": "shares_bn",
+      "before": 0.09601987500000002,
+      "after": 0.09601289000000002,
+      "accession": "0001573338-26-000022",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": -6.985e-06,
+      "source_path": "data/valuation/six_weekly_2026-11-20/LITE_0001573338-26-000022/form4-11172026_101159.xml"
+    },
+    {
+      "ticker": "LITE",
+      "field": "fixed_claims_bn",
+      "before": 0.34688336459999997,
+      "after": 0.35105075529999996,
+      "accession": "0001573338-26-000022",
+      "reason": "新增扣税结算索偿代理，保留原财报现金；未证明银行实际付款或当前应付余额。未核员工购股价格不加现金",
+      "delta": 0.0041673907,
+      "source_path": "data/valuation/six_weekly_2026-11-20/LITE_0001573338-26-000022/form4-11172026_101159.xml"
+    },
+    {
+      "ticker": "LITE",
+      "field": "shares_bn",
+      "before": 0.09601289000000002,
+      "after": 0.09601045200000002,
+      "accession": "0001561100-26-000010",
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换",
+      "delta": -2.438e-06,
+      "source_path": "data/valuation/six_weekly_2026-11-20/LITE_0001561100-26-000010/form4-11172026_101119.xml"
+    },
+    {
+      "ticker": "LITE",
+      "field": "fixed_claims_bn",
+      "before": 0.35105075529999996,
+      "after": 0.35252023035999996,
+      "accession": "0001561100-26-000010",
+      "reason": "新增扣税结算索偿代理，保留原财报现金；未证明银行实际付款或当前应付余额。未核员工购股价格不加现金",
+      "delta": 0.00146947506,
+      "source_path": "data/valuation/six_weekly_2026-11-20/LITE_0001561100-26-000010/form4-11172026_101119.xml"
+    }
+  ],
+  "operating_updates": [
+    {
+      "ticker": "TEM",
+      "accession": "0001193125-26-466240",
+      "total_commitment_usd_m": 200.0,
+      "annual_target_usd_m": 40.0,
+      "annual_floor_usd_m": 32.0,
+      "term": "2027-2031, shortfall rollover to 2032",
+      "exception_excerpt": "shortfall will be waived (or reduced proportionately)",
+      "limitation": "若干豁免/减额条件为[***]保密条款，非无条件保底现金流；本期不改经营路径。"
+    }
+  ],
+  "transaction_updates": [
+    {
+      "ticker": "TEM",
+      "accession": "0001193125-26-478564",
+      "cash_share_number": 36923077.0,
+      "assumed_total_common_shares": 108740631.0,
+      "cash_consideration_usd_m": 600.0,
+      "term_loan_commitment_usd_m": 385.0,
+      "revolver_commitment_usd_m": 115.0,
+      "minimum_revolver_interest_principal_usd_m": 57.5,
+      "funded_amount_confirmed": false,
+      "limitation": "提款金额/费用和交割股册未定；未把承诺当现款，亦未把融资利息成本当零。实际融资、税务现金比例约束及奖励转换尚未完整计价，跨表决/交割合约须拦截。"
+    }
+  ],
+  "capital_measurement_limits": [
+    {
+      "ticker": "TSM",
+      "accession": "0001046179-26-000807",
+      "field": "shares_bn",
+      "exact_current_share_count_disclosed": false,
+      "total_dividend_twd": 181526590469.0,
+      "dividend_per_common_share_twd": 7.00000137,
+      "payment_date": "2027-01-07",
+      "treatment": "disclosed_share_reclamation_not_quantified"
+    }
+  ],
+  "limitations": [
+    "Form4资本桥仅覆盖本次新披露；不是截至本日的完整在外股数/现金对账。",
+    "已计未归属奖励转为普通股不再加一次；二级市场卖出(含sell-to-cover)不从公司现金扣款。",
+    "发行人扣留股票缴税按披露股数乘计价增加税款结算索偿代理，不改原财报现金；未声称银行实际付款或截至本日应付余额已核准。",
+    "LITE员工购股计划本次披露股数纳入稀释，但未披露购价，不虚构现金流入；属保守待核桥。",
+    "Form144仅审阅SEC头部确认售股通知类型，不把拟售数当已售或公司增发；INTC季度13F不替代完整资产负债表。",
+    "提款金额/费用和交割股册未定；未把承诺当现款，亦未把融资利息成本当零。实际融资、税务现金比例约束及奖励转换尚未完整计价，跨表决/交割合约须拦截。",
+    "限制股收回确已使普通股数微变，但本文件无精确收回股数/最新完整股册；总股息不变。不能从四舍五入每股股息伪造精确股数，量化资本桥沿用注明日期的股数，明确保留该测量限制。"
+  ]
+}

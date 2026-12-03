@@ -1,0 +1,65 @@
+file,column,meaning,unit
+candidates_<T>.csv,contract/expiry/strike/dte,合约（到期日 + 行权价）、日历日 DTE = (e − t).days,—/日期/美元/日
+candidates_<T>.csv,bid/ask/mid/p,链报价；p = 本变体的卖价（基准 = bid）,美元/股
+candidates_<T>.csv,T/N/n_ex/cross/n_events,"日历年期；(t,e] 交易时段数；剔除的财报日数；是否跨财报（§5）；跨的次数",年/日/日/—/次
+candidates_<T>.csv,h_xi/sigma_used/sigma_method,模型 B 所用 ξ 网格 h；σ_P（h ≤ 30 用 21 日预测，否则 42 日）；方法,日/年化/—
+candidates_<T>.csv,mu0…mu4/mu_base,§6 漂移情景（μ2、μ3 随 T 变；无用户估值的名字为空）；决策基准,年化连续复利
+candidates_<T>.csv,A_ex_<μ>/B_ex_<μ>,E[X|μ]，模型 A / B（p = bid，到期收盘 R1）,美元/股
+candidates_<T>.csv,A_ex_pct_<μ>/A_ex_ann_<μ>,E[X] 占 S 的 %、按 365/DTE 年化的 %,%
+candidates_<T>.csv,A_ex_base_open,次日开盘 R1 口径的 E[X|μ_base]（κ 取本股 2018 起隔夜跳空 ln E[e^ε]）,美元/股
+candidates_<T>.csv,A_mu_star/B_mu_star,盈亏平衡漂移 μ*（E[X]=0）,年化
+candidates_<T>.csv,A_g_star_1y/_2m,要求的高估幅度 g*（H = 1 年 / 2 个月）；≤ 0 表示不需要高估,小数
+candidates_<T>.csv,A_sigma_star,给定 μ_base 使 E[X]=0 的扩散波动 σ*（模型 A）,年化
+candidates_<T>.csv,A_p_assign/A_p_loss/A_cvar5,P(被行权|μ_base)、P(X<0|μ_base)、最差 5% 平均 X,概率/概率/美元/股
+candidates_<T>.csv,A_friction/A_vol_premium/A_drift_cost/A_decomp_residual,精确三项分解（E[X] = 摩擦 + 波动溢价 − 漂移成本）与残差,美元/股
+candidates_<T>.csv,A_sigma_M,模型波动 σ_M(K)：e^{−rT}C(r) 的 Black 隐含波动,年化
+candidates_<T>.csv,A_p_min/A_p_min_delta,底价 p_min（E[X]=0 的卖价）与 Δ_M = ∂p_min/∂S,美元/股/—
+candidates_<T>.csv,A_pmin_S094…A_pmin_S106,底价表：S' = S × 0.94…1.06 时的 p_min（σ_P、J、μ_base 固定）,美元/股
+candidates_<T>.csv,A_J_contrib,跳空贡献 = E[X] − 同一 V 下不加 J 的 E[X],美元/股
+candidates_<T>.csv,A_q95,S_T 的 95% 分位（μ_base）,美元
+candidates_<T>.csv,B_R_pool,§12 R_pool：模型 B、μ=0 下 ln(S_T/S) 的 99.5% 分位（含 J）,对数
+candidates_<T>.csv,spread/pass_*/cap_*/binding,§9.1 过滤与 §7 容量三项（按 20% 覆盖张数检验；MXL 按 1 张）,—/张
+candidates_<T>.csv,favorable_A/favorable_B/robust/eligible,更划算（A：E[X|μ_base]/S > δ，δ 取 §13.4 校准值，见 delta_wc/delta_status）；B 同；稳健 = A 且 B；eligible = 过滤通过且更划算,bool
+candidates_<T>.csv,delta_wc/delta_status,§9.1 赢家诅咒修正 δ（占 S 的比例）与状态（基准取 research/cc14/backtest/calibration/delta.json 的 delta_for_decisions.delta 与 status 原文；敏感性变体另写来源）,小数/—
+candidates_<T>.csv,user_rank/control_rank,用户规则、对照规则在 eligible 中的排序（§9.2）,名次
+candidates_<T>.csv,R_own/R_pool/R_stress/R_stress_source/hist_short,"§12 压力涨幅：本股 2018 起最大 N 日对数涨幅；池化 99.5% 分位；R_stress = max(R_own, R_pool)（历史 < 756 日也取 max，只加标注）；取值来源（历史 < 756 日时：R_pool 起作用写""历史不足 756 日，用池化压力""，R_own 起作用写""历史不足 756 日，已取 max(R_own, R_pool)""）；历史是否不足",对数
+candidates_<T>.csv,stress_loss_per_contract/_n20_usd/_n20_bp/stress_pass_n20,单名压力损失（每张、20% 覆盖张数）与是否 ≤ 名字预算,美元/bp
+selection.csv,status,"no_sell / ok / reduced / below_20pct。ok 由 core.select_with_stress 判定；否则按 select_limited：候选池 = 更划算且 bid、价差、OI 通过（容量按降后张数重检），n_i = min(20% 张数, 容量, floor(预算/每张压力损失))，取 n_i 最大者，并列取每张压力损失最小者、再按规则排序；容量 0 的合约不进池",—
+selection.csv,limit_binding/n_limited_pool/pass_capacity_n20/cap,降张数时起约束的是压力预算、容量还是两者；候选池大小；所取合约在 20% 张数下是否通过容量；容量,—/张
+selection.csv,literal_contract/literal_n/literal_coverage_pct,字面口径对照：只在 20% 张数下通过容量的更划算合约中取压力最小者，降到预算内最大张数（core.select_with_stress）,—/张/%
+selection.csv,stress_tested_order,按规则排序依次检验压力的合约,—
+selection.csv,d11_required_20_bp/d11_required_20_note,使该名字预算覆盖所选合约 20% 覆盖压力损失所需的 D11；所选合约在 20% 张数下容量不通过时为空（提高 D11 也做不到 20%）,bp
+selection.csv,d11_min_20_bp/d11_min_20_contract,选项 (a) 的最小所需 D11：eligible 合约（更划算且 20% 张数下过滤、容量通过）中 20% 覆盖压力损失最小者所需的 D11；D11 取此值时 core.select_with_stress 在 20% 张数下返回 ok，所选即该合约,bp/—
+decisions.csv,d11_min_20_*,选项 (a)：最小所需 D11 及其合约（用户规则名次、容量、年化 bid 收益率、20% 覆盖压力损失、年化 E[X] bp、μ*、是否跨财报、稳健）,见列名
+decisions.csv,split_*,"§11.7（v0.3）：总张数 ≤ 所选行权价一日分批上限 split_limit = max(10, 50% × 成交量) 时只用一个行权价（single_strike）；超过时才拆到 ≤ 3 个行权价、单一 ≤ 60%（ok_same_n / reduced_n），每条腿更划算且 bid/价差/OI 通过、容量按自己张数检验、压力合计 ≤ 预算；undetermined = 张数 > 10 而成交量缺失；not_applicable = 没有所选合约",见列名
+decisions.csv,backtest_evidence/bt_*,§16 第 1 条回测证据等级（有且 CI 不含 0 / 有但 CI 跨 0 / 样本不足 / 无），取与筛选规则对应的回测策略 bt_strategy（M-μ1、与 σ_P 同方法）全期年化超额的季度块 CI；bt_grade 为回测阶段原判级（含正负号），bt_all_*/bt_ex2526_* 为全期与剔除 2025–26 的数字，bt_mu2_* 为 INTC、LITE 的 μ2 机械回放,见列名
+inputs.csv,sigma_P_lognorm_*/bias_*/n_bias_*/sigma_P_adj*/sigma_sens_*/underfc_*,v0.3 smearing 修订前的 σ_P；σ_P（P）与 F1 的分段偏差比 mean(y)/mean(f)（> 1 即预测偏低，P1/P2/P3/ALL，P3 = 2025–26）与行数；σ_P × √偏差比（sigma_P_adjP3_*，双侧）；候选 σ 上下界及来源；2025–26 段低估标记（均取自 research/cc14/vol/sigma_current.csv）,年化/比/行
+inputs.csv,sigma_P_adjP3up_h21/sigma_P_adjP3up_h42,"""σ 低估""敏感性（单侧）：σ_P × √max(1, 2025–26 偏差比)，由 sigma_current.csv 的 sigma_P_* 与 bias_P_*_P3 现场计算；偏差比 < 1 时等于 σ_P，缺失时为空",年化
+gates.csv,ticker/G1…G5/evidence/confirm_by/date,§9.0 宽表：每只一行，G1–G5 为 facts 状态（pending/fail/pass/not_applicable），G?_screen 为筛选推得的状态；证据、确认人按适用闸门拼接；blocks_execution = 有未通过的阻断性闸门,—
+gates_long.csv,gate/status/screen_status/screen_note,facts 闸门长表（每只 × 每条闸门一行）+ 筛选推得的状态与说明,—
+backtest_evidence.csv,bt_*,逐名回测证据（同 decisions.csv 的 bt_*）,见列名
+inputs.csv,delta_group_<组>,同一 σ（与 σ_P 同方法）、同一期间、μ = ĝ 下该组（holding = 持仓组，control = 对照组）校准的 δ；只作敏感性（sensitivity.csv 的 delta_<组>）,小数
+calibration_used.csv,item/sigma/chosen/value/lo/hi/…,§13.4 校准中与本筛选决策相关的数字：delta（两套 σ）、delta_group（同一 σ 下持仓组、对照组、合并组的 δ，chosen = 主口径）、better_calibrated_sigma、signal_mu1_pos（可实现口径下'更划算'候选的实现）、phi,见列名
+decision_changes.csv,ticker/field/prev/cur/kind,与上一版（decisions_prev_v02.csv）逐名逐字段对照：kind = decision 为决策字段，number 为连续数字,—
+split_plan.csv,leg/contract/n_contracts/share_of_total/…,§11.7 拆分的逐腿明细：张数、占比、各项过滤、每张与合计压力、E[X]、底价、单次挂价、改价阶梯、分批,见列名
+split_plan.csv,mu_star_A/mu_star_B,该腿的盈亏平衡漂移 μ*（E[X]=0）：模型 A 与模型 B（取自 candidates_<T>.csv 的 A_mu_star、B_mu_star）,年化
+stress_limits.csv,d11_min_20_*,同 selection.csv 的 d11_min_20：选项 (a) 的最小所需 D11 与合约,bp/—
+stress_limits.csv,d11_required_20_pick_bp/pick_reachable_20,所选（限额内）合约按 20% 覆盖所需 D11；所选合约在 20% 张数下容量不通过时为空（不可达）,bp/bool
+stress_limits.csv,opt_a_all_*,组合口径的选项 (a)：D11 = A、B 层各名字 d11_min_20 的最大值时，各名字按 §9.2 在 20% 张数下所选合约、张数、状态与压力损失,bp/—/张/美元
+decisions.csv,model_conclusion/gate_status/conclusion,模型结论、闸门状态（pending/fail）与合并结论分列,—
+decisions.csv,contract_kind,终选 = 用户规则终选；参考 = 无终选时过滤通过的最高年化 bid 收益率合约（数字只作参考）,—
+decisions.csv,"ex_<A|B>_<μ>_{usd_sh,pct,ann_pct,usd_total,bp,bp_ann}",E[X]：每股、占 S%、年化%、按张数合计美元、占 13F bp、年化 bp,见列名
+decisions.csv,d11_required_20_bp_top,用户规则首选合约在 20% 覆盖下所需 D11（仅作第二参考；选项 (a) 的最小值见 d11_min_20_bp）,bp
+pmin_tables.csv,S_mult/S_prime/p_min/p_min_tick_up/delta_M,底价表 S' = S × 0.94…1.06,—/美元/美元/美元/—
+threshold_tables.csv,S_ratio/remaining_sessions/B_max,阈值表：行 S/S_entry，列 剩余交易日，格 B_max（向下取整；NaN = 不买回）,—/日/美元
+sensitivity.csv,variant,"base、p_mid、p_bid_minus_tick、delta_zero（δ = 0；基准 δ ≠ 0 时才列）、delta_hi（δ 取校准 CI 上界）、delta_holding / delta_control（δ 取同一 σ 下持仓组 / 对照组的校准值；与基准相同时不列）、delta_F1（δ 取 F1 校准值）、sigma_F1…F7、sigma_IV30ex、sigma_F1_delta（σ 与 δ 都用 F1）、sigma_P_lognorm（v0.3 修订前 σ_P）、sigma_P_adjP3up（""σ 低估""敏感性，单侧：σ_P × √max(1, 2025–26 偏差比)）、sigma_P_adjP3（双侧对照：σ_P × √2025–26 偏差比，偏差比 < 1 时调低 σ）、sigma_sens_hi（候选 σ 上界）、jumps_own、require_B",—
+sensitivity.csv,delta_wc/sigma_h21/status_changed_vs_base/contract_changed_vs_base,该变体的 δ、h21 σ；选约状态、所选合约是否与基准不同,—
+sensitivity.csv,max_ex_pct_base_bso,bid、价差、OI 通过且容量 ≥ 1 的合约中最大 E[X|μ_base]/S（与 δ 无关；δ 不低于它时降张数候选池为空）,%
+sensitivity.csv,n_eligible/n_limited_pool/select_status/select_contract/select_n,更划算且过滤通过（容量按 20% 张数）；更划算且 bid、价差、OI 通过、容量 ≥ 1（降张数候选池）；选约结果,张/—
+sensitivity.csv,top_*,该变体下用户规则首选（更划算且过滤通过）的数字,见 candidates
+sensitivity.csv,ref_*,基准参考合约（过滤通过者中年化 bid 收益率最高的合约，不看模型）在该变体下的 E[X]%、μ*,%/年化
+decisions.csv,user_top_*,用户规则首选（压力检验前）按 20% 覆盖张数的数字，对应 §9.2 选项 (a),见列名
+stress_limits.csv,*_top/*_pick/*_ref,top = 用户规则首选；pick = 压力限额后所取合约；ref = 过滤通过者中年化 bid 收益率最高,美元/bp
+portfolio_stress.csv,set/scope,合约集合（final_limited / final_split（§11.7 下单腿：单一行权价或拆分）/ option_a_all20 / user_top_20 / max_yield_20）与层级（name / portfolio / window）,—
+portfolio_stress.csv,set_D11_bp/loss_pct_set_D11,该集合对应的 D11（option_a_all20 为组合口径选项 (a) 的 D11，其余为默认 25 bp）与窗口损失占该 D11 的 %,bp/%
+portfolio_sim.csv,p_gt0/median/q05/worst/mean,ΣX 的 P(>0)、中位数、5% 分位、最差、均值（美元与 13F bp）,概率/美元/bp

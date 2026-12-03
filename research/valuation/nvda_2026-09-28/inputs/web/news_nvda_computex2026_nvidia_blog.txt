@@ -1,0 +1,110 @@
+URL: https://blogs.nvidia.com/blog/nvidia-gtc-taipei-computex-2026-news/ | Published: 2026-05-21T16:00:17Z (keynote entry dated Sunday 2026-05-31 8:00 p.m. PT = 2026-06-01 Taipei; page modified 2026-06-10) | Retrieved: 2026-09-28T05:41:38Z
+Source: NVIDIA Blog (official), 'NVIDIA GTC Taipei at COMPUTEX: Live Updates'. Excerpt: keynote entries + MGX/Vera Rubin production entry + May 27 press remark; text extracted from HTML, no edits.
+----------------------------------------------------------------------
+Monday, June 1, 7:35 a.m. PT 🔗
+NVIDIA MGX Scales AI Factories With NVIDIA Vera Rubin, 800 VDC and a Growing Global Ecosystem
+At GTC Taipei, NVIDIA and more than 80 NVIDIA MGX partners are advancing modular, MGX-ready AI factory infrastructure spanning systems, power and cooling.
+AI factories are becoming the engines of agentic AI, where reasoning models, long-context inference and AI-to-AI workflows demand more performance, efficiency and resiliency at production scale.
+To help builders meet that demand, NVIDIA is expanding NVIDIA MGX , the open modular reference architecture for AI factories, with the third-generation MGX rack design for the NVIDIA Vera Rubin platform, MGX-compatible 800 volts direct current (VDC) power infrastructure and a global ecosystem.
+A Modular Foundation for AI Factories
+MGX spans single-node servers, rack-scale systems, POD-scale deployments and full data center infrastructure, giving manufacturers a common foundation for building accelerated systems faster and with less engineering effort.
+The architecture supports Arm- and x86-based systems, uses open standards such as PCIe, and is designed to remain compatible across current and future generations of GPUs, CPUs, DPUs and networking technologies. NVIDIA has also contributed the MGX rack-scale design to the Open Compute Project , helping broaden adoption across the data center industry.
+Vera Rubin Brings MGX to the Rack-Scale Era
+Announced today, NVIDIA Vera Rubin is in production , with MGX delivering five purpose-built rack-scale systems designed for modern agentic AI workloads.
+The third-generation MGX rack architecture combines modular, cable-free, hose-free and fanless compute and NVIDIA NVLink switch trays with dynamic power steering, intelligent power smoothing and 100% liquid cooling engineered for 45-degrees-Celsius warm-water inlet temperatures.
+Those rack-level advances also align with NVIDIA DSX, the AI factory-scale platform for design, simulation and operations. MGX provides a common physical foundation for scale-up rack domains and disaggregated inference designs, while DSX reference designs, simulation technologies and operations software help builders plan, validate and operate complete AI factories across compute, networking, storage, power, cooling and controls.
+800 VDC Creates an Upgrade Path for AI Factory Power
+As AI factories scale, operators need more compute performance from the same physical and power footprint.
+NVIDIA 800 VDC power architecture helps address that shift by reducing conversion stages, moving direct-current power closer to the rack and supporting higher-density accelerated computing.
+For existing and in-progress facilities built around alternating current (AC) distribution, MGX-compatible 800 VDC power racks provide a practical bridge to hybrid AC and 800 VDC designs. That upgrade path helps protect current land, power and shell investments while preparing AI factories for future rack-scale compute capability.
+In NVIDIA Vera Rubin NVL72 systems, the Intelligent Power Smoothing feature helps cushion the steep load swings created by large, synchronized AI workloads. This capability addresses a growing challenge in power delivery as AI factories scale. Learn more about the power-stabilization principles behind this work in this paper .
+[...]
+Sunday, May 31, 8:00 p.m. PT 🔗
+Live Updates From the GTC Taipei Keynote
+Hear from NVIDIA founder and CEO Jensen Huang live on stage at Taipei Music Center.
+‘AI Is Now a Profit Generator. AI Is Now a GDP Generator,’ NVIDIA CEO Jensen Huang Tells GTC Taipei at COMPUTEX
+NVIDIA founder and CEO Jensen Huang touched down in Taipei and hasn’t stopped moving.
+Night markets with the partners building the world’s AI infrastructure. Dinner with the CEOs whose companies run on NVIDIA’s platform. A new campus unveiled in the region that manufactures the chips powering the AI economy.
+Everywhere Huang went this week, the ecosystem was there — and today, they all came together at Taipei Music Center for the keynote. Huang thanked them all, from the CEOs filling the room to the fruit vendor he met at a night market, as a wall of partner logos filled the screen.
+“AI is now a profit generator. AI is now a GDP generator,” Huang told an audience gathered in person and across more than 70 watch parties throughout Taiwan.
+For three years, the question was whether AI would be useful. Generative AI answered yes. Reasoning models made it capable. Agents are making it work — autonomously, continuously, at scale.
+“Useful AI has arrived,” Huang reported, with platforms like GitHub already seeing developer commits nearly triple in the first few months of 2026.
+And that’s made those at the center of that surge more valuable than ever, Huang said.
+AI Factories Become the New Infrastructure
+Tokens are now profitable units of revenue, Huang said — and AI companies are racing to build more AI factories, driving compute demand in Taiwan to new highs.
+“Ultimately, our customers don’t want to buy computers, they want to build AI factories,” he said.
+NVIDIA DSX is NVIDIA’s AI factory framework for infrastructure builders: DSX MaxLPS delivers 40% more GPUs within the same power budget, and DSX OS is open source and extensible.
+“The world is racing to build AI factories, the largest infrastructure build out in human history … because compute is revenues,” Huang said, ticking through work with partners including CoreWeave, Nebius, Nscale, NAVER Cloud, Yotta, Firmus, Indosat, GMI and more. “Each one of these companies are serving regional as well as global customers,” Huang said. “Incredible companies, incredible opportunities.”
+Huang argued that in the age of AI factories, compute is revenue — every token produced is profitable — making performance per watt, reliability and the long lifetime of these systems the core financial levers, not just technical specs: “If you have 1 gigawatt of power, then throughput per watt is revenue … Choosing the wrong architecture just because the chips are cheaper doesn’t make sense — compute is revenue.” “The more you buy, the more you make,” Huang said.
+NVIDIA Vera Rubin in Full Production
+Huang then announced NVIDIA Vera Rubin is ramping into full production .
+“The supply chain we created for Vera Rubin is twice as large as Grace Blackwell,” he said. “We need it all to support the demand.”
+The five-rack platform — NVIDIA Vera Rubin NVL72 systems, NVIDIA Vera CPU, NVIDIA Groq 3 LPX, NVIDIA Spectrum‑6 SPX Ethernet racks and NVIDIA Vera BlueField‑4 STX storage — is being ramped by hundreds of NVIDIA supply chain ecosystem partners — 150 in Taiwan alone — across 350+ factories and 30 countries.
+“NVIDIA’s ecosystem spans all the way upstream to our supply chain here in Taiwan, where it all begins, and downstream all the way to data centers and eventually to end users,” Huang said, calling Taiwan “the richest ecosystem, the world’s best supply chain ecosystem.”
+The ramp now spans AI clouds, on‑premises data centers, and industrial and enterprise deployments.
+On stage, Huang walked past a full stack of next‑generation systems — Vera Rubin NVL72 systems, a liquid‑cooled Vera CPU rack, Vera BlueField‑4 STX storage and security systems, Grok 3 LPX low‑latency inference trays and Spectrum‑X Ethernet Photonics networking — underscoring how NVIDIA’s latest hardware is designed as a single, tightly integrated AI factory platform.
+Spectrum-X Ethernet Photonics — the world’s first 200Gb/s SerDes Ethernet switch with co-packaged optics, built for million-GPU AI factories, is now in production, with CoreWeave, Lambda and Oracle Cloud Infrastructure among the first ecosystem partners and adopters.
+NVIDIA Vera CPU — a CPU built for the age of AI — delivers 88 cores, 1.2TB/s of LPDDR5X bandwidth and a 3.6TB/s on‑chip fabric with no chiplet boundaries, plus 10 instructions per clock for world‑class single‑thread performance.
+“We created CPUs for humans in the past … There will be billions of agents, and these agents are going to be using the CPUs with very little patience,” Huang said, explaining why Vera is designed as “a CPU for agents.”
+NVIDIA Vera BlueField-4 STX handles security at the silicon level. NVIDIA DOCA Argus cuts threat detection from minutes to milliseconds; DOCA Vault secures AI data at rack scale.
+Agents Get Their Runtime
+Huang cast agents as the next great computing opportunity.
+That shift, he argued, creates a new CPU market that “never existed before,” driven by autonomous agents running continuously, orchestrating tools and data.
+This “application pattern, the computing pattern of the next decade,” Huang said, is something every company will run, with agents becoming a foundational layer of their infrastructure.
+NVIDIA is aiming to capture that opportunity with the NVIDIA Agent Toolkit — a full‑stack runtime for building, deploying and securing autonomous agents across the enterprise.
+The toolkit combines large language models, an agent harness and an enterprise‑grade runtime so companies can “run agents safely” and “build agents for our own workloads” on top of the NVIDIA AI platform.
+Huang pointed to chip design as one of his favorite use cases for agents, highlighting NVIDIA’s work with Cadence on a chip‑design “super agent.”
+By orchestrating register-transfer-level generation, testbench creation, regression testing and debug, the Cadence-NVIDIA verification agent runs hundreds of simulations and formal checks automatically.
+“What once took weeks now takes hours,” Huang said, with verification cycles now “over 40 times faster.”
+Huang announced Nemotron 3 Ultra , NVIDIA’s new 550‑billion‑parameter mixture‑of‑experts model — a smaller, smarter frontier‑intelligence model that delivers up to 5x faster inference and is about 30% cheaper to run than today’s leading open models.
+“We’re dedicated to building open models for the world, so you can take all of it, add to it, make it even better, make it yours,” Huang said.
+Agent skills tapping NVIDIA CUDA‑X libraries — including cuDF, cuOpt, AI‑Q, NeMo, PhysicsNeMo and CUDA‑Q — are now accessible to agents everywhere. These verified NVIDIA agent skills are available in the Claude Code plug‑in marketplace, as well as the Hermes Skills Hub, so agents can call high‑performance CUDA‑accelerated capabilities as tools.
+NVIDIA OpenShell is the secure runtime for these autonomous agents. It provides individual sandboxes for agent operations, centralized policy enforcement and a governance management gateway, and runs on major enterprise platforms including Ubuntu, Windows and Red Hat OpenShift.
+And this isn’t just cloud infrastructure. The agent runtime is landing on enterprise servers, workstations and laptops.
+Computers, Reinvented
+Forty years of personal computing led here. NVIDIA and Microsoft are reinventing the PC for the age of personal agents — from the data center to the desk.
+Huang traced the arc from the original Windows PC ecosystem to today’s agentic era, arguing that the same kind of platform shift is now happening for AI.
+The new PC, he explained, layers large language models and an agent runtime on top of the traditional operating system, so users can talk to an autonomous assistant that can see, understand and act on their behalf across files, apps and the web.
+Huang announced NVIDIA RTX Spark , which brings 1 petaflop of AI performance to slim Windows laptops and compact desktops.
+Built with MediaTek and running Microsoft Windows, it powers the first PCs purpose‑built for personal agents — always on, always local.
+Huang described RTX Spark as “everything we’ve learned over 33 years distilled into one chip,” pairing an NVIDIA Blackwell RTX GPU with 6,144 CUDA cores and 1 petaflop of AI performance with a custom 20‑core Grace CPU “built in partnership with MediaTek, fused by NVLink.”
+He held up the new chip, calling it “the most amazing chip the world has ever built,” and emphasized that “100% of NVIDIA’s software stack runs here” — from digital biology to seismic processing — to power a new generation of Windows PCs designed for personal agents.
+Adobe is rearchitecting Photoshop and Premiere from the ground up for RTX Spark, delivering 2x faster AI and graphics performance.
+Huang explained that Adobe has “re‑engineered the architecture, the core of Adobe Photoshop and Premiere” for RTX Spark and will release these versions “twice as fast,” adding that they’re also designed to be agent‑friendly.
+“This is the first across‑the‑lineup PC reinvention in forty years,” he said .
+Huang then unveiled a new lineup of Windows machines built for agents — laptop, desktop and deskside supercomputer — and walked the audience through how they fit together.
+First came RTX Spark-powered laptops designed, as he put it, “for creating, for gaming, for agents” with personal AI running locally.
+Then he moved to the desktop “personal agent” box, a compact Windows machine meant to sit at home and run continuously. “This agent could run 24/7, meter free,” Huang said. “You could download your agent. You could raise your lobster in here. This is your claw, it’s running all the time, no meter anxiety, and it’s yours ”
+It’s designed as an always‑on personal AI hub that gets smarter over time as models like Nemotron 3 Ultra — and future generations — roll out.
+Finally, he introduced NVIDIA DGX Station for Windows — a deskside AI supercomputer with tens of petaflops of AI performance and hundreds of gigabytes of memory for developers who want an entire AI factory’s worth of compute next to their desk.
+Over time, Huang said, “there’s actually an AI supercomputer in your house … these in time become a lot more like R2‑D2 to you, more like C‑3PO to you, than it feels like a PC to you.”
+Together, he argued, these systems mark a shift as significant as the reinvention of the phone into the smartphone.
+“This is the beginning of that journey … a new line, a new beginning,” Huang said, noting that every generation of NVIDIA architecture will include a desktop, laptop and workstation, and that “100% of the world’s PC industry has joined us to reinvent the PC.”
+AI Enters the Physical World
+AI is moving into factories, vehicles, hospitals and the physical systems that run the world. Huang described this as the frontier of physical AI — where agents don’t just read and write text, but perceive, reason and act in the real world.
+The NVIDIA Cosmos 3 omnimodel — a world foundation model built on a mixture‑of‑transformers architecture — is designed to understand and simulate the physical world from any perspective, first‑ or third‑person.
+Huang explained that while language models are trained on text written from a human point of view, robots need data from their own perspective, making physical AI “one of the hardest data problems” in computing.
+Cosmos 3 tackles that by learning from teleoperation, simulation and re‑projected third‑person video, and arrives at the frontier across benchmarks in vision reasoning, world simulation and action generation.
+Cosmos 3 ships with an extensive open source toolkit that streamlines the full pipeline — from data generation and simulation to training and validation — so developers can build robots and autonomous systems that can, as Huang put it, “understand and reason about the physical world, generate it, simulate it in the loop and even be the policy itself.”
+Huang described how NVIDIA DRIVE Hyperion — with NVIDIA Halos OS — is becoming a global platform for autonomous vehicles (AVs), with major automakers and mobility services adopting the stack across regions. He said DRIVE Hyperion‑equipped vehicles would connect into mobility services that already represent “approximately 97% of the world’s mobility services,” positioning NVIDIA’s AV platform as a common foundation for robotaxis and intelligent fleets worldwide.
+NVIDIA introduced Alpamayo 2 Super , an open AV reasoning model built to understand complex driving scenes and support end‑to‑end decision‑making.
+Alpamayo 2 is paired with AlpaGym, a closed‑loop reinforcement learning framework for AV policy training, and OmniDreams, which can generate photorealistic driving scenarios, enabling developers to train and validate self‑driving systems in simulation before they ever hit the road.
+For robotics research, the NVIDIA Isaac GR00T Reference Humanoid Robot is the first open humanoid robot reference design built on NVIDIA Jetson Thor and the NVIDIA Isaac GR00T open development platform.
+The Full Stack Is Shipping
+Huang ended by declaring that “the computer industry has been completely changed in the last six months,” Huang said. He described a single agentic computing pattern that will “repeat over and over and over again”: an agent that is a model, wrapped in a harness that uses tools with skills and runs in a runtime.
+That runtime might live in the cloud, on premises, on a PC or in a robot, but “the computing pattern is exactly the same for all of them.” Companies will “use different harnesses” and “different models,” improve them for proprietary use and even “create sub‑super agents” they can rent to others, all built on the NVIDIA Agent Toolkit — “a wonderful way for all of you to engage AIs.”
+In that world, he said, Vera Rubin is already “in full production,” not just a GPU but “an entire disaggregated, distributed agent processing system,” built to run agents where Grace Blackwell was built to process AI, particularly inference.
+NVIDIA, he said, has “really become an infrastructure company, not just a GPU company, not just a systems company, but an infrastructure company to help you generate the maximum revenues, the maximum profit, and to get there as soon as possible.”
+At the same time, CPUs themselves are changing. “The agent world, this new way of doing computing, where you build CPUs now for agents, not for people,” he said.
+And with NVIDIA and Microsoft creating “a whole new line of PCs” for agents — “this is a new beginning” — the same agentic processing pattern will “run on all kinds of devices” from PCs to robots, satellites, base stations and factories — in the cloud, on premises, at the edge.
+“This agentic computing pattern will be replicated in computers all over,” Huang said. “How we think about the personal computer will very likely change.”
+He closed by turning back to the people who build it all. “I want to thank all of you for your partnership, your friendship. We couldn’t be here without everything that we do together,” Huang told the audience.
+As the keynote ended, Huang queued up an animated recap: an AI robot gets a text — “party at the night market” — and sets off into Taipei’s night markets, a swarm of robots wandering the streets as the story of useful, agentic AI Huang had just laid out spills out from the data center into the city that builds it.
+Find all NVIDIA GTC Taipei at COMPUTEX announcements in the online press kit .
+[...]
+Wednesday, May 27, 10 a.m. PT
+NVIDIA and Quanta Computer — Ramping the Infrastructure of AI
+Wednesday evening in Taipei, Huang and his family dined with the Quanta Computer team, including founder and chairman Barry Lam and vice chairman and president C.C. Leung — celebrating years of partnership manufacturing the infrastructure of AI.
+Prompted by a question from the assembled press, Huang gave a glimpse into the remainder of 2026: “The second half of this year is going to be very, very busy with Grace Blackwell, Vera Rubin, and we have a surprise new product that we haven’t told anyone about yet.”
+Stay tuned. More details, alongside the work of NVIDIA’s rapidly growing Taiwan ecosystem, will be on full display at GTC Taipei in just a few days.
+“Taiwan has grown significantly over the years, and so we thought that it would be great to celebrate our ecosystem here,” said Huang, commenting on GTC’s return to Taipei. “Many years ago we had 10 partners, and then five years ago maybe 50 partners. Now we have 150 partners, and so it’s good that we celebrate our ecosystem.”

@@ -1,0 +1,31 @@
+ticker,first_valid_date,exchange,currency,note
+BE,2018-07-25,NYSE (NYSE),USD,first_valid=yfinance 首条价格（上市首日）
+TEM,2024-06-14,NASDAQ (NasdaqGS),USD,first_valid=IPO 首个交易日（yfinance 首条价格；Yahoo firstTradeDate=2024-06-14）
+AXTI,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+FORM,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+WDC,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）；2025-02-24 SanDisk 分拆（每 3 股 WDC 派 1 股 SNDK）：yfinance 记为 1.323 的拆股，分拆前 close/open/high/low/adj_close 全部除以 1.323；close_raw 恢复实际成交价（2025-02-21 为 68.71）。该日收益：close -5.61%、close_raw -28.66%（机械下跌）；比例隐含 SNDK 参考价 50.33，与 SNDK 前一日附权交易收盘 50.37 相符，即 Yahoo 按标准分拆法调整，close 在该日是分拆后 WDC 自身的收益，不失真；持有人（WDC + SNDK/3）当日总值收益 -5.08%，差 -0.53% 来自 SNDK 当日从 50.37 跌到 48.60，这部分不在 WDC 序列里；扩散样本剔除该日（common.EXTRA_EXCLUDED）
+ENTG,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+MRVL,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+MXL,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+MU,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+HBM,2016-01-04,NYSE (NYSE),USD,first_valid=抓取起点（此前已上市）；Hudbay Minerals 纽交所美元线（Yahoo HBM，币种 USD）；多伦多 HBM.TO 为加元线，不用
+INTC,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+NBIS,2024-10-21,NASDAQ (NasdaqGS),USD,first_valid=2024-10-21 纳斯达克复牌（Nebius Group，原 Yandex N.V.）；本次 yfinance 返回的历史从 2024-10-21 开始，不含 Yandex 旧价；仍固定 first_valid，以防 Yahoo 日后补回旧价
+LITE,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+CBRS,2026-05-14,NASDAQ (NasdaqGS),USD,first_valid=IPO 首个交易日（yfinance 首条价格；Yahoo firstTradeDate=2026-05-14）；Cerebras Systems
+NVDA,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+GOOGL,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+TSM,2016-01-04,NYSE (NYSE),USD,first_valid=抓取起点（此前已上市）
+CRWV,2025-03-28,NASDAQ (NasdaqGS),USD,first_valid=IPO 首个交易日（yfinance 首条价格；Yahoo firstTradeDate=2025-03-28）
+AMD,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+QCOM,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+TXN,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+AVGO,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+AMAT,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+LRCX,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+KLAC,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+ADI,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+MCHP,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+ON,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+NXPI,2016-01-04,NASDAQ (NasdaqGS),USD,first_valid=抓取起点（此前已上市）
+SPY,2016-01-04,NYSEArca (NYSEArca),USD,first_valid=抓取起点（此前已上市）

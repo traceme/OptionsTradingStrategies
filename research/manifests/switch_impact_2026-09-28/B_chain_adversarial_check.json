@@ -1,0 +1,27 @@
+{
+ "confirmed": true,
+ "disputed": [
+  {
+   "claim": "机制第 5 点称“变化的文件只喂给一个锚点”（RF2-11）；signals_daily.csv 的 cited_in 只列了 verify_doc_numbers 的 S0.6-1/S2.3-1/RF2-10。",
+   "evidence": "这一说法只在“直接读取”的意义上成立。考虑传递路径就不成立：src/strategy/capacity_snapshot.py 第 217 行读 signals_daily，第 273–277 行用 TSM 最后一行的 iv30_pct_252obs 写 K_state_snapshot.csv 的 iv30_pct 列；这一列又被 verify_doc_numbers.py 第 620 行的锚点 S12.1 读取，也对应 STRATEGY 第 905 行“有历史的 5 只自身百分位”。我用副本文件照 capacity_snapshot 的逻辑模拟了 TSM 的 iv30_pct，四种情形：(1) MAIN 现状：“无历史（真实IV止于 2020-12-02）”；(2) 已切换、B 链不重跑：“66（2020-12-02，近252个真实观测）”；(3) 已切换、build_signals 原样重跑：“39（2026-09-25，…）”；(4) 已切换、加 opt3 过滤后重跑：“66（2020-12-02，…）”。结论：只要重跑 capacity_snapshot，B 链输出就会影响 S12.1。K 代理的百分位门槛补丁在各种情形下都需要。"
+  },
+  {
+   "claim": "build_signals.py 第 95 行的过滤条件 source_used != 'cboe_snapshot' 被称为“根因”修复；加上它之后切换对正本文档没有影响。",
+   "evidence": "这个过滤只是划定范围，没有修复缺陷。缺陷在 add_percentiles（build_signals.py 第 116–127 行）：百分位按观测数开窗，窗口横跨 2020-12 到 2026-09 的空档。另外 capacity_snapshot 用主表的 real_last 判断“有历史”。加了过滤，K 的 TSM 单元格仍会变成“66（2020-12-02）”（见上一条模拟），所以正本 S12.1 仍需 K 端修复。此外，“15 个输出与 ctrl 逐字节一致”只对不改第 536 行文字的版本成立：它推荐的第 536 行说明文字修改会改变 S_signals.md，而 opt3 验证时没有加这处改动。"
+  },
+  {
+   "claim": "verify_phaseB1.py 第 84–88 行只用 INTC 的主表 iv30。",
+   "evidence": "不准确，但不影响结论：第 105–110 行还用主表 MU 的 iv30 重算 pct252，第 123–125 行拿它与 signals_daily 比对。MU 在主表中未变。"
+  }
+ ],
+ "extra_findings": [
+  "独立全树比对：我按 git blob 哈希计算了两个副本的全部 15,929 个文件（含 gitignore 的 raw/），对照 MAIN HEAD e728d55，未修改的新增文件对照 MAIN 工作区。ctrl 与 HEAD 的差别只有两类：3 个 V_status 文件的 generated_at，2 个 .gz 的 gzip 头 MTIME（解压后 sha256 三方一致）；此外是代理自己写的 .impact_B_T1 与 src/strategy/_vdn_mainsnap.py。switch 与 ctrl 恰好相差 18 个文件：build_iv_master 写的 6 个、build_signals 写的 9 个、只差时间戳的 3 个。没有漏报的改写文件，没有被删除的文件，data/aux 未动。复核结束后再次哈希，两个副本的内容和 mtime 都没有变化。",
+  "逐格复核（代码是我自己写的）：主表只有 2026-09-25 的 12 行变化（另外 iv_call_25d_source 和 iv_put_25d_source 这两列也变了，报告没有单独列出）；signals_daily 只新增 (2026-09-25, TSM) 一行，共同行 0 格变化；S_signal_stats 16 格、S_trigger_freq 11 格、S_coverage 7 格、S_earnings_domination 38 格；pooled 相关最大差 0.00025，by_ticker 最大差 0.0214；opt3 的 15 个输出与 ctrl 逐字节一致。数值都与报告相符。",
+  "文档核对重做：用 MAIN 在 12:04 的 verify_doc_numbers.py，加上 12:04 的 RF/STRATEGY，在 scratchpad 搭了一个假根目录（副本数据用只读符号链接接入，同级 Codex 目录也链接上）。ctrl 的 paths-STRATEGY 通过，说明报告里这一项失败确实只是副本位置造成的。switch 相对 ctrl 唯一的差别是 RF2-11（找不到：2019–20 的 173 天）。RF2-11 的备选锚点口径（signals_daily 中 TSM 2021 年之前的行数）在两个副本都是 172。备选 2/2 的模板字符串实测可以运行，ctrl 下输出与原文相同。",
+  "备选路径（不加过滤、原样重跑）没有覆盖 build_signals.py 第 536 行的 S_signals.md §1 文字：“日期集 = … DoltHub iv_current + 95 个链插值日”。切换后日期集还多了 1 个 Cboe 快照行，这句会变得不完整。另外 TSM 这一行的 iv30_pct 为 38.95，是跟 2019–20 的观测比出来的，没有意义；重跑 capacity_snapshot 后它会原样进入 K_state，显示为“39”。",
+  "潜在问题：如果以后把每日 cboe_snapshot 行并入主表：不加过滤，TSM 的百分位在前约 252 个新观测内会把 2019–20 和 2026 的数据混在一起比；加了过滤，B-1 面板永远看不到这些行。真正的根因修复是在 add_percentiles 里限定日历窗口，例如要求此前 365 天内至少 60 个观测，与 K 补丁的门槛相同。这样做之后 S_signal_stats 的 TSM n 仍是 173，所以 RF2-11 仍需按备选 1/2 改口径。",
+  "data/options/premium_panel_dolthub.csv 与 premium_panel_peers.csv 在冻结清单 inputs_2026-09-28.json 里，而 B 链重跑会覆盖这两个文件，没有防覆盖保护。这次字节相同，所以 verify_inputs 不受影响。另外 CLAUDE.md §5 禁止在 MAIN 原地重跑 src/phaseB*，所以 MAIN 实际能走的路径是“不重跑”。如果只改 build_signals.py 第 536 行的文字而不重跑，MAIN 的 S_signals.md 会与生成它的脚本对不上。",
+  "本次复核的脚本与结果放在 /private/tmp/claude-501/-Users-mac-projects-InvestmentAround-OptionsTradingStrategies/72047cfe-9e33-4343-b234-8904f00d5522/scratchpad/advB/：treehash.py、cellcmp.py、ctrl.tsv、switch.tsv、opt3.tsv、vdn_ctrl.log、vdn_switch.log，假根目录为 v_ctrl/ 与 v_switch/。MAIN 和两个副本都没有写入。"
+ ],
+ "summary": "核心结论成立，但有三处偏差：两处与 K 链的交叉影响，一处小的不准确。\n\n成立的部分：\n- ctrl 重跑逐字节复现 MAIN，只差 generated_at 和 gzip 头时间戳。\n- switch 相对 ctrl 的净效应是 build_iv_master 的 6 个文件，加 build_signals 的 9 个 TSM 相关输出。全部来源于 signals_daily 新增的一行 (2026-09-25, TSM)，所有 B1、B2 结果字节一致。\n- 代码行号所述的机制成立。\n- 在直接读取层面，只有 RF2-11 从通过变为失败；我用 MAIN 当前的核查脚本和文档独立重跑，结果相同。\n- opt3 的一行过滤能让 build_signals 的 15 个输出与 ctrl 逐字节一致。\n\n偏差：\n1. 报告漏了一个下游消费方：signals_daily 还经 capacity_snapshot.py 进入 K_state_snapshot.iv30_pct，再进入 STRATEGY §12.1 的锚点 S12.1。切换后只要重跑 K，TSM 就会显示 66 或 39，而不是“无历史”。这与 B 链是否重跑、是否加过滤都无关。\n2. 所以那行过滤不是根因修复，也不能让正本文档不受影响。真正的缺陷是 add_percentiles 按观测数开窗、跨越了 2020 到 2026 的空档，K 端的百分位门槛补丁无论如何都需要。\n3. verify_phaseB1 除了 INTC 还用了 MU 的主表 iv30，但 MU 未变，不影响结论。\n\n另外，不重跑时的第 536 行文字修改建议不完整，冻结清单里的 premium_panel 会被 B 链重跑覆盖，详见 extra_findings。"
+}

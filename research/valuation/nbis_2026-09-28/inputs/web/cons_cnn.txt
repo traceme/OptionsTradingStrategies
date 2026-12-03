@@ -1,0 +1,26 @@
+https://production.dataviz.cnn.io/quote/forecast/NBIS and https://production.dataviz.cnn.io/quote/analystratings/NBIS (XHR JSON behind https://www.cnn.com/markets/stocks/NBIS) | retrieved 2026-09-28T06:42:08Z and 06:42:09Z (UTC) via curl; page HTML https://www.cnn.com/markets/stocks/NBIS retrieved 2026-09-28T06:45:43Z (UTC) via curl
+As-of: 'last_updated' fields in payloads (forecast 2026-09-09T08:02:47Z; ratings 2026-09-02T08:08:23Z). Forecast section itself names no vendor; page footer credits FactSet (quoted below). Server-rendered HTML shows the section shell with 'temporarily unavailable' placeholder (values are filled by the XHRs).
+
+=== XHR https://production.dataviz.cnn.io/quote/forecast/NBIS (verbatim) ===
+[{"symbol": "NBIS", "current_stock_price": 237.33, "high_target_price": 415.0, "median_target_price": 288.0, "low_target_price": 144.0, "percent_high_price": 74.86200648885517, "percent_median_price": 21.350018960940456, "percent_low_price": -39.32499051952977, "last_updated": "2026-09-09T08:02:47.752963+00:00"}]
+
+=== XHR https://production.dataviz.cnn.io/quote/analystratings/NBIS (verbatim) ===
+[{"symbol": "NBIS", "num_of_analysts": 20, "num_of_buys": 13, "percent_buys": 65.0, "num_of_holds": 6, "percent_holds": 30.0, "num_of_sells": 1, "percent_sells": 5.0, "last_updated": "2026-09-02T08:08:23.186207+00:00"}]
+
+=== PAGE HTML: NBIS Forecasts section shell (verbatim text nodes) ===
+NBIS Forecasts
+Facts
+analyst rating
+buy
+hold
+sell
+We're sorry, but this
+information is
+temporarily unavailable.
+1-year stock price forecast
+NBIS Competitors
+Facts
+Insights
+
+=== PAGE HTML: footer attribution (verbatim excerpt) ===
+Most stock quote data provided by BATS. US market indices are shown in real time, except for the S&P 500 which is refreshed every two minutes. All times are ET. Factset: FactSet Research Systems Inc. All rights reserved. Chicago Mercantile: Certain market data

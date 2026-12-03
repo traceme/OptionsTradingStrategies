@@ -1,0 +1,76 @@
+{
+  "ticker": "HBM",
+  "name": "Hudbay Minerals",
+  "config_version": "2026-09-28 初始配置（基础设施搭建者按 E 报告 §2 生成；情景参数为占位〔假设〕，待个股分析师复核）",
+  "valuation_date": "2026-09-25",
+  "price_source": "data/prices_close.csv",
+  "adr_ratio": 1,
+  "shares": {
+    "basic": "yf_implied",
+    "items": []
+  },
+  "bridge": {
+    "auto_from_yf": true,
+    "exclude_auto": [],
+    "items": []
+  },
+  "lens_a": {
+    "metric": "ev_ebitda",
+    "window_days": 756,
+    "min_denominator": 0.0,
+    "history_start": null,
+    "notes": "E 报告未覆盖 HBM；铜矿常用 EV/EBITDA；yfinance 无远期 EBITDA，视角 A 用 EV/TTM EBITDA（经营利润 + 折旧摊销），W = 756（周期股，参照 E 报告对 MU 的 3 年窗口）"
+  },
+  "lens_b": {
+    "metric": "pe_fwd",
+    "period": "ntm",
+    "growth_source": "eps",
+    "growth": "fy2_over_fy1",
+    "method": "regression",
+    "peers": [
+      "FCX",
+      "SCCO",
+      "TECK",
+      "ERO",
+      "LUN.TO",
+      "FM.TO"
+    ],
+    "peers_reference": [],
+    "notes": "任务书指定铜矿同业 FCX/SCCO/TECK/ERO/LUN.TO/FM.TO；yfinance 只有 EPS 与营收一致预期，用 NTM P/E"
+  },
+  "lens_c": {
+    "reverse_driver": "revenue",
+    "fcf_margin_start": "ttm",
+    "margin_ramp_years": 5,
+    "tax_rate": 0.21,
+    "fy3_growth": null,
+    "industry_max_growth": null,
+    "scenarios": {
+      "bear": {
+        "growth_scale": 0.5,
+        "fcf_margin_target": 0.1
+      },
+      "base": {
+        "growth_scale": 1.0,
+        "fcf_margin_target": 0.2
+      },
+      "bull": {
+        "growth_scale": 1.3,
+        "fcf_margin_target": 0.25
+      }
+    },
+    "notes": "情景参数为占位〔假设〕；营收对铜价高度敏感，情景应按铜价假设重写"
+  },
+  "vetoes": {
+    "events": [],
+    "revision_basis": "ntm",
+    "revision_basis_reason": null,
+    "revision_manual": null
+  },
+  "key_assumptions": [],
+  "adjustment_notes": [
+    "HBM 是 Hudbay Minerals（用户更正，CLAUDE.md §1），不在 E 报告与 data/earnings_dates.csv 内；财报日取 yfinance"
+  ],
+  "sources": [],
+  "analyst_notes": ""
+}

@@ -1,0 +1,118 @@
+{
+ "rule": "σ_P 基准 = h=21 共同样本（F1–F6 均有值）合并 QLIKE（观测等权）最低的纯价格方法；F7 在其有值子集（未来 30 日无财报）上 QLIKE 比同子集最佳纯价格方法低 ≥ 5% 且 DM 单侧 p < 0.05 时，当前筛选改用 F7。模型 B 的 ξ 与 §12 R_pool 一律用最佳纯价格方法。",
+ "sigma_p_method": "F5",
+ "xi_sigma_method": "F5",
+ "xi_h_map": {
+  "h<=30": 21,
+  "h>30": 42
+ },
+ "h21_common_qlike": {
+  "F5": 0.2575225811518907,
+  "F6": 0.2820969594306414,
+  "F4": 0.30577371891329086,
+  "F1": 0.3223463140063472,
+  "F2": 0.333452079511651,
+  "F3": 0.37956083617355757
+ },
+ "h21_n_obs": 42954,
+ "h21_n_names": 29,
+ "h21_n_quarters": 27,
+ "second_best": "F6",
+ "best_minus_second_qlike": -0.024574378278750697,
+ "best_minus_second_ci": [
+  -0.04295024590298105,
+  -0.009176621694873908
+ ],
+ "best_vs_second_rel_gain": 0.08711323343700461,
+ "best_vs_second_dm_stat": -3.1357582989008224,
+ "best_vs_second_dm_p_one": 0.000857052042644402,
+ "h42_best_pure": "F5",
+ "h42_common_qlike": {
+  "F5": 0.27372940400176915,
+  "F6": 0.2837186644294233,
+  "F4": 0.3710746177729529,
+  "F1": 0.38785741284747505,
+  "F2": 0.4226365913551949,
+  "F3": 0.4281766226804839
+ },
+ "h21_name_equal_best": "F5",
+ "h21_common14_best": "F5",
+ "f7": {
+  "n_obs": 13481,
+  "n_names": 21,
+  "qlike_F7": 0.2778535326351319,
+  "best_pure_on_subset": "F5",
+  "qlike_best_pure_on_subset": 0.2647956745334576,
+  "rel_gain": -0.04931295847139827,
+  "rel_gain_ci": [
+   -0.29440992058020143,
+   0.06611242851689185
+  ],
+  "dm_stat": 0.8424486362768573,
+  "dm_p_one": 0.8002315605894342,
+  "threshold_rel_gain": 0.05,
+  "threshold_p": 0.05,
+  "switch": false,
+  "h42_rel_gain_vs_best_pure": -0.030307762014692763
+ },
+ "current_screening_method": "F5",
+ "caveat": "方法选择用了 2020–2026 的数据，与回测期重叠，属轻度选择前视。",
+ "eval_window": [
+  "2020-01-01",
+  "2026-08-31"
+ ],
+ "v03_smearing_revision": {
+  "note": "v0.3：F5、F7 的对数偏差修正由 exp(½s²) 改为 Duan smearing S_D = mean(exp(e))。该修订是在看到核查意见（F5 合并偏差比约 1.12）之后做的，属事后修订；选择规则未改，按同一规则重新选择。",
+  "before_lognorm": {
+   "sigma_p_method": "F5",
+   "second_best": "F6",
+   "h21_common_qlike": {
+    "F5": 0.25871411340981704,
+    "F6": 0.2820969594306414,
+    "F4": 0.30577371891329086,
+    "F1": 0.3223463140063472,
+    "F2": 0.333452079511651,
+    "F3": 0.37956083617355757
+   },
+   "best_vs_second_rel_gain": 0.0828893940155121,
+   "best_vs_second_dm_p_one": 0.0002840848923736025,
+   "h42_best_pure": "F5",
+   "h21_name_equal_best": "F5",
+   "h21_common14_best": "F5",
+   "f7_qlike": 0.26677441575170724,
+   "f7_best_pure_on_subset": "F5",
+   "f7_rel_gain": -0.0021278899495882353,
+   "f7_dm_p_one": 0.5163118126670196,
+   "f7_switch": false,
+   "current_screening_method": "F5"
+  },
+  "after_duan": {
+   "sigma_p_method": "F5",
+   "second_best": "F6",
+   "h21_common_qlike": {
+    "F5": 0.2575225811518907,
+    "F6": 0.2820969594306414,
+    "F4": 0.30577371891329086,
+    "F1": 0.3223463140063472,
+    "F2": 0.333452079511651,
+    "F3": 0.37956083617355757
+   },
+   "best_vs_second_rel_gain": 0.08711323343700461,
+   "best_vs_second_dm_p_one": 0.000857052042644402,
+   "h42_best_pure": "F5",
+   "h21_name_equal_best": "F5",
+   "h21_common14_best": "F5",
+   "f7_qlike": 0.2778535326351319,
+   "f7_best_pure_on_subset": "F5",
+   "f7_rel_gain": -0.04931295847139827,
+   "f7_dm_p_one": 0.8002315605894342,
+   "f7_switch": false,
+   "current_screening_method": "F5"
+  },
+  "selection_changed": false,
+  "f7_switch_changed": false,
+  "screening_method_changed": false
+ },
+ "xi_pool_rows": 455372,
+ "generated_at": "2026-09-28T14:44:12+00:00"
+}

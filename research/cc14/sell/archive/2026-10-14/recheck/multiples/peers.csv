@@ -1,0 +1,15 @@
+ticker,name,groups,reason,sec_source,filer,fill_notes,in_history,history_note,core_FORM,core_ENTG
+AEHR,Aehr Test Systems,FORM,晶圆级与封装级老化测试（burn-in），与 FORM 同为晶圆级测试接触；体量小、盈利波动大,本复核存档 SEC companyfacts（data/cc14/valuation/recheck/raw/multiples/sec）,10-K/10-Q,,True,,True,False
+AMAT,Applied Materials,ENTG,前道设备龙头；ENTG 的另一半收入随设备出货与新建产能,项目长表 data/cc14/valuation/fundamentals_long.csv,10-K/10-Q,,True,,False,False
+CAMT,Camtek,FORM,检测与量测，先进封装与 HBM 敞口高；20-F 申报人（季度数据取 yfinance）,本复核存档 SEC companyfacts（data/cc14/valuation/recheck/raw/multiples/sec）,20-F,SEC 全年 + yfinance 季度三表,False,20-F 申报人，SEC XBRL 只有全年数，季度 TTM 无法时点一致重建,True,False
+COHU,Cohu,FORM,测试分选机、测试座与接触器；与探针卡同属测试接触类，耗材比重高、周期相近,本复核存档 SEC companyfacts（data/cc14/valuation/recheck/raw/multiples/sec）,10-K/10-Q,,True,,True,False
+ICHR,Ichor,ENTG,流体输送子系统（气体、化学液）；与 ENTG 的流体处理、过滤同在设备内部流路,本复核存档 SEC companyfacts（data/cc14/valuation/recheck/raw/multiples/sec）,10-K/10-Q,,True,,False,True
+KLAC,KLA,"FORM,ENTG",过程控制（检测、量测）龙头，良率与测试支出的代表；也是 ENTG 的前道设备参照,项目长表 data/cc14/valuation/fundamentals_long.csv,10-K/10-Q,营业利润由营收 − 营业成本 − 研发 − 销售及管理费用推出 40 个季度,True,,False,False
+LRCX,Lam Research,ENTG,刻蚀与沉积设备；与 ENTG 的先进沉积材料、过滤同受制程层数与新建产能驱动,项目长表 data/cc14/valuation/fundamentals_long.csv,10-K/10-Q,,True,,False,False
+MKSI,MKS,ENTG,真空、流量与电源子系统 + 电镀化学品（Atotech）；兼有过程子系统与特种化学品，业务结构与 ENTG 最接近之一,本复核存档 SEC companyfacts（data/cc14/valuation/recheck/raw/multiples/sec）,10-K/10-Q,,True,,False,True
+NVMI,Nova,FORM,光学与材料量测，过程控制；20-F 申报人（季度数据取 yfinance）,本复核存档 SEC companyfacts（data/cc14/valuation/recheck/raw/multiples/sec）,20-F,SEC 全年 + yfinance 季度三表,False,20-F 申报人，SEC XBRL 只有全年数，季度 TTM 无法时点一致重建,True,False
+ONTO,Onto Innovation,FORM,量测、检测与先进封装光刻；与 FORM 的系统业务（量测、低温探针台）相近，同受先进封装与 HBM 驱动,本复核存档 SEC companyfacts（data/cc14/valuation/recheck/raw/multiples/sec）,10-K/10-Q,yfinance 补缺：debt@2026-06-30,True,2019-10-25 Nanometrics 与 Rudolph 合并，满一年后 TTM 才全部为合并后口径,True,False
+PLAB,Photronics,ENTG,光掩模；晶圆厂制程耗材，随设计投片与开工量消耗，与 ENTG 的耗材属性相近,本复核存档 SEC companyfacts（data/cc14/valuation/recheck/raw/multiples/sec）,10-K/10-Q,,True,,False,True
+Q,Qnity Electronics,ENTG,杜邦电子材料分拆（2025-11 上市）：CMP 抛光垫与抛光液、光刻与封装材料，与 ENTG 的材料业务（原 CMC Materials 的抛光液）直接竞争；上市不足一年，只作当前比较,本复核存档 SEC companyfacts（data/cc14/valuation/recheck/raw/multiples/sec）,10-K/10-Q,yfinance 补缺：op_income@2026-06-30、op_income@2026-03-31、op_income@2025-12-31、op_income@2025-09-30、op_income@2025-06-30、debt@2025-03-31、debt@2025-06-30,False,2025-11 分拆上市，不足两年,False,True
+TER,Teradyne,FORM,自动测试设备（ATE）龙头；与 FORM 同在晶圆与封装测试环节，SoC 与存储测试客户重叠，测试支出周期一致,本复核存档 SEC companyfacts（data/cc14/valuation/recheck/raw/multiples/sec）,10-K/10-Q,,True,,True,False
+UCTT,Ultra Clean,ENTG,气体与流体输送子系统、零部件清洗；随设备出货与晶圆厂运行消耗,本复核存档 SEC companyfacts（data/cc14/valuation/recheck/raw/multiples/sec）,10-K/10-Q,yfinance 补缺：debt@2025-03-28、debt@2025-06-27,True,,False,True

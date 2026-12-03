@@ -1,0 +1,975 @@
+{
+  "asof": "2026-11-20",
+  "baseline_asof": "2026-11-13",
+  "updates": [
+    {
+      "ticker": "INTC",
+      "field": "quote_price",
+      "before": 59.66,
+      "after": 51.28,
+      "changed": true,
+      "reason": "本期snapshot.price；预期不冒充公司指引"
+    },
+    {
+      "ticker": "INTC",
+      "field": "comparison_price",
+      "before": 59.66,
+      "after": 51.28,
+      "changed": true,
+      "reason": "本期snapshot.price；预期不冒充公司指引"
+    },
+    {
+      "ticker": "INTC",
+      "field": "revenue_ttm_bn",
+      "before": 59.892,
+      "after": 59.892,
+      "changed": false,
+      "reason": "本期snapshot.ttm_revenue；预期不冒充公司指引"
+    },
+    {
+      "ticker": "INTC",
+      "field": "revenue_ntm_bn",
+      "before": 68.24147237,
+      "after": 68.38322209,
+      "changed": true,
+      "reason": "本期snapshot.rev_ntm；预期不冒充公司指引"
+    },
+    {
+      "ticker": "INTC",
+      "field": "fy1_revenue_bn",
+      "before": 69.13247061,
+      "after": 69.13247061,
+      "changed": false,
+      "reason": "本期snapshot.rev_fy1；预期不冒充公司指引"
+    },
+    {
+      "ticker": "INTC",
+      "field": "forward_eps_vendor",
+      "before": 1.79046,
+      "after": 1.79046,
+      "changed": false,
+      "reason": "本期snapshot.eps_fy1；预期不冒充公司指引"
+    },
+    {
+      "ticker": "INTC",
+      "field": "bear.discount",
+      "before": 0.15844396419999998,
+      "after": 0.15435358659999998,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "INTC",
+      "field": "base.discount",
+      "before": 0.1384439642,
+      "after": 0.1343535866,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "INTC",
+      "field": "bull.discount",
+      "before": 0.11844396419999999,
+      "after": 0.11435358659999999,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "BE",
+      "field": "quote_price",
+      "before": 191.99,
+      "after": 142.39,
+      "changed": true,
+      "reason": "本期snapshot.price；预期不冒充公司指引"
+    },
+    {
+      "ticker": "BE",
+      "field": "comparison_price",
+      "before": 191.99,
+      "after": 142.39,
+      "changed": true,
+      "reason": "本期snapshot.price；预期不冒充公司指引"
+    },
+    {
+      "ticker": "BE",
+      "field": "revenue_ttm_bn",
+      "before": 3.829939,
+      "after": 3.829939,
+      "changed": false,
+      "reason": "本期snapshot.ttm_revenue；预期不冒充公司指引"
+    },
+    {
+      "ticker": "BE",
+      "field": "revenue_ntm_bn",
+      "before": 6.74974101739726,
+      "after": 6.79877021506849,
+      "changed": true,
+      "reason": "本期snapshot.rev_ntm；预期不冒充公司指引"
+    },
+    {
+      "ticker": "BE",
+      "field": "fy1_revenue_bn",
+      "before": 7.08594123,
+      "after": 7.08594123,
+      "changed": false,
+      "reason": "本期snapshot.rev_fy1；预期不冒充公司指引"
+    },
+    {
+      "ticker": "BE",
+      "field": "forward_eps_vendor",
+      "before": 5.32391,
+      "after": 5.31428,
+      "changed": true,
+      "reason": "本期snapshot.eps_fy1；预期不冒充公司指引"
+    },
+    {
+      "ticker": "BE",
+      "field": "bear.discount",
+      "before": 0.17154000279999998,
+      "after": 0.1691200018,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "BE",
+      "field": "base.discount",
+      "before": 0.1515400028,
+      "after": 0.1491200018,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "BE",
+      "field": "bull.discount",
+      "before": 0.1315400028,
+      "after": 0.12912000180000002,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "TEM",
+      "field": "quote_price",
+      "before": 71.6,
+      "after": 54.04,
+      "changed": true,
+      "reason": "本期snapshot.price；预期不冒充公司指引"
+    },
+    {
+      "ticker": "TEM",
+      "field": "comparison_price",
+      "before": 71.6,
+      "after": 54.04,
+      "changed": true,
+      "reason": "本期snapshot.price；预期不冒充公司指引"
+    },
+    {
+      "ticker": "TEM",
+      "field": "revenue_ttm_bn",
+      "before": 1.50935,
+      "after": 1.50935,
+      "changed": false,
+      "reason": "本期snapshot.ttm_revenue；预期不冒充公司指引"
+    },
+    {
+      "ticker": "TEM",
+      "field": "revenue_ntm_bn",
+      "before": 1.93675051589041,
+      "after": 1.9441565427397298,
+      "changed": true,
+      "reason": "本期snapshot.rev_ntm；预期不冒充公司指引"
+    },
+    {
+      "ticker": "TEM",
+      "field": "fy1_revenue_bn",
+      "before": 1.9875347,
+      "after": 1.9875347,
+      "changed": false,
+      "reason": "本期snapshot.rev_fy1；预期不冒充公司指引"
+    },
+    {
+      "ticker": "TEM",
+      "field": "forward_eps_vendor",
+      "before": -0.03955,
+      "after": -0.03955,
+      "changed": false,
+      "reason": "本期snapshot.eps_fy1；预期不冒充公司指引"
+    },
+    {
+      "ticker": "TEM",
+      "field": "bear.discount",
+      "before": 0.15805156199999998,
+      "after": 0.1602581691,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "TEM",
+      "field": "base.discount",
+      "before": 0.138051562,
+      "after": 0.1402581691,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "TEM",
+      "field": "bull.discount",
+      "before": 0.11805156199999998,
+      "after": 0.12025816909999999,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "quote_price",
+      "before": 156.76,
+      "after": 122.28,
+      "changed": true,
+      "reason": "本期snapshot.price；预期不冒充公司指引"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "comparison_price",
+      "before": 156.76,
+      "after": 122.28,
+      "changed": true,
+      "reason": "本期snapshot.price；预期不冒充公司指引"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "revenue_ttm_bn",
+      "before": 9.4503,
+      "after": 9.4503,
+      "changed": false,
+      "reason": "本期snapshot.ttm_revenue；预期不冒充公司指引"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "revenue_ntm_bn",
+      "before": 18.1098325632329,
+      "after": 18.304379872465802,
+      "changed": true,
+      "reason": "本期snapshot.rev_ntm；预期不冒充公司指引"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "fy1_revenue_bn",
+      "before": 19.77843002,
+      "after": 19.83630029,
+      "changed": true,
+      "reason": "本期snapshot.rev_fy1；预期不冒充公司指引"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "forward_eps_vendor",
+      "before": 7.3499,
+      "after": 7.37109,
+      "changed": true,
+      "reason": "本期snapshot.eps_fy1；预期不冒充公司指引"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "bear.discount",
+      "before": 0.16898042619999998,
+      "after": 0.16828394659999998,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "base.discount",
+      "before": 0.1489804262,
+      "after": 0.1482839466,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "bull.discount",
+      "before": 0.1289804262,
+      "after": 0.1282839466,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "LITE",
+      "field": "quote_price",
+      "before": 596.62,
+      "after": 460.54,
+      "changed": true,
+      "reason": "本期snapshot.price；预期不冒充公司指引"
+    },
+    {
+      "ticker": "LITE",
+      "field": "comparison_price",
+      "before": 596.62,
+      "after": 460.54,
+      "changed": true,
+      "reason": "本期snapshot.price；预期不冒充公司指引"
+    },
+    {
+      "ticker": "LITE",
+      "field": "revenue_ttm_bn",
+      "before": 3.7428,
+      "after": 3.7428,
+      "changed": false,
+      "reason": "本期snapshot.ttm_revenue；预期不冒充公司指引"
+    },
+    {
+      "ticker": "LITE",
+      "field": "revenue_ntm_bn",
+      "before": 8.13479621912329,
+      "after": 8.208843678,
+      "changed": true,
+      "reason": "本期snapshot.rev_ntm；预期不冒充公司指引"
+    },
+    {
+      "ticker": "LITE",
+      "field": "fy1_revenue_bn",
+      "before": 10.52547132,
+      "after": 10.52547132,
+      "changed": false,
+      "reason": "本期snapshot.rev_fy1；预期不冒充公司指引"
+    },
+    {
+      "ticker": "LITE",
+      "field": "forward_eps_vendor",
+      "before": 40.13453,
+      "after": 40.13453,
+      "changed": false,
+      "reason": "本期snapshot.eps_fy1；预期不冒充公司指引"
+    },
+    {
+      "ticker": "LITE",
+      "field": "bear.discount",
+      "before": 0.16750333879999998,
+      "after": 0.1682167372,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "LITE",
+      "field": "base.discount",
+      "before": 0.1475033388,
+      "after": 0.1482167372,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "LITE",
+      "field": "bull.discount",
+      "before": 0.1275033388,
+      "after": 0.1282167372,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "TSM",
+      "field": "quote_price",
+      "before": 398.73,
+      "after": 318.71,
+      "changed": true,
+      "reason": "本期snapshot.price；预期不冒充公司指引"
+    },
+    {
+      "ticker": "TSM",
+      "field": "comparison_price",
+      "before": 357.414448669202,
+      "after": 302.788998549308,
+      "changed": true,
+      "reason": "本期snapshot.price_local_usd_per_unit；预期不冒充公司指引"
+    },
+    {
+      "ticker": "TSM",
+      "field": "revenue_ttm_bn",
+      "before": 150.412683619772,
+      "after": 149.723617956708,
+      "changed": true,
+      "reason": "本期snapshot.ttm_revenue；预期不冒充公司指引"
+    },
+    {
+      "ticker": "TSM",
+      "field": "revenue_ntm_bn",
+      "before": 225.517120276446,
+      "after": 225.83731924587102,
+      "changed": true,
+      "reason": "本期snapshot.rev_ntm；预期不冒充公司指引"
+    },
+    {
+      "ticker": "TSM",
+      "field": "fy1_revenue_bn",
+      "before": 233.953955104487,
+      "after": 233.027041191627,
+      "changed": true,
+      "reason": "本期snapshot.rev_fy1；预期不冒充公司指引"
+    },
+    {
+      "ticker": "TSM",
+      "field": "forward_eps_vendor",
+      "before": 23.38529,
+      "after": 23.38529,
+      "changed": false,
+      "reason": "本期snapshot.eps_fy1；预期不冒充公司指引"
+    },
+    {
+      "ticker": "TSM",
+      "field": "bear.discount",
+      "before": 0.1376429409,
+      "after": 0.1408724325,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "TSM",
+      "field": "base.discount",
+      "before": 0.1176429409,
+      "after": 0.1208724325,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "TSM",
+      "field": "bull.discount",
+      "before": 0.0976429409,
+      "after": 0.1008724325,
+      "changed": true,
+      "reason": "本期Blume风险率；保留原熊牛风险差和全部经营假设"
+    },
+    {
+      "ticker": "INTC",
+      "field": "capital.nonoperating_assets_bn",
+      "before": 66.47243133287164,
+      "after": 66.53028579091279,
+      "changed": true,
+      "reason": "税收应收款原假设回收时点不变；推进估值日并重折现，不添加新税盾"
+    },
+    {
+      "ticker": "TSM",
+      "field": "capital.shares_bn",
+      "before": 5.1865049041999995,
+      "after": 5.1865049041999995,
+      "changed": false,
+      "reason": "原台币财报金额按本期汇率重译；保留经营现金储备、租赁及完整流动债口径"
+    },
+    {
+      "ticker": "TSM",
+      "field": "capital.fixed_claims_bn",
+      "before": 33.91841286692016,
+      "after": 33.763026944072664,
+      "changed": true,
+      "reason": "原台币财报金额按本期汇率重译；保留经营现金储备、租赁及完整流动债口径"
+    },
+    {
+      "ticker": "TSM",
+      "field": "capital.nonoperating_assets_bn",
+      "before": 114.1816811254753,
+      "after": 113.6219464070134,
+      "changed": true,
+      "reason": "原台币财报金额按本期汇率重译；保留经营现金储备、租赁及完整流动债口径"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "capital.shares_bn",
+      "before": 0.925665822,
+      "after": 0.925665429,
+      "changed": true,
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换; 0001628280-26-074462"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "capital.fixed_claims_bn",
+      "before": 5.849399999999999,
+      "after": 5.849461606679999,
+      "changed": true,
+      "reason": "新增扣税结算索偿代理，保留原财报现金；未证明银行实际付款或当前应付余额。未核员工购股价格不加现金; 0001628280-26-074462"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "capital.shares_bn",
+      "before": 0.925665429,
+      "after": 0.925666116,
+      "changed": true,
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换; 0001628280-26-074228"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "capital.shares_bn",
+      "before": 0.925666116,
+      "after": 0.925666803,
+      "changed": true,
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换; 0001628280-26-074226"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "capital.shares_bn",
+      "before": 0.925666803,
+      "after": 0.92566749,
+      "changed": true,
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换; 0001628280-26-074222"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital.shares_bn",
+      "before": 0.096022391,
+      "after": 0.096022647,
+      "changed": true,
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换; 0001607990-26-000002"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital.shares_bn",
+      "before": 0.096022647,
+      "after": 0.096022903,
+      "changed": true,
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换; 0001714910-26-000004"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital.shares_bn",
+      "before": 0.096022903,
+      "after": 0.09602315900000001,
+      "changed": true,
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换; 0001688179-26-000001"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital.shares_bn",
+      "before": 0.09602315900000001,
+      "after": 0.09602341500000001,
+      "changed": true,
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换; 0001648231-26-000005"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital.shares_bn",
+      "before": 0.09602341500000001,
+      "after": 0.09602367100000002,
+      "changed": true,
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换; 0001232019-26-000006"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital.shares_bn",
+      "before": 0.09602367100000002,
+      "after": 0.09602392700000002,
+      "changed": true,
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换; 0001866503-26-000007"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital.shares_bn",
+      "before": 0.09602392700000002,
+      "after": 0.09602418300000003,
+      "changed": true,
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换; 0001711035-26-000003"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital.shares_bn",
+      "before": 0.09602418300000003,
+      "after": 0.09602176300000002,
+      "changed": true,
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换; 0001489550-26-000016"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital.fixed_claims_bn",
+      "before": 0.34429999999999994,
+      "after": 0.34574382039999996,
+      "changed": true,
+      "reason": "新增扣税结算索偿代理，保留原财报现金；未证明银行实际付款或当前应付余额。未核员工购股价格不加现金; 0001489550-26-000016"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital.shares_bn",
+      "before": 0.09602176300000002,
+      "after": 0.09601987500000002,
+      "changed": true,
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换; 0001570465-26-000008"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital.fixed_claims_bn",
+      "before": 0.34574382039999996,
+      "after": 0.34688336459999997,
+      "changed": true,
+      "reason": "新增扣税结算索偿代理，保留原财报现金；未证明银行实际付款或当前应付余额。未核员工购股价格不加现金; 0001570465-26-000008"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital.shares_bn",
+      "before": 0.09601987500000002,
+      "after": 0.09601289000000002,
+      "changed": true,
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换; 0001573338-26-000022"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital.fixed_claims_bn",
+      "before": 0.34688336459999997,
+      "after": 0.35105075529999996,
+      "changed": true,
+      "reason": "新增扣税结算索偿代理，保留原财报现金；未证明银行实际付款或当前应付余额。未核员工购股价格不加现金; 0001573338-26-000022"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital.shares_bn",
+      "before": 0.09601289000000002,
+      "after": 0.09601045200000002,
+      "changed": true,
+      "reason": "新RSU + 员工购股 − 发行人扣留缴税股份；归属仅在已计奖励与普通股间转换; 0001561100-26-000010"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital.fixed_claims_bn",
+      "before": 0.35105075529999996,
+      "after": 0.35252023035999996,
+      "changed": true,
+      "reason": "新增扣税结算索偿代理，保留原财报现金；未证明银行实际付款或当前应付余额。未核员工购股价格不加现金; 0001561100-26-000010"
+    },
+    {
+      "ticker": "INTC",
+      "field": "capital_bridge_review",
+      "before": {
+        "shares_bn": 5.447,
+        "fixed_claims_bn": 66.776,
+        "nonoperating_assets_bn": 66.47243133287164,
+        "convertibles": [],
+        "warrants": [],
+        "note": "全部托管股作为已释放稀释，不再扣同一13.7bn衍生负债；政府控制权权证仅在代工失去控制情景；NCI用账面代理，不代表Arizona伙伴经济索偿已闭环。已确认税收应收款按流动一年、非流动两年回收并按基准要求回报折现，时点是研究假设。权益投资八折、3bn经营现金储备为假设；不另加已合并Mobileye。Classiq待完成，基准不加入交易资产或支出。"
+      },
+      "after": {
+        "shares_bn": 5.447,
+        "fixed_claims_bn": 66.776,
+        "nonoperating_assets_bn": 66.53028579091279,
+        "convertibles": [],
+        "warrants": [],
+        "note": "全部托管股作为已释放稀释，不再扣同一13.7bn衍生负债；政府控制权权证仅在代工失去控制情景；NCI用账面代理，不代表Arizona伙伴经济索偿已闭环。已确认税收应收款按流动一年、非流动两年回收并按基准要求回报折现，时点是研究假设。权益投资八折、3bn经营现金储备为假设；不另加已合并Mobileye。Classiq待完成，基准不加入交易资产或支出。"
+      },
+      "changed": true,
+      "reason": "保留已核财报资本索偿；SEC新增披露按disclosure_review逐项处理。没有新披露不等于现款/股数逐日不变。"
+    },
+    {
+      "ticker": "BE",
+      "field": "capital_bridge_review",
+      "before": {
+        "shares_bn": 0.30497600399999997,
+        "fixed_claims_bn": 0.22279700000000002,
+        "nonoperating_assets_bn": 2.236702,
+        "convertibles": [
+          {
+            "principal_bn": 2.5,
+            "strike": 194.97
+          },
+          {
+            "principal_bn": 0.022771,
+            "strike": 20.84
+          }
+        ],
+        "warrants": [
+          {
+            "shares_bn": 0.004979585,
+            "strike": 15.44
+          }
+        ],
+        "note": "已归属/已发行客户股份包含实际普通股；Oracle客户对价不加作非经营资产。经营租赁保留在经营利润中，不另扣租赁本金。PSU/新增激励与make-whole另外给股数压力。"
+      },
+      "after": {
+        "shares_bn": 0.30497600399999997,
+        "fixed_claims_bn": 0.22279700000000002,
+        "nonoperating_assets_bn": 2.236702,
+        "convertibles": [
+          {
+            "principal_bn": 2.5,
+            "strike": 194.97
+          },
+          {
+            "principal_bn": 0.022771,
+            "strike": 20.84
+          }
+        ],
+        "warrants": [
+          {
+            "shares_bn": 0.004979585,
+            "strike": 15.44
+          }
+        ],
+        "note": "已归属/已发行客户股份包含实际普通股；Oracle客户对价不加作非经营资产。经营租赁保留在经营利润中，不另扣租赁本金。PSU/新增激励与make-whole另外给股数压力。"
+      },
+      "changed": false,
+      "reason": "保留已核财报资本索偿；SEC新增披露按disclosure_review逐项处理。没有新披露不等于现款/股数逐日不变。"
+    },
+    {
+      "ticker": "TEM",
+      "field": "capital_bridge_review",
+      "before": {
+        "shares_bn": 0.19027006600000002,
+        "fixed_claims_bn": 0.261301,
+        "nonoperating_assets_bn": 0.6848415000000001,
+        "convertibles": [
+          {
+            "principal_bn": 0.75,
+            "strike": 84.19,
+            "call_cap": 111.195
+          },
+          {
+            "principal_bn": 0.46,
+            "strike": 69.26,
+            "call_cap": 98.94
+          }
+        ],
+        "warrants": [],
+        "note": "独立经营保留Personalis所持股票的七五折值；交易完成分支必须移除。Google票据按重置本金0.2388bn及利息缓冲，不再另加Google潜在股票；0.1bn运营现金为假设。未来SBC在经济利润中，不再假设逐年额外无偿稀释。"
+      },
+      "after": {
+        "shares_bn": 0.19027006600000002,
+        "fixed_claims_bn": 0.261301,
+        "nonoperating_assets_bn": 0.6848415000000001,
+        "convertibles": [
+          {
+            "principal_bn": 0.75,
+            "strike": 84.19,
+            "call_cap": 111.195
+          },
+          {
+            "principal_bn": 0.46,
+            "strike": 69.26,
+            "call_cap": 98.94
+          }
+        ],
+        "warrants": [],
+        "note": "独立经营保留Personalis所持股票的七五折值；交易完成分支必须移除。Google票据按重置本金0.2388bn及利息缓冲，不再另加Google潜在股票；0.1bn运营现金为假设。未来SBC在经济利润中，不再假设逐年额外无偿稀释。"
+      },
+      "changed": false,
+      "reason": "保留已核财报资本索偿；SEC新增披露按disclosure_review逐项处理。没有新披露不等于现款/股数逐日不变。"
+    },
+    {
+      "ticker": "MRVL",
+      "field": "capital_bridge_review",
+      "before": {
+        "shares_bn": 0.925665822,
+        "fixed_claims_bn": 5.849399999999999,
+        "nonoperating_assets_bn": 3.4328000000000003,
+        "convertibles": [],
+        "warrants": [
+          {
+            "shares_bn": 0.058970907,
+            "strike": 206.58
+          },
+          {
+            "shares_bn": 0.001045171,
+            "strike": 87.0029
+          },
+          {
+            "shares_bn": 0.004180683,
+            "strike": 87.7706
+          }
+        ],
+        "note": "优先股按协议转换；RSU/PSU按目标，未核行权价的少量员工期权按零价上界计。Celestial用0.7495bn公允价值索偿，不重复加最高现金/股份；0.1bn其他资本索偿缓冲与0.5bn运营现金为假设。大额权证按全部归属的价值相关索偿计，为保守边界。"
+      },
+      "after": {
+        "shares_bn": 0.92566749,
+        "fixed_claims_bn": 5.849461606679999,
+        "nonoperating_assets_bn": 3.4328000000000003,
+        "convertibles": [],
+        "warrants": [
+          {
+            "shares_bn": 0.058970907,
+            "strike": 206.58
+          },
+          {
+            "shares_bn": 0.001045171,
+            "strike": 87.0029
+          },
+          {
+            "shares_bn": 0.004180683,
+            "strike": 87.7706
+          }
+        ],
+        "note": "优先股按协议转换；RSU/PSU按目标，未核行权价的少量员工期权按零价上界计。Celestial用0.7495bn公允价值索偿，不重复加最高现金/股份；0.1bn其他资本索偿缓冲与0.5bn运营现金为假设。大额权证按全部归属的价值相关索偿计，为保守边界。"
+      },
+      "changed": true,
+      "reason": "保留已核财报资本索偿；SEC新增披露按disclosure_review逐项处理。没有新披露不等于现款/股数逐日不变。"
+    },
+    {
+      "ticker": "LITE",
+      "field": "capital_bridge_review",
+      "before": {
+        "shares_bn": 0.096022391,
+        "fixed_claims_bn": 0.34429999999999994,
+        "nonoperating_assets_bn": 1.7295999999999998,
+        "convertibles": [
+          {
+            "principal_bn": 0.0042,
+            "strike": 99.29
+          },
+          {
+            "principal_bn": 0.0211,
+            "strike": 131.03
+          },
+          {
+            "principal_bn": 0.0272,
+            "strike": 69.54
+          },
+          {
+            "principal_bn": 1.265,
+            "strike": 187.77,
+            "call_cap": 268.24
+          }
+        ],
+        "warrants": [],
+        "note": "转债本金和转股只算一次；仅已核2032封顶看涨作内在价值抵销，无时间价值。小额旧债不假设未核保护；未付capex作为现有索偿，与未来新投入分开。少量员工期权按零价上界，0.25bn运营现金为假设。"
+      },
+      "after": {
+        "shares_bn": 0.09601045200000002,
+        "fixed_claims_bn": 0.35252023035999996,
+        "nonoperating_assets_bn": 1.7295999999999998,
+        "convertibles": [
+          {
+            "principal_bn": 0.0042,
+            "strike": 99.29
+          },
+          {
+            "principal_bn": 0.0211,
+            "strike": 131.03
+          },
+          {
+            "principal_bn": 0.0272,
+            "strike": 69.54
+          },
+          {
+            "principal_bn": 1.265,
+            "strike": 187.77,
+            "call_cap": 268.24
+          }
+        ],
+        "warrants": [],
+        "note": "转债本金和转股只算一次；仅已核2032封顶看涨作内在价值抵销，无时间价值。小额旧债不假设未核保护；未付capex作为现有索偿，与未来新投入分开。少量员工期权按零价上界，0.25bn运营现金为假设。"
+      },
+      "changed": true,
+      "reason": "保留已核财报资本索偿；SEC新增披露按disclosure_review逐项处理。没有新披露不等于现款/股数逐日不变。"
+    },
+    {
+      "ticker": "TSM",
+      "field": "capital_bridge_review",
+      "before": {
+        "shares_bn": 5.1865049041999995,
+        "fixed_claims_bn": 33.91841286692016,
+        "nonoperating_assets_bn": 114.1816811254753,
+        "convertibles": [],
+        "warrants": [],
+        "note": "补齐流动有息债；不把所有账上现金当可分配超额现金，留8bn经营储备。租赁按融资口径：扣现有流动及非流动租赁本金；经济资本投入/折旧参数含未来使用权新增投入/折旧，不再额外扣租金或本金偿付。参数不是逐项租约预测，另做资本投入压力；未单独加入战略权益投资，已合并利润不重复加。尚未支付且买方有权收到的普通股股息不是额外企业债务。"
+      },
+      "after": {
+        "shares_bn": 5.1865049041999995,
+        "fixed_claims_bn": 33.763026944072664,
+        "nonoperating_assets_bn": 113.6219464070134,
+        "convertibles": [],
+        "warrants": [],
+        "note": "补齐流动有息债；不把所有账上现金当可分配超额现金，留8bn经营储备。租赁按融资口径：扣现有流动及非流动租赁本金；经济资本投入/折旧参数含未来使用权新增投入/折旧，不再额外扣租金或本金偿付。参数不是逐项租约预测，另做资本投入压力；未单独加入战略权益投资，已合并利润不重复加。尚未支付且买方有权收到的普通股股息不是额外企业债务。"
+      },
+      "changed": true,
+      "reason": "保留已核财报资本索偿；SEC新增披露按disclosure_review逐项处理。没有新披露不等于现款/股数逐日不变。"
+    }
+  ],
+  "sec_review": [
+    {
+      "ticker": "INTC",
+      "new_filings": 1,
+      "facts_added": 0,
+      "facts_removed": 0,
+      "latest_reporting_form": "10-Q",
+      "latest_reporting_date": "2026-10-30",
+      "latest_reporting_accession": "0000050863-26-000191",
+      "submissions_sha256": "9a17aa0d3a296cc418353bd2a0ccba7f92d4c2bb8e661d7fc32f2301927941e4",
+      "companyfacts_sha256": "9c568557a91cfbc234c999183d6434f8bbf7b8ebf2f29577f28d761a9becb59d",
+      "conclusion": "新增申报/事实已逐项审阅；见disclosure_filings及资本桥审计",
+      "limitation": "SEC最新索引/标准数值事实不覆盖未公开或仅IR披露的变化；不是日频现金/股数证明"
+    },
+    {
+      "ticker": "BE",
+      "new_filings": 6,
+      "facts_added": 0,
+      "facts_removed": 0,
+      "latest_reporting_form": "10-Q",
+      "latest_reporting_date": "2026-10-22",
+      "latest_reporting_accession": "0001628280-26-066931",
+      "submissions_sha256": "f48048ab71d44b3971c49d829ecb9314e88a0ecf01e3e99808fb5e2102429a8f",
+      "companyfacts_sha256": "7680d329aec9de53ab3ee6c1cf50ee373d586c21d9e719244bc1a6c00ccf6bf9",
+      "conclusion": "新增申报/事实已逐项审阅；见disclosure_filings及资本桥审计",
+      "limitation": "SEC最新索引/标准数值事实不覆盖未公开或仅IR披露的变化；不是日频现金/股数证明"
+    },
+    {
+      "ticker": "TEM",
+      "new_filings": 12,
+      "facts_added": 0,
+      "facts_removed": 0,
+      "latest_reporting_form": "10-Q",
+      "latest_reporting_date": "2026-11-02",
+      "latest_reporting_accession": "0001193125-26-442624",
+      "submissions_sha256": "67e01c252e1d1c453a5088447c1c84bd120ce8a23d83dac12a6d916468306a5b",
+      "companyfacts_sha256": "59e152bb01be3485398a755ff0550476b92fa68383b472b9c592118eb0d6b5e5",
+      "conclusion": "新增申报/事实已逐项审阅；见disclosure_filings及资本桥审计",
+      "limitation": "SEC最新索引/标准数值事实不覆盖未公开或仅IR披露的变化；不是日频现金/股数证明"
+    },
+    {
+      "ticker": "MRVL",
+      "new_filings": 6,
+      "facts_added": 0,
+      "facts_removed": 0,
+      "latest_reporting_form": "10-Q",
+      "latest_reporting_date": "2026-08-28",
+      "latest_reporting_accession": "0001835632-26-000025",
+      "submissions_sha256": "0b8f6aed5d423af3cbf7a011fb14649ecd92b51162c667afd9d183ca387ec963",
+      "companyfacts_sha256": "2190d7525c2749e96636b0f95376c5f7d73d9cb47a7452b3a94f70e156ec1169",
+      "conclusion": "新增申报/事实已逐项审阅；见disclosure_filings及资本桥审计",
+      "limitation": "SEC最新索引/标准数值事实不覆盖未公开或仅IR披露的变化；不是日频现金/股数证明"
+    },
+    {
+      "ticker": "LITE",
+      "new_filings": 20,
+      "facts_added": 0,
+      "facts_removed": 0,
+      "latest_reporting_form": "10-Q",
+      "latest_reporting_date": "2026-11-03",
+      "latest_reporting_accession": "0001628280-26-069615",
+      "submissions_sha256": "6da1620e76932bf77b9138dc6266ade5c5023349d384a6008da863746b982ce1",
+      "companyfacts_sha256": "eba01ff45ebf4ee4c93d52c30d8d467b1d384e4516ac65ddb919dbea2fb350ed",
+      "conclusion": "新增申报/事实已逐项审阅；见disclosure_filings及资本桥审计",
+      "limitation": "SEC最新索引/标准数值事实不覆盖未公开或仅IR披露的变化；不是日频现金/股数证明"
+    },
+    {
+      "ticker": "TSM",
+      "new_filings": 2,
+      "facts_added": 0,
+      "facts_removed": 0,
+      "latest_reporting_form": "6-K",
+      "latest_reporting_date": "2026-11-13",
+      "latest_reporting_accession": "0001046179-26-000801",
+      "submissions_sha256": "f1f0470bbd95da08c1ca7dcf64ffef9bdcd40ed2efde452f31fb3f5886d38ca1",
+      "companyfacts_sha256": "d3ebb91e3ad78c9482e238c4db36df60b295a3b49ca137774706f4f5e526044a",
+      "conclusion": "新增申报/事实已逐项审阅；见disclosure_filings及资本桥审计",
+      "limitation": "SEC最新索引/标准数值事实不覆盖未公开或仅IR披露的变化；不是日频现金/股数证明"
+    }
+  ],
+  "no_market_price_fitting": true,
+  "retained_limits": [
+    "首年滚动NTM收入是二手预期而非已实现收入；TEM预期是否含Personalis不透明，交易分支另作去重压力。",
+    "季度资产负债表至估值日缺完整日频桥，经营现金储备及资本索偿压力覆盖部分误差，不声称精确现款。",
+    "名义折现率偏保守；低折现率/高增长反证保留，不按现价挑选某个情景。",
+    "增长期用显式新增现金投入，终值改为g/ROIC；该转接是稳态假设，不应把末年跳变误认为公司已承诺投入下降。",
+    "既有税损未在基准入账，预测新增亏损先结转再抵税，但司法辖区/限额未逐项校准；另列新税损不抵扣及TEM既有联邦税盾机械上界。",
+    "Form4资本桥仅覆盖本次新披露；不是截至本日的完整在外股数/现金对账。",
+    "已计未归属奖励转为普通股不再加一次；二级市场卖出(含sell-to-cover)不从公司现金扣款。",
+    "发行人扣留股票缴税按披露股数乘计价增加税款结算索偿代理，不改原财报现金；未声称银行实际付款或截至本日应付余额已核准。",
+    "LITE员工购股计划本次披露股数纳入稀释，但未披露购价，不虚构现金流入；属保守待核桥。",
+    "Form144仅审阅SEC头部确认售股通知类型，不把拟售数当已售或公司增发；INTC季度13F不替代完整资产负债表。",
+    "本次目标端补查submissions及该周全部两份原文；没有新财报申报，不冒称重做目标财报或验证最终交割股册。",
+    "两法共用经营路径，仅终值闭合不同；不能称为两套独立经营预测，不能平均成唯一合理价。",
+    "本期SEC最新submissions/companyfacts仅证明已核申报范围；资本桥仍有季末至当前经营现金流和激励归属盲区。",
+    "行情截止日按收盘，披露按同日SEC filingDate纳入，可能含盘后信息；不是严格盘前可交易回测。晚于该日期的新申报不纳入。",
+    "二手分析师预期采用本期周末实际抓取值，逐只时间见facts.source_dates；不保证这些预期在周五收盘前已经可得。",
+    "期权以美股报价执行；TSM估值分类只用本地五股折美元比较价，不把存托溢价当公司高估。",
+    "MRVL/LITE及TEM/Personalis保持独立经营反事实与完成交易条件值分列；不臆定交割概率。",
+    "持仓和备兑执行数量不在本专项；输出是估值输入，不是下单指令。"
+  ]
+}

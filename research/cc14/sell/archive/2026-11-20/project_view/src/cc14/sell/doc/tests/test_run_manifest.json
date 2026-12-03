@@ -1,0 +1,15 @@
+{
+ "script": "src/cc14/sell/doc/tests/test_build_doc.py",
+ "run_at": "2026-10-10T23:59:46+00:00",
+ "tests_run": 61,
+ "failures": 0,
+ "errors": 0,
+ "skipped": 2,
+ "ok": true,
+ "inputs_sha256": {
+  "src/cc14/sell/doc/build_doc.py": "83adf5ee790ef7686cfd7047de5d210cd49020ba49725613b99d4699a3d7d17a",
+  "src/cc14/sell/doc/template.md": "d5497fd7346b5b95dda7fdf4dd8b632c3b4fb76be226190bf05c9954e561fd5e",
+  "src/cc14/sell/verify_sell_doc.py": "773e6e2a647f955113de78f9f320d6327928bc83b508919829b3fd431455f055",
+  "src/cc14/sell/doc/tests/test_build_doc.py": "444a7c96a0e49f927271dcf80a788e09ab325a651655a83540672e5b888fa975"
+ }
+}

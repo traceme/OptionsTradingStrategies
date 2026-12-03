@@ -1,0 +1,80 @@
+{
+ "asof": "2026-11-20",
+ "fetched_at_utc": "2026-11-21T10:30:41+00:00",
+ "fetched_at_et": "2026-11-21T05:30:41-05:00",
+ "source": "Cboe delayed quotes (cdn.cboe.com)",
+ "tickers": {
+  "BE": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/BE.json')"
+  },
+  "TEM": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/TEM.json')"
+  },
+  "AXTI": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/AXTI.json')"
+  },
+  "FORM": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/FORM.json')"
+  },
+  "WDC": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/WDC.json')"
+  },
+  "ENTG": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/ENTG.json')"
+  },
+  "MRVL": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/MRVL.json')"
+  },
+  "MXL": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/MXL.json')"
+  },
+  "MU": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/MU.json')"
+  },
+  "HBM": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/HBM.json')"
+  },
+  "INTC": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/INTC.json')"
+  },
+  "NBIS": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/NBIS.json')"
+  },
+  "LITE": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/LITE.json')"
+  },
+  "CBRS": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/CBRS.json')"
+  },
+  "TSM": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/TSM.json')"
+  },
+  "NVDA": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/NVDA.json')"
+  },
+  "GOOGL": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/GOOGL.json')"
+  },
+  "CRWV": {
+   "status": "error",
+   "error": "HTTPError('403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/CRWV.json')"
+  }
+ }
+}

@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>MRVL Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic MRVL</description>
+  <language>en</language>
+  <item>
+   <title>Stock Indexes Settle Mostly Lower as Chipmakers Slide</title>
+   <link>https://www.nasdaq.com/articles/stock-indexes-settle-mostly-lower-chipmakers-slide</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -0.40% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.10%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.22%.  December E-mini S&amp;P futures (ESZ26 ) fell -0.46%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 23:24:06 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-indexes-settle-mostly-lower-chipmakers-slide?time=1794612246</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>BLSH,MSTR,ANET,HRL,SNDK,STE,ADI,GLXY,CRCL,KHC,ADM,LITE,COIN,CRWV,STX,WDC,AMD,SPY,MU,ORCL,HSY,QQQ,IREN,GIS,ARM,HOOD,MRVL,AMAT,MDLZ,CSCO,NU,TXN,NHI,BMNR,QCOM,SJM,LRCX,DIA,KLAC,MARA,MOD,MKC,INTC,APLD,SOXX,NBIS,RIOT,FND,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Pressured by Rising Bond Yields</title>
+   <link>https://www.nasdaq.com/articles/stocks-pressured-rising-bond-yields-2</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.22% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.07%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.77%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.24%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 23:24:05 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-pressured-rising-bond-yields-2?time=1794612245</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,BLSH,ANET,CSCO,SNDK,STE,GLXY,NU,LITE,BMNR,CRWV,WDC,AMD,SPY,DIA,KLAC,MARA,NVDA,MOD,NXPI,MU,ORCL,QQQ,IREN,LOW,INTC,APLD,NBIS,RIOT,ARM,HOOD,FND,MRVL,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Retreat as Chipmakers Sink and Bond Yields Rise</title>
+   <link>https://www.nasdaq.com/articles/stocks-retreat-chipmakers-sink-and-bond-yields-rise</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.93% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.17%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -2.06%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.92%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 23:19:03 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-retreat-chipmakers-sink-and-bond-yields-rise?time=1794611943</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>BLSH,MSTR,ANET,SNDK,STE,GLXY,LITE,COIN,CRWV,STX,WDC,AMD,SPY,MU,ORCL,QQQ,IREN,MCHP,ARM,HOOD,MRVL,AMAT,AVGO,CSCO,NU,TXN,NHI,BMNR,QCOM,LRCX,DIA,KLAC,MARA,MOD,NXPI,INTC,APLD,SOXX,NBIS,RIOT,FND,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Noteworthy Friday Option Activity: APP, CRCL, MRVL</title>
+   <link>https://www.nasdaq.com/articles/noteworthy-friday-option-activity-app-crcl-mrvl</link>
+   <description>
+        Looking at options trading activity among components of the Russell 3000 index, there is noteworthy activity today in Applovin Corp (Symbol: APP), where a total volume of 47,224 contracts has been traded thus far today, a contract volume which is representative of approximately
+    </description>
+   <pubDate>Fri, 13 Nov 2026 20:24:11 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/noteworthy-friday-option-activity-app-crcl-mrvl?time=1794601451</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,Options</category>
+   <nasdaq:tickers>APP,APP,CRCL,MRVL</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.stockdma.com/app/">Applovin DMA</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.sharesoutstandinghistory.com/app/">APP shares outstanding history</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.cheapstockschannel.com/cheap-financial-stocks/">Cheap Financial Stocks</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Stocks Settle Lower on Nvidia Rout and Higher Crude and Bond Yields</title>
+   <link>https://www.nasdaq.com/articles/stocks-settle-lower-nvidia-rout-and-higher-crude-and-bond-yields</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -0.35% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.36%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.30%.  December E-mini S&amp;P futures (ESZ26 ) fell -0.33%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 18:59:12 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-settle-lower-nvidia-rout-and-higher-crude-and-bond-yields?time=1794596352</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,ALK,TTEK,GOOGL,SNDK,GPN,GLXY,LITE,COIN,CRWV,GLW,STX,KDP,AMD,SPY,MU,YETI,ORCL,AAL,LUNR,QQQ,IREN,RCL,ARM,HOOD,MRVL,AMAT,UAL,CTVA,AVGO,ASML,BMNR,NCLH,DIA,KLAC,MARA,SMCI,INGM,LUV,CCL,DAL,INTC,APLD,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>ASX Stock Surges 148% in a Year: Is More Upside Still Ahead?</title>
+   <link>https://www.nasdaq.com/articles/asx-stock-surges-148-year-more-upside-still-ahead</link>
+   <description>
+        ASE Technology stock surges 148% in a year on AI chip packaging demand. With higher LEAP growth targets and discounted valuation, is more upside ahead?
+    </description>
+   <pubDate>Fri, 13 Nov 2026 15:10:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/asx-stock-surges-148-year-more-upside-still-ahead?time=1794582600</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ASX,FORM,MRVL,ENTG</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stock Market Turbulence: 5 Stocks Down 40% or More That I'd Buy Right Now</title>
+   <link>https://www.nasdaq.com/articles/stock-market-turbulence-5-stocks-down-40-or-more-id-buy-right-now</link>
+   <description>
+        Key PointsVolatile markets can create rare buying opportunities in great businesses.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 13:37:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-market-turbulence-5-stocks-down-40-or-more-id-buy-right-now?time=1794577022</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>FPS,FPS,RKLB,LMND,MRVL,FIX</nasdaq:tickers>
+  </item>
+  <item>
+   <title>The Stock Market Tumbled After the Midterms. History Says This Sector Could Rally More Than 30% in the Next 12 Months</title>
+   <link>https://www.nasdaq.com/articles/stock-market-tumbled-after-midterms-history-says-sector-could-rally-more-30-next-12-months</link>
+   <description>
+        Key PointsBroader equity markets, particularly tech stocks, tend to perform well in the 12 months following U.S. midterm elections.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 11:15:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-market-tumbled-after-midterms-history-says-sector-could-rally-more-30-next-12-months?time=1794568502</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>META,META,MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Slip as Nvidia Weakness Weighs on Chipmakers and AI Stocks</title>
+   <link>https://www.nasdaq.com/articles/stocks-slip-nvidia-weakness-weighs-chipmakers-and-ai-stocks</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.29% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.13%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.44%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.20%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Thu, 12 Nov 2026 22:45:10 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-slip-nvidia-weakness-weighs-chipmakers-and-ai-stocks?time=1794523510</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,TTEK,CTVA,AVGO,SNDK,GLXY,LITE,COIN,BMNR,CRWV,GLW,STX,KDP,WDC,AMD,SPY,DIA,MARA,MU,YETI,ORCL,INGM,LUNR,QQQ,IREN,INTC,APLD,NBIS,HOOD,MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Can NVIDIA Maintain Its Momentum Without Huang?</title>
+   <link>https://www.nasdaq.com/articles/can-nvidia-maintain-its-momentum-without-huang</link>
+   <description>
+        On Sunday, Nov. 8, NVIDIA (NASDAQ: NVDA) CEO Jensen Huang shocked markets when he publicly admitted to marital infidelity, amid earlier reports linking his relationship to a suspected Chinese intelligence operative. NVIDIA's board simultaneously announced an independent investig
+    </description>
+   <pubDate>Thu, 12 Nov 2026 20:35:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/can-nvidia-maintain-its-momentum-without-huang?time=1794515700</guid>
+   <dc:creator>MarketBeat</dc:creator>
+   <category>Stocks,Leadership</category>
+   <nasdaq:tickers>NVDA,NVDA,AMD,MU,MRVL</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.marketbeat.com/">Stock Market News from MarketBeat</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.earlybirdpublishing.com/">MarketBeat's Pre-Market Newsletter</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.dividendstocks.com/">Dividend Investing Tools</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Stock Indexes Finish Sharply Higher on AI Demand Optimism</title>
+   <link>https://www.nasdaq.com/articles/stock-indexes-finish-sharply-higher-ai-demand-optimism</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed up +1.31% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.49%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +2.28%.  December E-mini S&amp;P futures (ESZ26 ) rose +1.33%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Thu, 12 Nov 2026 18:19:39 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-indexes-finish-sharply-higher-ai-demand-optimism?time=1794507579</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,AMAT,ANET,SNDK,GLXY,LITE,COIN,BMNR,CRWV,GLW,BV,STX,WDC,AMD,LRCX,PHR,SPY,DIA,KLAC,MARA,HGTY,MU,ORCL,QQQ,IREN,INTC,APLD,NBIS,ARM,HOOD,MRVL,MRCY</nasdaq:tickers>
+  </item>
+  <item>
+   <title>ALAB Benefits From Strong PCIe Demand: Can It Beat MRVL &amp; CRDO?</title>
+   <link>https://www.nasdaq.com/articles/alab-benefits-strong-pcie-demand-can-it-beat-mrvl-crdo</link>
+   <description>
+        Astera Labs rides on strong PCIe demand and AI infrastructure growth, with Aries and Scorpio driving momentum amid rising competition from Marvell and Credo.
+
+    </description>
+   <pubDate>Thu, 12 Nov 2026 17:10:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/alab-benefits-strong-pcie-demand-can-it-beat-mrvl-crdo?time=1794503400</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ALAB,MRVL,CRDO</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Ondas Holdings Inc. (ONDS) Reports Q3 Loss, Beats Revenue Estimates</title>
+   <link>https://www.nasdaq.com/articles/ondas-holdings-inc-onds-reports-q3-loss-beats-revenue-estimates</link>
+   <description>
+        ONDAS INC (ONDS) delivered earnings and revenue surprises of -22.22% and +13.90%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?
+    </description>
+   <pubDate>Thu, 12 Nov 2026 14:00:01 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/ondas-holdings-inc-onds-reports-q3-loss-beats-revenue-estimates?time=1794492001</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>ONDS,MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Marvell Technology, Inc. (MRVL) is Attracting Investor Attention: Here is What You Should Know  </title>
+   <link>https://www.nasdaq.com/articles/marvell-technology-inc-mrvl-attracting-investor-attention-here-what-you-should-know-2</link>
+   <description>
+        Marvell (MRVL) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.
+    </description>
+   <pubDate>Thu, 12 Nov 2026 13:00:04 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/marvell-technology-inc-mrvl-attracting-investor-attention-here-what-you-should-know-2?time=1794488404</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>NVIDIA Gears Up for Q3 Earnings: Should Investors Buy the Stock?</title>
+   <link>https://www.nasdaq.com/articles/nvidia-gears-q3-earnings-should-investors-buy-stock</link>
+   <description>
+        NVDA heads into Q3 earnings with expectations of surging revenues and profits, fueled by AI chip demand, but will its growth momentum deliver an earnings beat?
+    </description>
+   <pubDate>Thu, 12 Nov 2026 11:22:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nvidia-gears-q3-earnings-should-investors-buy-stock?time=1794482520</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>NVDA,INTC,AMD,MRVL</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

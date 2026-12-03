@@ -1,0 +1,21 @@
+{
+ "script": "src/cc14/rich/tests/test_model.py",
+ "run_utc": "2026-09-29T15:02:27+00:00",
+ "code_sha256": {
+  "src/cc14/rich/tests/test_model.py": "d30b07c77431ce7660a35ffd5b7fb31c706f0bfee4c09755cbcdf3d2daf64bc3",
+  "src/cc14/rich/model.py": "cc40f55b280321f4d4790bb03b2a9e69007bae2518148570bf243100ea7ceb15",
+  "src/cc14/rich/rule.py": "862b3396292753f0f610d9260b6852f52e54ccc52e2ecdee13c1e6e415f189cd"
+ },
+ "inputs_sha256": {
+  "data/cc14/rich/panel.parquet": "87efdcfdd578d481c8f1066a0be948e8c442bc6fb5f4cdd28a342942198d4c25",
+  "data/cc14/rich/models/predictions.parquet": "ee0d78865f2b934e1658eac5fb48d9682e75fb8a4faa2da1a608d08fdedcf447",
+  "data/cc14/rich/models/a6_selection.parquet": "e62cd822d5b71d96c0593057e9cd95fcfea227d180407bcba4af58ef12601806",
+  "data/cc14/rich/models/a6_trades.parquet": "92dc7ad1d1b8ad292ae40d5f08a66f6ff7d10905473b9d04b0114c6f842aff27",
+  "data/cc14/rich/models/fit_own.json": "fea3455270f904a6941df6c6a5865b2a26dceead7a4b38858c6e1969ada53bcc",
+  "data/cc14/rich/models/fit_pooled.json": "4c47c9f50bb33d07b99d6d39a69f1a6c662b5838cbe7f1ee549c544d5767b58a"
+ },
+ "tests_run": 47,
+ "failures": 0,
+ "errors": 0,
+ "passed": true
+}

@@ -1,0 +1,10 @@
+[write_guard] failed: 21658 files watched; 41 verify records rewritten; 9 unexpected change(s)
+  UNEXPECTED: data/cc14/rich/models/a6_selection.parquet
+  UNEXPECTED: data/cc14/rich/models/a6_trades.parquet
+  UNEXPECTED: research/cc14/rich/model/a6_by_year.csv
+  UNEXPECTED: research/cc14/rich/model/a6_gate_by_year.csv
+  UNEXPECTED: research/cc14/rich/model/a6_phases.csv
+  UNEXPECTED: research/cc14/rich/model/a6_summary.csv
+  UNEXPECTED: research/cc14/rich/model/t3_lookup.csv
+  UNEXPECTED: research/cc14/rich/model/t3_matrix.csv
+  UNEXPECTED: research/cc14/rich/model/t3_vs_T_trim.csv

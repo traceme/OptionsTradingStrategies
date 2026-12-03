@@ -1,0 +1,16 @@
+{
+ "status": "passed",
+ "script": "verify_tests",
+ "n_checks": 104,
+ "n_failures": 0,
+ "failures": [],
+ "caveat": "只证明所列核查项与当前输入、输出文件一致（算术、口径、独立复算）；不证明策略有效，也不预测未来收益。范围：B-2 任务 D/E 的独立重算（SPA/RC、PBO、DSR、安慰剂、前推、参数邻域、同业 C4 与抽样规则）；bootstrap 与安慰剂用不同随机种子，p 值按容差比较。",
+ "inputs_manifest": "research/manifests/inputs_2026-09-28_snapshot-first.json",
+ "inputs_manifest_sha256": "8ef275120f35322450777df2d4f696b32927ddd50f5374887ea783175eaf309b",
+ "generated_at": "2026-09-28T12:38:22+08:00",
+ "outputs": [
+  "research/phaseB2/DE_verify.csv",
+  "research/phaseB2/DE_verify_log.json",
+  "research/phaseB2/DE_verify_placebo.csv"
+ ]
+}

@@ -1,0 +1,81 @@
+{
+  "ticker": "NBIS",
+  "name": "Nebius Group",
+  "config_version": "2026-09-28 初始配置（基础设施搭建者按 E 报告 §2 生成；情景参数为占位〔假设〕，待个股分析师复核）",
+  "valuation_date": "2026-09-25",
+  "price_source": "data/prices_close.csv",
+  "adr_ratio": 1,
+  "shares": {
+    "basic": "yf_implied",
+    "items": []
+  },
+  "bridge": {
+    "auto_from_yf": true,
+    "exclude_auto": [],
+    "items": []
+  },
+  "lens_a": {
+    "metric": "ev_sales",
+    "window_days": 252,
+    "min_denominator": 0.0,
+    "history_start": "2024-10-21",
+    "notes": "E 报告：W = 252，有效历史约 2025-03 起（research/phaseA/E_valuation_methods.md §2）；2024-10-21 前为 Yandex 时期，不可比；有效历史不足 3 年，按协议 N/A"
+  },
+  "lens_b": {
+    "metric": "ev_sales_fwd",
+    "period": "ntm",
+    "growth_source": "revenue",
+    "growth": "fy2_over_fy1",
+    "method": "regression",
+    "peers": [
+      "CRWV",
+      "IREN",
+      "APLD",
+      "CIFR",
+      "WULF"
+    ],
+    "peers_reference": [
+      "GLXY"
+    ],
+    "notes": "E 报告主同业只有 CRWV、IREN，不够 PEG 最少 3 家、回归最少 5 家；把 E 报告的参考组 APLD/CIFR/WULF 并入（同为 AI 算力/数据中心转型标的）；GLXY 以加密金融为主，不并入"
+  },
+  "lens_c": {
+    "reverse_driver": "revenue",
+    "fcf_margin_start": "ttm",
+    "margin_ramp_years": 6,
+    "tax_rate": 0.21,
+    "fy3_growth": null,
+    "industry_max_growth": null,
+    "scenarios": {
+      "bear": {
+        "growth_scale": 0.5,
+        "fcf_margin_target": 0.08,
+        "decay_to_perp_by_year": 4
+      },
+      "base": {
+        "growth_scale": 1.0,
+        "fcf_margin_target": 0.18,
+        "decay_to_perp_by_year": 5
+      },
+      "bull": {
+        "growth_scale": 1.1,
+        "fcf_margin_target": 0.25,
+        "decay_to_perp_by_year": 6
+      }
+    },
+    "notes": "情景参数为占位〔假设〕；TTM FCF 率约 −430%，6 年线性走到目标；初始规则（基础设施搭建者）：FY2 一致预期营收增速 > 100% 的名字（CRWV、NBIS、CBRS），按协议字面在第 10 年才衰减到永续会使 FY10 营收达到 FY2 的 18–316 倍；基准改为第 5 年衰减到永续，熊 0.5 倍增速、第 4 年到永续，牛 1.1 倍增速、第 6 年到永续。待分析师按合同/产能/backlog 复核"
+  },
+  "vetoes": {
+    "events": [],
+    "revision_basis": "ntm",
+    "revision_basis_reason": null,
+    "revision_manual": null
+  },
+  "key_assumptions": [],
+  "adjustment_notes": [
+    "E 报告：EV = 完全稀释股数 × 价 + 转债面值 + 其他债务 − 现金；初始配置用 yfinance 自动总债务（转债按账面），待分析师按一手资料改",
+    "NBIS 另持 ClickHouse、Avride、Toloka 等股权，未计入（待分析师判断）"
+  ],
+  "sources": [],
+  "analyst_notes": ""
+}

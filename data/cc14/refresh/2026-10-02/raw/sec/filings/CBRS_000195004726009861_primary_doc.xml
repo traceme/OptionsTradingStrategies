@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/ownership" xmlns:ns2="http://www.sec.gov/edgar/common">
+    <headerData>
+        <submissionType>144</submissionType>
+        <filerInfo>
+            <filer>
+                <filerCredentials>
+                    <cik>0001648800</cik>
+                    <ccc>XXXXXXXX</ccc>
+                </filerCredentials>
+            </filer>
+            <liveTestFlag>LIVE</liveTestFlag>
+
+
+
+        </filerInfo>
+    </headerData>
+    <formData>
+        <issuerInfo>
+            <issuerCik>0002021728</issuerCik>
+            <issuerName>Cerebras Systems Inc.</issuerName>
+            <secFileNumber>001-43284</secFileNumber>
+            <issuerAddress>
+                <ns2:street1>1237 E. Arques Avenue</ns2:street1>
+                <ns2:city>Sunnyvale</ns2:city>
+                <ns2:stateOrCountry>CA</ns2:stateOrCountry>
+                <ns2:zipCode>94085</ns2:zipCode>
+            </issuerAddress>
+            <issuerContactPhone>650-933-4980</issuerContactPhone>
+            <nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>ROBERT KOMIN</nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>
+            <relationshipsToIssuer>
+                <relationshipToIssuer>Officer</relationshipToIssuer>
+            </relationshipsToIssuer>
+        </issuerInfo>
+        <securitiesInformation>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <brokerOrMarketmakerDetails>
+                <name>Morgan Stanley Smith Barney LLC Executive Financial Services</name>
+                <address>
+                    <ns2:street1>1 New York Plaza</ns2:street1>
+                    <ns2:street2>8th Floor</ns2:street2>
+                    <ns2:city>New York</ns2:city>
+                    <ns2:stateOrCountry>NY</ns2:stateOrCountry>
+                    <ns2:zipCode>10004</ns2:zipCode>
+                </address>
+            </brokerOrMarketmakerDetails>
+            <noOfUnitsSold>32500</noOfUnitsSold>
+            <aggregateMarketValue>6394050.00</aggregateMarketValue>
+            <noOfUnitsOutstanding>112247109</noOfUnitsOutstanding>
+            <approxSaleDate>09/29/2026</approxSaleDate>
+            <securitiesExchangeName>NASDAQ</securitiesExchangeName>
+        </securitiesInformation>
+        <securitiesToBeSold>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <acquiredDate>08/27/2024</acquiredDate>
+            <natureOfAcquisitionTransaction>Previously Exercised Stock Options</natureOfAcquisitionTransaction>
+            <nameOfPersonfromWhomAcquired>Issuer</nameOfPersonfromWhomAcquired>
+            <isGiftTransaction>N</isGiftTransaction>
+            <amountOfSecuritiesAcquired>32500</amountOfSecuritiesAcquired>
+            <paymentDate>08/27/2024</paymentDate>
+            <natureOfPayment>Cash</natureOfPayment>
+        </securitiesToBeSold>
+        <nothingToReportFlagOnSecuritiesSoldInPast3Months>Y</nothingToReportFlagOnSecuritiesSoldInPast3Months>
+        <noticeSignature>
+            <noticeDate>09/29/2026</noticeDate>
+            <planAdoptionDates>
+                <planAdoptionDate>06/30/2026</planAdoptionDate>
+            </planAdoptionDates>
+            <signature>/s/ Robert Komin</signature>
+        </noticeSignature>
+    </formData>
+</edgarSubmission>

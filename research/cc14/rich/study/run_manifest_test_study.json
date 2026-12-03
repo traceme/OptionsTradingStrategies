@@ -1,0 +1,18 @@
+{
+ "script": "src/cc14/rich/tests/test_study.py",
+ "run_utc": "2026-09-29T15:02:36+00:00",
+ "code_sha256": {
+  "src/cc14/rich/tests/test_study.py": "602b6bf7753da7ee0517a8abeb5476bda404464aac63bbc1ae60402ae2c881ba",
+  "src/cc14/rich/study.py": "3d0ae68acab2d9090c7225c96f1ad08647a0f8aa9b6232901f54628324cb727f"
+ },
+ "inputs_sha256": {
+  "data/cc14/rich/panel.parquet": "87efdcfdd578d481c8f1066a0be948e8c442bc6fb5f4cdd28a342942198d4c25",
+  "research/cc14/rich/study/STUDY.md": "9b3df4d2bb680732647193f98a417bd8df57bf55fc835b90e034834876a0044e",
+  "research/cc14/rich/study/run_manifest_study.json": "3b521ac028f415b3e2ae2a90bd413e9ab3d5cfe3a7655bd4e438cea35f27f0d0"
+ },
+ "tests_run": 42,
+ "failures": 0,
+ "errors": 0,
+ "skipped": 0,
+ "passed": true
+}

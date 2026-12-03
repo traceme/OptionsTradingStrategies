@@ -1,0 +1,228 @@
+{
+ "status": "passed",
+ "script": "verify_strategy_evidence",
+ "n_checks": 42,
+ "n_failures": 0,
+ "failures": [],
+ "caveat": "只证明所列核查项与当前输入、输出文件一致（算术、口径、独立复算）；不证明策略有效，也不预测未来收益。范围：执行研究 T（逐起点独立重算、关键均值、CI 方向、报告硬断言、多相位）与容量研究 K（容量、状态表、财报、股息）对各自输出 CSV 的独立复核；单日快照结论无法用历史验证。",
+ "inputs_manifest": "research/manifests/inputs_2026-09-28_snapshot-first.json",
+ "inputs_manifest_sha256": "8ef275120f35322450777df2d4f696b32927ddd50f5374887ea783175eaf309b",
+ "generated_at": "2026-11-28T08:43:31+08:00",
+ "outputs": [
+  "research/strategy/V_verify_log.txt"
+ ],
+ "extra": {
+  "checks": [
+   {
+    "check": "状态 d（CC 行权但 LMT 未成交）不存在",
+    "passed": true,
+    "detail": "0"
+   },
+   {
+    "check": "T1 起点集合与 T_trim_detail.csv 完全一致",
+    "passed": true,
+    "detail": "独立 30694，明细 30694，合并 30694"
+   },
+   {
+    "check": "T1 状态逐行一致",
+    "passed": true,
+    "detail": "0"
+   },
+   {
+    "check": "T1 V 值逐行一致（CSV 6 位小数舍入内）",
+    "passed": true,
+    "detail": "max |Δ| 5.00e-06"
+   },
+   {
+    "check": "T2 EW5 30d x=10% 成交概率 / 行权概率 / 回落占比 = T_trim_exec.csv",
+    "passed": true,
+    "detail": "独立 [np.float64(0.4862), np.float64(0.2797), np.float64(0.2065)] vs CSV [0.4862, 0.2797, 0.2065]"
+   },
+   {
+    "check": "T2 EW5 30d x=10% CC−LMT@e = T_trim_summary.csv",
+    "passed": true,
+    "detail": "-0.2750% vs -0.2750%"
+   },
+   {
+    "check": "T2 EW5 30d x=10% CC−LMT@e+126 = T_trim_summary.csv",
+    "passed": true,
+    "detail": "+8.0046% vs +8.0046%"
+   },
+   {
+    "check": "T2 EW5 60d x=10% 成交概率 / 行权概率 / 回落占比 = T_trim_exec.csv",
+    "passed": true,
+    "detail": "独立 [np.float64(0.6428), np.float64(0.3946), np.float64(0.2482)] vs CSV [0.6428, 0.3946, 0.2482]"
+   },
+   {
+    "check": "T2 EW5 60d x=10% CC−LMT@e = T_trim_summary.csv",
+    "passed": true,
+    "detail": "+0.0633% vs +0.0633%"
+   },
+   {
+    "check": "T2 EW5 60d x=10% CC−LMT@e+126 = T_trim_summary.csv",
+    "passed": true,
+    "detail": "+7.6191% vs +7.6191%"
+   },
+   {
+    "check": "T2 INTC 60d 10% CC−LMT@e = T_trim_summary.csv",
+    "passed": true,
+    "detail": "-1.5596% vs -1.5596%"
+   },
+   {
+    "check": "T3 INTC 60d 10% CC−LMT@e 独立 CI 与脚本 CI 对 0 的位置相同",
+    "passed": true,
+    "detail": "独立 [-2.73%, -0.47%] vs 脚本 [-2.69%, -0.48%]"
+   },
+   {
+    "check": "T3 EW5 30d 10% CC−LMT@e 独立 CI 与脚本 CI 对 0 的位置相同",
+    "passed": true,
+    "detail": "独立 [-0.73%, +0.13%] vs 脚本 [-0.75%, +0.12%]"
+   },
+   {
+    "check": "T3 EW5 60d 10% CC−LMT@e 独立 CI 与脚本 CI 对 0 的位置相同",
+    "passed": true,
+    "detail": "独立 [-0.68%, +0.80%] vs 脚本 [-0.65%, +0.79%]"
+   },
+   {
+    "check": "T4 \"五只等权 6 个组合 CC−限价单 CI 全部跨 0\"",
+    "passed": true,
+    "detail": "6/6"
+   },
+   {
+    "check": "T4 \"限价单 − 立即卖出 CI 下限全部 > 0\"",
+    "passed": true,
+    "detail": "6/6"
+   },
+   {
+    "check": "T4 EW5 30d 10% LMT−NOW@e 独立 = T_trim_summary.csv",
+    "passed": true,
+    "detail": "+2.6030% vs +2.6030%"
+   },
+   {
+    "check": "T4 EW5 60d 10% LMT−NOW@e 独立 = T_trim_summary.csv",
+    "passed": true,
+    "detail": "+3.6229% vs +3.6229%"
+   },
+   {
+    "check": "T5 EW5 30d 10% e+126 判断对/错时 CC−LMT 与 T_trim_skill_split.csv 同到 0.1 个百分点（权重分母口径不同，见上注）",
+    "passed": true,
+    "detail": "right -2.89% vs -2.89%；wrong +15.34% vs +15.37%"
+   },
+   {
+    "check": "T6 \"INTC 非重叠多相位 6/6 为负\"",
+    "passed": true,
+    "detail": "6/6"
+   },
+   {
+    "check": "T7 权利金尺度与 B-1 premium_bid_pct 一致（均值差 < 1e-4，最大差 < 0.5%）",
+    "passed": true,
+    "detail": ""
+   },
+   {
+    "check": "T9 t 日盘后财报起点数 = T_trim_detail.csv amc_on_t",
+    "passed": true,
+    "detail": "371 vs 371"
+   },
+   {
+    "check": "T9 MU 60d 8% 不跨财报（含 t 日盘后）CC−LMT@e = T_trim_rule_matrix.csv ein=0",
+    "passed": true,
+    "detail": "+1.5133% vs +1.5133%"
+   },
+   {
+    "check": "T9 MU 60d 10% 不跨财报（含 t 日盘后）CC−LMT@e = T_trim_rule_matrix.csv ein=0",
+    "passed": true,
+    "detail": "+1.3787% vs +1.3787%"
+   },
+   {
+    "check": "T9 NVDA 60d 8% 不跨财报（含 t 日盘后）CC−LMT@e = T_trim_rule_matrix.csv ein=0",
+    "passed": true,
+    "detail": "+1.3076% vs +1.3076%"
+   },
+   {
+    "check": "T9 NVDA 60d 10% 不跨财报（含 t 日盘后）CC−LMT@e = T_trim_rule_matrix.csv ein=0",
+    "passed": true,
+    "detail": "+1.1121% vs +1.1121%"
+   },
+   {
+    "check": "K1 TSM 2026-10-30 K495 单日上限、天数、价差 = K_capacity_by_strike.csv",
+    "passed": true,
+    "detail": "cap 13/13，天数 214/214"
+   },
+   {
+    "check": "K1 TSM 2026-11-20 K500 单日上限、天数、价差 = K_capacity_by_strike.csv",
+    "passed": true,
+    "detail": "cap 50/50，天数 56/56"
+   },
+   {
+    "check": "K2 TSM 区间 x=10% 上限、天数、占 OI = K_capacity_summary.csv",
+    "passed": true,
+    "detail": "cap 459/459，天数 7/7"
+   },
+   {
+    "check": "K3 HBM 11-20 K30 单日上限与天数 = K_capacity_summary.csv（60 天单一行权价）",
+    "passed": true,
+    "detail": "cap 14，天数 24"
+   },
+   {
+    "check": "K5 IV30/RV63 与 K_state_snapshot.csv 一致到 0.005（快照 iv_summary_2026-09-27 对 CBOE 名字）",
+    "passed": true,
+    "detail": "all match"
+   },
+   {
+    "check": "K5 NVDA IV 自身百分位：signals 与独立重算都与 K_state_snapshot.csv 相差 ≤ 1",
+    "passed": true,
+    "detail": "signals 0.0，独立 0，快照表 0"
+   },
+   {
+    "check": "K5 LITE IV 自身百分位：signals 与独立重算都与 K_state_snapshot.csv 相差 ≤ 1",
+    "passed": true,
+    "detail": "signals 4.4，独立 4，快照表 4"
+   },
+   {
+    "check": "K5 MU IV 自身百分位：signals 与独立重算都与 K_state_snapshot.csv 相差 ≤ 1",
+    "passed": true,
+    "detail": "signals 14.7，独立 15，快照表 15"
+   },
+   {
+    "check": "K5 GOOGL IV 自身百分位：signals 与独立重算都与 K_state_snapshot.csv 相差 ≤ 1",
+    "passed": true,
+    "detail": "signals 35.3，独立 36，快照表 35"
+   },
+   {
+    "check": "K5 INTC IV 自身百分位：signals 与独立重算都与 K_state_snapshot.csv 相差 ≤ 1",
+    "passed": true,
+    "detail": "signals 63.5，独立 63，快照表 63"
+   },
+   {
+    "check": "K6 MU 下次财报日 earnings_dates.csv = K_state_snapshot.csv",
+    "passed": true,
+    "detail": "2026-09-30 vs 2026-09-30"
+   },
+   {
+    "check": "K6 TSM 下次财报日 earnings_dates.csv = K_state_snapshot.csv",
+    "passed": true,
+    "detail": "2026-10-15 vs 2026-10-15"
+   },
+   {
+    "check": "K6 INTC 下次财报日 earnings_dates.csv = K_state_snapshot.csv",
+    "passed": true,
+    "detail": "2026-10-22 vs 2026-10-22"
+   },
+   {
+    "check": "K6 GOOGL 下次财报日 earnings_dates.csv = K_state_snapshot.csv",
+    "passed": true,
+    "detail": "2026-10-28 vs 2026-10-28"
+   },
+   {
+    "check": "K6 NVDA 下次财报日 earnings_dates.csv = K_state_snapshot.csv",
+    "passed": true,
+    "detail": "2026-11-17 vs 2026-11-17"
+   },
+   {
+    "check": "K7 TSM 近 12 个月股息与下次除息日 = K_state_snapshot.csv",
+    "passed": true,
+    "detail": "3.853 vs 3.853；2026-12-10 vs 2026-12-10"
+   }
+  ]
+ }
+}

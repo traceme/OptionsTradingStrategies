@@ -1,0 +1,206 @@
+{
+ "script": "src/cc14/backtest/strategies.py",
+ "spec": "research/cc14/MODEL_SPEC.md v0.3 §13.2–§13.3",
+ "run_utc": "2026-09-28T20:14:01+00:00",
+ "runtime_sec": 69.8,
+ "inputs_sha256": {
+  "data/cc14/backtest/panel.parquet": "9ab176a8e44c6e7a8f419d4be77355ad4c87e82de6073dba48344b9f67717204",
+  "data/cc14/backtest/stamps.parquet": "18e4de68171b0a2d6a7007c038011a25043f361668ca57fe33acaf6cdf8f7c21",
+  "data/cc14/positions.csv": "a93a92b34b877d2ea2bb145a88720382e0f6f7e8586e96ec6fc22d1988114ce1"
+ },
+ "parameters": {
+  "cutoff": "2026-08-04",
+  "n_offsets": 10,
+  "n_boot": 2000,
+  "seed": 20260928,
+  "coverage_min": 0.6,
+  "trades_min": 30,
+  "blocks_min_for_ci": 8,
+  "coverage_for_fund_bp": 0.2,
+  "dte_target": 35,
+  "delta_tol": 0.05,
+  "sign_eps": 0.0005,
+  "sign_basis": "mean_x_pct（每格判断一次，年化超额沿用）",
+  "decision_rule": "first_available（§13.1）；敏感性 week_first",
+  "strategies": [
+   {
+    "name": "U-δ0.10",
+    "kind": "udelta",
+    "target": 0.1,
+    "sigma": null,
+    "tickers": null
+   },
+   {
+    "name": "U-δ0.20",
+    "kind": "udelta",
+    "target": 0.2,
+    "sigma": null,
+    "tickers": null
+   },
+   {
+    "name": "U-δ0.30",
+    "kind": "udelta",
+    "target": 0.3,
+    "sigma": null,
+    "tickers": null
+   },
+   {
+    "name": "U-k5",
+    "kind": "uk",
+    "target": 0.05,
+    "tol": 0.025,
+    "sigma": null,
+    "tickers": null
+   },
+   {
+    "name": "U-k10",
+    "kind": "uk",
+    "target": 0.1,
+    "tol": 0.025,
+    "sigma": null,
+    "tickers": null
+   },
+   {
+    "name": "U-k15",
+    "kind": "uk",
+    "target": 0.15,
+    "tol": 0.05,
+    "sigma": null,
+    "tickers": null
+   },
+   {
+    "name": "M-μ1[sel]",
+    "kind": "user",
+    "mu": "mu1",
+    "sigma": "sel",
+    "tickers": null
+   },
+   {
+    "name": "M-maxE[sel]",
+    "kind": "control",
+    "mu": "mu1",
+    "sigma": "sel",
+    "tickers": null
+   },
+   {
+    "name": "M-mom[sel]",
+    "kind": "user",
+    "mu": "mu4",
+    "sigma": "sel",
+    "tickers": null
+   },
+   {
+    "name": "M-μ2g15[sel]",
+    "kind": "user",
+    "mu": "mu2",
+    "sigma": "sel",
+    "tickers": [
+     "INTC",
+     "LITE"
+    ]
+   },
+   {
+    "name": "M-μ1[F1]",
+    "kind": "user",
+    "mu": "mu1",
+    "sigma": "F1",
+    "tickers": null
+   },
+   {
+    "name": "M-maxE[F1]",
+    "kind": "control",
+    "mu": "mu1",
+    "sigma": "F1",
+    "tickers": null
+   },
+   {
+    "name": "M-mom[F1]",
+    "kind": "user",
+    "mu": "mu4",
+    "sigma": "F1",
+    "tickers": null
+   },
+   {
+    "name": "M-μ2g15[F1]",
+    "kind": "user",
+    "mu": "mu2",
+    "sigma": "F1",
+    "tickers": [
+     "INTC",
+     "LITE"
+    ]
+   }
+  ],
+  "groups": {
+   "A层": [
+    "MU",
+    "INTC",
+    "LITE"
+   ],
+   "持仓组": [
+    "MU",
+    "INTC",
+    "LITE",
+    "FORM",
+    "WDC",
+    "MXL",
+    "ENTG"
+   ],
+   "对照组": [
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AVGO",
+    "KLAC",
+    "LRCX",
+    "MCHP",
+    "NXPI",
+    "ON",
+    "QCOM",
+    "TXN",
+    "NVDA",
+    "GOOGL",
+    "TSM"
+   ]
+  },
+  "periods": {
+   "P1": [
+    "1900-01-01",
+    "2022-12-31"
+   ],
+   "P2": [
+    "2023-01-01",
+    "2024-12-31"
+   ],
+   "P3": [
+    "2025-01-01",
+    "2026-12-31"
+   ],
+   "all": [
+    "1900-01-01",
+    "2100-01-01"
+   ],
+   "ex2526": [
+    "1900-01-01",
+    "2024-12-31"
+   ]
+  }
+ },
+ "outputs": {
+  "data/cc14/backtest/trades.parquet": "24cbc9d3bc24001a008da153d3665b6246b56e2fa09d4eb1215a53928546866a",
+  "research/cc14/backtest/metrics_by_name.csv": "4d4280692f0c6d9a9cbd60874f351b695cbdb8d80c280fce901a3c2df8e683d5",
+  "research/cc14/backtest/metrics_pooled.csv": "6c3298c67ba43e470ddadd3f1c13e84a5c28fc01ac5b9b6c5059080e772e12a6",
+  "research/cc14/backtest/coverage.csv": "11edaacb0ece92117bc0c669f84f340c4928afa63cacf9e90a7e4a76e59d8f11",
+  "research/cc14/backtest/direction_checks.csv": "16a14af6bc98fee50e0558ead88323bb0576406ceaae600cef417802a1e1dc0c",
+  "research/cc14/backtest/wording_checks.csv": "cacc83571d4593a0eb3ec70b323c709bdd40f5ced24fd748cc3890c65f60484a",
+  "research/cc14/backtest/evidence.csv": "d5a2f36e926b8cff9685f2c5c336d8ff33e031fb0164bc0510042f3fe0813922",
+  "research/cc14/backtest/rule_sensitivity.csv": "6521f6a5b2d120cfe8ffa67c86af64c8939fbde986e2400cb79b71c5a282175d"
+ },
+ "counts": {
+  "trades": 93203,
+  "name_rows": 1340,
+  "pooled_rows": 200,
+  "trades_on_fallback_stamps": 1046,
+  "direction_unstable": 36
+ }
+}

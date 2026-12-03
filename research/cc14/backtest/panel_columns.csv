@@ -1,0 +1,61 @@
+column,meaning
+ticker,代码
+stamp,DoltHub 原始戳（文件名日期）
+t,决策日 = 戳对应交易日（≤ 戳日的最后一个交易日）
+expiry,到期日
+strike,行权价 K
+bid,bid（成交价 p）
+ask,ask
+mid,(b + a)/2
+spread,(a − b)/m
+delta,DoltHub 给的 delta（U-δ 用）
+implied_volatility,DoltHub IV
+dte,(e − t) 日历日
+N,"(t, e] 交易时段数"
+n_ex,"(t, e] 内剔除的财报日数（§5）"
+cross,是否跨财报（t < d+1 ≤ e）
+n_events,"(t, e] 内跨过的财报次数"
+event_unconfirmed,窗内财报日未确认
+jump_scale,跳空尺度 s（截至 t）
+h_xi,nearest_h(N − n_ex)
+h_sigma,σ̂ 预测期（21/42）
+sigma_sel,σ̂ 选定方法（vol.selected_method）
+sigma_F1,σ̂ F1 旧口径
+sigma_fit_date,F5 所用重估日（≤ t）
+div_sum,"(t, e] 股息（实际金额，美元/股）"
+T,(e − t)/365
+mu2,μ2 = μ1 − 期内平均回归（g 15%，H 1 年；仅 INTC、LITE）
+ex_mu1_<σ>,"模型 A E[X | μ1_t]（美元/股），σ ∈ {sel, F1}"
+ex_mu4_<σ>,E[X | μ4_t]
+ex_mu2_<σ>,E[X | μ2]（INTC、LITE）
+ex_ghat_<σ>,E[X | ĝ]（事后诊断，不可实现）
+mu_star_<σ>,盈亏平衡漂移 μ*
+p_assign_mu1_<σ>,P(S_T > K | μ1)
+p_assign_mu4_<σ>,P(S_T > K | μ4)
+p_assign_mu2_<σ>,P(S_T > K | μ2)
+p_assign_ghat_<σ>,P(S_T > K | ĝ)（事后）
+u_ghat_<σ>,PIT u = F_A(S_e | μ = ĝ)（事后，§13.4(c)）
+ex_pct_<μ>_<σ>,E[X]/S
+e_session,到期日或之前最后一个交易日
+S_e,e_session 的 close_raw
+S_open_next,e_session 下一交易日开盘（未复权）
+span_split,"(t, e] 含拆股 / 分拆日（剔除）"
+S,S_t = t 日 close_raw
+r,r_t
+beta_raw,β_t（104 周）
+beta_used,截断后 β
+mu1,μ1_t = r + β·5%
+mu4,μ4_t
+period,分段（按 t）
+ghat,ĝ（同名同段，事后）
+X,已实现 X（R1 到期收盘，§2），美元/股；剔除行为空
+X_open,已实现 X（R1 次日开盘）
+S_e_dn,S_e·exp(−(ĝ − μ1_t)T)
+X_dn,漂移中性 X^dn（事后诊断，含 c_R1，见偏离）
+assigned,S_e > K
+x_pct,X/S
+x_dn_pct,X^dn/S
+ann_bid_yield,b/S·365/DTE
+moneyness,K/S − 1
+group,holding14 / control
+role,A层 / 校准样本 / 仅列出 / 对照组

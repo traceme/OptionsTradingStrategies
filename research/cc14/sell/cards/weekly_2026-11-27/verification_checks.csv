@@ -1,0 +1,1108 @@
+check,passed,detail
+asof,True,
+inputs:research/valuation/six_weekly_2026-11-27/summary.csv,True,
+inputs:research/valuation/six_weekly_2026-11-27/manifest.json,True,
+inputs:research/valuation/six_weekly_2026-11-27/assumptions.json,True,
+inputs:research/cc14/sell/user_band/user_band.csv,True,
+inputs:research/cc14/sell/data/next_earnings.csv,True,
+inputs:data/cc14/refresh/2026-11-27/positions.csv,True,
+inputs:data/cc14/refresh/2026-11-27/event_calendar.csv,True,
+inputs:data/cc14/refresh/2026-11-27/prices_daily.csv,True,
+inputs:data/cc14/refresh/2026-11-27/dtb3_daily.csv,True,
+inputs:research/cc14/sell/options/run_manifest.json,True,
+inputs:data/cc14/chains/2026-11-27/_yahoo_fetch_log.json,True,
+inputs:research/cc14/sell/options/surface_BE.csv,True,
+inputs:data/cc14/chains/2026-11-27/BE.parquet,True,
+inputs:research/cc14/sell/options/surface_TEM.csv,True,
+inputs:data/cc14/chains/2026-11-27/TEM.parquet,True,
+inputs:research/cc14/sell/options/surface_AXTI.csv,True,
+inputs:data/cc14/chains/2026-11-27/AXTI.parquet,True,
+inputs:research/cc14/sell/options/surface_FORM.csv,True,
+inputs:data/cc14/chains/2026-11-27/FORM.parquet,True,
+inputs:research/cc14/sell/options/surface_WDC.csv,True,
+inputs:data/cc14/chains/2026-11-27/WDC.parquet,True,
+inputs:research/cc14/sell/options/surface_ENTG.csv,True,
+inputs:data/cc14/chains/2026-11-27/ENTG.parquet,True,
+inputs:research/cc14/sell/options/surface_MRVL.csv,True,
+inputs:data/cc14/chains/2026-11-27/MRVL.parquet,True,
+inputs:research/cc14/sell/options/surface_MXL.csv,True,
+inputs:data/cc14/chains/2026-11-27/MXL.parquet,True,
+inputs:research/cc14/sell/options/surface_MU.csv,True,
+inputs:data/cc14/chains/2026-11-27/MU.parquet,True,
+inputs:research/cc14/sell/options/surface_HBM.csv,True,
+inputs:data/cc14/chains/2026-11-27/HBM.parquet,True,
+inputs:research/cc14/sell/options/surface_INTC.csv,True,
+inputs:data/cc14/chains/2026-11-27/INTC.parquet,True,
+inputs:research/cc14/sell/options/surface_NBIS.csv,True,
+inputs:data/cc14/chains/2026-11-27/NBIS.parquet,True,
+inputs:research/cc14/sell/options/surface_LITE.csv,True,
+inputs:data/cc14/chains/2026-11-27/LITE.parquet,True,
+inputs:research/cc14/sell/options/surface_CBRS.csv,True,
+inputs:data/cc14/chains/2026-11-27/CBRS.parquet,True,
+inputs:research/cc14/sell/options/surface_TSM.csv,True,
+inputs:data/cc14/chains/2026-11-27/TSM.parquet,True,
+inputs:research/cc14/sell/options/surface_NVDA.csv,True,
+inputs:data/cc14/chains/2026-11-27/NVDA.parquet,True,
+inputs:research/cc14/sell/options/surface_GOOGL.csv,True,
+inputs:data/cc14/chains/2026-11-27/GOOGL.parquet,True,
+inputs:research/cc14/sell/options/surface_CRWV.csv,True,
+inputs:data/cc14/chains/2026-11-27/CRWV.parquet,True,
+inputs:research/valuation/six_weekly_2026-11-27/facts.json,True,
+inputs:src/valuation/six_review/model.py,True,
+inputs:data/cc14/refresh/2026-11-20/raw/sec/filings/NVDA_000104581026000088_q3fy27pr.htm,True,
+inputs:data/cc14/refresh/2026-11-27/raw/sec/filings/NVDA_000104581026000090_nvda-20261122.htm,True,
+inputs:data/cc14/trading_calendar.csv,True,
+inputs:research/valuation/six_weekly_2026-11-27/transaction_disclosure_review.json,True,
+code:src/cc14/sell/weekly_card.py,True,
+code:src/cc14/sell/verify_weekly_card.py,True,
+code:src/cc14/sell/plan.py,True,
+code:src/cc14/sell/options.py,True,
+code:src/cc14/sell/data.py,True,
+code:src/cc14/sell/classic_card.py,True,
+code:src/cc14/sell/card_methods.py,True,
+code:src/cc14/sell/cards.py,True,
+code:src/cc14/sell/fetch_yahoo_chains.py,True,
+code:src/cc14/sell/assessment.py,True,
+code:src/cc14/sell/release_inputs.py,True,
+outputs:research/cc14/sell/cards/weekly_2026-11-27/summary.csv,True,
+outputs:research/cc14/sell/cards/weekly_2026-11-27/methods.csv,True,
+outputs:research/cc14/sell/cards/weekly_2026-11-27/contracts.csv,True,
+outputs:research/cc14/sell/cards/weekly_2026-11-27/layout_check.json,True,
+outputs:research/cc14/sell/cards/weekly_2026-11-27/other_valuations.csv,True,
+outputs:research/cc14/sell/cards/weekly_2026-11-27/palette_check.json,True,
+outputs:research/cc14/sell/cards/weekly_2026-11-27/README.md,True,
+outputs:research/cc14/sell/cards/weekly_2026-11-27/cards_data.json,True,
+outputs:research/cc14/sell/cards/weekly_2026-11-27/display_lines.csv,True,
+outputs:research/cc14/sell/cards/weekly_2026-11-27/selection_audit.json,True,
+outputs:research/cc14/sell/cards/cards_2026-11-27-final.html,True,
+outputs:research/cc14/sell/cards/cards_2026-11-27-final.png,True,
+outputs:research/cc14/sell/ACTION_CARD.md,True,
+transaction review current,True,
+TEM.unpriced transaction blocks calls,True,
+TEM.transaction restriction disclosed,True,
+TEM.event calendar.vote_date,True,
+TEM.event calendar.expected_close_end,True,
+all eighteen once,True,
+source date,True,
+session is open,True,
+BE.price cents,True,163.02 / 163.02
+BE.dual.quote_price,True,163.02 / 163.02
+BE.dual.comparison_price,True,163.02 / 163.02
+BE.dual.dcf,True,56.31466860684501 / 56.31466860684501
+BE.dual.earnings,True,134.80185104399004 / 134.80185104399004
+BE.research candidate matches,True,
+BE.classification,True,
+BE.joint boundary,True,148.28203614838907 / 148.28203614838907
+BE.dynamic candidate,True,
+BE.assessment explicit,True,
+BE.shares,True,2800 / 2800
+BE.noncandidate has no options,True,
+BE.lots20 sum,True,6 / 6
+BE.lots30 sum,True,8 / 8
+BE.two tenths,True,6 / 6
+BE.three tenths,True,8 / 8
+BE.chain hash,True,
+BE.no forged BBO time,True,
+BE.source,True,
+BE.underlying close,True,163.02 / 163.02
+raw:data/cc14/chains/2026-11-27/raw/yahoo/BE_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/BE_1796342400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_1796342400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_1796342400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/BE_1796947200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_1796947200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_1796947200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/BE_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/BE_1798070400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_1798070400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_1798070400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/BE_1798675200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_1798675200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_1798675200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/BE_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_1799971200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/BE_1802995200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_1802995200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/BE_1802995200.json.captured after options close,True,
+TEM.price cents,True,55.91 / 55.91
+TEM.dual.quote_price,True,55.91 / 55.91
+TEM.dual.comparison_price,True,55.91 / 55.91
+TEM.dual.dcf,True,14.717150839409545 / 14.717150839409545
+TEM.dual.earnings,True,24.04047296279394 / 24.04047296279394
+TEM.research candidate matches,True,
+TEM.classification,True,
+TEM.joint boundary,True,26.44452025907334 / 26.44452025907334
+TEM.dynamic candidate,True,
+TEM.assessment explicit,True,
+TEM.shares,True,26781 / 26781
+TEM.noncandidate has no options,True,
+TEM.lots20 sum,True,0 / 0
+TEM.lots30 sum,True,0 / 0
+TEM.chain hash,True,
+TEM.no forged BBO time,True,
+TEM.source,True,
+TEM.underlying close,True,55.91 / 55.91
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TEM_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TEM_1796342400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_1796342400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_1796342400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TEM_1796947200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_1796947200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_1796947200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TEM_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TEM_1798070400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_1798070400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_1798070400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TEM_1798675200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_1798675200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_1798675200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TEM_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_1799971200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TEM_1802995200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_1802995200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TEM_1802995200.json.captured after options close,True,
+AXTI.price cents,True,36.37 / 36.37
+AXTI.adopted fair,True,56.780027005 / 56.780027005
+AXTI.over,True,-0.3594578601239959 / -0.35945786012399594
+AXTI.classification,True,
+AXTI.dynamic candidate,True,
+AXTI.assessment explicit,True,
+AXTI.without analyst sensitivity,True,38.31522617 / 38.31522617
+AXTI.mechanical class unchanged,True,
+AXTI.shares,True,7364 / 7364
+AXTI.noncandidate has no options,True,
+AXTI.lots20 sum,True,0 / 0
+AXTI.lots30 sum,True,0 / 0
+AXTI.chain hash,True,
+AXTI.no forged BBO time,True,
+AXTI.source,True,
+AXTI.underlying close,True,36.37 / 36.37
+raw:data/cc14/chains/2026-11-27/raw/yahoo/AXTI_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1796342400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1796342400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1796342400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1796947200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1796947200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1796947200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1798070400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1798070400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1798070400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1798675200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1798675200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1798675200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1799971200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1802995200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1802995200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/AXTI_1802995200.json.captured after options close,True,
+FORM.price cents,True,74.39 / 74.39
+FORM.adopted fair,True,91.97437256866382 / 91.97437256866382
+FORM.over,True,-0.1911877415150197 / -0.19118774151501972
+FORM.classification,True,
+FORM.dynamic candidate,True,
+FORM.assessment explicit,True,
+FORM.without analyst sensitivity,True,72.98609493 / 72.98609493
+FORM.mechanical class unchanged,True,
+FORM.method dependence retained,True,
+FORM.shares,True,3805 / 3805
+FORM.noncandidate has no options,True,
+FORM.lots20 sum,True,0 / 0
+FORM.lots30 sum,True,0 / 0
+FORM.chain hash,True,
+FORM.no forged BBO time,True,
+FORM.source,True,
+FORM.underlying close,True,74.39 / 74.39
+raw:data/cc14/chains/2026-11-27/raw/yahoo/FORM_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/FORM_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/FORM_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/FORM_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/FORM_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/FORM_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/FORM_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/FORM_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/FORM_1799971200.json.captured after options close,True,
+WDC.price cents,True,292.11 / 292.11
+WDC.adopted fair,True,357.99226845 / 357.99226845
+WDC.over,True,-0.1840326572840541 / -0.18403265728405416
+WDC.classification,True,
+WDC.dynamic candidate,True,
+WDC.assessment explicit,True,
+WDC.missing historical family explicit,True,
+WDC.without analyst sensitivity,True,304.861764775 / 304.861764775
+WDC.mechanical class unchanged,True,
+WDC.shares,True,8303 / 8303
+WDC.noncandidate has no options,True,
+WDC.lots20 sum,True,0 / 0
+WDC.lots30 sum,True,0 / 0
+WDC.chain hash,True,
+WDC.no forged BBO time,True,
+WDC.source,True,
+WDC.underlying close,True,292.11 / 292.11
+raw:data/cc14/chains/2026-11-27/raw/yahoo/WDC_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/WDC_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/WDC_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/WDC_1796342400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/WDC_1796342400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/WDC_1796342400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/WDC_1796947200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/WDC_1796947200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/WDC_1796947200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/WDC_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/WDC_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/WDC_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/WDC_1798070400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/WDC_1798070400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/WDC_1798070400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/WDC_1798675200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/WDC_1798675200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/WDC_1798675200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/WDC_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/WDC_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/WDC_1799971200.json.captured after options close,True,
+ENTG.price cents,True,135.99 / 135.99
+ENTG.adopted fair,True,160.84070673545506 / 160.84070673545506
+ENTG.over,True,-0.1545050829472454 / -0.1545050829472454
+ENTG.classification,True,
+ENTG.dynamic candidate,True,
+ENTG.assessment explicit,True,
+ENTG.without analyst sensitivity,True,136.0753818 / 136.0753818
+ENTG.mechanical class unchanged,True,
+ENTG.method dependence retained,True,
+ENTG.shares,True,5548 / 5548
+ENTG.noncandidate has no options,True,
+ENTG.lots20 sum,True,0 / 0
+ENTG.lots30 sum,True,0 / 0
+ENTG.chain hash,True,
+ENTG.no forged BBO time,True,
+ENTG.source,True,
+ENTG.underlying close,True,135.99 / 135.99
+raw:data/cc14/chains/2026-11-27/raw/yahoo/ENTG_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/ENTG_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/ENTG_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/ENTG_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/ENTG_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/ENTG_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/ENTG_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/ENTG_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/ENTG_1799971200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/ENTG_1802995200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/ENTG_1802995200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/ENTG_1802995200.json.captured after options close,True,
+MRVL.price cents,True,140.54 / 140.54
+MRVL.dual.quote_price,True,140.54 / 140.54
+MRVL.dual.comparison_price,True,140.54 / 140.54
+MRVL.dual.dcf,True,81.43849834282739 / 81.43849834282739
+MRVL.dual.earnings,True,176.85004107368394 / 176.85004107368394
+MRVL.research candidate matches,True,
+MRVL.classification,True,
+MRVL.joint boundary,True,194.5350451810523 / 194.53504518105234
+MRVL.dynamic candidate,True,
+MRVL.assessment explicit,True,
+MRVL.shares,True,44521 / 44521
+MRVL.noncandidate has no options,True,
+MRVL.lots20 sum,True,0 / 0
+MRVL.lots30 sum,True,0 / 0
+MRVL.chain hash,True,
+MRVL.no forged BBO time,True,
+MRVL.source,True,
+MRVL.underlying close,True,140.54 / 140.54
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MRVL_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1796342400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1796342400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1796342400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1796947200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1796947200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1796947200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1798070400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1798070400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1798070400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1798675200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1798675200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1798675200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1799971200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1802995200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1802995200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MRVL_1802995200.json.captured after options close,True,
+MXL.price cents,True,44.83 / 44.83
+MXL.adopted fair,True,57.53749847500001 / 57.53749847500001
+MXL.over,True,-0.2208559428512765 / -0.22085594285127652
+MXL.classification,True,
+MXL.dynamic candidate,True,
+MXL.assessment explicit,True,
+MXL.without analyst sensitivity,True,45.64539126 / 45.64539126
+MXL.mechanical class unchanged,True,
+MXL.method dependence retained,True,
+MXL.shares,True,0 / 0
+MXL.noncandidate has no options,True,
+MXL.lots20 sum,True,0 / 0
+MXL.lots30 sum,True,0 / 0
+MXL.chain hash,True,
+MXL.no forged BBO time,True,
+MXL.source,True,
+MXL.underlying close,True,44.83 / 44.83
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MXL_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MXL_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MXL_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MXL_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MXL_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MXL_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MXL_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MXL_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MXL_1799971200.json.captured after options close,True,
+MU.price cents,True,646.95 / 646.95
+MU.adopted fair,True,1301.7176356 / 1301.7176356
+MU.over,True,-0.5030028154287072 / -0.5030028154287072
+MU.classification,True,
+MU.dynamic candidate,True,
+MU.assessment explicit,True,
+MU.without analyst sensitivity,True,1068.5908712 / 1068.5908712
+MU.mechanical class unchanged,True,
+MU.stronger evidence conditions,True,
+MU.shares,True,42749 / 42749
+MU.noncandidate has no options,True,
+MU.lots20 sum,True,0 / 0
+MU.lots30 sum,True,0 / 0
+MU.chain hash,True,
+MU.no forged BBO time,True,
+MU.source,True,
+MU.underlying close,True,646.95 / 646.95
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MU_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MU_1795996800.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1795996800.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1795996800.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MU_1796169600.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1796169600.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1796169600.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MU_1796342400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1796342400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1796342400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MU_1796601600.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1796601600.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1796601600.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MU_1796774400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1796774400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1796774400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MU_1796947200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1796947200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1796947200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MU_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MU_1798070400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1798070400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1798070400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MU_1798675200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1798675200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1798675200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MU_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1799971200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/MU_1802995200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1802995200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/MU_1802995200.json.captured after options close,True,
+HBM.price cents,True,18.61 / 18.61
+HBM.adopted fair,True,27.36815596 / 27.36815596
+HBM.over,True,-0.3200126443593973 / -0.32001264435939736
+HBM.classification,True,
+HBM.dynamic candidate,True,
+HBM.assessment explicit,True,
+HBM.without analyst sensitivity,True,22.73631192 / 22.73631192
+HBM.mechanical class unchanged,True,
+HBM.model limitations retained,True,
+HBM.shares,True,131167 / 131167
+HBM.noncandidate has no options,True,
+HBM.lots20 sum,True,0 / 0
+HBM.lots30 sum,True,0 / 0
+HBM.chain hash,True,
+HBM.no forged BBO time,True,
+HBM.source,True,
+HBM.underlying close,True,18.61 / 18.61
+raw:data/cc14/chains/2026-11-27/raw/yahoo/HBM_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/HBM_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/HBM_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/HBM_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/HBM_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/HBM_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/HBM_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/HBM_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/HBM_1799971200.json.captured after options close,True,
+INTC.price cents,True,57.4 / 57.4
+INTC.dual.quote_price,True,57.4 / 57.4
+INTC.dual.comparison_price,True,57.4 / 57.4
+INTC.dual.dcf,True,16.458190570865483 / 16.458190570865483
+INTC.dual.earnings,True,30.881181328139128 / 30.881181328139128
+INTC.research candidate matches,True,
+INTC.classification,True,
+INTC.joint boundary,True,33.969299460953046 / 33.969299460953046
+INTC.dynamic candidate,True,
+INTC.assessment explicit,True,
+INTC.shares,True,1360958 / 1360958
+INTC.noncandidate has no options,True,
+INTC.lots20 sum,True,2722 / 2722
+INTC.lots30 sum,True,4082 / 4082
+INTC.two tenths,True,2722 / 2722
+INTC.three tenths,True,4082 / 4082
+INTC.chain hash,True,
+INTC.no forged BBO time,True,
+INTC.source,True,
+INTC.underlying close,True,57.4 / 57.4
+raw:data/cc14/chains/2026-11-27/raw/yahoo/INTC_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/INTC_1796342400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_1796342400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_1796342400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/INTC_1796947200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_1796947200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_1796947200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/INTC_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/INTC_1798070400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_1798070400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_1798070400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/INTC_1798675200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_1798675200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_1798675200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/INTC_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_1799971200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/INTC_1802995200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_1802995200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/INTC_1802995200.json.captured after options close,True,
+NBIS.price cents,True,89.46 / 89.46
+NBIS.adopted fair,True,161.45196318776527 / 161.45196318776527
+NBIS.over,True,-0.4459033000672784 / -0.4459033000672784
+NBIS.classification,True,
+NBIS.dynamic candidate,True,
+NBIS.assessment explicit,True,
+NBIS.shares,True,170681 / 170681
+NBIS.noncandidate has no options,True,
+NBIS.lots20 sum,True,0 / 0
+NBIS.lots30 sum,True,0 / 0
+NBIS.chain hash,True,
+NBIS.no forged BBO time,True,
+NBIS.source,True,
+NBIS.underlying close,True,89.46 / 89.46
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NBIS_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1796342400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1796342400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1796342400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1796947200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1796947200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1796947200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1798070400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1798070400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1798070400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1798675200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1798675200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1798675200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1799971200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1802995200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1802995200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NBIS_1802995200.json.captured after options close,True,
+LITE.price cents,True,514.63 / 514.63
+LITE.dual.quote_price,True,514.63 / 514.63
+LITE.dual.comparison_price,True,514.63 / 514.63
+LITE.dual.dcf,True,371.73243991507366 / 371.73243991507366
+LITE.dual.earnings,True,875.3281449120866 / 875.3281449120866
+LITE.research candidate matches,True,
+LITE.classification,True,
+LITE.joint boundary,True,962.8609594032952 / 962.8609594032953
+LITE.dynamic candidate,True,
+LITE.assessment explicit,True,
+LITE.shares,True,17398 / 17398
+LITE.noncandidate has no options,True,
+LITE.lots20 sum,True,0 / 0
+LITE.lots30 sum,True,0 / 0
+LITE.chain hash,True,
+LITE.no forged BBO time,True,
+LITE.source,True,
+LITE.underlying close,True,514.63 / 514.63
+raw:data/cc14/chains/2026-11-27/raw/yahoo/LITE_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/LITE_1796342400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_1796342400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_1796342400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/LITE_1796947200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_1796947200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_1796947200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/LITE_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/LITE_1798070400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_1798070400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_1798070400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/LITE_1798675200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_1798675200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_1798675200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/LITE_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_1799971200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/LITE_1802995200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_1802995200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/LITE_1802995200.json.captured after options close,True,
+CBRS.price cents,True,94.24 / 94.24
+CBRS.adopted fair,True,207.59091 / 207.59091
+CBRS.over,True,-0.5460302187605421 / -0.5460302187605421
+CBRS.classification,True,
+CBRS.dynamic candidate,True,
+CBRS.assessment explicit,True,
+CBRS.missing historical family explicit,True,
+CBRS.without analyst sensitivity,True,173.56822699 / 173.56822699
+CBRS.mechanical class unchanged,True,
+CBRS.model limitations retained,True,
+CBRS.shares,True,21196 / 21196
+CBRS.noncandidate has no options,True,
+CBRS.lots20 sum,True,0 / 0
+CBRS.lots30 sum,True,0 / 0
+CBRS.chain hash,True,
+CBRS.no forged BBO time,True,
+CBRS.source,True,
+CBRS.underlying close,True,94.24 / 94.24
+raw:data/cc14/chains/2026-11-27/raw/yahoo/CBRS_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CBRS_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CBRS_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1796342400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1796342400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1796342400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1796947200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1796947200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1796947200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1798070400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1798070400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1798070400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1798675200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1798675200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1798675200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CBRS_1799971200.json.captured after options close,True,
+TSM.price cents,True,353.34 / 353.34
+TSM.dual.quote_price,True,353.34 / 353.34
+TSM.dual.comparison_price,True,330.513356984748 / 330.513356984748
+TSM.dual.dcf,True,311.7439625054742 / 311.7439625054742
+TSM.dual.earnings,True,496.6596037511075 / 496.6596037511075
+TSM.research candidate matches,True,
+TSM.classification,True,
+TSM.joint boundary,True,546.3255641262183 / 546.3255641262183
+TSM.dynamic candidate,True,
+TSM.assessment explicit,True,
+TSM.shares,True,1109430 / 1109430
+TSM.noncandidate has no options,True,
+TSM.lots20 sum,True,0 / 0
+TSM.lots30 sum,True,0 / 0
+TSM.chain hash,True,
+TSM.no forged BBO time,True,
+TSM.source,True,
+TSM.underlying close,True,353.34 / 353.34
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TSM_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TSM_1796342400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_1796342400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_1796342400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TSM_1796947200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_1796947200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_1796947200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TSM_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TSM_1798070400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_1798070400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_1798070400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TSM_1798675200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_1798675200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_1798675200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TSM_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_1799971200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/TSM_1802995200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_1802995200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/TSM_1802995200.json.captured after options close,True,
+NVDA.price cents,True,150.49 / 150.49
+NVDA.adopted fair,True,223.770144975 / 223.770144975
+NVDA.over,True,-0.327479543721916 / -0.327479543721916
+NVDA.classification,True,
+NVDA.dynamic candidate,True,
+NVDA.assessment explicit,True,
+NVDA.without analyst sensitivity,True,206.32638995 / 206.32638995
+NVDA.mechanical class unchanged,True,
+NVDA.stronger evidence conditions,True,
+NVDA.shares,True,652484 / 652484
+NVDA.noncandidate has no options,True,
+NVDA.lots20 sum,True,0 / 0
+NVDA.lots30 sum,True,0 / 0
+NVDA.chain hash,True,
+NVDA.no forged BBO time,True,
+NVDA.source,True,
+NVDA.underlying close,True,150.49 / 150.49
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NVDA_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1795996800.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1795996800.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1795996800.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1796169600.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1796169600.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1796169600.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1796342400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1796342400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1796342400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1796601600.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1796601600.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1796601600.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1796774400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1796774400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1796774400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1796947200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1796947200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1796947200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1798070400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1798070400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1798070400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1798675200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1798675200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1798675200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1799971200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1802995200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1802995200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/NVDA_1802995200.json.captured after options close,True,
+GOOGL.price cents,True,274.96 / 274.96
+GOOGL.adopted fair,True,320.29893104999996 / 320.29893104999996
+GOOGL.over,True,-0.1415519274490566 / -0.14155192744905665
+GOOGL.classification,True,
+GOOGL.dynamic candidate,True,
+GOOGL.assessment explicit,True,
+GOOGL.without analyst sensitivity,True,293.79803695 / 293.79803695
+GOOGL.mechanical class unchanged,True,
+GOOGL.shares,True,22466 / 22466
+GOOGL.noncandidate has no options,True,
+GOOGL.lots20 sum,True,0 / 0
+GOOGL.lots30 sum,True,0 / 0
+GOOGL.chain hash,True,
+GOOGL.no forged BBO time,True,
+GOOGL.source,True,
+GOOGL.underlying close,True,274.96 / 274.96
+raw:data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1795996800.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1795996800.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1795996800.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1796169600.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1796169600.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1796169600.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1796342400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1796342400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1796342400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1796601600.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1796601600.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1796601600.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1796774400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1796774400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1796774400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1796947200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1796947200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1796947200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1798070400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1798070400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1798070400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1798675200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1798675200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1798675200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1799971200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1802995200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1802995200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/GOOGL_1802995200.json.captured after options close,True,
+CRWV.price cents,True,44.15 / 44.15
+CRWV.adopted fair,True,59.255753938205814 / 59.255753938205814
+CRWV.over,True,-0.2549246770863582 / -0.25492467708635824
+CRWV.classification,True,
+CRWV.dynamic candidate,True,
+CRWV.assessment explicit,True,
+CRWV.shares,True,429274 / 429274
+CRWV.noncandidate has no options,True,
+CRWV.lots20 sum,True,0 / 0
+CRWV.lots30 sum,True,0 / 0
+CRWV.chain hash,True,
+CRWV.no forged BBO time,True,
+CRWV.source,True,
+CRWV.underlying close,True,44.15 / 44.15
+raw:data/cc14/chains/2026-11-27/raw/yahoo/CRWV_discovery.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_discovery.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_discovery.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1796342400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1796342400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1796342400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1796947200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1796947200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1796947200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1797552000.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1797552000.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1797552000.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1798070400.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1798070400.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1798070400.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1798675200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1798675200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1798675200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1799971200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1799971200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1799971200.json.captured after options close,True,
+raw:data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1802995200.json,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1802995200.json.regular session closed,True,
+data/cc14/chains/2026-11-27/raw/yahoo/CRWV_1802995200.json.captured after options close,True,
+BE 2027-01-15 C210.unique surface,True,
+BE 2027-01-15 C210.raw.bid,True,7.85 / 7.85
+BE 2027-01-15 C210.raw.ask,True,7.95 / 7.95
+BE 2027-01-15 C210.raw.oi,True,2076 / 2076
+BE 2027-01-15 C210.raw.volume,True,34.0 / 34
+BE 2027-01-15 C210.standard delivery,True,
+BE 2027-01-15 C210.screen,True,
+BE 2027-01-15 C210.capacity,True,
+BE 2027-01-15 C210.daily,True,17 / 17
+BE 2027-01-15 C210.dte,True,49 / 49
+BE 2027-01-15 C210.annual,True,0.3586951807210013 / 0.35869518072100137
+BE 2027-01-15 C210.spread,True,0.0126582278481013 / 0.012658227848101333
+BE 2027-01-15 C210.fair recompute,True,16.02874085158879 / 16.02874085158879
+BE 2027-01-15 C210.floor,True,16.05 / 16.05
+BE 2027-01-15 C210.start,True,16.05 / 16.05
+BE 2027-01-15 C210.minimum,True,16.05 / 16.05
+BE 2027-01-15 C210.unpriced event,True,
+BE 2027-01-15 C210.source limitation retained,True,
+BE 2027-01-15 C220.unique surface,True,
+BE 2027-01-15 C220.raw.bid,True,5.85 / 5.85
+BE 2027-01-15 C220.raw.ask,True,6.25 / 6.25
+BE 2027-01-15 C220.raw.oi,True,4022 / 4022
+BE 2027-01-15 C220.raw.volume,True,1778.0 / 1778
+BE 2027-01-15 C220.standard delivery,True,
+BE 2027-01-15 C220.screen,True,
+BE 2027-01-15 C220.capacity,True,
+BE 2027-01-15 C220.daily,True,889 / 889
+BE 2027-01-15 C220.dte,True,49 / 49
+BE 2027-01-15 C220.annual,True,0.2673078735309373 / 0.2673078735309373
+BE 2027-01-15 C220.spread,True,0.0661157024793389 / 0.0661157024793389
+BE 2027-01-15 C220.fair recompute,True,13.9607030491213 / 13.960703049121301
+BE 2027-01-15 C220.floor,True,14.0 / 14.0
+BE 2027-01-15 C220.start,True,14.0 / 14.0
+BE 2027-01-15 C220.minimum,True,14.0 / 14.0
+BE 2027-01-15 C220.unpriced event,True,
+BE 2027-01-15 C220.source limitation retained,True,
+BE 2027-01-15 C280.unique surface,True,
+BE 2027-01-15 C280.raw.bid,True,1.32 / 1.32
+BE 2027-01-15 C280.raw.ask,True,1.49 / 1.49
+BE 2027-01-15 C280.raw.oi,True,1331 / 1331
+BE 2027-01-15 C280.raw.volume,True,67.0 / 67
+BE 2027-01-15 C280.standard delivery,True,
+BE 2027-01-15 C280.screen,True,
+BE 2027-01-15 C280.capacity,True,
+BE 2027-01-15 C280.daily,True,33 / 33
+BE 2027-01-15 C280.dte,True,49 / 49
+BE 2027-01-15 C280.annual,True,0.0603156227454422 / 0.06031562274544227
+BE 2027-01-15 C280.spread,True,0.1209964412811387 / 0.12099644128113873
+BE 2027-01-15 C280.fair recompute,True,6.115992171165003 / 6.115992171165003
+BE 2027-01-15 C280.floor,True,6.15 / 6.15
+BE 2027-01-15 C280.start,True,6.15 / 6.15
+BE 2027-01-15 C280.minimum,True,6.15 / 6.15
+BE 2027-01-15 C280.unpriced event,True,
+BE 2027-01-15 C280.source limitation retained,True,
+INTC 2027-01-15 C70.unique surface,True,
+INTC 2027-01-15 C70.raw.bid,True,2.23 / 2.23
+INTC 2027-01-15 C70.raw.ask,True,2.45 / 2.45
+INTC 2027-01-15 C70.raw.oi,True,44143 / 44143
+INTC 2027-01-15 C70.raw.volume,True,2925.0 / 2925
+INTC 2027-01-15 C70.standard delivery,True,
+INTC 2027-01-15 C70.screen,True,
+INTC 2027-01-15 C70.capacity,True,
+INTC 2027-01-15 C70.daily,True,1462 / 1462
+INTC 2027-01-15 C70.dte,True,49 / 49
+INTC 2027-01-15 C70.annual,True,0.2893941447910736 / 0.28939414479107367
+INTC 2027-01-15 C70.spread,True,0.0940170940170941 / 0.0940170940170941
+INTC 2027-01-15 C70.fair recompute,True,2.454975191375729 / 2.454975191375729
+INTC 2027-01-15 C70.floor,True,2.47 / 2.47
+INTC 2027-01-15 C70.start,True,2.47 / 2.47
+INTC 2027-01-15 C70.minimum,True,2.47 / 2.47
+INTC 2027-01-15 C70.unpriced event,True,
+INTC 2027-01-15 C70.source limitation retained,True,
+INTC 2026-12-31 C70.unique surface,True,
+INTC 2026-12-31 C70.raw.bid,True,1.19 / 1.19
+INTC 2026-12-31 C70.raw.ask,True,1.7 / 1.7
+INTC 2026-12-31 C70.raw.oi,True,1093 / 1093
+INTC 2026-12-31 C70.raw.volume,True,591.0 / 591
+INTC 2026-12-31 C70.standard delivery,True,
+INTC 2026-12-31 C70.screen,True,
+INTC 2026-12-31 C70.capacity,True,
+INTC 2026-12-31 C70.daily,True,295 / 295
+INTC 2026-12-31 C70.dte,True,34 / 34
+INTC 2026-12-31 C70.annual,True,0.2225609678550185 / 0.22256096785501853
+INTC 2026-12-31 C70.spread,True,0.3529411764705882 / 0.35294117647058826
+INTC 2026-12-31 C70.fair recompute,True,2.037014010801624 / 2.037014010801624
+INTC 2026-12-31 C70.floor,True,2.05 / 2.05
+INTC 2026-12-31 C70.start,True,2.05 / 2.05
+INTC 2026-12-31 C70.minimum,True,2.05 / 2.05
+INTC 2026-12-31 C70.unpriced event,True,
+INTC 2026-12-31 C70.source limitation retained,True,
+INTC 2027-01-15 C85.unique surface,True,
+INTC 2027-01-15 C85.raw.bid,True,0.51 / 0.51
+INTC 2027-01-15 C85.raw.ask,True,0.61 / 0.61
+INTC 2027-01-15 C85.raw.oi,True,28702 / 28702
+INTC 2027-01-15 C85.raw.volume,True,221.0 / 221
+INTC 2027-01-15 C85.standard delivery,True,
+INTC 2027-01-15 C85.screen,True,
+INTC 2027-01-15 C85.capacity,True,
+INTC 2027-01-15 C85.daily,True,110 / 110
+INTC 2027-01-15 C85.dte,True,49 / 49
+INTC 2027-01-15 C85.annual,True,0.0661843111405594 / 0.06618431114055945
+INTC 2027-01-15 C85.spread,True,0.1785714285714285 / 0.17857142857142852
+INTC 2027-01-15 C85.fair recompute,True,0.6810879144141134 / 0.6810879144141134
+INTC 2027-01-15 C85.floor,True,0.7 / 0.7
+INTC 2027-01-15 C85.start,True,0.7 / 0.7
+INTC 2027-01-15 C85.minimum,True,0.7 / 0.7
+INTC 2027-01-15 C85.unpriced event,True,
+INTC 2027-01-15 C85.source limitation retained,True,
+text:0,True,
+text:1,True,
+text:2,True,
+text:3,True,
+text:4,True,
+text:5,True,
+text:6,True,
+text:7,True,
+text:8,True,
+text:9,True,
+text:10,True,
+text:11,True,
+text:12,True,
+text:13,True,
+text:14,True,
+text:15,True,
+text:16,True,
+text:17,True,
+text:18,True,
+text:19,True,
+text:20,True,
+text:21,True,
+text:22,True,
+text:23,True,
+text:24,True,
+text:25,True,
+text:26,True,
+text:27,True,
+text:28,True,
+text:29,True,
+text:30,True,
+text:31,True,
+text:32,True,
+text:33,True,
+text:34,True,
+text:35,True,
+text:36,True,
+text:37,True,
+text:38,True,
+text:39,True,
+text:40,True,
+text:41,True,
+text:42,True,
+text:43,True,
+text:44,True,
+text:45,True,
+text:46,True,
+text:47,True,
+text:48,True,
+text:49,True,
+text:50,True,
+text:51,True,
+text:52,True,
+text:53,True,
+text:54,True,
+text:55,True,
+text:56,True,
+text:57,True,
+text:58,True,
+text:59,True,
+text:60,True,
+text:61,True,
+text:62,True,
+text:63,True,
+text:64,True,
+text:65,True,
+text:66,True,
+text:67,True,
+text:68,True,
+text:69,True,
+text:70,True,
+text:71,True,
+text:72,True,
+text:73,True,
+text:74,True,
+text:75,True,
+text:76,True,
+text:77,True,
+text:78,True,
+text:79,True,
+text:80,True,
+text:81,True,
+text:82,True,
+text:83,True,
+text:84,True,
+text:85,True,
+text:86,True,
+text:87,True,
+text:88,True,
+text:89,True,
+text:90,True,
+text:91,True,
+text:92,True,
+text:93,True,
+text:94,True,
+text:95,True,
+text:96,True,
+text:97,True,
+text:98,True,
+text:101,True,
+AXTI.other numeric text,True,
+AXTI.not target price display,True,
+text:102,True,
+MU.other numeric text,True,
+MU.not target price display,True,
+text:103,True,
+NBIS.other numeric text,True,
+NBIS.not target price display,True,
+text:104,True,
+NVDA.other numeric text,True,
+NVDA.not target price display,True,
+text:105,True,
+CRWV.other numeric text,True,
+CRWV.not target price display,True,
+text:106,True,
+FORM.other numeric text,True,
+FORM.not target price display,True,
+text:107,True,
+WDC.other numeric text,True,
+WDC.not target price display,True,
+text:108,True,
+ENTG.other numeric text,True,
+ENTG.not target price display,True,
+text:109,True,
+MXL.other numeric text,True,
+MXL.not target price display,True,
+text:110,True,
+HBM.other numeric text,True,
+HBM.not target price display,True,
+text:111,True,
+CBRS.other numeric text,True,
+CBRS.not target price display,True,
+text:112,True,
+GOOGL.other numeric text,True,
+GOOGL.not target price display,True,
+text:113,True,
+text:114,True,
+text:115,True,
+text:116,True,
+text:117,True,
+text:118,True,
+text:119,True,
+INTC.card visible,True,
+INTC.box,True,
+INTC.contract,True,
+INTC.notes,True,
+INTC.act,True,
+BE.card visible,True,
+BE.box,True,
+BE.contract,True,
+BE.notes,True,
+BE.act,True,
+TEM.card visible,True,
+TEM.box,True,
+TEM.contract,True,
+TEM.notes,True,
+TEM.act,True,
+MRVL.card visible,True,
+MRVL.box,True,
+MRVL.contract,True,
+MRVL.notes,True,
+MRVL.act,True,
+LITE.card visible,True,
+LITE.box,True,
+LITE.contract,True,
+LITE.notes,True,
+LITE.act,True,
+TSM.card visible,True,
+TSM.box,True,
+TSM.contract,True,
+TSM.notes,True,
+TSM.act,True,
+two methods,True,
+方法一 · 现金流折现法.limit,True,
+方法一 · 现金流折现法.visible,True,
+方法二 · 中期盈利倍数法.limit,True,
+方法二 · 中期盈利倍数法.visible,True,
+BE.coverage in image,True,
+TEM.coverage in image,True,
+AXTI.coverage in image,True,
+FORM.coverage in image,True,
+WDC.coverage in image,True,
+ENTG.coverage in image,True,
+MRVL.coverage in image,True,
+MXL.coverage in image,True,
+MU.coverage in image,True,
+HBM.coverage in image,True,
+INTC.coverage in image,True,
+NBIS.coverage in image,True,
+LITE.coverage in image,True,
+CBRS.coverage in image,True,
+TSM.coverage in image,True,
+NVDA.coverage in image,True,
+GOOGL.coverage in image,True,
+CRWV.coverage in image,True,
+source caveat visible,True,
+no English jargon,True,
+layout,True,
+palette,True,

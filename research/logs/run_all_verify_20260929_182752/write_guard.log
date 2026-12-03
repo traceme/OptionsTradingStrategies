@@ -1,0 +1,19 @@
+[write_guard] failed: 21578 files watched; 41 verify records rewritten; 18 unexpected change(s)
+  UNEXPECTED: research/cc14/rich/study/STUDY.md
+  UNEXPECTED: research/cc14/rich/study/a1_cells.csv
+  UNEXPECTED: research/cc14/rich/study/a1_family.csv
+  UNEXPECTED: research/cc14/rich/study/a1_names.csv
+  UNEXPECTED: research/cc14/rich/study/a1_tercile.csv
+  UNEXPECTED: research/cc14/rich/study/a2_hypotheses.csv
+  UNEXPECTED: research/cc14/rich/study/a2_lookahead.csv
+  UNEXPECTED: research/cc14/rich/study/a2_q5q1.csv
+  UNEXPECTED: research/cc14/rich/study/a2_quintiles.csv
+  UNEXPECTED: research/cc14/rich/study/a2_spearman.csv
+  UNEXPECTED: research/cc14/rich/study/a4_bins.csv
+  UNEXPECTED: research/cc14/rich/study/a4_cross.csv
+  UNEXPECTED: research/cc14/rich/study/a4_paired.csv
+  UNEXPECTED: research/cc14/rich/study/a4_paired_events.csv
+  UNEXPECTED: research/cc14/rich/study/a5_names.csv
+  UNEXPECTED: research/cc14/rich/study/a5_tenor.csv
+  UNEXPECTED: research/cc14/rich/study/run_manifest_study.json
+  UNEXPECTED: research/cc14/rich/study/run_manifest_test_study.json

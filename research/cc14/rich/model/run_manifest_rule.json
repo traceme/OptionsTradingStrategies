@@ -1,0 +1,201 @@
+{
+ "script": "src/cc14/rich/rule.py",
+ "spec": "research/cc14/rich/SPEC.md v0.3 §4 A6、T3 决策矩阵",
+ "run_utc": "2026-09-29T12:38:08+00:00",
+ "inputs_sha256": {
+  "data/cc14/rich/panel.parquet": "87efdcfdd578d481c8f1066a0be948e8c442bc6fb5f4cdd28a342942198d4c25",
+  "data/cc14/rich/models/predictions.parquet": "ee0d78865f2b934e1658eac5fb48d9682e75fb8a4faa2da1a608d08fdedcf447",
+  "data/cc14/rich/chainday.parquet": "87e7c983d5508a56c6f2492e79706d797951cffc0df460e290773dd9e56f87f4",
+  "research/strategy/T_trim_rule_matrix.csv": "0102512fe01d923c6fa5414214b01849b7c654c6798fc382484d74ecb9589121",
+  "research/strategy/T_trim_execution.md": "ef825b1337927cd1f6757b18d8ac699a3ce92dca17deddedb2520d91f595b443",
+  "research/cc14/rich/SPEC.md": "6bf6f7a5277c8063eb93eaeed5dcb0b30f6c3c57101f6adfc35fc9d05e14fead",
+  "research/cc14/rich/model/a3_train.csv": "37d12f211f11148fc67f2f0b3eb19baf2281559eace8fbcf7b28832be84fb269",
+  "research/cc14/rich/model/a3_spearman.csv": "0a7b0db8db3aa678e0c912cb0cb25c4fe8fd17b031971d64004852f6cf7bdacf",
+  "research/cc14/rich/model/a3_spearman_quarterly.csv": "a56373e58038a5b83e0f6bde139a15b1ea238552b6d96d30a1de6cb89c9c9d9f",
+  "research/cc14/rich/model/a3_r2.csv": "c6e2cfd4d2d7b9b0f782b09a5bc8ee8653df7ce974bb02f0d5eb341a1f8fa659",
+  "research/cc14/rich/model/a3_quintile_diff.csv": "7aff52f1fefd04c374d5e06be0d63ecfb25e2f17ff038046cfb591c78708cb75",
+  "research/cc14/rich/model/a3_quintiles.csv": "a48684136e7019eb739a536104f34e05b581ec3a40ee65b6196e4eaff209fcb6",
+  "research/cc14/rich/model/a3_gate_by_year.csv": "30435333580663e551a7200c874c17c711290445531d92d79931005157f9dbe4",
+  "research/cc14/rich/model/a3_lookahead.csv": "a70e1c8e80c31d574b5d561da964ea18c05465deec204603fcdcf5c2524937df",
+  "data/cc14/rich/models/fit_own.json": "fea3455270f904a6941df6c6a5865b2a26dceead7a4b38858c6e1969ada53bcc",
+  "data/cc14/rich/models/fit_pooled.json": "4c47c9f50bb33d07b99d6d39a69f1a6c662b5838cbe7f1ee549c544d5767b58a"
+ },
+ "code_sha256": {
+  "src/cc14/rich/rule.py": "862b3396292753f0f610d9260b6852f52e54ccc52e2ecdee13c1e6e415f189cd",
+  "src/cc14/rich/model.py": "cc40f55b280321f4d4790bb03b2a9e69007bae2518148570bf243100ea7ceb15",
+  "src/cc14/rich/panel.py": "0c83e5e921849f2be140f7ca018980f3c8a3a438bc39400d1fd0a2f2f645f597",
+  "src/cc14/rich/study.py": "3d0ae68acab2d9090c7225c96f1ad08647a0f8aa9b6232901f54628324cb727f"
+ },
+ "parameters": {
+  "xs": [
+   0.05,
+   0.1,
+   0.15,
+   0.2
+  ],
+  "x_tol": 0.025,
+  "dte_range": [
+   25,
+   52
+  ],
+  "dte_target": 35,
+  "hist_min": 26,
+  "top_share": 0.3,
+  "phases": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "min_trigger": 0.1,
+  "min_rule_trades": 30,
+  "bootstrap_B": 2000,
+  "seed": 20260929,
+  "holm_bootstrap_B": 100000,
+  "holm_seed": 20261429,
+  "holm_z_mc": 2.0,
+  "alpha": 0.05,
+  "min_ne_name": 60,
+  "thin_cell_expiries": 10,
+  "scopes": {
+   "合并": [
+    "MU",
+    "INTC",
+    "LITE",
+    "FORM",
+    "WDC",
+    "ENTG",
+    "MXL",
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AVGO",
+    "KLAC",
+    "LRCX",
+    "MCHP",
+    "NXPI",
+    "ON",
+    "QCOM",
+    "TXN",
+    "NVDA",
+    "GOOGL",
+    "TSM"
+   ],
+   "持仓组": [
+    "MU",
+    "INTC",
+    "LITE",
+    "FORM",
+    "WDC",
+    "ENTG"
+   ],
+   "对照组": [
+    "MXL",
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AVGO",
+    "KLAC",
+    "LRCX",
+    "MCHP",
+    "NXPI",
+    "ON",
+    "QCOM",
+    "TXN",
+    "NVDA",
+    "GOOGL",
+    "TSM"
+   ],
+   "持仓组去掉 INTC": [
+    "MU",
+    "LITE",
+    "FORM",
+    "WDC",
+    "ENTG"
+   ],
+   "仅 FORM ENTG": [
+    "FORM",
+    "ENTG"
+   ]
+  },
+  "r7_scopes": [
+   "仅 FORM ENTG"
+  ],
+  "min_blocks": 8,
+  "ew5": [
+   "NVDA",
+   "GOOGL",
+   "MU",
+   "INTC",
+   "LITE"
+  ],
+  "trim_mapping": {
+   "tenor": {
+    "30": "21–35",
+    "60": "36–52"
+   },
+   "x": {
+    "0.08": "[5,10%)",
+    "0.1": "[10,15%)",
+    "0.15": "[15,25%)"
+   },
+   "stratum": {
+    "all": "全部",
+    "ein=0": "不跨",
+    "ein=1": "跨"
+   }
+  }
+ },
+ "deviations": [
+  "A3：预测 T1_bid = ŷ − (m − b)·e^{r·T_e}/(S_t·vega_S)。T1_mid 与 T1_bid 都已扣 f（§1），两者之差只有半价差（按 r 计到 e_session）；规格 §4 式中再减 f/S_t 会重复扣费，故不减。",
+  "A3：H4 的特征取两列：跨财报（G7_cross_eff_asof，时点一致三态中'跨'与'不确定'记 1）与 跨财报 × G7_evratio（原值，§3 规定 G7 不做分位）。跨财报而 G7_evratio 缺失的行用训练集跨财报行的中位数填补。合并模型同样加入跨财报指示列（规格只列事件波动比；不加则不跨财报的行也带着下一次财报的比值）。",
+  "A3：本股模型要求 H1、H2、H3、H5 的四个名字内分位齐全、且（名字, 年）有本股期权历史才打分（缺任一即不打分、不回填，§3）；不满足的名字只有合并模型的预测（逐名见 MODEL.md §5）。",
+  "A3：合并模型的原值特征 G3、G4、G6、H4 在训练集 1%/99% 分位截断后再标准化（G4 有数百个波动率点的极端值）；截断界随每年拟合保存。",
+  "A3：岭回归目标 = Σw̃(y − a − Xb)² + λ‖b‖²，w̃ 为归一化到和为 1 的权重，截距不罚；这样 λ 网格 10^{−3…3} 与样本量无关。",
+  "A3：逐年留一交叉验证时，拟合行中 (t, e_session] 与留出年 [最早 t, 最晚 e_session] 重叠的行剔除（避免跨年边界的目标重叠）；λ 取合计加权 SSE 最小者，并列时取较大 λ。",
+  "A3：训练行另要求 e_session ≤ Y 年前最后一个交易日（与到期日条件同时成立）；训练与评估只用周首决策日的 panel 行。",
+  "A3：OOS R² 的权重在评估集内按名字等权归一；主值用训练缩尾界缩尾后的 y（R2(2)），另报未缩尾 y 的值。",
+  "A3：季度格内 Spearman：格 = 虚值档 × 期限档，格内至少 10 张且两边都有变化才计入；季度值为各格等权平均，CI 为季度序列均值的自助（每季度一块）。",
+  "A3：格内五分组在（打分年 × 格）内分组；Q5 − Q1 按名字配对（两组都有值的名字），名字等权。",
+  "A3：规格只要求 ŷ 与 y（mid 目标）的秩相关；本页另报 bid 目标（ŷ − 半价差 对 y − 半价差）的秩相关。bid 行的预测与实现值共用 −半价差 项，原假设下秩相关不以 0 为中心，因此不计入排序检验族；A3 秩相关族只计 mid 行（原假设为 0），族内另作 Holm 校正。bid 行另报“只用 −半价差 作预测”的基准与差值：无信息的 ŷ 会稀释 −半价差 的秩相关，差值在 0 之上才说明 ŷ 在半价差之外有信息，在 0 之下不说明预测有害；差值只作单侧旁证，不计入排序检验族（审阅 R-bid）。",
+  "A3：排序证据的附加条件（规格没有）：规格以 mid 目标秩相关的 CI 为主要评估；本页另要求去掉用实际公布日的特征（本股模型 G3_pct、G4_pct、H4_evr，合并模型 G3、G4、H4_evr）后按同样的训练窗口与 λ 规则逐年重估，其秩相关 CI 与原模型同侧不含 0，才把“秩相关为正（或为负）”作为排序证据；原模型不含 0 而重估含 0 时写“排序证据不能与前视分开”；原模型含 0 而重估不含 0 时，重估是事后改设定的变体，只作探索。",
+  "A3：前视敏感性（审阅 R-LA；规格 v0.3 已知局限）：G3（经 G1_ex）、G4（经 cross_J、n_ex）、G7_evratio 用实际公布日，违反 §3“只用 t 以前的数据”。主模型不改，另报只在跨财报判定一致的行上评估、以及去掉这些特征重估两种敏感性。",
+  "A3：v0.3 §1 规定 v0.2 的汇总公式 ΣT1/Σ(vega_S·S_t) 作为敏感性报告；A3 五分组与 A6 的 T1_vol 只用 v0.3 口径 Σ(T1/S_t)/Σvega_S，未另报 v0.2 口径（A3 目标 y 是逐张 T1/(vega_S·S_t)，不涉及汇总口径；T3 不用 T1_vol）。",
+  "A6：选约的并列规则：DTE 与 35 天距离相同取较短到期；K 与目标距离相同取较低 K。x = 15%、20% 的容差按规格 ±2.5%（cc14 U-k 在 x ≥ 15% 用 ±5%）。",
+  "A6：起点：两组都从规则首次可评估的周首戳开始（该名字、该 x 已有 ≥ 26 个样本外预测且当期有预测），相位 k 从起点后第 k 个戳开始。“前 30%”按“历史中严格小于当前预测的比例 ≥ 70%”判定，历史不含当期。未实现（到期晚于数据截止日）的交易占用序列但不进统计。",
+  "A6：“同期”比较是规格之外的附加：同一起点不保证两组覆盖同一时段，规则组只在触发时开仓，所在年份由数据决定；因此另报无条件组只留规则可触发季度（该名字、该 x 在该季度至少有一个周首戳满足规则）的比较。",
+  "A6：触发率（规格未定义分母）= 每个相位规则组已实现开仓笔数 ÷ 同相位无条件组已实现开仓笔数，五个相位取平均；“规则组开仓 < 30 笔”按相位平均笔数判定。“同期”行的触发率分母仍是不限季度的无条件组（与全期行相同），同样套用“< 10% 标样本不足”；限制到可触发季度后的无条件组只用于差值。",
+  "A6：主版本只用本股模型（own_ok 行）；合并模型版本作对照，也用同样的“前 30%”条件（§5 对无本股历史名字的价格路径 CI 条件不在本脚本内）。",
+  "A6：差值按名字配对（两组都有已实现交易的名字），名字等权；五个相位各自计算后取平均，自助法五个相位共用同一批季度抽样。",
+  "T3：决策矩阵的“跨”= 时点一致三态中的“跨”或“不确定”（G7_cross_eff_asof）；T 研究用 earnings_in_window（盘后公布记为跨）。另设持仓组、对照组与 EW5 行（EW5 只为与 T 研究对照）。",
+  "T3：决策矩阵用 panel（周首戳）的全部已实现候选，每格均值名字等权（每名先取合约均值）；名字格与组格都用季度块自助，季度块 < 8 不报 CI、记“无 CI”。",
+  "T3：规格“没有名字格用合并组”按“名字格季度块 < 8（无 CI）或无样本即借用合并组格”执行（t3_lookup.csv）。",
+  "T3：§6 的“三段中至少两段同号”按各段名字等权均值的符号计数（不另做分段 CI）；“持仓组同号”按持仓组同格（期限档 × 虚值档 × 财报）均值 > 0 判定，持仓组自身的格该条件就是自身均值为正。",
+  "T3：与 T 研究 §4 对照时，T 研究 30 天映射到 21–35 天档，60 天映射到 36–52 天档（本研究候选 DTE ≤ 52，60 天合约不在样本内），x = 8%、10%、15% 分别映射到 [5,10%)、[10,15%)、[15,25%)；两边合约并不相同，对照只看符号与判定。",
+  "§2（R7）：A3、A6、T3 另报“持仓组去掉 INTC”与“仅 FORM ENTG”两个版本（成员与 study.py 相同），只作探索，不进任何检验族；“仅 FORM ENTG”的成员中有名字全期不同（名字, 到期）< 60（按已实现候选计）时整组标“只列数字”，不下结论，T3 中该组各格的 §6 措辞条件一律记为不满足。A3 本股模型要求本股期权历史，FORM、ENTG 没有本股模型预测，本股模型的持仓组实际只含有预测的名字（名字数见 §2 表），“仅 FORM ENTG”在本股模型下无行。",
+  "T3 稳健性（规格没有，审阅要求）：组层面凡满足 §6、CI 不含 0 或 Holm 未判为不满足的格，另报去掉 INTC、去掉 FORM ENTG、去掉“薄名字”三个版本（t3_robust.csv）。薄名字 = 格内有候选、且全期不同（名字, 到期）< 60 或格内不同到期 < 10 的名字；名字等权下它们各占 1/名字数 的权重。去掉薄名字后 CI 的方向结论（在 0 之上、在 0 之下、含 0）与原格不同，或去掉后季度块不足、无名字，记“结论依赖薄名字”。Holm 未判为不满足的格，其变体的 B_HIGH 次原始 p 替换进组层面一族重做 Holm。",
+  "推断：两组之差（A3 的 Q5 − Q1、A6 的规则组 − 无条件组）的季度块数取两组各自季度数的较小者，少于 8 块不报 CI；自助抽样仍在两组季度的并集上整块进行。规格只写“季度块 < 8 不报 CI”，未规定两组之差如何计块数；用并集会让只落在少数季度的一组借到另一组的季度数。",
+  "推断：检验族（§4“每族写出检验数与校正方法”）：T3 组层面（合并、持仓组、对照组）、T3 名字层面、A3 秩相关（只计合并、持仓组、对照组的 mid 行）、A3 Q5 − Q1（同三组）、A6（同三组）各为一族，只计有有限 CI 的检验；“LMT 显著”“CC 显著”与 §6 用语按规格用未校正的 95% CI（B = 2000）判定；T3 两族与 A3 秩相关族另报 Holm 校正（双侧 p = 2·min(p, 1 − p)，p 为自助样本 ≤ 0 的比例）。B = 2000 时 p 的分辨率 1/2000，一族有 m 个检验时 Holm 最严的阈值是 0.05/m（双侧），m 大时远小于 1/2000，分辨不了，所以 Holm 一律用 B_HIGH = 100,000 次（种子 20261429）重算的全族原始 p；原始 p 取精确二项区间（约 ±2 个蒙特卡罗标准误），全族同时取下限、上限各做一次 Holm 得到 Holm p 的区间：整体 < 0.05 记“满足”（表中写“通过”），整体 ≥ 0.05 记“不满足”（表中写“不通过”），跨过 0.05 记“近阈值”，近阈值的检验单独列出，不计入“仍在 0 之上 / 之下”的个数。原始 p = 0 以 2/B_HIGH 代入点值。",
+  "推断：规格要求报告不同（名字, 到期）数：A3 秩相关表、§4.1 基金经理摘要表与 t3_matrix.csv 给出；§4 的合并组、持仓组矩阵格内只显示张数；A6 表显示相位平均笔数（非重叠序列中每笔是一个不同的（名字, 到期））。"
+ ],
+ "counts": {
+  "selection_rows": 40454,
+  "trades": 34028,
+  "t3_cells": 1260
+ },
+ "outputs": {
+  "data/cc14/rich/models/a6_selection.parquet": "e62cd822d5b71d96c0593057e9cd95fcfea227d180407bcba4af58ef12601806",
+  "data/cc14/rich/models/a6_trades.parquet": "92dc7ad1d1b8ad292ae40d5f08a66f6ff7d10905473b9d04b0114c6f842aff27",
+  "research/cc14/rich/model/a6_summary.csv": "8c54c6b896608bea76b94762f832b1f61337217ddc2abf64bd503b1e33045332",
+  "research/cc14/rich/model/a6_phases.csv": "2174f8569abf4a2bac5aea83fcce7c4a71f8f49efd602df3cec091312fff5086",
+  "research/cc14/rich/model/a6_by_name.csv": "287e8400e93b405ab289ba977de6c47ee937bf643e37ff989e911fa41d1aab80",
+  "research/cc14/rich/model/a6_by_year.csv": "5e44edfaa6d509a9f556949f7c7612c00918ba7d653365262e23ea8f88932bb4",
+  "research/cc14/rich/model/a6_gate_by_year.csv": "850f0732ccbe3016762e0ed7689693fd649c8559b9d523f8f639f8d2dd74feb0",
+  "research/cc14/rich/model/t3_matrix.csv": "ef25e7466a45899289c992e26c26d69282a57dfc2ba452dfa6b7f71803aab2b0",
+  "research/cc14/rich/model/t3_robust.csv": "c41ac97789981367ff755d629a48741a60c7a9c3f5e51f67df992ec1da777e71",
+  "research/cc14/rich/model/t3_lookup.csv": "68c33907bdeca630cd6b6f9171ef26d0e44250ab1fa74d34f8a42ae47f7efc4a",
+  "research/cc14/rich/model/t3_vs_T_trim.csv": "04c29a7c305218cc21e423e0fcc94ea5686e80d523de2240538f872e8f041619",
+  "research/cc14/rich/model/MODEL.md": "e78611603243ca088cad8fdb1f30c53370a870a6cd831456244bc3a8135bf0ea"
+ }
+}

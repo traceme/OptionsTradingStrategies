@@ -1,0 +1,2011 @@
+{
+ "macro/FRED_DGS10.csv": {
+  "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2020-01-01",
+  "retrieved_utc": "2026-09-28T06:40:17+00:00",
+  "bytes": 27831,
+  "sha256": "9d251ade04c19b3cf7589a24eaa1ea6a3aef9213c551f4a20be28ac38bace2a2",
+  "note": ""
+ },
+ "macro/FRED_T10YIE.csv": {
+  "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2020-01-01",
+  "retrieved_utc": "2026-09-28T06:40:16+00:00",
+  "bytes": 27848,
+  "sha256": "2df54dbfeb25c3bd2bbd188c41f1baaa3b6e79b82e10248f90cc0ed0d2f1a17f",
+  "note": ""
+ },
+ "macro/UST_daily_yield_curve_2026.csv": {
+  "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+  "retrieved_utc": "2026-09-28T06:40:14+00:00",
+  "bytes": 15095,
+  "sha256": "a6f539a43d43751ab75d2ec98cfa83909cb5ae084306aca1372594c2088e1239",
+  "note": ""
+ },
+ "sec/20f_fy2024.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000155837025005991/nbis-20241231x20f.htm",
+  "retrieved_utc": "2026-09-28T06:37:50+00:00",
+  "bytes": 3972986,
+  "sha256": "90839f466fb58fb873e50c2d974aae93e5a15ed0de681be6cf14647454b1a684",
+  "note": ""
+ },
+ "sec/20f_fy2024.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000155837025005991/nbis-20241231x20f.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 508682,
+  "sha256": "3464ee044af4c6b688b3f73cad1f052f97010e49db1809d7cb7e95fba946b962",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/20f_fy2025.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm",
+  "retrieved_utc": "2026-09-28T06:37:48+00:00",
+  "bytes": 4251766,
+  "sha256": "118f67587b8ac819b6b17817d4ea9f5a3d0d56eb3460d9e2121acfb907e88c63",
+  "note": ""
+ },
+ "sec/20f_fy2025.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 614350,
+  "sha256": "c631bd5b200e7cb8aeedb6470f66403c5bd322254778ba24d5511371a5c0bc41",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-10-02_105281_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924105281/tm2425437d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:37:51+00:00",
+  "bytes": 9679,
+  "sha256": "9f6b30f5876d50d1bdf8fa82fc13ee451d6647b85b7e98eaf1c8bb7a639a1b19",
+  "note": ""
+ },
+ "sec/6k_2024-10-02_105281_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924105281/tm2425437d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 1163,
+  "sha256": "2c964f5cf3465850fe0d5cefe29b78cf3fba3545399c3130f06491bbb678ab15",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-10-02_105281_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924105281/tm2425437d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:37:52+00:00",
+  "bytes": 11814,
+  "sha256": "226bfedb21a5b92f0ae760c5c8a330c0e2972b6efa281a1b1775ae913d995018",
+  "note": ""
+ },
+ "sec/6k_2024-10-02_105281_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924105281/tm2425437d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 6134,
+  "sha256": "024b2302b209f1d7ec5582e0c63297c814ce26c21280e6c2138abc65fe97c190",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-10-08_106931_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924106931/tm2425817d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:37:55+00:00",
+  "bytes": 10460,
+  "sha256": "7b32cee19c24985d5731c72877056ecbf5741e6be7031d63d2a45cadea206460",
+  "note": ""
+ },
+ "sec/6k_2024-10-08_106931_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924106931/tm2425817d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 1329,
+  "sha256": "5b44a9cc5e2020ac9b1e4bb86d90d94cab4dc5577c09e4638a3573d88174d149",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-10-08_106931_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924106931/tm2425817d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:37:55+00:00",
+  "bytes": 16615,
+  "sha256": "f94ad96c465b68a56722d985919db3cc2aa4543b9d464a601ee2228df3d509f3",
+  "note": ""
+ },
+ "sec/6k_2024-10-08_106931_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924106931/tm2425817d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 8152,
+  "sha256": "fbf43e9a993d3fdc4cbf5df86b72f43add3c828c178a7766788860643b4b8814",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-10-15_108214_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924108214/tm2426124d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:37:57+00:00",
+  "bytes": 8786,
+  "sha256": "893b5dc8316e3a7a17f7acfb62939856287aee0d8a9543dfad9182d557203cfc",
+  "note": ""
+ },
+ "sec/6k_2024-10-15_108214_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924108214/tm2426124d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 1220,
+  "sha256": "f0c8cf0400a6a1f3d67b2d91cada7dc1b3e0b7eeaf227f78ad31c7b30b4b236d",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-10-15_108214_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924108214/tm2426124d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:37:58+00:00",
+  "bytes": 8217,
+  "sha256": "8b5b6988e47b225959f87bea109a4049b6cedede269ffe5ef32d1fc777b04920",
+  "note": ""
+ },
+ "sec/6k_2024-10-15_108214_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924108214/tm2426124d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 3692,
+  "sha256": "fb26561fec3ac31d6578b0140f84262aa7684f786667eecb0d19e46f0be6258a",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-10-17_109545_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924109545/tm2426436d2_6k.htm",
+  "retrieved_utc": "2026-09-28T06:37:59+00:00",
+  "bytes": 9877,
+  "sha256": "222990fc2fbb2c3f6fc076f929d9e0865dfd3160a0011d49a0b303353c03e455",
+  "note": ""
+ },
+ "sec/6k_2024-10-17_109545_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924109545/tm2426436d2_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 1468,
+  "sha256": "9a0c803459bcc762a298d4c59284683f3bff63ed4fa6c6d8c92be80d4b494961",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-10-17_109545_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924109545/tm2426436d2_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:00+00:00",
+  "bytes": 18768,
+  "sha256": "ebb93eb2d4d2fa5ef83bf6f9aec1e425300908cda76ebe8d98d1c4851088a39d",
+  "note": ""
+ },
+ "sec/6k_2024-10-17_109545_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924109545/tm2426436d2_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 8905,
+  "sha256": "f64792079a631f2304e4fc59916591c46751239baaeefb04692e4b0909bba161",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-10-18_109850_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924109850/tm2426436d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:01+00:00",
+  "bytes": 9157,
+  "sha256": "07c81af192ae66c880f6759376e9522f4697fb4612e1e656e2ec2012f01049b8",
+  "note": ""
+ },
+ "sec/6k_2024-10-18_109850_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924109850/tm2426436d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 1300,
+  "sha256": "675ffdf97bce57755aba18db20f102cd76ab303cf2e1ea3f9939454ccc38e843",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-10-18_109850_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924109850/tm2426436d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:02+00:00",
+  "bytes": 131812,
+  "sha256": "4aae7e9618d4c0629d2117a2670e0e9fdf28fbfb6016405003270a036d80da89",
+  "note": ""
+ },
+ "sec/6k_2024-10-18_109850_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924109850/tm2426436d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 83462,
+  "sha256": "935f4f8bd5a81f96922e86630330ef151a1f8d363c59edb533add36cd79ddc8e",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-10-21_110042_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924110042/tm2426559d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:04+00:00",
+  "bytes": 10066,
+  "sha256": "9a66183c08d23efa1fb7839ad49f33a2c347207b208830b7b2824532283a9ef5",
+  "note": ""
+ },
+ "sec/6k_2024-10-21_110042_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924110042/tm2426559d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 1514,
+  "sha256": "81f06c2b121126384596aa6b7e207b35f53cf8892061e1c6c8f199addbe5df88",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-10-21_110042_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924110042/tm2426559d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:05+00:00",
+  "bytes": 11013,
+  "sha256": "9edaa6a9b639b62a5f52f0af7867034bc7e08037fbb08d27cee67cf83dde1489",
+  "note": ""
+ },
+ "sec/6k_2024-10-21_110042_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924110042/tm2426559d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 5232,
+  "sha256": "9e075995dd31c20a763d00cb262c109c56f23dbfcd8c6276c8cb47b078e72f9f",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-10-31_112875_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924112875/tm2427209d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:06+00:00",
+  "bytes": 8330,
+  "sha256": "1319a3a3584829e8b817a93cd543c735b8c9011c71d58d2adaf79f0054d7e33b",
+  "note": ""
+ },
+ "sec/6k_2024-10-31_112875_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924112875/tm2427209d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 1360,
+  "sha256": "ece53b0b776f24f64abfed26712b1a1b7e4371cd34e79a2339f59b5b8b8b9088",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-10-31_112875_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924112875/tm2427209d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:07+00:00",
+  "bytes": 238470,
+  "sha256": "46f90e830cd5f9ecdedde2123c34d2cbde5bbc1c380074437023fa90fc469741",
+  "note": ""
+ },
+ "sec/6k_2024-10-31_112875_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924112875/tm2427209d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 32265,
+  "sha256": "7b869b863aba6bbf399e2be671e5a29ccd1ce8cb446b097bc67cb18b22678aca",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-11-19_120402_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924120402/tm2428871d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:08+00:00",
+  "bytes": 8820,
+  "sha256": "bbf64074acb573a952951729d28fd426b347b13097a5acdb0909598f4d27060d",
+  "note": ""
+ },
+ "sec/6k_2024-11-19_120402_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924120402/tm2428871d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 1287,
+  "sha256": "a44c13a95775e4f2e6e8ad5266dfd83be60d5c72e467bc165580447d07e2ab28",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-11-19_120402_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924120402/tm2428871d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:09+00:00",
+  "bytes": 15298,
+  "sha256": "892bad8969d450c058c3b04f884de7dfbb7aed46b029f874f284fa42a0c11b27",
+  "note": ""
+ },
+ "sec/6k_2024-11-19_120402_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924120402/tm2428871d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 7915,
+  "sha256": "f7be30b64f160674668b6445e86869517d3c7732032455c18e4956aae41d1526",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-12-02_124570_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924124570/tm2429858d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:11+00:00",
+  "bytes": 14626,
+  "sha256": "61d84736715cb68cf88815e05af747c84038d9db09601e51e2e247a00556ce44",
+  "note": ""
+ },
+ "sec/6k_2024-12-02_124570_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924124570/tm2429858d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 5927,
+  "sha256": "0c12f72e7522016bb98fb6b132128fa3a13bbe8ba3ec5b8c2c43e8d84641a2b5",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-12-02_124570_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924124570/tm2429858d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:11+00:00",
+  "bytes": 28160,
+  "sha256": "52999736c2b7fb183c162b1017415204fe349c4523fdad696ab871ddceccc982",
+  "note": ""
+ },
+ "sec/6k_2024-12-02_124570_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924124570/tm2429858d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 12209,
+  "sha256": "223b449ae28ecf56dc895c670a8e8e27cafe8d72666efc7879c9f21e8bd3c462",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-12-02_124570_ex99-2.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924124570/tm2429858d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:38:12+00:00",
+  "bytes": 238528,
+  "sha256": "632f6b812868a97ecc76d0f6dcc6537c18fe56551406f3174252d577bfabf43e",
+  "note": ""
+ },
+ "sec/6k_2024-12-02_124570_ex99-2.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924124570/tm2429858d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 100963,
+  "sha256": "d8217d7ef154c25bcb6e6825463994061c6f9e91df16bec0cd22379f8c25bfd0",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-12-02_124570_ex99-3.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924124570/tm2429858d1_ex99-3.htm",
+  "retrieved_utc": "2026-09-28T06:38:13+00:00",
+  "bytes": 162797,
+  "sha256": "ba4cd7d0f54c099a9038013fd5969f7c865aadef1761f62d3179270ee4d7bb31",
+  "note": ""
+ },
+ "sec/6k_2024-12-02_124570_ex99-3.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924124570/tm2429858d1_ex99-3.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 79161,
+  "sha256": "a1dde184efb9841c21a34f3f34cdaf2ffeb80593089d022ff172291b543f9497",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2024-12-12_127844_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924127844/tm2430552d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:15+00:00",
+  "bytes": 10224,
+  "sha256": "ff36200a07ce9730a1e9b4ec8bd7dcdfc7c3293156c14b0484e3200da3dd2de4",
+  "note": ""
+ },
+ "sec/6k_2024-12-12_127844_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924127844/tm2430552d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 3240,
+  "sha256": "e09c41245c62f0cfac1e4c2601588779161688ad0a66e5df609ce544b4daf56f",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-02-20_015480_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925015480/tm257185d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:16+00:00",
+  "bytes": 11245,
+  "sha256": "7fc6eb070c69d3e486e640ae49d039c06d6e273cf5b1c1a7022105876869b3e1",
+  "note": ""
+ },
+ "sec/6k_2025-02-20_015480_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925015480/tm257185d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:31+00:00",
+  "bytes": 1390,
+  "sha256": "0c26f011b3e198a6a7e16372ce4db250e9db4a178cbdfef1e766e4bb93d307fa",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-02-20_015480_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925015480/tm257185d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:17+00:00",
+  "bytes": 248560,
+  "sha256": "3204f93fe7baa4a600e64689e32567926534bdef72fb1c29343d2ad0f94c75d3",
+  "note": ""
+ },
+ "sec/6k_2025-02-20_015480_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925015480/tm257185d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 32969,
+  "sha256": "cb99b648219807d792a14af68ab00abc6a31faa86b4770970c32715a84ae904b",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-04-30_042228_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925042228/tm2513666d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:19+00:00",
+  "bytes": 8443,
+  "sha256": "7ddb5351b969f749abc680faaca369b3c25c178352461cc4791111346ac6f54b",
+  "note": ""
+ },
+ "sec/6k_2025-04-30_042228_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925042228/tm2513666d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1372,
+  "sha256": "4e1cacf0498aede32219e183869db0b94bbeb20c60e27140b9551218f36b661d",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-04-30_042228_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925042228/tm2513666d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:20+00:00",
+  "bytes": 4799,
+  "sha256": "143356aef8f9c62f30436732facab72d58f3fe32b6cadb1d95d7119174c3c026",
+  "note": ""
+ },
+ "sec/6k_2025-04-30_042228_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925042228/tm2513666d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 2189,
+  "sha256": "1f2446910ed0b18e12661d9001b10db4767fa23fc1049cef30f61a432b9c3aca",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-05-07_045373_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925045373/tm2514304d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:21+00:00",
+  "bytes": 9180,
+  "sha256": "cb917e9be4c0933130b3af7aa7ea335ab4b15f712dd5de11a261e0dee83a7d67",
+  "note": ""
+ },
+ "sec/6k_2025-05-07_045373_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925045373/tm2514304d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1426,
+  "sha256": "56c1e67bf60383cd9d15be0c998e01653e042c6edc4b30dfb5b0c67509f6f552",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-05-07_045373_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925045373/tm2514304d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:22+00:00",
+  "bytes": 12020,
+  "sha256": "92a02910ddf405b8b2fddc84f2dc1adaee82eddc671ca1c77c1379e34b628354",
+  "note": ""
+ },
+ "sec/6k_2025-05-07_045373_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925045373/tm2514304d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 6300,
+  "sha256": "d06261aedd6860a9131312cc4bb6d68664fbf30586b5ca8049636e6947703c03",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-05-20_050975_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:23+00:00",
+  "bytes": 11469,
+  "sha256": "1c0eae2475fe1e24103336a03c1520b87e3939083598c9b55c161790194403ab",
+  "note": ""
+ },
+ "sec/6k_2025-05-20_050975_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 2142,
+  "sha256": "e56706d96efc281fba4a486e9af0a740a3ecaf02b3a0f08769623c68202cde41",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-05-20_050975_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:24+00:00",
+  "bytes": 136897,
+  "sha256": "121fc88ee16648d87ec1f8b1585f7412d9a8135819c61ee0ff2be34074d5b235",
+  "note": ""
+ },
+ "sec/6k_2025-05-20_050975_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 18013,
+  "sha256": "e18ad78ac39c206e4c7afbc8d9177883ed048cc8dd80fae854eba7277c4fba4e",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-05-20_050975_ex99-2.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:38:25+00:00",
+  "bytes": 85600,
+  "sha256": "3580ba95ef32e0089a64ef03fd33ad434ab9d32b42dcba135d2b698873f0f599",
+  "note": ""
+ },
+ "sec/6k_2025-05-20_050975_ex99-2.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 27580,
+  "sha256": "97c3bfae4675433d1ecbe52df9ad179fed6905d77f0af6be24a75f6d9cea919b",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-05-20_050975_ex99-3.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-3.htm",
+  "retrieved_utc": "2026-09-28T06:38:26+00:00",
+  "bytes": 24314,
+  "sha256": "70cbe1da078775695a40b0b30c040731139540d884bc7de4c348771a998d6d57",
+  "note": ""
+ },
+ "sec/6k_2025-05-20_050975_ex99-3.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-3.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 13067,
+  "sha256": "26c28e699a96dfe5002b7deb96a86cef9eb7a328c3cb9cb4e0e47db4f263f255",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-05-28_053454_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925053454/tm2516359d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:27+00:00",
+  "bytes": 9716,
+  "sha256": "b22e14b8274f7354cd98d9114f10fc5918ad39bc7e5b39703f3dedd95bfab9c4",
+  "note": ""
+ },
+ "sec/6k_2025-05-28_053454_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925053454/tm2516359d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1369,
+  "sha256": "28636a9df9f33cca8b89a9b62d504ca5998b9442be08311159a7aa0296191ab4",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-05-28_053454_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925053454/tm2516359d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:28+00:00",
+  "bytes": 16465,
+  "sha256": "2a22542d8eda7963cd2ee76e32a1ce9fb0c754774102f319e557faa605156d7e",
+  "note": ""
+ },
+ "sec/6k_2025-05-28_053454_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925053454/tm2516359d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 5695,
+  "sha256": "44fa65e0eff9a40ddf41a4b7d127d2423cc0bcf76803be29899cdce244366067",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-05-30_054826_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925054826/tm2516622d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:29+00:00",
+  "bytes": 9359,
+  "sha256": "ed0bee28ac6afef21382175bb02fdbd8e9c30ab617ab522f2b7f68adee5d7f1e",
+  "note": ""
+ },
+ "sec/6k_2025-05-30_054826_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925054826/tm2516622d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1358,
+  "sha256": "97dc4ec57a6a1189630cdae794f20318946ee7e5dc2f4a464639f9b04323a254",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-05-30_054826_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925054826/tm2516622d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:30+00:00",
+  "bytes": 11795,
+  "sha256": "be253feeea1d5f50902640b7f8b4d89209bfbcb198b96fee9cbb44f51c44216b",
+  "note": ""
+ },
+ "sec/6k_2025-05-30_054826_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925054826/tm2516622d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 5912,
+  "sha256": "4b02ccc0bdce7e940e5eb4d9c1a4c2a92306dad47e2cc6234844a665b34e9d4e",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-06-02_055197_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925055197/tm2516825d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:32+00:00",
+  "bytes": 24879,
+  "sha256": "5269ea38112aeb614b2045fa0f07db0eae26980d16c259ad551b82645ff76e94",
+  "note": ""
+ },
+ "sec/6k_2025-06-02_055197_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925055197/tm2516825d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 10781,
+  "sha256": "0108ab1d98c967b94c31f81ed7cabf53f0152947d085ec74afe7f052ad290ac7",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-06-02_055197_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925055197/tm2516825d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:33+00:00",
+  "bytes": 24711,
+  "sha256": "b3a96c70b5a84196611a641ae27bbd2ee34ea44cf93c84ebf98ef961735ebc36",
+  "note": ""
+ },
+ "sec/6k_2025-06-02_055197_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925055197/tm2516825d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 14245,
+  "sha256": "ddcf8a5c25031cff02500edc0a80b077e23f76da6b16db5aa4804fd0a72a0360",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-06-02_055197_ex99-2.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925055197/tm2516825d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:38:33+00:00",
+  "bytes": 235341,
+  "sha256": "348a836790af53a2936299be9b0f213b9ae0fe1d7b0b22cfeccd925405177d15",
+  "note": ""
+ },
+ "sec/6k_2025-06-02_055197_ex99-2.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925055197/tm2516825d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 105276,
+  "sha256": "42a4a56c9f46cb4398474e6a1d0ccf2d1b0bf2160465a43fe86d42ce00f8d1c9",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-06-02_055197_ex99-3.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925055197/tm2516825d1_ex99-3.htm",
+  "retrieved_utc": "2026-09-28T06:38:34+00:00",
+  "bytes": 155864,
+  "sha256": "272e366f326f324cb65f9542e02fbf98a0c638e3f727e7b66c615df36126b3a4",
+  "note": ""
+ },
+ "sec/6k_2025-06-02_055197_ex99-3.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925055197/tm2516825d1_ex99-3.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 77541,
+  "sha256": "61f32e40ad348ba9e64dd8633a4920d3e19d778be645d8b497a06dba9645347a",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-06-02_055197_ex99-4.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925055197/tm2516825d1_ex99-4.htm",
+  "retrieved_utc": "2026-09-28T06:38:35+00:00",
+  "bytes": 756687,
+  "sha256": "0c58ed396a000003374d47e2df7e225aa648da7d6a62460cfd7e931517051275",
+  "note": ""
+ },
+ "sec/6k_2025-06-02_055197_ex99-4.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925055197/tm2516825d1_ex99-4.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 324333,
+  "sha256": "db3d58c938759ba47864ad8e46cb1e9dbd86b646ab7610df997a9805bef14d05",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-06-02_055197_ex99-5.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925055197/tm2516825d1_ex99-5.htm",
+  "retrieved_utc": "2026-09-28T06:38:37+00:00",
+  "bytes": 797856,
+  "sha256": "14d058259a5f095839493e8a02f7aef581438536e596049f42d7c5cf0df567fa",
+  "note": ""
+ },
+ "sec/6k_2025-06-02_055197_ex99-5.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925055197/tm2516825d1_ex99-5.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 328170,
+  "sha256": "ab28247c89a87a987d6a2fd145575248ffbf868a362c871af7e41e641f44f708",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-06-05_056817_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925056817/tm2517269d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:38+00:00",
+  "bytes": 17279,
+  "sha256": "0aea3776665a6959e351cf0eb1655e0d8c8430087d0534e448d4e0d1abddbf09",
+  "note": ""
+ },
+ "sec/6k_2025-06-05_056817_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925056817/tm2517269d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 7914,
+  "sha256": "053879ef8fc7fbbb1a57a86aafe59f86ea54b9d0b01b4dc9a9f58e7e5a66756e",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-07-10_066935_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925066935/tm2520527d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:40+00:00",
+  "bytes": 9651,
+  "sha256": "3ca9bf65cc20586f86e90d068334660901556cb709112327be9bd99da0cb315a",
+  "note": ""
+ },
+ "sec/6k_2025-07-10_066935_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925066935/tm2520527d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1284,
+  "sha256": "bcd77d6568f88078b13bd276187ded4870ace984bcf8cd00f11a9930ddca11ce",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-07-10_066935_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925066935/tm2520527d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:41+00:00",
+  "bytes": 10013,
+  "sha256": "8d4c0d2cb27fa9cd9c33abece31b93292ef06f604af03f040388956756324a05",
+  "note": ""
+ },
+ "sec/6k_2025-07-10_066935_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925066935/tm2520527d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 4821,
+  "sha256": "c9b55a2e49195dfebfb453abd27a17dcd058b949289ba3f41ba248294fb28fb9",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-07-24_070330_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925070330/tm2521636d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:42+00:00",
+  "bytes": 10333,
+  "sha256": "cb0edb039e23f1a4ac5ec7a02d4f1f330297145e54a67af201d6bad58acc4b87",
+  "note": ""
+ },
+ "sec/6k_2025-07-24_070330_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925070330/tm2521636d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1705,
+  "sha256": "4119978857c1d1ff4836e588e8fc462c34d6aa376ff8d9d61e0228970d5517fd",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-07-24_070330_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925070330/tm2521636d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:43+00:00",
+  "bytes": 110977,
+  "sha256": "643417d8bb1ca5f53ac7158fbd1c63715450c61b05781285c12c46b78c4cfa75",
+  "note": ""
+ },
+ "sec/6k_2025-07-24_070330_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925070330/tm2521636d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 34360,
+  "sha256": "a8c71f0091facd96266ee7c80c61921eef53fa6bd4faf6170b93a445102ee8fa",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-07-24_070330_ex99-2.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925070330/tm2521636d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:38:44+00:00",
+  "bytes": 204732,
+  "sha256": "60dc5459197ddc4a4e5cf06cfb6af190f0a50145145dccd14fe89887986350f4",
+  "note": ""
+ },
+ "sec/6k_2025-07-24_070330_ex99-2.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925070330/tm2521636d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 68724,
+  "sha256": "80db40ee56e00e7b2e92a2187e0ad13b7e33d3088e40bee8f7f74296df3e735b",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-08-07_075028_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:46+00:00",
+  "bytes": 10231,
+  "sha256": "80acf7e8811745851864ed666971e3a20e504c52a110f7c5a5f18815e0976d43",
+  "note": ""
+ },
+ "sec/6k_2025-08-07_075028_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1651,
+  "sha256": "374d6a822b8214cc2df84306f51365da454c6dd88a7e4dc10faa10b714418a1e",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-08-07_075028_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:47+00:00",
+  "bytes": 247474,
+  "sha256": "4104f3b5313f7528d0f20d27eef28ca4c4817c19b1b4962e3d67099e1141053d",
+  "note": ""
+ },
+ "sec/6k_2025-08-07_075028_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 22840,
+  "sha256": "8033098b167342c34152145041173db9feca850d797ad91f51e78a753fb23982",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-08-07_075028_ex99-2.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:38:48+00:00",
+  "bytes": 111986,
+  "sha256": "1d0b13eaa75e288d5bf49089bb39b6f95c9de9efbfdef05060f678a26cbb35d4",
+  "note": ""
+ },
+ "sec/6k_2025-08-07_075028_ex99-2.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 33085,
+  "sha256": "bb3e0368f9e873c05d274de020b1a0f50fc52cea8d338d5b1fd125fa384cbf3b",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-08-22_081649_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925081649/tm2524116d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:49+00:00",
+  "bytes": 9205,
+  "sha256": "403bec01f6c217f60de5c273024b20dbd176f462185023c08a245f7fce3f8a50",
+  "note": ""
+ },
+ "sec/6k_2025-08-22_081649_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925081649/tm2524116d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1569,
+  "sha256": "4b4d85791a3bbdfdfd93851ee46ae11bca8c123fe178605ce6d28a76b8fa0d58",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-08-22_081649_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925081649/tm2524116d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:50+00:00",
+  "bytes": 37037,
+  "sha256": "dd4ebcfea445b34e9306a0a7e13f342f3eb744d633a8f81a059a5fad94a999bb",
+  "note": ""
+ },
+ "sec/6k_2025-08-22_081649_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925081649/tm2524116d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 5076,
+  "sha256": "6c79919e12915a6b794ed26a2aecb68bad889a165b3213891044b66ceaf29761",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-09-08_088312_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088312/tm2525580d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:51+00:00",
+  "bytes": 14020,
+  "sha256": "b86ac4f739f4158ee84227c7b1e764241bbc6703a3c54c22a6d40dba73df0899",
+  "note": ""
+ },
+ "sec/6k_2025-09-08_088312_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088312/tm2525580d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 3830,
+  "sha256": "172d02e1d3fffc97049087a3e7a80528552b8fd418b49b4ea662252e97676e81",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-09-08_088312_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088312/tm2525580d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:52+00:00",
+  "bytes": 15799,
+  "sha256": "d0544227a74744088c4085dd747597b885655182d2cf3e36f9f510305e00b98b",
+  "note": ""
+ },
+ "sec/6k_2025-09-08_088312_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088312/tm2525580d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 6514,
+  "sha256": "34c2e22d7c33a54a36d4d65295774e2d753c459fa4fe21c8ac644eb1cbfdb132",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-09-10_088860_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088860/tm2525580d2_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:53+00:00",
+  "bytes": 11781,
+  "sha256": "17c64e7a928b99d534b493553553d581fee9905cd680b58e113e365260940123",
+  "note": ""
+ },
+ "sec/6k_2025-09-10_088860_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088860/tm2525580d2_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 2144,
+  "sha256": "fbee36d32bdcfb8ce080afc69f95733c6baae917bf771ed8de106d891b88a570",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-09-10_088860_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088860/tm2525580d2_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:54+00:00",
+  "bytes": 113812,
+  "sha256": "6d1704e6dcb294f3eeb53b76e2fc90c330a3f4d4c207db91699653b05e0072de",
+  "note": ""
+ },
+ "sec/6k_2025-09-10_088860_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088860/tm2525580d2_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 21978,
+  "sha256": "69cc8835d5aca897f9f5b1af4efe75301d62636c37568c9f38021b137a9af82b",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-09-10_088860_ex99-2.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088860/tm2525580d2_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:38:55+00:00",
+  "bytes": 722545,
+  "sha256": "d0772a9cf370c53edf4a0b350a23661cff25ccf47ee69a272207c6870360ffc6",
+  "note": ""
+ },
+ "sec/6k_2025-09-10_088860_ex99-2.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088860/tm2525580d2_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 82020,
+  "sha256": "329905fb4ea4e226a90e34f0097ca1e17641fef2181a2ebb533e151a78736405",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-09-10_088860_ex99-3.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088860/tm2525580d2_ex99-3.htm",
+  "retrieved_utc": "2026-09-28T06:38:56+00:00",
+  "bytes": 37390,
+  "sha256": "219556a8fd7a70827fdb9697e4ab752068eefd53fb87c1246a2af7cee573b412",
+  "note": ""
+ },
+ "sec/6k_2025-09-10_088860_ex99-3.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088860/tm2525580d2_ex99-3.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 10027,
+  "sha256": "cef41611f18da3561ab85a74874658ecc0f4ea1cc12df8e5246341029533dbf9",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-09-12_002149_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000141057825002149/tm2525503d8_6k.htm",
+  "retrieved_utc": "2026-09-28T06:38:58+00:00",
+  "bytes": 11443,
+  "sha256": "bfa4f9962556a61175aba16b8c9477be27ce25b2795c66fc1d25ce27196bdf3e",
+  "note": ""
+ },
+ "sec/6k_2025-09-12_002149_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000141057825002149/tm2525503d8_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1904,
+  "sha256": "afdda7856f9b1502b63def31a6ac25670cba69eff21ead8efa98c10a36fc778f",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-09-12_002149_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000141057825002149/tm2525503d8_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:38:59+00:00",
+  "bytes": 229116,
+  "sha256": "0e49dc9ab96bbfbd82ee4ce5e7d98178f13e4cc95db37bcdec6603dff3a47d90",
+  "note": ""
+ },
+ "sec/6k_2025-09-12_002149_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000141057825002149/tm2525503d8_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 137638,
+  "sha256": "5c7ebf5b5c3f4a335c1e88f120a4424977f387e917715cc5324951c6cfff0582",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-09-12_002149_ex99-2.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000141057825002149/tm2525503d8_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:39:00+00:00",
+  "bytes": 24709,
+  "sha256": "342da747f13d83a8f6bb1d72ff4f635ffa38198187602784b9dc8751b6afa59f",
+  "note": ""
+ },
+ "sec/6k_2025-09-12_002149_ex99-2.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000141057825002149/tm2525503d8_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 15105,
+  "sha256": "8b7775db731719fa7d040f7608b1e8f71deb29b4f18020317fc135ca70a039a1",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-09-12_002149_ex99-3.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000141057825002149/tm2525503d8_ex99-3.htm",
+  "retrieved_utc": "2026-09-28T06:39:00+00:00",
+  "bytes": 17725,
+  "sha256": "e3550f2cab8d31f0fd81e309e05a38d143b4e3b0effd6548749d2626791c0fd0",
+  "note": ""
+ },
+ "sec/6k_2025-09-12_002149_ex99-3.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000141057825002149/tm2525503d8_ex99-3.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 10371,
+  "sha256": "69bdbf8162198876e21577a5299e78a375510cefd6557c4fcf4b0282245dc55d",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-09-12_002149_ex99-4.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000141057825002149/tm2525503d8_ex99-4.htm",
+  "retrieved_utc": "2026-09-28T06:39:01+00:00",
+  "bytes": 22069,
+  "sha256": "44663aa465804ebb510a6ed4ad828a75adf22c916b79bb59cc2181858e037783",
+  "note": ""
+ },
+ "sec/6k_2025-09-12_002149_ex99-4.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000141057825002149/tm2525503d8_ex99-4.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 8927,
+  "sha256": "7cb7c3e2bc2a98f35007db9de898a8069f3d7635967040afa46a62d90f20134a",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-09-15_089969_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925089969/tm2525580d4_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:02+00:00",
+  "bytes": 12304,
+  "sha256": "7ef165d64c2383bd8c72cd2a823d486823259faabcceaa77ce3234da3fcba76a",
+  "note": ""
+ },
+ "sec/6k_2025-09-15_089969_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925089969/tm2525580d4_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 2040,
+  "sha256": "6928b3704607efaccae6481198b4a07ff4de458ecc0770d6ea437905484bec31",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-09-15_089969_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925089969/tm2525580d4_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:03+00:00",
+  "bytes": 16835,
+  "sha256": "d7e88b152565672663eda31a79be2244d2868d87713a76f7d42b0a71490da9c0",
+  "note": ""
+ },
+ "sec/6k_2025-09-15_089969_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925089969/tm2525580d4_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 9498,
+  "sha256": "8c56e58248ca63fa188ff0df7046110ac455d3987c8d7746bc5b52623acbd1f5",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-09-22_091939_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925091939/tm2526625d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:05+00:00",
+  "bytes": 10896,
+  "sha256": "9c51b5934f3f8b68f978acb32d1696c6d2b79626215940c104379775aa28b2d2",
+  "note": ""
+ },
+ "sec/6k_2025-09-22_091939_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925091939/tm2526625d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1919,
+  "sha256": "ea3d165a4694cbbf38c9babba34e984e10a8bcb5f16f4cdd1f1500857f0c1be6",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-09-22_091939_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925091939/tm2526625d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:05+00:00",
+  "bytes": 14466,
+  "sha256": "c57ea717a02762d1d5d825176fe22356c8ed0c324f72eb829a1f8418b2588cde",
+  "note": ""
+ },
+ "sec/6k_2025-09-22_091939_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925091939/tm2526625d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 8074,
+  "sha256": "98d17cc9565163896c10f2ac3851d80ad9e72e56af8085964a8937f6d3ed681a",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-10-22_101520_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925101520/tm2529289d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:07+00:00",
+  "bytes": 8677,
+  "sha256": "56b58bd4c0583262988183685b58f471edec7c0823444ce5149aa0af7eb3ad03",
+  "note": ""
+ },
+ "sec/6k_2025-10-22_101520_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925101520/tm2529289d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1428,
+  "sha256": "83a3c8aa9915c28c4e6018d5e98ec9244d5feb0f84b73948f899872e67c53e65",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-10-22_101520_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925101520/tm2529289d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:07+00:00",
+  "bytes": 15549,
+  "sha256": "0c88fb5f814c1e7fc037848dd32b26e631ac2b3be6cdec36892f8f0392ff9cab",
+  "note": ""
+ },
+ "sec/6k_2025-10-22_101520_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925101520/tm2529289d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 6921,
+  "sha256": "7bb4f774592c45de1ab5da473fd8b5eac4b682e4afd010feedd990c3a99cec8f",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-11-12_109803_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109803/tm2530882d2_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:09+00:00",
+  "bytes": 10423,
+  "sha256": "4dd62307b3ea771d9f20bd913f877f0809185f283fe7aecb11cc436acdefe4aa",
+  "note": ""
+ },
+ "sec/6k_2025-11-12_109803_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109803/tm2530882d2_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 2886,
+  "sha256": "771d821582213e563c36f935b3e04e178cc05059d663fc90498beb8c0d1575f4",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-11-12_109806_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:10+00:00",
+  "bytes": 12195,
+  "sha256": "13418084983f825c3d56826a9e2d3d1ac40a90a4afc2a3014c9a32642e76db56",
+  "note": ""
+ },
+ "sec/6k_2025-11-12_109806_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 2015,
+  "sha256": "b5ab3e1db88a430a92b8bbc2d1c67cae5df308bec705eab67fea8a8bcede4b73",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-11-12_109806_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:11+00:00",
+  "bytes": 320893,
+  "sha256": "1d84fbde8c0d6e9e0450413ddc5fcc5e54018a2a2cf30290ede0e6ac7cff9639",
+  "note": ""
+ },
+ "sec/6k_2025-11-12_109806_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 27505,
+  "sha256": "d9f7b7aacab8a46bed86fb8f340db778ca0e359d671a01acfcaba2f5c069d6e6",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-11-12_109806_ex99-2.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:39:12+00:00",
+  "bytes": 52265,
+  "sha256": "230723ffa7604c8994a409c2a1baf6dee90cc474e7f89a4ced8c5cdc81165cdc",
+  "note": ""
+ },
+ "sec/6k_2025-11-12_109806_ex99-2.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 39471,
+  "sha256": "709d662a8bd5bd8ca25bd2fe20c33a3216228fb4c05464b3c317ab0099ecb471",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-11-12_110028_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925110028/tm2530882d3_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:14+00:00",
+  "bytes": 10882,
+  "sha256": "eaeee4f68b661bbafbd207ebfcb9b6ac4d81c1a8aa9be17ab5b1815fadeee2a9",
+  "note": ""
+ },
+ "sec/6k_2025-11-12_110028_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925110028/tm2530882d3_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1605,
+  "sha256": "a8e91851d520c8dc323619f2a3be1a3790cc779fc3564c2b143750e7a2ae8635",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-11-12_110028_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925110028/tm2530882d3_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:15+00:00",
+  "bytes": 273021,
+  "sha256": "151cc506fa7dbc97a332a1c959a99103f3702a86295e46d7edf0ddf73b1184b8",
+  "note": ""
+ },
+ "sec/6k_2025-11-12_110028_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925110028/tm2530882d3_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 160601,
+  "sha256": "accf30b66d05ce7e6655561f1f289e0d34a9c1931e797e17df83bb8c800adeca",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-11-12_110028_ex99-2.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925110028/tm2530882d3_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:39:15+00:00",
+  "bytes": 24975,
+  "sha256": "6134fc0a3754a53dd59446e837b1a88f512af307af6707e917fcbc0abf774b88",
+  "note": ""
+ },
+ "sec/6k_2025-11-12_110028_ex99-2.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925110028/tm2530882d3_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 9296,
+  "sha256": "17a5a458cbb8b8ba534267aaa645f6fb943b4f96f1e69c78f7b374a751b5ca54",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-11-13_110831_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925110831/tm2531034d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:17+00:00",
+  "bytes": 11721,
+  "sha256": "a2f1042e55037d12a460d941148e4f27a8abafd28820e54edf7b41073741c117",
+  "note": ""
+ },
+ "sec/6k_2025-11-13_110831_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925110831/tm2531034d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 2120,
+  "sha256": "e5b3f833f747dd1cbb197e9eacb52ac5b25a34b30c44dd5743a172ac29d575e7",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-11-13_110831_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925110831/tm2531034d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:18+00:00",
+  "bytes": 166877,
+  "sha256": "a536cf410adae480174120d8e516fdb53466512bb0404df17fb6a1ede1956a6b",
+  "note": ""
+ },
+ "sec/6k_2025-11-13_110831_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925110831/tm2531034d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 28860,
+  "sha256": "9d5c53de91ec7222ad851759530e62f392cae840805b82e4964c7cd041b622df",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2025-11-13_110831_ex99-2.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925110831/tm2531034d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:39:19+00:00",
+  "bytes": 1083321,
+  "sha256": "ba51b907525e0aa0179903811c4895690e27b0a5690ce7dea1e7f9cd8140cc61",
+  "note": ""
+ },
+ "sec/6k_2025-11-13_110831_ex99-2.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925110831/tm2531034d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 98183,
+  "sha256": "6a7ec9e1173dde00326084bb1218f4d310dedd6db272ee32acacd171dfd27406",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-02-10_012492_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926012492/tm265786d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:20+00:00",
+  "bytes": 11502,
+  "sha256": "64dadd4cbbc7dcd7885def1054784e04d8efbaa20b4b36e09b126efffa0a4cf0",
+  "note": ""
+ },
+ "sec/6k_2026-02-10_012492_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926012492/tm265786d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 2773,
+  "sha256": "a941af1ee09f5de1ef7bb02757b5ec03d1ae993478bb51b19547c04a1f946f26",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-02-10_012492_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926012492/tm265786d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:21+00:00",
+  "bytes": 18782,
+  "sha256": "605c1aeed19eaab347dbc4e5dabd2ca493a018008017807fedde59527ea1a7c8",
+  "note": ""
+ },
+ "sec/6k_2026-02-10_012492_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926012492/tm265786d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 7699,
+  "sha256": "77bbc7ba99534526d21de943068bb7b2c42481e8eea6ca45b9eb63ca1396bacf",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-02-12_013946_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:22+00:00",
+  "bytes": 10853,
+  "sha256": "407641f0ff056a154bb3b7cda20b32e0c6668301f49a28cfeeac151abb4b1fcb",
+  "note": ""
+ },
+ "sec/6k_2026-02-12_013946_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 2068,
+  "sha256": "2b5b263cd62071f9e434168f47649531f02673b8924ccd084d8d078328c5156b",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-02-12_013946_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:23+00:00",
+  "bytes": 373959,
+  "sha256": "80fcf541530bf6974ded28a407b17e5ce94ec6f2004dcac30d92da96aac3c2d0",
+  "note": ""
+ },
+ "sec/6k_2026-02-12_013946_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 27054,
+  "sha256": "0ebe289eecf6928211723379e8ac3947b72e0c3c5bf5bd8941bab8b32b6b2806",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-02-12_013946_ex99-2.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:39:24+00:00",
+  "bytes": 127456,
+  "sha256": "4d0dc96cff17fd7d6bd2db78b4c1cf36f650ea040aeeb2e0884be79fded13db5",
+  "note": ""
+ },
+ "sec/6k_2026-02-12_013946_ex99-2.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 34702,
+  "sha256": "17328cfae9577bdf1365868d5b4d981691157870a1b51b61de274e0aa6949bce",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-02-12_013947_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013947/tm266173d2_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:26+00:00",
+  "bytes": 16630,
+  "sha256": "ff76e9d28d9a26aa16408b539de413d5c19772d372d6775a04eb24a064f647c8",
+  "note": ""
+ },
+ "sec/6k_2026-02-12_013947_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013947/tm266173d2_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 5610,
+  "sha256": "514f1e0be9723f216a357be0ab07a8dd7ca60d9051e0d0987311faa121784758",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-02-12_013947_ex16-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013947/tm266173d2_ex16-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:26+00:00",
+  "bytes": 3228,
+  "sha256": "c8239565b158c3e45639f767c01c98301559480d9fb53809ad664d872ad44602",
+  "note": ""
+ },
+ "sec/6k_2026-02-12_013947_ex16-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013947/tm266173d2_ex16-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1410,
+  "sha256": "6b5ccee6900aa8598fae1670bfdf9cef13bdd72174119a4bcbb148b790470b28",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-03-11_026163_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926026163/tm268532d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:28+00:00",
+  "bytes": 12508,
+  "sha256": "5ec22d2a778ed4c18f8584616eceaa2ba3a5c16c0993aa61bc911ddb7dfd4b4f",
+  "note": ""
+ },
+ "sec/6k_2026-03-11_026163_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926026163/tm268532d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 3870,
+  "sha256": "2177e96eaca4fac21c2612c9fac875dbd8640d1be4e60d571bf463d28921bb38",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-03-11_026163_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926026163/tm268532d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:28+00:00",
+  "bytes": 18660,
+  "sha256": "26c5565f5a4ab50230c5df13981f242b07f588d5c16f4c57ca7e017612a56a00",
+  "note": ""
+ },
+ "sec/6k_2026-03-11_026163_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926026163/tm268532d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 10201,
+  "sha256": "1a91b3a95dca9480e5025a41d6e53fa19a3eab477f679c3b2118b372dff94003",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-03-16_027886_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926027886/tm268879d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:30+00:00",
+  "bytes": 11878,
+  "sha256": "2fe4cbef00a2d5ac893b66f33d83561342582f51a9b8e32b813a4a17a130dde0",
+  "note": ""
+ },
+ "sec/6k_2026-03-16_027886_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926027886/tm268879d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 2807,
+  "sha256": "14a8ec56270aa1ccaf3e11ec363ac84727b1dced26e4baee4bf54ce8b382f9ca",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-03-16_027886_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926027886/tm268879d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:31+00:00",
+  "bytes": 9885,
+  "sha256": "392be9dc165311ca18bb2578cbcd0daa81c765c6583cc248d9ed267dcfed824b",
+  "note": ""
+ },
+ "sec/6k_2026-03-16_027886_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926027886/tm268879d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 5154,
+  "sha256": "cf734eae58d981bb935d36ea8e11270e09275bed0648d8b5118faffe3fa5740f",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-03-17_029074_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926029074/tm268409d2_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:32+00:00",
+  "bytes": 9997,
+  "sha256": "c06ec228008e8fbb52669647be84c043b67533033b6f43f483b1852332b06da3",
+  "note": ""
+ },
+ "sec/6k_2026-03-17_029074_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926029074/tm268409d2_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1481,
+  "sha256": "3f81da90b944d74d4685872ed434682179d0e13b74756e08928e98e03737ea53",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-03-17_029074_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926029074/tm268409d2_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:33+00:00",
+  "bytes": 16963,
+  "sha256": "73653d20d57f3950190f3d9a219705ff77a0fa8c36c31e1f257fe7f79478007d",
+  "note": ""
+ },
+ "sec/6k_2026-03-17_029074_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926029074/tm268409d2_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 9976,
+  "sha256": "de12cc578824d11cd3039c4c7c646e503d039172c1607787377e80d1a2619954",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-03-18_029863_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926029863/tm268409d3_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:34+00:00",
+  "bytes": 9367,
+  "sha256": "2ea6a837a77f9c50ff5903dbb17d5d071512626e7a3bd030854ebc5052da7f27",
+  "note": ""
+ },
+ "sec/6k_2026-03-18_029863_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926029863/tm268409d3_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1506,
+  "sha256": "ddcd3ff8d55dc5b687cdee26b185006553ae7d92c2377c7ddfc78ac2f5489a12",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-03-18_029863_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926029863/tm268409d3_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:35+00:00",
+  "bytes": 19739,
+  "sha256": "73d92fd991b58cbf82339c8a46396a77525d8bcf58b63212b29ca7e0238e1de6",
+  "note": ""
+ },
+ "sec/6k_2026-03-18_029863_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926029863/tm268409d3_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 13132,
+  "sha256": "3791e6c2a18da3ca6f64cab42bd1b72a92c5585b88b6812a359583bdb97a0e47",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-03-20_032735_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926032735/tm268409d4_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:36+00:00",
+  "bytes": 12328,
+  "sha256": "997ea38d131b0d24cdd8d3d39941f1757cdd3fb48b799801601c517c760e21c2",
+  "note": ""
+ },
+ "sec/6k_2026-03-20_032735_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926032735/tm268409d4_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1980,
+  "sha256": "9d0e8b5b5d7095a9ee0beb3d9dc4a03525e2607368c874da1c1ba86e64110d38",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-03-20_032735_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926032735/tm268409d4_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:37+00:00",
+  "bytes": 10672,
+  "sha256": "60fbc9fda0c821537a81d445bfa6d9f05c2f0b93e347e69b0b9f6a9db2018bc1",
+  "note": ""
+ },
+ "sec/6k_2026-03-20_032735_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926032735/tm268409d4_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 5893,
+  "sha256": "606782d41a315ecdb7d54ca80fe3b95b48e32f9fc3e1028212a2683eee9f53fc",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-05-01_053464_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926053464/tm2613296d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:38+00:00",
+  "bytes": 12422,
+  "sha256": "b27e04f2b1a56d00a12c6dbb87272161e8103f02aa5db9d4d3bfc723be6222c4",
+  "note": ""
+ },
+ "sec/6k_2026-05-01_053464_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926053464/tm2613296d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 3608,
+  "sha256": "835c81e38ecac69baacf269e23d17dabeab875e36881317894af37ad7cc5c7cb",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-05-01_053464_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926053464/tm2613296d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:39+00:00",
+  "bytes": 21250,
+  "sha256": "d67b785a37c1426332fc1b2077ae1c925f81cedaa2bba45f700f27309719bd3e",
+  "note": ""
+ },
+ "sec/6k_2026-05-01_053464_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926053464/tm2613296d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 9041,
+  "sha256": "c61cf7108ecc5ae7a2ee8aff5d1df2a13db7b86829e01b1c39534fabc53f6238",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-05-13_059872_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:41+00:00",
+  "bytes": 11237,
+  "sha256": "1854646fd7231f5cd1895048d7dbff0fafd881fc13a80965f4eab7c2919c18a6",
+  "note": ""
+ },
+ "sec/6k_2026-05-13_059872_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1979,
+  "sha256": "68be892c72c1a881b36eda47eb2b893df336398306eeaa79ed309adb59a099f4",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-05-13_059872_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:41+00:00",
+  "bytes": 221165,
+  "sha256": "c8d19da4254aa8664f4352c2c4b13816e7dd728bc18923e34592aac082b19d75",
+  "note": ""
+ },
+ "sec/6k_2026-05-13_059872_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 24215,
+  "sha256": "059771fa6c93bffe58d8370ef513156a8ae764e3e26b76aac01e88f28afc7c9e",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-05-13_059872_ex99-2.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:39:42+00:00",
+  "bytes": 56190,
+  "sha256": "e5c125185ffa48032f4ee5e33d793d8d919895b18a08b10512ab82a8c037261c",
+  "note": ""
+ },
+ "sec/6k_2026-05-13_059872_ex99-2.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 43564,
+  "sha256": "d543fe7a29450c084c51e7c3ea8e3297931b05f43d7ea6fc899ce9cdc29b9e65",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-05-20_064092_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331x6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:44+00:00",
+  "bytes": 18125,
+  "sha256": "5abcf0186a4763694ec6631834f1087a74707070d967a85b05bdf8d45cb94fde",
+  "note": ""
+ },
+ "sec/6k_2026-05-20_064092_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331x6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 2147,
+  "sha256": "4da29527d2b260c0b50267cec450ef606af14c7ec86ea7d923347e0e9a5b75df",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-05-20_064092_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331xex99d1.htm",
+  "retrieved_utc": "2026-09-28T06:39:44+00:00",
+  "bytes": 182767,
+  "sha256": "156f2cec008718a696ac53c51cfb6eb93bdebffaf3bbd127bc9544fac2f328ce",
+  "note": ""
+ },
+ "sec/6k_2026-05-20_064092_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331xex99d1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 25597,
+  "sha256": "76ed9a703f3cb08ab6d3f7e1e9b63bef13175dff96c4ca12584b44d42df3061a",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-05-20_064092_ex99-2.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331xex99d2.htm",
+  "retrieved_utc": "2026-09-28T06:39:45+00:00",
+  "bytes": 1231951,
+  "sha256": "8ab08c6d9c6c040483516993052c5c4f358b74b9699692f453546664edd1f0b3",
+  "note": ""
+ },
+ "sec/6k_2026-05-20_064092_ex99-2.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331xex99d2.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 90176,
+  "sha256": "c7611f7b50ad3509960d69d71bc27b3bc1ca34beef17052857000c9a8c700e12",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-06-16_074352_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926074352/tm2618059d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:47+00:00",
+  "bytes": 10046,
+  "sha256": "19e042fcb8eec06de888383b8308a944fbaf31e47206e0b925cafd7855c8c696",
+  "note": ""
+ },
+ "sec/6k_2026-06-16_074352_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926074352/tm2618059d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1763,
+  "sha256": "1cefa8b619fe97ee762291fc8f9af80d6d74c84b21e97449031751cd3912d69f",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-06-16_074352_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926074352/tm2618059d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:48+00:00",
+  "bytes": 5293,
+  "sha256": "8fb78b611d70cf280747fe8cd58e60651c0166aeeb0b47796d7d942657158798",
+  "note": ""
+ },
+ "sec/6k_2026-06-16_074352_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926074352/tm2618059d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1187,
+  "sha256": "6ae974492b7e95d8e28d0c0f8523edd814458f1a24bf6f9642bef3d569053666",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-07-17_084452_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926084452/tm2620683d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:49+00:00",
+  "bytes": 13280,
+  "sha256": "b4ed56762d552d0da5f648f46708923b9dc9364f2957ce5ea3d64a2288412020",
+  "note": ""
+ },
+ "sec/6k_2026-07-17_084452_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926084452/tm2620683d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 3755,
+  "sha256": "e142f24f8abdab9aebd5d12f730dc93d49be8999ea0c179d379f2784bb7692d4",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-07-17_084452_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926084452/tm2620683d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:50+00:00",
+  "bytes": 16899,
+  "sha256": "ccafef662ee083364d2d40ed23252224dd9022cea82d601da28b94aae5814a47",
+  "note": ""
+ },
+ "sec/6k_2026-07-17_084452_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926084452/tm2620683d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 6899,
+  "sha256": "404fc60cbca59b145426e72b8c2a8cef66e0a8598006929f5fba4704df4fbaa4",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-07-17_084606_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926084606/tm2620779d1_6ka.htm",
+  "retrieved_utc": "2026-09-28T06:39:52+00:00",
+  "bytes": 14608,
+  "sha256": "e1f99262db46d137c0cf17807d077c04ef4d4e963c79bfc642ba96e5f88f39a1",
+  "note": ""
+ },
+ "sec/6k_2026-07-17_084606_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926084606/tm2620779d1_6ka.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 4344,
+  "sha256": "e8f0f2749e7c19bb3684f1c2d646c45e6817aee743100c7bee193ff3840df6be",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-07-17_084606_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926084606/tm2620779d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:52+00:00",
+  "bytes": 13809,
+  "sha256": "4c711310f66a9a1dded7b4f91e3095e5c73a98838a90daa23c899b6f6d5a20d8",
+  "note": ""
+ },
+ "sec/6k_2026-07-17_084606_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926084606/tm2620779d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 6899,
+  "sha256": "61e9594ad119f7d786974d6dd523c4c1e1d8f86c80a015cfc1ae580b340ad55e",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-07-27_087080_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926087080/tm2621374d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:54+00:00",
+  "bytes": 9417,
+  "sha256": "45dc569b7e09ddcb46c80d50b84b58fbff083c45ddc698ae0e064f36e2c4cd6e",
+  "note": ""
+ },
+ "sec/6k_2026-07-27_087080_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926087080/tm2621374d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 1446,
+  "sha256": "ec13c6fe519950fc84f2a114cbd6f767c641d513b44333830225f1ded4b9436a",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-07-27_087080_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926087080/tm2621374d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:55+00:00",
+  "bytes": 83669,
+  "sha256": "ca71b1b2b05cf22bef904c89f49ef70c437a12e5bfe603be9e268fd20340c062",
+  "note": ""
+ },
+ "sec/6k_2026-07-27_087080_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926087080/tm2621374d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 30245,
+  "sha256": "688ff05873547ed9475489e46c9e023215944d34bbd80af2ad55f9b3c1d517d6",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-08-12_094568_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:39:56+00:00",
+  "bytes": 11304,
+  "sha256": "12ee7d343969c470ede358bc44c732c1db01381edfd6624b67fe91aa50dce10a",
+  "note": ""
+ },
+ "sec/6k_2026-08-12_094568_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 2013,
+  "sha256": "997442b696573480dad9de6a5414fd4c8a8295b9fe3e3236c162016541679cbf",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-08-12_094568_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:39:57+00:00",
+  "bytes": 334583,
+  "sha256": "044548305230af3219a4df6265f2fb88bae3c22cc0c8f8bbf4828139beca38b7",
+  "note": ""
+ },
+ "sec/6k_2026-08-12_094568_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 27529,
+  "sha256": "383d625a6d749e50a267ffc3204657f17e07d2cba42edabbbe41befe09a0fa0a",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-08-12_094568_ex99-2.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:39:58+00:00",
+  "bytes": 53492,
+  "sha256": "f235207aa4a42d3bde89e4c1f452f6a1c3a72b538326873adfc95dfb75df4950",
+  "note": ""
+ },
+ "sec/6k_2026-08-12_094568_ex99-2.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-2.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 40950,
+  "sha256": "2d319ae44bdfdb7dfcbf79b2891eff6aae6479fb3548df8936e5956166a29282",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-08-12_094844_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812x6k.htm",
+  "retrieved_utc": "2026-09-28T06:40:00+00:00",
+  "bytes": 19274,
+  "sha256": "1f4a177570c2092a95cd102fa9949f4c60cac0a967bbafd2c335280b7d1fe58d",
+  "note": ""
+ },
+ "sec/6k_2026-08-12_094844_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812x6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 2149,
+  "sha256": "356ebe30ae55950807a429f45235be2fd90da6b09df18dfe37d08c6ca69c3b0f",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-08-12_094844_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812xex99d1.htm",
+  "retrieved_utc": "2026-09-28T06:40:01+00:00",
+  "bytes": 264704,
+  "sha256": "a97a1ae1d303fec1f0d70cb1481a7424d1d006cb63cda388aa26b640d9e942ea",
+  "note": ""
+ },
+ "sec/6k_2026-08-12_094844_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812xex99d1.htm",
+  "retrieved_utc": "2026-09-28T06:46:32+00:00",
+  "bytes": 36236,
+  "sha256": "2671fbb5c5897e4d3b815700582b64240efdb1115ae968a0f455c7a6027c7370",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-08-12_094844_ex99-2.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812xex99d2.htm",
+  "retrieved_utc": "2026-09-28T06:40:02+00:00",
+  "bytes": 1602533,
+  "sha256": "b0303d4c1a3dd52efdc3eae874840c5cb11c7429546cb5c8747ea9ab8ba62a9d",
+  "note": ""
+ },
+ "sec/6k_2026-08-12_094844_ex99-2.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812xex99d2.htm",
+  "retrieved_utc": "2026-09-28T06:46:33+00:00",
+  "bytes": 106943,
+  "sha256": "4922f1b5a02a644f122fa0bfcdd8aa6e805b9793c162906f52ac208374d5ec93",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-08-19_098590_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926098590/tm2623513d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:40:04+00:00",
+  "bytes": 9469,
+  "sha256": "462e89e655636f890297c48b1c076d4374f303c8b7c7ffbb19f6ada5a1a5aae5",
+  "note": ""
+ },
+ "sec/6k_2026-08-19_098590_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926098590/tm2623513d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:33+00:00",
+  "bytes": 1508,
+  "sha256": "ee070aa521ebd6b620818e896630c5814ae1a242681de9816b0afb83f0692547",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-08-19_098590_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926098590/tm2623513d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:40:04+00:00",
+  "bytes": 19906,
+  "sha256": "5b0173b2d9f6cf9b552dd2869298da1859f6fcb4296d9118d290755959ce2996",
+  "note": ""
+ },
+ "sec/6k_2026-08-19_098590_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926098590/tm2623513d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:33+00:00",
+  "bytes": 12323,
+  "sha256": "5a63b756fc2334b0d8baf5ed31fcb2f68dfc7e204b09cc99aa2c5eb354704d94",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-08-20_098924_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926098924/tm2623617d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:40:06+00:00",
+  "bytes": 9478,
+  "sha256": "d7d239cab1f9e1fc84b090b9179d6032fa8be1d29ac263735930c02cee8e3414",
+  "note": ""
+ },
+ "sec/6k_2026-08-20_098924_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926098924/tm2623617d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:33+00:00",
+  "bytes": 1519,
+  "sha256": "f6d37d10720089bd16dd3cae3be74a635be6f55b21c34518dd4e7918c4222c94",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-08-20_098924_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926098924/tm2623617d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:40:06+00:00",
+  "bytes": 23311,
+  "sha256": "0775de7042949da0ddf223be8547ba0ff1c5eaaf9543b5ba77a97a707a15d1c3",
+  "note": ""
+ },
+ "sec/6k_2026-08-20_098924_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926098924/tm2623617d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:33+00:00",
+  "bytes": 14942,
+  "sha256": "0eb3100e223e8fbfcfdc9d4b6d5555dc0e5e5e0b1b88e93bf3928924e900fa84",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-08-24_100347_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926100347/tm2623863d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:40:08+00:00",
+  "bytes": 11852,
+  "sha256": "8e276cff269286077655a71f5fd550297a02e1d59d52fb184778ee08a6662ee4",
+  "note": ""
+ },
+ "sec/6k_2026-08-24_100347_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926100347/tm2623863d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:33+00:00",
+  "bytes": 2030,
+  "sha256": "2867ddc52f18c8925a97c56ad61a6af87476555dd2c97934be2e142a210a7ddd",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-08-24_100347_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926100347/tm2623863d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:40:09+00:00",
+  "bytes": 12242,
+  "sha256": "70bf107e58ec401224fe6ec825d422a27a674f0130b6c6b311e6eb0da4986caf",
+  "note": ""
+ },
+ "sec/6k_2026-08-24_100347_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926100347/tm2623863d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:33+00:00",
+  "bytes": 7418,
+  "sha256": "84d792fa988e91da524d2219a21a084d38111186212f8a8b5107c83c975d2a77",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-08-26_101076_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926101076/tm2624077d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:40:10+00:00",
+  "bytes": 10733,
+  "sha256": "3077de5ffa797c7f68ed7c81dcd4cb8eb49128b288437f2e36096da8ee5129ef",
+  "note": ""
+ },
+ "sec/6k_2026-08-26_101076_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926101076/tm2624077d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:33+00:00",
+  "bytes": 1964,
+  "sha256": "b7d4aaebc30f8b23c3d3293ba002c9783de428b8945412787d404b8e2093a62c",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-08-26_101076_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926101076/tm2624077d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:40:11+00:00",
+  "bytes": 51524,
+  "sha256": "5f431e63df2648b04f49268fd50b80afc897c00e295b0300901e1667e140d857",
+  "note": ""
+ },
+ "sec/6k_2026-08-26_101076_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926101076/tm2624077d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:33+00:00",
+  "bytes": 5019,
+  "sha256": "5f230458c87e2e7add0b782847db5c7c44e25da003879a2e2634f0c2d3b46f3c",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-09-08_105749_cover.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926105749/tm2624958d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:40:12+00:00",
+  "bytes": 9493,
+  "sha256": "844c1365ab015025cc5b71fc1d60e791e0595fe26d33e05bb9b8294f747eb3cf",
+  "note": ""
+ },
+ "sec/6k_2026-09-08_105749_cover.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926105749/tm2624958d1_6k.htm",
+  "retrieved_utc": "2026-09-28T06:46:33+00:00",
+  "bytes": 1573,
+  "sha256": "2814014d45ce97be1832ab032ac148fe9c37f5de30f755f8355cdfed0cf24e4e",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_2026-09-08_105749_ex99-1.htm": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926105749/tm2624958d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:40:13+00:00",
+  "bytes": 19950,
+  "sha256": "a712813779c5719e47a9ec435467f3d88bdbb86758c3407923a26b064ae20f12",
+  "note": ""
+ },
+ "sec/6k_2026-09-08_105749_ex99-1.txt": {
+  "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926105749/tm2624958d1_ex99-1.htm",
+  "retrieved_utc": "2026-09-28T06:46:33+00:00",
+  "bytes": 9036,
+  "sha256": "9d3ef6843ce9ff8d43bdcd8301407acbe53126c3f1ac1457214d4ee3253fb4b9",
+  "note": "由同名 .htm 转成文本；表格行以 ' | ' 连接；单元格内空白归一"
+ },
+ "sec/6k_index.json": {
+  "source": "由 submissions 与各 6-K index.json 整理",
+  "retrieved_utc": "2026-09-28T06:40:13+00:00",
+  "bytes": 19716,
+  "sha256": "c4a907237663d68c3dbe39dfcd880dc11734a70fa5ca6b39290d91c7f010d005",
+  "note": ""
+ },
+ "sec/companyfacts_CIK0001513845.json": {
+  "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001513845.json",
+  "retrieved_utc": "2026-09-28T06:37:46+00:00",
+  "bytes": 1568737,
+  "sha256": "7e21951ecf0fed0fb2a26b5e2464c7b15d69bcdd1928d8cda52a875a29ca04f7",
+  "note": ""
+ },
+ "sec/submissions_CIK0001513845.json": {
+  "source": "https://data.sec.gov/submissions/CIK0001513845.json",
+  "retrieved_utc": "2026-09-28T06:37:46+00:00",
+  "bytes": 80695,
+  "sha256": "95b055faba021d37054af95853a7190195a5f4649e82da05370deefabf595a69",
+  "note": ""
+ },
+ "yf/AMZN.json": {
+  "source": "yfinance 1.2.0 Ticker('AMZN')",
+  "retrieved_utc": "2026-09-28T06:41:25+00:00",
+  "bytes": 186878,
+  "sha256": "8b7b9797efb1388a175f9acd98a4047ac42ee5d5bfdff2456dcae95647d31b3f",
+  "note": ""
+ },
+ "yf/APLD.json": {
+  "source": "yfinance 1.2.0 Ticker('APLD')",
+  "retrieved_utc": "2026-09-28T06:40:45+00:00",
+  "bytes": 70178,
+  "sha256": "acfdd95043fa117a36edfcbfc36d55f9d96d8e5cffec83025229ff9d360f0799",
+  "note": ""
+ },
+ "yf/BOTZ.json": {
+  "source": "yfinance 1.2.0 Ticker('BOTZ')",
+  "retrieved_utc": "2026-09-28T06:41:34+00:00",
+  "bytes": 3620,
+  "sha256": "4b0bf0ebfe80a484ba5a62891c2065d546a6248bb5fd106b3fd273d052f62ec8",
+  "note": ""
+ },
+ "yf/CIFR.json": {
+  "source": "yfinance 1.2.0 Ticker('CIFR')",
+  "retrieved_utc": "2026-09-28T06:40:58+00:00",
+  "bytes": 75732,
+  "sha256": "4d85f53acf131234f91780788547dbaf29bb5cf6d9f05f643ac2a004aca83935",
+  "note": ""
+ },
+ "yf/CRWV.json": {
+  "source": "yfinance 1.2.0 Ticker('CRWV')",
+  "retrieved_utc": "2026-09-28T06:40:32+00:00",
+  "bytes": 77233,
+  "sha256": "73e3988e7cddb7a0f080dd8d6217b1242cfe9669af436fddedbeae05ec6a3278",
+  "note": ""
+ },
+ "yf/DOCN.json": {
+  "source": "yfinance 1.2.0 Ticker('DOCN')",
+  "retrieved_utc": "2026-09-28T06:41:11+00:00",
+  "bytes": 80720,
+  "sha256": "1eec629199f55df9f5487f99d301a2903d6e8a130f52a1aaa1953ec91ff7375b",
+  "note": ""
+ },
+ "yf/GOOGL.json": {
+  "source": "yfinance 1.2.0 Ticker('GOOGL')",
+  "retrieved_utc": "2026-09-28T06:41:32+00:00",
+  "bytes": 194651,
+  "sha256": "0d97b1f6ef50a9e747493690a8fe2b3acb330739e78435fe13b695d012199ad7",
+  "note": ""
+ },
+ "yf/IREN.json": {
+  "source": "yfinance 1.2.0 Ticker('IREN')",
+  "retrieved_utc": "2026-09-28T06:40:38+00:00",
+  "bytes": 85124,
+  "sha256": "f25c040fec81585710a5ee6a454e810c2d2ddb33a9849dd2f43ed1956541fcd3",
+  "note": ""
+ },
+ "yf/MSFT.json": {
+  "source": "yfinance 1.2.0 Ticker('MSFT')",
+  "retrieved_utc": "2026-09-28T06:41:18+00:00",
+  "bytes": 185675,
+  "sha256": "49c254871ed89727620e776947e4237d046c57138a6a7a1366d3688787f04825",
+  "note": ""
+ },
+ "yf/NBIS.json": {
+  "source": "yfinance 1.2.0 Ticker('NBIS')",
+  "retrieved_utc": "2026-09-28T06:40:25+00:00",
+  "bytes": 73395,
+  "sha256": "2be66818a146e528e9bc801691bf6d7dc9649c02b0cc63f3e4a68c7723f86af1",
+  "note": ""
+ },
+ "yf/ORCL.json": {
+  "source": "yfinance 1.2.0 Ticker('ORCL')",
+  "retrieved_utc": "2026-09-28T06:41:05+00:00",
+  "bytes": 150569,
+  "sha256": "09693585e9d766f84f2768080518b54d462dfc49088ce2c3dc73a3810b7fdcb5",
+  "note": ""
+ },
+ "yf/QQQ.json": {
+  "source": "yfinance 1.2.0 Ticker('QQQ')",
+  "retrieved_utc": "2026-09-28T06:41:35+00:00",
+  "bytes": 3756,
+  "sha256": "d06d22eaff0b8ca11b75335b4b3cafd8408a5de0756e8641b85fcc6e5f48dd20",
+  "note": ""
+ },
+ "yf/SMH.json": {
+  "source": "yfinance 1.2.0 Ticker('SMH')",
+  "retrieved_utc": "2026-09-28T06:41:33+00:00",
+  "bytes": 3574,
+  "sha256": "8c58c8a3e4f5e77e42321062d2fbdb084b1ad3760e5c0408172c5afdab28545b",
+  "note": ""
+ },
+ "yf/SPY.json": {
+  "source": "yfinance 1.2.0 Ticker('SPY')",
+  "retrieved_utc": "2026-09-28T06:41:36+00:00",
+  "bytes": 3617,
+  "sha256": "b027da9eb6c82193c82ddf33788f885e41533eef7e2fc3db82be251b61017f77",
+  "note": ""
+ },
+ "yf/WULF.json": {
+  "source": "yfinance 1.2.0 Ticker('WULF')",
+  "retrieved_utc": "2026-09-28T06:40:52+00:00",
+  "bytes": 72715,
+  "sha256": "9d2e2d17e0f4d284fd22f905c9f9846411d79659724ddacc3250eaec1e9ff2b5",
+  "note": ""
+ },
+ "yf/hist_BOTZ.csv": {
+  "source": "yfinance history('BOTZ', auto_adjust=False)",
+  "retrieved_utc": "2026-09-28T06:41:45+00:00",
+  "bytes": 303311,
+  "sha256": "660deb334ca910eefb96405242d06632af13a151dc5b08e89a5283a685cbb7a9",
+  "note": "Close = 仅拆股调整；Adj Close = 拆股 + 分红调整"
+ },
+ "yf/hist_CRWV.csv": {
+  "source": "yfinance history('CRWV', auto_adjust=False)",
+  "retrieved_utc": "2026-09-28T06:41:37+00:00",
+  "bytes": 42449,
+  "sha256": "fd2269bf7aed868130f64ad2190ec7aa436ffbcf2d12c826ad97f81ebd23cf38",
+  "note": "Close = 仅拆股调整；Adj Close = 拆股 + 分红调整"
+ },
+ "yf/hist_NBIS.csv": {
+  "source": "yfinance history('NBIS', auto_adjust=False)",
+  "retrieved_utc": "2026-09-28T06:41:37+00:00",
+  "bytes": 55193,
+  "sha256": "916b99869deebaf497cbebb905f3c9f4086c3bcd885e9538e196bc76e9a79449",
+  "note": "Close = 仅拆股调整；Adj Close = 拆股 + 分红调整"
+ },
+ "yf/hist_QQQ.csv": {
+  "source": "yfinance history('QQQ', auto_adjust=False)",
+  "retrieved_utc": "2026-09-28T06:41:42+00:00",
+  "bytes": 388568,
+  "sha256": "5d51f02caaff038dbedb97f1d85be9d725c45fa22d2598b0cb7a925b89abfd3e",
+  "note": "Close = 仅拆股调整；Adj Close = 拆股 + 分红调整"
+ },
+ "yf/hist_SMH.csv": {
+  "source": "yfinance history('SMH', auto_adjust=False)",
+  "retrieved_utc": "2026-09-28T06:41:44+00:00",
+  "bytes": 386791,
+  "sha256": "d30bf1778cb76b0b7658078d2e40b71b8e14535c5b32ff429333e8771a555bdc",
+  "note": "Close = 仅拆股调整；Adj Close = 拆股 + 分红调整"
+ },
+ "yf/hist_SPY.csv": {
+  "source": "yfinance history('SPY', auto_adjust=False)",
+  "retrieved_utc": "2026-09-28T06:41:40+00:00",
+  "bytes": 388039,
+  "sha256": "4e51aacf09e49b143bb833cdc8960f1c35ead4b4a4e5cfe4bef21120b51ccefa",
+  "note": "Close = 仅拆股调整；Adj Close = 拆股 + 分红调整"
+ }
+}

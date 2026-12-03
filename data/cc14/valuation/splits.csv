@@ -1,0 +1,9 @@
+ticker,ex_date,ratio,raw_ratio,is_split,kind,source
+AVGO,2024-07-15,10,10,True,1 拆 10,data/cc14/refresh/2026-11-27/prices_daily.csv：close_raw ÷ close 的跳变
+GOOGL,2022-07-18,20,20,True,1 拆 20,data/cc14/refresh/2026-11-27/prices_daily.csv：close_raw ÷ close 的跳变
+KLAC,2026-06-12,10,10,True,1 拆 10,data/cc14/refresh/2026-11-27/prices_daily.csv：close_raw ÷ close 的跳变
+LRCX,2024-10-03,10,10,True,1 拆 10,data/cc14/refresh/2026-11-27/prices_daily.csv：close_raw ÷ close 的跳变
+MCHP,2021-10-13,2,2,True,1 拆 2,data/cc14/refresh/2026-11-27/prices_daily.csv：close_raw ÷ close 的跳变
+NVDA,2021-07-20,4,4,True,1 拆 4,data/cc14/refresh/2026-11-27/prices_daily.csv：close_raw ÷ close 的跳变
+NVDA,2024-06-10,10,10,True,1 拆 10,data/cc14/refresh/2026-11-27/prices_daily.csv：close_raw ÷ close 的跳变
+WDC,2025-02-24,1.32299999318379,1.323,False,非拆股的价格调整（不改股数）,data/cc14/refresh/2026-11-27/prices_daily.csv：close_raw ÷ close 的跳变

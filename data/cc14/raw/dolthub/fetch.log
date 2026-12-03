@@ -1,0 +1,368 @@
+[peers] chains: 397 stamps to fetch; per ticker {'FORM': {'decision_days': 397, 'todo_at_start': 397}, 'WDC': {'decision_days': 397, 'todo_at_start': 397}, 'MXL': {'decision_days': 397, 'todo_at_start': 397}, 'ENTG': {'decision_days': 397, 'todo_at_start': 397}}
+[peers] 10/397 stamps  last=2019-04-13 rows=66 reqs=10 9.1s/stamp
+[peers] 20/397 stamps  last=2019-06-22 rows=42 reqs=20 6.1s/stamp
+[peers] 30/397 stamps  last=2019-08-31 rows=58 reqs=30 5.2s/stamp
+[peers] 40/397 stamps  last=2019-11-09 rows=94 reqs=40 4.6s/stamp
+[peers] 50/397 stamps  last=2020-01-13 rows=102 reqs=50 4.1s/stamp
+[peers] 60/397 stamps  last=2020-03-23 rows=80 reqs=60 3.7s/stamp
+[peers] 70/397 stamps  last=2020-06-01 rows=170 reqs=70 3.5s/stamp
+[peers] 80/397 stamps  last=2020-08-10 rows=192 reqs=80 3.4s/stamp
+[peers] 90/397 stamps  last=2020-10-19 rows=148 reqs=90 3.3s/stamp
+[peers] 100/397 stamps  last=2020-12-28 rows=152 reqs=100 3.2s/stamp
+[peers] 110/397 stamps  last=2021-03-08 rows=166 reqs=110 3.2s/stamp
+[peers] 120/397 stamps  last=2021-05-17 rows=164 reqs=120 3.2s/stamp
+[peers] 130/397 stamps  last=2021-07-26 rows=156 reqs=130 3.2s/stamp
+[peers] 140/397 stamps  last=2021-10-04 rows=152 reqs=140 3.3s/stamp
+[peers] 150/397 stamps  last=2021-12-13 rows=196 reqs=150 3.2s/stamp
+[peers] 160/397 stamps  last=2022-02-23 rows=176 reqs=160 3.2s/stamp
+[peers] 170/397 stamps  last=2022-05-02 rows=158 reqs=170 3.3s/stamp
+[peers] 180/397 stamps  last=2022-07-11 rows=212 reqs=180 3.4s/stamp
+[peers] 190/397 stamps  last=2022-09-19 rows=150 reqs=190 3.6s/stamp
+[peers] 200/397 stamps  last=2022-11-28 rows=164 reqs=200 3.7s/stamp
+[peers] 210/397 stamps  last=2023-02-06 rows=196 reqs=210 3.9s/stamp
+[peers] 220/397 stamps  last=2023-04-17 rows=174 reqs=220 4.1s/stamp
+[peers] 230/397 stamps  last=2023-06-26 rows=166 reqs=230 4.3s/stamp
+[peers] 240/397 stamps  last=2023-09-06 rows=112 reqs=240 4.2s/stamp
+[peers] 250/397 stamps  last=2023-11-13 rows=206 reqs=250 4.3s/stamp
+[peers] 260/397 stamps  last=2024-01-29 rows=180 reqs=260 4.3s/stamp
+[peers] 270/397 stamps  last=2024-04-08 rows=178 reqs=270 4.4s/stamp
+[peers] 280/397 stamps  last=2024-06-17 rows=178 reqs=280 4.5s/stamp
+[peers] 290/397 stamps  last=2024-09-04 rows=188 reqs=290 4.7s/stamp
+[peers] 300/397 stamps  last=2024-11-11 rows=174 reqs=300 4.7s/stamp
+[peers] 310/397 stamps  last=2025-01-21 rows=136 reqs=310 4.7s/stamp
+[peers] 320/397 stamps  last=2025-03-31 rows=122 reqs=320 4.7s/stamp
+[peers] 330/397 stamps  last=2025-06-09 rows=272 reqs=330 4.8s/stamp
+[peers] 340/397 stamps  last=2025-08-18 rows=238 reqs=340 4.9s/stamp
+[peers] 350/397 stamps  last=2025-10-27 rows=270 reqs=350 5.1s/stamp
+[peers] 360/397 stamps  last=2026-01-05 rows=324 reqs=360 5.1s/stamp
+[peers] 370/397 stamps  last=2026-03-16 rows=364 reqs=370 5.1s/stamp
+[peers] 380/397 stamps  last=2026-05-26 rows=390 reqs=380 5.1s/stamp
+[peers] 390/397 stamps  last=2026-08-03 rows=360 reqs=390 5.1s/stamp
+[peers] 397/397 stamps  last=2026-09-21 rows=368 reqs=397 5.1s/stamp
+[peers] chain files present per ticker: {'FORM': 397, 'WDC': 397, 'MXL': 397, 'ENTG': 397}
+[peers] chains: 344 stamps to fetch; per ticker {'FORM': {'decision_days': 344, 'todo_at_start': 344}, 'WDC': {'decision_days': 344, 'todo_at_start': 344}, 'MXL': {'decision_days': 344, 'todo_at_start': 344}, 'ENTG': {'decision_days': 344, 'todo_at_start': 344}}
+[peers] 10/344 stamps  last=2020-03-13 rows=86 reqs=407 4.0s/stamp
+[peers] 20/344 stamps  last=2020-05-25 rows=172 reqs=417 5.2s/stamp
+[peers] 30/344 stamps  last=2020-07-31 rows=152 reqs=427 5.8s/stamp
+[peers] 40/344 stamps  last=2020-10-09 rows=176 reqs=437 5.6s/stamp
+[peers] 50/344 stamps  last=2020-12-18 rows=154 reqs=447 5.6s/stamp
+[peers] 60/344 stamps  last=2021-02-26 rows=170 reqs=457 5.6s/stamp
+[peers] 70/344 stamps  last=2021-05-07 rows=158 reqs=467 5.9s/stamp
+[peers] 80/344 stamps  last=2021-07-16 rows=160 reqs=477 6.7s/stamp
+[peers] 90/344 stamps  last=2021-09-24 rows=168 reqs=487 7.2s/stamp
+[peers] 100/344 stamps  last=2021-12-03 rows=176 reqs=497 7.6s/stamp
+[peers] 110/344 stamps  last=2022-02-21 rows=162 reqs=507 8.5s/stamp
+[peers] 120/344 stamps  last=2022-04-27 rows=150 reqs=517 8.7s/stamp
+[peers] 130/344 stamps  last=2022-07-15 rows=192 reqs=527 9.0s/stamp
+[peers] 140/344 stamps  last=2022-09-23 rows=158 reqs=537 9.3s/stamp
+[peers] 150/344 stamps  last=2022-12-02 rows=160 reqs=547 9.2s/stamp
+[peers] 160/344 stamps  last=2023-02-20 rows=142 reqs=557 9.1s/stamp
+[peers] 170/344 stamps  last=2023-04-28 rows=152 reqs=567 8.9s/stamp
+[peers] 180/344 stamps  last=2023-07-07 rows=180 reqs=577 8.9s/stamp
+[peers] 190/344 stamps  last=2023-09-15 rows=184 reqs=587 8.9s/stamp
+[peers] 200/344 stamps  last=2023-12-08 rows=188 reqs=597 8.8s/stamp
+[peers] 210/344 stamps  last=2024-02-19 rows=158 reqs=607 8.8s/stamp
+[peers] 220/344 stamps  last=2024-04-26 rows=174 reqs=617 8.7s/stamp
+[peers] 230/344 stamps  last=2024-07-05 rows=188 reqs=627 8.6s/stamp
+[peers] 240/344 stamps  last=2024-09-27 rows=146 reqs=637 8.5s/stamp
+[peers] 250/344 stamps  last=2024-12-06 rows=150 reqs=647 8.5s/stamp
+[peers] 260/344 stamps  last=2025-02-17 rows=146 reqs=657 8.3s/stamp
+[peers] 270/344 stamps  last=2025-04-25 rows=220 reqs=667 8.2s/stamp
+[peers] 280/344 stamps  last=2025-07-04 rows=246 reqs=677 8.3s/stamp
+[peers] 290/344 stamps  last=2025-09-12 rows=320 reqs=687 8.2s/stamp
+[peers] 300/344 stamps  last=2025-11-21 rows=310 reqs=697 8.1s/stamp
+[peers] 310/344 stamps  last=2026-01-30 rows=320 reqs=707 7.9s/stamp
+[peers] 320/344 stamps  last=2026-04-10 rows=382 reqs=717 7.8s/stamp
+[peers] 330/344 stamps  last=2026-06-19 rows=390 reqs=727 7.7s/stamp
+[peers] 340/344 stamps  last=2026-08-28 rows=356 reqs=737 7.5s/stamp
+[peers] 344/344 stamps  last=2026-09-25 rows=378 reqs=741 7.5s/stamp
+[peers] chain files present per ticker: {'FORM': 344, 'WDC': 344, 'MXL': 344, 'ENTG': 344}
+[peers] volhist rows=0 through 2019-01-10 (+0)
+[peers] volhist rows=0 through 2019-01-20 (+0)
+[peers] volhist rows=0 through 2019-01-30 (+0)
+[peers] volhist rows=1 through 2019-02-09 (+1)
+[peers] volhist rows=2 through 2019-02-19 (+1)
+[peers] volhist rows=3 through 2019-03-01 (+1)
+[peers] volhist rows=5 through 2019-03-11 (+2)
+[peers] volhist rows=6 through 2019-03-21 (+1)
+[peers] volhist rows=8 through 2019-03-31 (+2)
+[peers] volhist rows=9 through 2019-04-10 (+1)
+[peers] volhist rows=11 through 2019-04-20 (+2)
+[peers] volhist rows=12 through 2019-04-30 (+1)
+[peers] volhist rows=14 through 2019-05-10 (+2)
+[peers] volhist rows=16 through 2019-05-20 (+2)
+[peers] volhist rows=17 through 2019-05-30 (+1)
+[peers] volhist rows=19 through 2019-06-09 (+2)
+[peers] volhist rows=20 through 2019-06-19 (+1)
+[peers] volhist rows=21 through 2019-06-29 (+1)
+[peers] volhist rows=23 through 2019-07-09 (+2)
+[peers] volhist rows=24 through 2019-07-19 (+1)
+[peers] volhist rows=26 through 2019-07-29 (+2)
+[peers] volhist rows=27 through 2019-08-08 (+1)
+[peers] volhist rows=29 through 2019-08-18 (+2)
+[peers] volhist rows=30 through 2019-08-28 (+1)
+[peers] volhist rows=32 through 2019-09-07 (+2)
+[peers] volhist rows=33 through 2019-09-17 (+1)
+[peers] volhist rows=34 through 2019-09-27 (+1)
+[peers] volhist rows=36 through 2019-10-07 (+2)
+[peers] volhist rows=37 through 2019-10-17 (+1)
+[peers] volhist rows=39 through 2019-10-27 (+2)
+[peers] volhist rows=40 through 2019-11-06 (+1)
+[peers] volhist rows=46 through 2019-11-16 (+6)
+[peers] volhist rows=49 through 2019-11-26 (+3)
+[peers] volhist rows=52 through 2019-12-06 (+3)
+[peers] volhist rows=58 through 2019-12-16 (+6)
+[peers] volhist rows=61 through 2019-12-26 (+3)
+[peers] volhist rows=67 through 2020-01-05 (+6)
+[peers] volhist rows=82 through 2020-01-15 (+15)
+[peers] volhist rows=94 through 2020-01-25 (+12)
+[peers] volhist rows=106 through 2020-02-04 (+12)
+[peers] volhist rows=121 through 2020-02-14 (+15)
+[peers] volhist rows=130 through 2020-02-24 (+9)
+[peers] volhist rows=142 through 2020-03-05 (+12)
+[peers] volhist rows=154 through 2020-03-15 (+12)
+[peers] volhist rows=169 through 2020-03-25 (+15)
+[peers] volhist rows=181 through 2020-04-04 (+12)
+[peers] volhist rows=193 through 2020-04-14 (+12)
+[peers] volhist rows=208 through 2020-04-24 (+15)
+[peers] volhist rows=220 through 2020-05-04 (+12)
+[peers] volhist rows=232 through 2020-05-14 (+12)
+[peers] volhist rows=244 through 2020-05-24 (+12)
+[peers] volhist rows=259 through 2020-06-03 (+15)
+[peers] volhist rows=271 through 2020-06-13 (+12)
+[peers] volhist rows=283 through 2020-06-23 (+12)
+[peers] volhist rows=298 through 2020-07-03 (+15)
+[peers] volhist rows=310 through 2020-07-13 (+12)
+[peers] volhist rows=322 through 2020-07-23 (+12)
+[peers] volhist rows=334 through 2020-08-02 (+12)
+[peers] volhist rows=349 through 2020-08-12 (+15)
+[peers] volhist rows=361 through 2020-08-22 (+12)
+[peers] volhist rows=373 through 2020-09-01 (+12)
+[peers] volhist rows=388 through 2020-09-11 (+15)
+[peers] volhist rows=400 through 2020-09-21 (+12)
+[peers] volhist rows=412 through 2020-10-01 (+12)
+[peers] volhist rows=424 through 2020-10-11 (+12)
+[peers] volhist rows=439 through 2020-10-21 (+15)
+[peers] volhist rows=451 through 2020-10-31 (+12)
+[peers] volhist rows=463 through 2020-11-10 (+12)
+[peers] volhist rows=477 through 2020-11-20 (+14)
+[peers] volhist rows=489 through 2020-11-30 (+12)
+[peers] volhist rows=501 through 2020-12-10 (+12)
+[peers] volhist rows=510 through 2020-12-20 (+9)
+[peers] volhist rows=525 through 2020-12-30 (+15)
+[peers] volhist rows=537 through 2021-01-09 (+12)
+[peers] volhist rows=549 through 2021-01-19 (+12)
+[peers] volhist rows=563 through 2021-01-29 (+14)
+[peers] volhist rows=575 through 2021-02-08 (+12)
+[peers] volhist rows=587 through 2021-02-18 (+12)
+[peers] volhist rows=599 through 2021-02-28 (+12)
+[peers] volhist rows=614 through 2021-03-10 (+15)
+[peers] volhist rows=623 through 2021-03-20 (+9)
+[peers] volhist rows=634 through 2021-03-30 (+11)
+[peers] volhist rows=649 through 2021-04-09 (+15)
+[peers] volhist rows=660 through 2021-04-19 (+11)
+[peers] volhist rows=671 through 2021-04-29 (+11)
+[peers] volhist rows=683 through 2021-05-09 (+12)
+[peers] volhist rows=693 through 2021-05-19 (+10)
+[peers] volhist rows=705 through 2021-05-29 (+12)
+[peers] volhist rows=717 through 2021-06-08 (+12)
+[peers] volhist rows=731 through 2021-06-18 (+14)
+[peers] volhist rows=743 through 2021-06-28 (+12)
+[peers] volhist rows=755 through 2021-07-08 (+12)
+[peers] volhist rows=767 through 2021-07-18 (+12)
+[peers] volhist rows=782 through 2021-07-28 (+15)
+[peers] volhist rows=793 through 2021-08-07 (+11)
+[peers] volhist rows=805 through 2021-08-17 (+12)
+[peers] volhist rows=820 through 2021-08-27 (+15)
+[peers] volhist rows=832 through 2021-09-06 (+12)
+[peers] volhist rows=844 through 2021-09-16 (+12)
+[peers] volhist rows=856 through 2021-09-26 (+12)
+[peers] volhist rows=871 through 2021-10-06 (+15)
+[peers] volhist rows=883 through 2021-10-16 (+12)
+[peers] volhist rows=895 through 2021-10-26 (+12)
+[peers] volhist rows=910 through 2021-11-05 (+15)
+[peers] volhist rows=922 through 2021-11-15 (+12)
+[peers] volhist rows=934 through 2021-11-25 (+12)
+[peers] volhist rows=946 through 2021-12-05 (+12)
+[peers] volhist rows=958 through 2021-12-15 (+12)
+[peers] volhist rows=970 through 2021-12-25 (+12)
+[peers] volhist rows=982 through 2022-01-04 (+12)
+[peers] volhist rows=997 through 2022-01-14 (+15)
+[peers] volhist rows=1009 through 2022-01-24 (+12)
+[peers] volhist rows=1021 through 2022-02-03 (+12)
+[peers] volhist rows=1033 through 2022-02-13 (+12)
+[peers] volhist rows=1045 through 2022-02-23 (+12)
+[peers] volhist rows=1057 through 2022-03-05 (+12)
+[peers] volhist rows=1069 through 2022-03-15 (+12)
+[peers] volhist rows=1084 through 2022-03-25 (+15)
+[peers] volhist rows=1096 through 2022-04-04 (+12)
+[peers] volhist rows=1108 through 2022-04-14 (+12)
+[peers] volhist rows=1120 through 2022-04-24 (+12)
+[peers] volhist rows=1132 through 2022-05-04 (+12)
+[peers] volhist rows=1144 through 2022-05-14 (+12)
+[peers] volhist rows=1156 through 2022-05-24 (+12)
+[peers] volhist rows=1171 through 2022-06-03 (+15)
+[peers] volhist rows=1183 through 2022-06-13 (+12)
+[peers] volhist rows=1195 through 2022-06-23 (+12)
+[peers] volhist rows=1204 through 2022-07-03 (+9)
+[peers] volhist rows=1219 through 2022-07-13 (+15)
+[peers] volhist rows=1231 through 2022-07-23 (+12)
+[peers] volhist rows=1243 through 2022-08-02 (+12)
+[peers] volhist rows=1258 through 2022-08-12 (+15)
+[peers] volhist rows=1270 through 2022-08-22 (+12)
+[peers] volhist rows=1282 through 2022-09-01 (+12)
+[peers] volhist rows=1294 through 2022-09-11 (+12)
+[peers] volhist rows=1309 through 2022-09-21 (+15)
+[peers] volhist rows=1321 through 2022-10-01 (+12)
+[peers] volhist rows=1333 through 2022-10-11 (+12)
+[peers] volhist rows=1345 through 2022-10-21 (+12)
+[peers] volhist rows=1357 through 2022-10-31 (+12)
+[peers] volhist rows=1369 through 2022-11-10 (+12)
+[peers] volhist rows=1381 through 2022-11-20 (+12)
+[peers] volhist rows=1396 through 2022-11-30 (+15)
+[peers] volhist rows=1408 through 2022-12-10 (+12)
+[peers] volhist rows=1420 through 2022-12-20 (+12)
+[peers] volhist rows=1435 through 2022-12-30 (+15)
+[peers] volhist rows=1447 through 2023-01-09 (+12)
+[peers] volhist rows=1453 through 2023-01-19 (+6)
+[peers] volhist rows=1465 through 2023-01-29 (+12)
+[peers] volhist rows=1480 through 2023-02-08 (+15)
+[peers] volhist rows=1492 through 2023-02-18 (+12)
+[peers] volhist rows=1504 through 2023-02-28 (+12)
+[peers] volhist rows=1519 through 2023-03-10 (+15)
+[peers] volhist rows=1531 through 2023-03-20 (+12)
+[peers] volhist rows=1543 through 2023-03-30 (+12)
+[peers] volhist rows=1555 through 2023-04-09 (+12)
+[peers] volhist rows=1570 through 2023-04-19 (+15)
+[peers] volhist rows=1582 through 2023-04-29 (+12)
+[peers] volhist rows=1594 through 2023-05-09 (+12)
+[peers] volhist rows=1609 through 2023-05-19 (+15)
+[peers] volhist rows=1621 through 2023-05-29 (+12)
+[peers] volhist rows=1630 through 2023-06-08 (+9)
+[peers] volhist rows=1642 through 2023-06-18 (+12)
+[peers] volhist rows=1656 through 2023-06-28 (+14)
+[peers] volhist rows=1665 through 2023-07-08 (+9)
+[peers] volhist rows=1677 through 2023-07-18 (+12)
+[peers] volhist rows=1692 through 2023-07-28 (+15)
+[peers] volhist rows=1704 through 2023-08-07 (+12)
+[peers] volhist rows=1716 through 2023-08-17 (+12)
+[peers] volhist rows=1728 through 2023-08-27 (+12)
+[peers] volhist rows=1741 through 2023-09-06 (+13)
+[peers] volhist rows=1753 through 2023-09-16 (+12)
+[peers] volhist rows=1765 through 2023-09-26 (+12)
+[peers] volhist rows=1780 through 2023-10-06 (+15)
+[peers] volhist rows=1792 through 2023-10-16 (+12)
+[peers] volhist rows=1804 through 2023-10-26 (+12)
+[peers] volhist rows=1813 through 2023-11-05 (+9)
+[peers] volhist rows=1826 through 2023-11-15 (+13)
+[peers] volhist rows=1826 through 2023-11-25 (+0)
+[peers] volhist rows=1835 through 2023-12-05 (+9)
+[peers] volhist rows=1850 through 2023-12-15 (+15)
+[peers] volhist rows=1862 through 2023-12-25 (+12)
+[peers] volhist rows=1874 through 2024-01-04 (+12)
+[peers] volhist rows=1886 through 2024-01-14 (+12)
+[peers] volhist rows=1901 through 2024-01-24 (+15)
+[peers] volhist rows=1913 through 2024-02-03 (+12)
+[peers] volhist rows=1925 through 2024-02-13 (+12)
+[peers] volhist rows=1940 through 2024-02-23 (+15)
+[peers] volhist rows=1952 through 2024-03-04 (+12)
+[peers] volhist rows=1964 through 2024-03-14 (+12)
+[peers] volhist rows=1976 through 2024-03-24 (+12)
+[peers] volhist rows=1991 through 2024-04-03 (+15)
+[peers] volhist rows=2003 through 2024-04-13 (+12)
+[peers] volhist rows=2015 through 2024-04-23 (+12)
+[peers] volhist rows=2030 through 2024-05-03 (+15)
+[peers] volhist rows=2042 through 2024-05-13 (+12)
+[peers] volhist rows=2054 through 2024-05-23 (+12)
+[peers] volhist rows=2066 through 2024-06-02 (+12)
+[peers] volhist rows=2081 through 2024-06-12 (+15)
+[peers] volhist rows=2093 through 2024-06-22 (+12)
+[peers] volhist rows=2105 through 2024-07-02 (+12)
+[peers] volhist rows=2120 through 2024-07-12 (+15)
+[peers] volhist rows=2132 through 2024-07-22 (+12)
+[peers] volhist rows=2141 through 2024-08-01 (+9)
+[peers] volhist rows=2141 through 2024-08-11 (+0)
+[peers] volhist rows=2156 through 2024-08-21 (+15)
+[peers] volhist rows=2168 through 2024-08-31 (+12)
+[peers] volhist rows=2180 through 2024-09-10 (+12)
+[peers] volhist rows=2204 through 2024-09-20 (+24)
+[peers] volhist rows=2222 through 2024-09-30 (+18)
+[peers] volhist rows=2246 through 2024-10-10 (+24)
+[peers] volhist rows=2264 through 2024-10-20 (+18)
+[peers] volhist rows=2288 through 2024-10-30 (+24)
+[peers] volhist rows=2309 through 2024-11-09 (+21)
+[peers] volhist rows=2327 through 2024-11-19 (+18)
+[peers] volhist rows=2351 through 2024-11-29 (+24)
+[peers] volhist rows=2369 through 2024-12-09 (+18)
+[peers] volhist rows=2393 through 2024-12-19 (+24)
+[peers] volhist rows=2411 through 2024-12-29 (+18)
+[peers] volhist rows=2435 through 2025-01-08 (+24)
+[peers] volhist rows=2456 through 2025-01-18 (+21)
+[peers] volhist rows=2477 through 2025-01-28 (+21)
+[peers] volhist rows=2501 through 2025-02-07 (+24)
+[peers] volhist rows=2519 through 2025-02-17 (+18)
+[peers] volhist rows=2543 through 2025-02-27 (+24)
+[peers] volhist rows=2561 through 2025-03-09 (+18)
+[peers] volhist rows=2585 through 2025-03-19 (+24)
+[peers] volhist rows=2606 through 2025-03-29 (+21)
+[peers] volhist rows=2633 through 2025-04-08 (+27)
+[peers] volhist rows=2665 through 2025-04-18 (+32)
+[peers] volhist rows=2689 through 2025-04-28 (+24)
+[peers] volhist rows=2721 through 2025-05-08 (+32)
+[peers] volhist rows=2745 through 2025-05-18 (+24)
+[peers] volhist rows=2777 through 2025-05-28 (+32)
+[peers] volhist rows=2805 through 2025-06-07 (+28)
+[peers] volhist rows=2833 through 2025-06-17 (+28)
+[peers] volhist rows=2865 through 2025-06-27 (+32)
+[peers] volhist rows=2889 through 2025-07-07 (+24)
+[peers] volhist rows=2921 through 2025-07-17 (+32)
+[peers] volhist rows=2945 through 2025-07-27 (+24)
+[peers] volhist rows=2977 through 2025-08-06 (+32)
+[peers] volhist rows=3005 through 2025-08-16 (+28)
+[peers] volhist rows=3029 through 2025-08-26 (+24)
+[peers] volhist rows=3057 through 2025-09-05 (+28)
+[peers] volhist rows=3081 through 2025-09-15 (+24)
+[peers] volhist rows=3113 through 2025-09-25 (+32)
+[peers] volhist rows=3137 through 2025-10-05 (+24)
+[peers] volhist rows=3169 through 2025-10-15 (+32)
+[peers] volhist rows=3197 through 2025-10-25 (+28)
+[peers] volhist rows=3225 through 2025-11-04 (+28)
+[peers] volhist rows=3257 through 2025-11-14 (+32)
+[peers] volhist rows=3281 through 2025-11-24 (+24)
+[peers] volhist rows=3313 through 2025-12-04 (+32)
+[peers] volhist rows=3337 through 2025-12-14 (+24)
+[peers] volhist rows=3369 through 2025-12-24 (+32)
+[peers] volhist rows=3397 through 2026-01-03 (+28)
+[peers] volhist rows=3424 through 2026-01-13 (+27)
+[peers] volhist rows=3456 through 2026-01-23 (+32)
+[peers] volhist rows=3480 through 2026-02-02 (+24)
+[peers] volhist rows=3512 through 2026-02-12 (+32)
+[peers] volhist rows=3536 through 2026-02-22 (+24)
+[peers] volhist rows=3568 through 2026-03-04 (+32)
+[peers] volhist rows=3596 through 2026-03-14 (+28)
+[peers] volhist rows=3624 through 2026-03-24 (+28)
+[peers] volhist rows=3656 through 2026-04-03 (+32)
+[peers] volhist rows=3680 through 2026-04-13 (+24)
+[peers] volhist rows=3712 through 2026-04-23 (+32)
+[peers] volhist rows=3732 through 2026-05-03 (+20)
+[peers] volhist rows=3759 through 2026-05-13 (+27)
+[peers] volhist rows=3783 through 2026-05-23 (+24)
+[peers] volhist rows=3811 through 2026-06-02 (+28)
+[peers] volhist rows=3843 through 2026-06-12 (+32)
+[peers] volhist rows=3867 through 2026-06-22 (+24)
+[peers] volhist rows=3899 through 2026-07-02 (+32)
+[peers] volhist rows=3923 through 2026-07-12 (+24)
+[peers] volhist rows=3955 through 2026-07-22 (+32)
+[peers] volhist rows=3983 through 2026-08-01 (+28)
+[peers] volhist rows=4011 through 2026-08-11 (+28)
+[peers] volhist rows=4043 through 2026-08-21 (+32)
+[peers] volhist rows=4067 through 2026-08-31 (+24)
+[peers] volhist rows=4099 through 2026-09-10 (+32)
+[peers] volhist rows=4123 through 2026-09-20 (+24)
+[peers] volhist rows=4143 through 2026-09-30 (+20)
+[peers] volatility_history FORM: {'rows_raw': 1242, 'rows': 1197, 'first': '2019-11-08', 'last': '2026-09-25'}
+[peers] volatility_history WDC: {'rows_raw': 1279, 'rows': 1233, 'first': '2019-02-08', 'last': '2026-09-25'}
+[peers] volatility_history MXL: {'rows_raw': 1238, 'rows': 1193, 'first': '2019-11-08', 'last': '2026-09-25'}
+[peers] volatility_history ENTG: {'rows_raw': 384, 'rows': 370, 'first': '2025-04-01', 'last': '2026-09-25'}
+[io_guard] data/cc14/raw/dolthub/_COMPLETE.json: status=complete n_files=2971 last_write=2026-09-28T20:32:26+08:00
+{"status": "complete"}

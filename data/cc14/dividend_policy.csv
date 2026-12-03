@@ -1,0 +1,15 @@
+ticker,pays_dividend,frequency,last_amount,currency,last_ex_date,next_ex_date,next_status,source
+BE,False,none,,,,,,"不派息：10-K 原文（data/cc14/raw/events/sec/filings/BE_10-K_2026-02-09_000162828026006516_be-20251231.htm）：""We have never declared or paid any cash dividends on our capital stock and do not intend to pay cash dividends in the foreseeable future."""
+TEM,False,none,,,,,,"不派息：10-K 原文（data/cc14/raw/events/sec/filings/TEM_10-K_2026-02-24_000119312526066961_tem-20251231.htm）：""we do not intend to pay any cash dividends in the foreseeable future."""
+AXTI,False,none,,,,,,"不派息：10-K 原文（data/cc14/raw/events/sec/filings/AXTI_10-K_2026-03-17_000143774926008612_axti20251231_10k.htm）：""We have never declared or paid any cash dividends on our shares of common stock."""
+FORM,False,none,,,,,,"不派息：10-K 原文（data/cc14/raw/events/sec/filings/FORM_10-K_2026-02-20_000103939926000009_form-20251227.htm）：""No cash dividends have been declared on shares of our common stock, and the Company currently does not intend to pay dividends in the future."""
+WDC,True,quarterly,0.15,USD,2026-09-08,2026-12-03,estimated,财报新闻稿（8-K EX-99.1）每季宣告；2025 年恢复派息
+ENTG,True,quarterly,0.1,USD,2026-07-29,2026-10-28,estimated,8-K 第 8.01 项单独宣告（2026-07-15：0.10 美元/股，登记日 07-29，支付 08-19；10-Q 2026Q2 期后事项同）
+MRVL,True,quarterly,0.06,USD,2026-07-10,2026-10-09,declared,8-K 第 8.01 项单独宣告（不随财报新闻稿）；每季 0.06 美元/股（10-Q 2026-08-28 权益变动表）；下一次已宣告：除息 2026-10-09、支付 2026-10-29（SEC 原文（data/cc14/raw/events/sec/filings/MRVL_801_2026-09-25_000162828026063592_mrvl-20260925.htm，申报 2026-09-25））
+MXL,False,none,,,,,,"不派息：10-K 原文（data/cc14/raw/events/sec/filings/MXL_10-K_2026-01-29_000128846926000011_mxl-20251231.htm）：""We have never declared or paid any cash dividends on our common stock and do not intend to pay any cash dividends in the foreseeable future."""
+MU,True,quarterly,0.15,USD,2026-07-06,2026-10-12,estimated,财报新闻稿（8-K EX-99.1）每季宣告
+HBM,True,quarterly（2026 年起；此前半年）,0.01,CAD,2026-09-08,2026-12-10,estimated,6-K 2026-07-29 新闻稿与 07-31 更正：季度 C$0.01/股（2026 年 2 月起由半年改季度）；dividends.csv 金额为 yfinance 美元换算值
+INTC,False,suspended,0.125,USD,2024-08-07,,,"暂停派息（2024Q4 起）：data/cc_overvalued/raw/sec/dividends_evidence.txt 摘录 SEC 原文：""Suspending dividend starting in the fourth quarter of 2024.""；yfinance 最后一次除息 2024-08-07"
+NBIS,False,none,,,,,,"不派息：data/cc_overvalued/raw/sec/dividends_evidence.txt 摘录 SEC 原文：""We do not have any present plan to pay cash dividends on our shares in the near term."""
+LITE,False,none,,,,,,"不派息：data/cc_overvalued/raw/sec/dividends_evidence.txt 摘录 SEC 原文：""We do not expect to pay cash dividends on our common stock in the foreseeable future."""
+CBRS,False,none,,,,,,"不派息：data/cc_overvalued/raw/sec/dividends_evidence.txt 摘录 SEC 原文：""We have never declared or paid any cash dividends on our capital stock."""

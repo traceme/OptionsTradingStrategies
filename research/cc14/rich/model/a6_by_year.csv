@@ -1,0 +1,245 @@
+model,x,scope,group,year,n_trades_phase_mean,n_quarters
+own,0.05,合并,rule,2021,12.4,2
+own,0.05,合并,rule,2022,56.6,3
+own,0.05,合并,uncond,2021,33.4,2
+own,0.05,合并,uncond,2022,121.6,4
+own,0.05,合并,uncond,2023,181.8,4
+own,0.05,合并,uncond,2024,208.6,4
+own,0.05,合并,uncond,2025,198.2,4
+own,0.05,合并,uncond,2026,101.2,3
+own,0.05,持仓组,rule,2021,7.4,2
+own,0.05,持仓组,rule,2022,9.0,3
+own,0.05,持仓组,uncond,2021,22.2,2
+own,0.05,持仓组,uncond,2022,46.0,4
+own,0.05,持仓组,uncond,2023,46.0,4
+own,0.05,持仓组,uncond,2024,50.0,4
+own,0.05,持仓组,uncond,2025,46.0,4
+own,0.05,持仓组,uncond,2026,23.0,3
+own,0.05,对照组,rule,2021,5.0,2
+own,0.05,对照组,rule,2022,47.6,2
+own,0.05,对照组,uncond,2021,11.2,2
+own,0.05,对照组,uncond,2022,75.6,4
+own,0.05,对照组,uncond,2023,135.8,4
+own,0.05,对照组,uncond,2024,158.6,4
+own,0.05,对照组,uncond,2025,152.2,4
+own,0.05,对照组,uncond,2026,78.2,3
+own,0.05,持仓组去掉 INTC,rule,2021,4.8,2
+own,0.05,持仓组去掉 INTC,rule,2022,7.0,3
+own,0.05,持仓组去掉 INTC,uncond,2021,16.2,2
+own,0.05,持仓组去掉 INTC,uncond,2022,34.0,4
+own,0.05,持仓组去掉 INTC,uncond,2023,34.0,4
+own,0.05,持仓组去掉 INTC,uncond,2024,37.0,4
+own,0.05,持仓组去掉 INTC,uncond,2025,34.0,4
+own,0.05,持仓组去掉 INTC,uncond,2026,17.0,3
+own,0.1,合并,rule,2021,11.8,2
+own,0.1,合并,rule,2022,48.8,3
+own,0.1,合并,uncond,2021,30.8,2
+own,0.1,合并,uncond,2022,116.0,4
+own,0.1,合并,uncond,2023,179.4,4
+own,0.1,合并,uncond,2024,204.8,4
+own,0.1,合并,uncond,2025,196.8,4
+own,0.1,合并,uncond,2026,100.8,3
+own,0.1,持仓组,rule,2021,7.6,2
+own,0.1,持仓组,rule,2022,7.0,3
+own,0.1,持仓组,uncond,2021,21.0,2
+own,0.1,持仓组,uncond,2022,45.0,4
+own,0.1,持仓组,uncond,2023,46.0,4
+own,0.1,持仓组,uncond,2024,49.0,4
+own,0.1,持仓组,uncond,2025,46.0,4
+own,0.1,持仓组,uncond,2026,23.0,3
+own,0.1,对照组,rule,2021,4.2,2
+own,0.1,对照组,rule,2022,41.8,2
+own,0.1,对照组,uncond,2021,9.8,2
+own,0.1,对照组,uncond,2022,71.0,4
+own,0.1,对照组,uncond,2023,133.4,4
+own,0.1,对照组,uncond,2024,155.8,4
+own,0.1,对照组,uncond,2025,150.8,4
+own,0.1,对照组,uncond,2026,77.8,3
+own,0.1,持仓组去掉 INTC,rule,2021,5.2,2
+own,0.1,持仓组去掉 INTC,rule,2022,5.0,3
+own,0.1,持仓组去掉 INTC,uncond,2021,15.2,2
+own,0.1,持仓组去掉 INTC,uncond,2022,33.0,4
+own,0.1,持仓组去掉 INTC,uncond,2023,34.0,4
+own,0.1,持仓组去掉 INTC,uncond,2024,36.0,4
+own,0.1,持仓组去掉 INTC,uncond,2025,34.0,4
+own,0.1,持仓组去掉 INTC,uncond,2026,17.0,3
+own,0.15,合并,rule,2021,7.6,2
+own,0.15,合并,rule,2022,31.4,3
+own,0.15,合并,uncond,2021,19.4,2
+own,0.15,合并,uncond,2022,90.8,4
+own,0.15,合并,uncond,2023,163.6,4
+own,0.15,合并,uncond,2024,184.6,4
+own,0.15,合并,uncond,2025,178.0,4
+own,0.15,合并,uncond,2026,98.0,3
+own,0.15,持仓组,rule,2021,4.6,2
+own,0.15,持仓组,rule,2022,4.0,3
+own,0.15,持仓组,uncond,2021,13.0,2
+own,0.15,持仓组,uncond,2022,36.2,4
+own,0.15,持仓组,uncond,2023,44.0,4
+own,0.15,持仓组,uncond,2024,47.0,4
+own,0.15,持仓组,uncond,2025,44.0,4
+own,0.15,持仓组,uncond,2026,23.0,3
+own,0.15,对照组,rule,2021,3.0,1
+own,0.15,对照组,rule,2022,27.4,2
+own,0.15,对照组,uncond,2021,6.4,2
+own,0.15,对照组,uncond,2022,54.6,4
+own,0.15,对照组,uncond,2023,119.6,4
+own,0.15,对照组,uncond,2024,137.6,4
+own,0.15,对照组,uncond,2025,134.0,4
+own,0.15,对照组,uncond,2026,75.0,3
+own,0.15,持仓组去掉 INTC,rule,2021,2.6,2
+own,0.15,持仓组去掉 INTC,rule,2022,3.0,3
+own,0.15,持仓组去掉 INTC,uncond,2021,8.4,2
+own,0.15,持仓组去掉 INTC,uncond,2022,24.2,4
+own,0.15,持仓组去掉 INTC,uncond,2023,33.0,4
+own,0.15,持仓组去掉 INTC,uncond,2024,34.0,4
+own,0.15,持仓组去掉 INTC,uncond,2025,31.0,4
+own,0.15,持仓组去掉 INTC,uncond,2026,17.0,3
+own,0.2,合并,rule,2021,5.6,2
+own,0.2,合并,rule,2022,22.8,2
+own,0.2,合并,uncond,2021,11.2,2
+own,0.2,合并,uncond,2022,73.6,4
+own,0.2,合并,uncond,2023,112.8,4
+own,0.2,合并,uncond,2024,138.8,4
+own,0.2,合并,uncond,2025,149.2,4
+own,0.2,合并,uncond,2026,86.0,3
+own,0.2,持仓组,rule,2021,2.6,2
+own,0.2,持仓组,rule,2022,4.0,2
+own,0.2,持仓组,uncond,2021,6.4,2
+own,0.2,持仓组,uncond,2022,31.6,4
+own,0.2,持仓组,uncond,2023,32.2,4
+own,0.2,持仓组,uncond,2024,39.0,4
+own,0.2,持仓组,uncond,2025,44.0,4
+own,0.2,持仓组,uncond,2026,23.0,3
+own,0.2,对照组,rule,2021,3.0,1
+own,0.2,对照组,rule,2022,18.8,2
+own,0.2,对照组,uncond,2021,4.8,2
+own,0.2,对照组,uncond,2022,42.0,4
+own,0.2,对照组,uncond,2023,80.6,4
+own,0.2,对照组,uncond,2024,99.8,4
+own,0.2,对照组,uncond,2025,105.2,4
+own,0.2,对照组,uncond,2026,63.0,3
+own,0.2,持仓组去掉 INTC,rule,2021,2.6,2
+own,0.2,持仓组去掉 INTC,rule,2022,1.0,1
+own,0.2,持仓组去掉 INTC,uncond,2021,6.4,2
+own,0.2,持仓组去掉 INTC,uncond,2022,21.0,4
+own,0.2,持仓组去掉 INTC,uncond,2023,22.2,4
+own,0.2,持仓组去掉 INTC,uncond,2024,27.0,4
+own,0.2,持仓组去掉 INTC,uncond,2025,31.0,4
+own,0.2,持仓组去掉 INTC,uncond,2026,17.0,3
+pooled,0.05,合并,uncond,2021,88.0,2
+pooled,0.05,合并,uncond,2022,190.2,4
+pooled,0.05,合并,uncond,2023,200.0,4
+pooled,0.05,合并,uncond,2024,215.0,4
+pooled,0.05,合并,uncond,2025,203.6,4
+pooled,0.05,合并,uncond,2026,116.6,3
+pooled,0.05,持仓组,uncond,2021,22.2,2
+pooled,0.05,持仓组,uncond,2022,46.0,4
+pooled,0.05,持仓组,uncond,2023,46.0,4
+pooled,0.05,持仓组,uncond,2024,50.0,4
+pooled,0.05,持仓组,uncond,2025,47.2,4
+pooled,0.05,持仓组,uncond,2026,31.6,3
+pooled,0.05,对照组,uncond,2021,65.8,2
+pooled,0.05,对照组,uncond,2022,144.2,4
+pooled,0.05,对照组,uncond,2023,154.0,4
+pooled,0.05,对照组,uncond,2024,165.0,4
+pooled,0.05,对照组,uncond,2025,156.4,4
+pooled,0.05,对照组,uncond,2026,85.0,3
+pooled,0.05,持仓组去掉 INTC,uncond,2021,16.2,2
+pooled,0.05,持仓组去掉 INTC,uncond,2022,34.0,4
+pooled,0.05,持仓组去掉 INTC,uncond,2023,34.0,4
+pooled,0.05,持仓组去掉 INTC,uncond,2024,37.0,4
+pooled,0.05,持仓组去掉 INTC,uncond,2025,35.2,4
+pooled,0.05,持仓组去掉 INTC,uncond,2026,25.6,3
+pooled,0.05,仅 FORM ENTG,uncond,2025,1.2,1
+pooled,0.05,仅 FORM ENTG,uncond,2026,8.6,3
+pooled,0.1,合并,rule,2021,2.0,2
+pooled,0.1,合并,rule,2022,1.0,1
+pooled,0.1,合并,uncond,2021,67.4,2
+pooled,0.1,合并,uncond,2022,191.0,4
+pooled,0.1,合并,uncond,2023,199.6,4
+pooled,0.1,合并,uncond,2024,218.0,4
+pooled,0.1,合并,uncond,2025,207.0,4
+pooled,0.1,合并,uncond,2026,119.2,3
+pooled,0.1,持仓组,rule,2021,2.0,2
+pooled,0.1,持仓组,uncond,2021,21.0,2
+pooled,0.1,持仓组,uncond,2022,45.0,4
+pooled,0.1,持仓组,uncond,2023,46.0,4
+pooled,0.1,持仓组,uncond,2024,49.0,4
+pooled,0.1,持仓组,uncond,2025,46.0,4
+pooled,0.1,持仓组,uncond,2026,34.2,3
+pooled,0.1,对照组,rule,2022,1.0,1
+pooled,0.1,对照组,uncond,2021,46.4,2
+pooled,0.1,对照组,uncond,2022,146.0,4
+pooled,0.1,对照组,uncond,2023,153.6,4
+pooled,0.1,对照组,uncond,2024,169.0,4
+pooled,0.1,对照组,uncond,2025,161.0,4
+pooled,0.1,对照组,uncond,2026,85.0,3
+pooled,0.1,持仓组去掉 INTC,rule,2021,2.0,2
+pooled,0.1,持仓组去掉 INTC,uncond,2021,15.2,2
+pooled,0.1,持仓组去掉 INTC,uncond,2022,33.0,4
+pooled,0.1,持仓组去掉 INTC,uncond,2023,34.0,4
+pooled,0.1,持仓组去掉 INTC,uncond,2024,36.0,4
+pooled,0.1,持仓组去掉 INTC,uncond,2025,34.0,4
+pooled,0.1,持仓组去掉 INTC,uncond,2026,28.2,3
+pooled,0.1,仅 FORM ENTG,uncond,2026,11.2,3
+pooled,0.15,合并,rule,2021,2.0,2
+pooled,0.15,合并,rule,2022,1.0,1
+pooled,0.15,合并,uncond,2021,34.6,2
+pooled,0.15,合并,uncond,2022,146.8,4
+pooled,0.15,合并,uncond,2023,178.8,4
+pooled,0.15,合并,uncond,2024,190.4,4
+pooled,0.15,合并,uncond,2025,182.2,4
+pooled,0.15,合并,uncond,2026,109.2,3
+pooled,0.15,持仓组,rule,2021,2.0,2
+pooled,0.15,持仓组,uncond,2021,13.0,2
+pooled,0.15,持仓组,uncond,2022,36.2,4
+pooled,0.15,持仓组,uncond,2023,44.0,4
+pooled,0.15,持仓组,uncond,2024,47.0,4
+pooled,0.15,持仓组,uncond,2025,44.0,4
+pooled,0.15,持仓组,uncond,2026,28.2,3
+pooled,0.15,对照组,rule,2022,1.0,1
+pooled,0.15,对照组,uncond,2021,21.6,2
+pooled,0.15,对照组,uncond,2022,110.6,4
+pooled,0.15,对照组,uncond,2023,134.8,4
+pooled,0.15,对照组,uncond,2024,143.4,4
+pooled,0.15,对照组,uncond,2025,138.2,4
+pooled,0.15,对照组,uncond,2026,81.0,3
+pooled,0.15,持仓组去掉 INTC,rule,2021,2.0,2
+pooled,0.15,持仓组去掉 INTC,uncond,2021,8.4,2
+pooled,0.15,持仓组去掉 INTC,uncond,2022,24.2,4
+pooled,0.15,持仓组去掉 INTC,uncond,2023,33.0,4
+pooled,0.15,持仓组去掉 INTC,uncond,2024,34.0,4
+pooled,0.15,持仓组去掉 INTC,uncond,2025,31.0,4
+pooled,0.15,持仓组去掉 INTC,uncond,2026,22.2,3
+pooled,0.15,仅 FORM ENTG,uncond,2026,5.2,3
+pooled,0.2,合并,rule,2021,1.0,1
+pooled,0.2,合并,rule,2022,1.0,1
+pooled,0.2,合并,uncond,2021,16.2,2
+pooled,0.2,合并,uncond,2022,102.4,4
+pooled,0.2,合并,uncond,2023,132.2,4
+pooled,0.2,合并,uncond,2024,151.4,4
+pooled,0.2,合并,uncond,2025,157.0,4
+pooled,0.2,合并,uncond,2026,94.4,3
+pooled,0.2,持仓组,rule,2021,1.0,1
+pooled,0.2,持仓组,uncond,2021,6.4,2
+pooled,0.2,持仓组,uncond,2022,31.6,4
+pooled,0.2,持仓组,uncond,2023,32.2,4
+pooled,0.2,持仓组,uncond,2024,39.0,4
+pooled,0.2,持仓组,uncond,2025,44.0,4
+pooled,0.2,持仓组,uncond,2026,25.4,3
+pooled,0.2,对照组,rule,2022,1.0,1
+pooled,0.2,对照组,uncond,2021,9.8,2
+pooled,0.2,对照组,uncond,2022,70.8,4
+pooled,0.2,对照组,uncond,2023,100.0,4
+pooled,0.2,对照组,uncond,2024,112.4,4
+pooled,0.2,对照组,uncond,2025,113.0,4
+pooled,0.2,对照组,uncond,2026,69.0,3
+pooled,0.2,持仓组去掉 INTC,rule,2021,1.0,1
+pooled,0.2,持仓组去掉 INTC,uncond,2021,6.4,2
+pooled,0.2,持仓组去掉 INTC,uncond,2022,21.0,4
+pooled,0.2,持仓组去掉 INTC,uncond,2023,22.2,4
+pooled,0.2,持仓组去掉 INTC,uncond,2024,27.0,4
+pooled,0.2,持仓组去掉 INTC,uncond,2025,31.0,4
+pooled,0.2,持仓组去掉 INTC,uncond,2026,19.4,3
+pooled,0.2,仅 FORM ENTG,uncond,2026,2.4,2

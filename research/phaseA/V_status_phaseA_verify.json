@@ -1,0 +1,14 @@
+{
+ "status": "passed",
+ "script": "phaseA_verify",
+ "n_checks": 90,
+ "n_failures": 0,
+ "failures": [],
+ "caveat": "只证明所列核查项与当前输入、输出文件一致（算术、口径、独立复算）；不证明策略有效，也不预测未来收益。范围：Phase A 任务 B（等回落/立即买回 BE、回补概率）、任务 C（技术过滤器）若干格点的独立逐日重算，与 B_/C_ 汇总 CSV 比对。",
+ "inputs_manifest": "research/manifests/inputs_2026-09-28_snapshot-first.json",
+ "inputs_manifest_sha256": "8ef275120f35322450777df2d4f696b32927ddd50f5374887ea783175eaf309b",
+ "generated_at": "2026-11-28T08:43:11+08:00",
+ "outputs": [
+  "research/phaseA/verify_spotchecks.csv"
+ ]
+}

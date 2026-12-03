@@ -1,0 +1,31 @@
+{
+ "schema": "collection_complete/v1",
+ "tree": "data/forward/2026-09-25/cboe",
+ "status": "complete",
+ "collector": "snapshot_option_chains",
+ "backfilled": false,
+ "written_at": "2026-09-28T14:29:36+08:00",
+ "other_collectors_in_progress": [],
+ "n_files": 3,
+ "last_write": "2026-09-28T14:29:36+08:00",
+ "last_write_epoch": 1790576976.1290624,
+ "groups": {
+  ".": {
+   "n_files": 2,
+   "last_write": "2026-09-28T14:29:36+08:00"
+  },
+  "chains": {
+   "n_files": 1,
+   "last_write": "2026-09-28T14:29:36+08:00"
+  }
+ },
+ "trade_date": "2026-09-25",
+ "tickers": [
+  "HBM"
+ ],
+ "missing": [],
+ "quote_time": {
+  "HBM": "2026-09-27 00:48:49"
+ },
+ "previous_marker": null
+}

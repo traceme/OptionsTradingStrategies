@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "checked_at": "2026-11-28T00:43:49.678206+00:00",
+  "n_checks": 667,
+  "n_failed": 0,
+  "failed": [],
+  "optional_source_failures": {
+    "bofa_20261111": "403 Client Error: Forbidden for url: https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/11/63150854/coreweave-crwv-stock-bank-of-america-price-target"
+  },
+  "scope": "来源完整性、独立公式、边界与数字转录；不验证未来盈利或估值倍数准确性"
+}

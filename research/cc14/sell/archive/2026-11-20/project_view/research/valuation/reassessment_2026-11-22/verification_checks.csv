@@ -1,0 +1,894 @@
+check,passed,detail
+inputs:research/valuation/reassessment_2026-11-22/inputs/dual.csv,True,
+inputs:research/valuation/reassessment_2026-11-22/inputs/user_band.csv,True,
+inputs:research/valuation/reassessment_2026-11-22/inputs/recheck.csv,True,
+inputs:research/valuation/reassessment_2026-11-22/inputs/freshness.json,True,
+inputs:research/valuation/reassessment_2026-11-22/inputs/quotes.json,True,
+inputs:research/valuation/reassessment_2026-11-22/inputs/snapshot.csv,True,
+inputs:research/valuation/reassessment_2026-11-22/inputs/reverse_dcf.csv,True,
+inputs:research/valuation/reassessment_2026-11-22/inputs/previous_user_band.csv,True,
+inputs:research/valuation/reassessment_2026-11-22/inputs/fair_values.csv,True,
+inputs:research/valuation/reassessment_2026-11-22/inputs/user_band_model.py,True,
+inputs:research/valuation/reassessment_2026-11-22/inputs/valuation_model.py,True,
+inputs:data/valuation/reassessment_2026-11-22/freshness.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/NBIS_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/MRVL_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/TSM_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/GOOGL_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/FORM_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/LITE_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/WDC_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/NVDA_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/MU_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/NVDA_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/CBRS_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/AXTI_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/AXTI_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/TEM_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/GOOGL_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/INTC_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/MXL_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/TSM_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/HBM_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/INTC_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/MU_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/LITE_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/CRWV_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/NBIS_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/CRWV_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/ENTG_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/manifest.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/WDC_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/MRVL_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/FORM_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/CBRS_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/ENTG_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/TEM_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/MXL_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/BE_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/HBM_submissions.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/sec/BE_companyfacts.json,True,
+inputs:data/valuation/reassessment_2026-11-22/raw/stockanalysis/quotes.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/TSM_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/TSM_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/NVDA_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/NVDA_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/GOOGL_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/GOOGL_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/MU_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/MU_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/INTC_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/INTC_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/CRWV_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/CRWV_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/NBIS_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/NBIS_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/LITE_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/LITE_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/CBRS_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/CBRS_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/HBM_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/HBM_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/BE_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/BE_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/TEM_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/TEM_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/AXTI_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/AXTI_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/FORM_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/FORM_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/WDC_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/WDC_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/ENTG_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/ENTG_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/MRVL_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/MRVL_companyfacts.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/MXL_submissions.json,True,
+inputs:data/cc14/valuation/raw/sec/snap/2026-11-20/MXL_companyfacts.json,True,
+code:src/valuation/reassessment/build.py,True,
+code:src/valuation/reassessment/fetch.py,True,
+code:src/valuation/reassessment/verify.py,True,
+outputs:research/valuation/reassessment_2026-11-22/summary.csv,True,
+outputs:research/valuation/reassessment_2026-11-22/method_readings.csv,True,
+outputs:research/valuation/reassessment_2026-11-22/REPORT.md,True,
+outputs:research/valuation/reassessment_2026-11-22/family_sensitivity.csv,True,
+outputs:research/valuation/reassessment_2026-11-22/display_lines.csv,True,
+copied:user_band.csv,True,
+copied:dual.csv,True,
+copied:fair_values.csv,True,
+copied:recheck.csv,True,
+copied:snapshot.csv,True,
+copied:reverse_dcf.csv,True,
+copied:previous_user_band.csv,True,
+copied:freshness.json,True,
+copied:quotes.json,True,
+copied:valuation_model.py,True,
+copied:user_band_model.py,True,
+unique universe,True,
+source universe,True,
+dated report,True,
+TSM.quote status,True,
+TSM.quote date,True,
+TSM.quote,True,318.71 / 318.71
+TSM.prior close match,True,318.71 / 318.71
+TSM.weekly move,True,-0.2006871818022221 / -0.20068718180222211
+TSM.no new filings independently checked,True,
+TSM.facts equality,True,
+TSM.comparison_price,True,302.788998549308 / 302.788998549308
+TSM.dcf,True,312.42896198406333 / 312.42896198406333
+TSM.earnings,True,493.3826194310443 / 493.3826194310443
+TSM.dual classes,True,
+TSM.no averaged value,True,
+NVDA.quote status,True,
+NVDA.quote date,True,
+NVDA.quote,True,125.53 / 125.53
+NVDA.prior close match,True,125.53 / 125.53
+NVDA.weekly move,True,-0.2291679459625422 / -0.2291679459625422
+NVDA.no new filings independently checked,True,
+NVDA.facts equality,True,
+NVDA.comparison price,True,125.53 / 125.53
+NVDA.reference value,True,212.667069175 / 212.667069175
+NVDA.premium,True,-0.4097346594986759 / -0.40973465949867593
+NVDA.mechanical class,True,
+NVDA.family.peer,True,185.3666956 / 185.3666956
+NVDA.family.dcf,True,185.74270835 / 185.74270835
+NVDA.family.analyst,True,239.59143 / 239.59143
+NVDA.family.history,True,444.13233655 / 444.13233655
+NVDA.without analyst,True,185.74270835 / 185.74270835
+NVDA.without analyst class,True,
+NVDA.adopted median,True,212.667069175 / 212.667069175
+GOOGL.quote status,True,
+GOOGL.quote date,True,
+GOOGL.quote,True,265.29 / 265.29
+GOOGL.prior close match,True,265.29 / 265.29
+GOOGL.weekly move,True,-0.103053047976468 / -0.10305304797646808
+GOOGL.no new filings independently checked,True,
+GOOGL.facts equality,True,
+GOOGL.comparison price,True,265.29 / 265.29
+GOOGL.reference value,True,309.34843965 / 309.34843965
+GOOGL.premium,True,-0.1424233453378596 / -0.1424233453378596
+GOOGL.mechanical class,True,
+GOOGL.family.peer,True,271.81431275 / 271.81431275
+GOOGL.family.dcf,True,236.4906913 / 236.4906913
+GOOGL.family.analyst,True,393.90915 / 393.90915
+GOOGL.family.history,True,346.88256655 / 346.88256655
+GOOGL.without analyst,True,271.81431275 / 271.81431275
+GOOGL.without analyst class,True,
+GOOGL.adopted median,True,309.34843965 / 309.34843965
+MU.quote status,True,
+MU.quote date,True,
+MU.quote,True,594.51 / 594.51
+MU.prior close match,True,594.51 / 594.51
+MU.weekly move,True,-0.2361526898022637 / -0.23615268980226378
+MU.no new filings independently checked,True,
+MU.facts equality,True,
+MU.comparison price,True,594.51 / 594.51
+MU.reference value,True,1311.85345615 / 1311.85345615
+MU.premium,True,-0.5468167597433059 / -0.5468167597433059
+MU.mechanical class,True,
+MU.family.peer,True,1848.73688 / 1848.73688
+MU.family.dcf,True,944.7258985 / 944.7258985
+MU.family.analyst,True,1555.95555 / 1555.9555500000001
+MU.family.history,True,1067.7513623 / 1067.7513623
+MU.without analyst,True,1067.7513623 / 1067.7513623
+MU.without analyst class,True,
+MU.adopted median,True,1311.85345615 / 1311.85345615
+INTC.quote status,True,
+INTC.quote date,True,
+INTC.quote,True,51.28 / 51.28
+INTC.prior close match,True,51.28 / 51.28
+INTC.weekly move,True,-0.1404626215219576 / -0.14046262152195765
+INTC.no new filings independently checked,True,
+INTC.facts equality,True,
+INTC.comparison_price,True,51.28 / 51.28
+INTC.dcf,True,16.516338367835566 / 16.516338367835566
+INTC.earnings,True,30.88626887078125 / 30.88626887078125
+INTC.dual classes,True,
+INTC.no averaged value,True,
+CRWV.quote status,True,
+CRWV.quote date,True,
+CRWV.quote,True,39.51 / 39.51
+CRWV.prior close match,True,39.51 / 39.51
+CRWV.weekly move,True,-0.2563523433088651 / -0.25635234330886514
+CRWV.no new filings independently checked,True,
+CRWV.facts equality,True,
+CRWV.comparison price,True,39.51 / 39.51
+CRWV.reference value,True,59.06808793577844 / 59.06808793577844
+CRWV.premium,True,-0.3311109030148885 / -0.33111090301488855
+CRWV.mechanical class,True,
+CRWV.special kept,True,
+NBIS.quote status,True,
+NBIS.quote date,True,
+NBIS.quote,True,81.31 / 81.31
+NBIS.prior close match,True,81.31 / 81.31
+NBIS.weekly move,True,-0.2983258543320676 / -0.2983258543320676
+NBIS.no new filings independently checked,True,
+NBIS.facts equality,True,
+NBIS.comparison price,True,81.31 / 81.31
+NBIS.reference value,True,161.085041304389 / 161.085041304389
+NBIS.premium,True,-0.4952355641368632 / -0.4952355641368632
+NBIS.mechanical class,True,
+NBIS.special kept,True,
+LITE.quote status,True,
+LITE.quote date,True,
+LITE.quote,True,460.54 / 460.54
+LITE.prior close match,True,460.54 / 460.54
+LITE.weekly move,True,-0.2280848781468941 / -0.22808487814689415
+LITE.no new filings independently checked,True,
+LITE.facts equality,True,
+LITE.comparison_price,True,460.54 / 460.54
+LITE.dcf,True,367.36415351131666 / 367.36415351131666
+LITE.earnings,True,868.0830994274108 / 868.0830994274108
+LITE.dual classes,True,
+LITE.no averaged value,True,
+CBRS.quote status,True,
+CBRS.quote date,True,
+CBRS.quote,True,82.67 / 82.67
+CBRS.prior close match,True,82.67 / 82.67
+CBRS.weekly move,True,-0.239606328182487 / -0.23960632818248706
+CBRS.no new filings independently checked,True,
+CBRS.facts equality,True,
+CBRS.comparison price,True,82.67 / 82.67
+CBRS.reference value,True,207.59091 / 207.59091
+CBRS.premium,True,-0.6017648364275681 / -0.6017648364275681
+CBRS.mechanical class,True,
+CBRS.family.peer,True,69.31146074 / 69.31146074
+CBRS.family.dcf,True,273.5102043 / 273.5102043
+CBRS.family.analyst,True,207.59091 / 207.59091
+CBRS.family missing.history,True,
+CBRS.without analyst,True,171.41083252 / 171.41083251999999
+CBRS.without analyst class,True,
+CBRS.adopted median,True,207.59091 / 207.59091
+HBM.quote status,True,
+HBM.quote date,True,
+HBM.quote,True,16.19 / 16.19
+HBM.prior close match,True,16.19 / 16.19
+HBM.weekly move,True,-0.2427501984448175 / -0.2427501984448175
+HBM.no new filings independently checked,True,
+HBM.facts equality,True,
+HBM.comparison price,True,16.19 / 16.19
+HBM.reference value,True,28.148229819999997 / 28.148229819999997
+HBM.premium,True,-0.4248306162223879 / -0.42483061622238794
+HBM.mechanical class,True,
+HBM.family.peer,True,46.464567265 / 46.464567265
+HBM.family.dcf,True,10.6909863345 / 10.6909863345
+HBM.family.analyst,True,33.55 / 33.55
+HBM.family.history,True,22.74645964 / 22.746459639999998
+HBM.without analyst,True,22.74645964 / 22.746459639999998
+HBM.without analyst class,True,
+HBM.adopted median,True,28.148229819999997 / 28.148229819999997
+BE.quote status,True,
+BE.quote date,True,
+BE.quote,True,142.39 / 142.39
+BE.prior close match,True,142.39 / 142.39
+BE.weekly move,True,-0.2583467888952551 / -0.2583467888952551
+BE.no new filings independently checked,True,
+BE.facts equality,True,
+BE.comparison_price,True,142.39 / 142.39
+BE.dcf,True,55.35065386742782 / 55.35065386742782
+BE.earnings,True,132.2019940364288 / 132.2019940364288
+BE.dual classes,True,
+BE.no averaged value,True,
+TEM.quote status,True,
+TEM.quote date,True,
+TEM.quote,True,54.04 / 54.04
+TEM.prior close match,True,54.04 / 54.04
+TEM.weekly move,True,-0.2452513966480446 / -0.24525139664804463
+TEM.no new filings independently checked,True,
+TEM.facts equality,True,
+TEM.comparison_price,True,54.04 / 54.04
+TEM.dcf,True,13.87930198119031 / 13.87930198119031
+TEM.earnings,True,23.594415459387477 / 23.594415459387477
+TEM.dual classes,True,
+TEM.no averaged value,True,
+AXTI.quote status,True,
+AXTI.quote date,True,
+AXTI.quote,True,30.57 / 30.57
+AXTI.prior close match,True,30.57 / 30.57
+AXTI.weekly move,True,-0.2693594646271511 / -0.2693594646271511
+AXTI.no new filings independently checked,True,
+AXTI.facts equality,True,
+AXTI.comparison price,True,30.57 / 30.57
+AXTI.reference value,True,55.899489097499995 / 55.899489097499995
+AXTI.premium,True,-0.4531255921377072 / -0.4531255921377072
+AXTI.mechanical class,True,
+AXTI.family.peer,True,36.390062965 / 36.390062965
+AXTI.family.dcf,True,75.40891522999999 / 75.40891522999999
+AXTI.family.analyst,True,86.385715 / 86.385715
+AXTI.family.history,True,10.55070555 / 10.55070555
+AXTI.without analyst,True,36.390062965 / 36.390062965
+AXTI.without analyst class,True,
+AXTI.adopted median,True,55.899489097499995 / 55.899489097499995
+FORM.quote status,True,
+FORM.quote date,True,
+FORM.quote,True,73.02 / 73.02
+FORM.prior close match,True,73.02 / 73.02
+FORM.weekly move,True,-0.1657717258742344 / -0.1657717258742344
+FORM.no new filings independently checked,True,
+FORM.facts equality,True,
+FORM.comparison price,True,73.02 / 73.02
+FORM.reference value,True,91.8921172790562 / 91.8921172790562
+FORM.premium,True,-0.2053725372519791 / -0.20537253725197913
+FORM.mechanical class,True,
+FORM.family.peer,True,65.58188838 / 65.58188838000001
+FORM.family.dcf,True,110.7981396281124 / 110.7981396281124
+FORM.family.analyst,True,142.35 / 142.35
+FORM.family.history,True,72.98609493 / 72.98609493
+FORM.without analyst,True,72.98609493 / 72.98609493
+FORM.without analyst class,True,
+FORM.adopted median,True,91.8921172790562 / 91.8921172790562
+WDC.quote status,True,
+WDC.quote date,True,
+WDC.quote,True,261.11 / 261.11
+WDC.prior close match,True,261.11 / 261.11
+WDC.weekly move,True,-0.1168273296127175 / -0.11682732961271758
+WDC.no new filings independently checked,True,
+WDC.facts equality,True,
+WDC.comparison price,True,261.11 / 261.11
+WDC.reference value,True,328.8654912 / 328.8654912
+WDC.premium,True,-0.2060279750020789 / -0.20602797500207892
+WDC.mechanical class,True,
+WDC.family.peer,True,328.8654912 / 328.8654912
+WDC.family.dcf,True,257.30278985 / 257.30278985
+WDC.family.analyst,True,617.9375 / 617.9375
+WDC.family missing.history,True,
+WDC.without analyst,True,293.084140525 / 293.084140525
+WDC.without analyst class,True,
+WDC.adopted median,True,328.8654912 / 328.8654912
+ENTG.quote status,True,
+ENTG.quote date,True,
+ENTG.quote,True,124.53 / 124.53
+ENTG.prior close match,True,124.53 / 124.53
+ENTG.weekly move,True,-0.1552133505189606 / -0.15521335051896068
+ENTG.no new filings independently checked,True,
+ENTG.facts equality,True,
+ENTG.comparison price,True,124.53 / 124.53
+ENTG.reference value,True,162.10360470522096 / 162.10360470522096
+ENTG.premium,True,-0.2317875951836301 / -0.23178759518363012
+ENTG.mechanical class,True,
+ENTG.family.peer,True,88.22288383 / 88.22288383
+ENTG.family.dcf,True,188.1318276104419 / 188.1318276104419
+ENTG.family.analyst,True,193.75 / 193.75
+ENTG.family.history,True,136.0753818 / 136.0753818
+ENTG.without analyst,True,136.0753818 / 136.0753818
+ENTG.without analyst class,True,
+ENTG.adopted median,True,162.10360470522096 / 162.10360470522096
+MRVL.quote status,True,
+MRVL.quote date,True,
+MRVL.quote,True,122.28 / 122.28
+MRVL.prior close match,True,122.28 / 122.28
+MRVL.weekly move,True,-0.2199540699157948 / -0.2199540699157948
+MRVL.no new filings independently checked,True,
+MRVL.facts equality,True,
+MRVL.comparison_price,True,122.28 / 122.28
+MRVL.dcf,True,81.33304247115805 / 81.33304247115805
+MRVL.earnings,True,175.7869298104795 / 175.7869298104795
+MRVL.dual classes,True,
+MRVL.no averaged value,True,
+MXL.quote status,True,
+MXL.quote date,True,
+MXL.quote,True,41.45 / 41.45
+MXL.prior close match,True,41.45 / 41.45
+MXL.weekly move,True,-0.2569021154535675 / -0.25690211545356756
+MXL.no new filings independently checked,True,
+MXL.facts equality,True,
+MXL.comparison price,True,41.45 / 41.45
+MXL.reference value,True,53.8950981725 / 53.8950981725
+MXL.premium,True,-0.2309133593683685 / -0.23091335936836854
+MXL.mechanical class,True,
+MXL.family.peer,True,62.0552309 / 62.0552309
+MXL.family.dcf,True,45.734965445 / 45.734965445
+MXL.family.analyst,True,96.81818 / 96.81818
+MXL.family.history,True,19.34843025 / 19.34843025
+MXL.without analyst,True,45.734965445 / 45.734965445
+MXL.without analyst class,True,
+MXL.adopted median,True,53.8950981725 / 53.8950981725
+0.method premium,True,-0.0308548969773392 / -0.03085489697733923
+0.method class,True,
+0.dual source,True,312.42896198406333 / 312.42896198406333
+1.method premium,True,-0.3862998277108419 / -0.3862998277108419
+1.method class,True,
+1.dual source,True,493.3826194310443 / 493.3826194310443
+2.method premium,True,-0.0560187635645932 / -0.05601876356459323
+2.method class,True,
+2.unique estimator,True,
+2.source reading,True,132.9793381 / 132.9793381
+3.method premium,True,-0.3657616083301792 / -0.36576160833017923
+3.method class,True,
+3.unique estimator,True,
+3.source reading,True,197.9224242 / 197.9224242
+4.method premium,True,-0.2767467408122731 / -0.27674674081227313
+4.method class,True,
+4.unique estimator,True,
+4.source reading,True,173.5629925 / 173.5629925
+5.method premium,True,-0.4859180533801595 / -0.4859180533801595
+5.method class,True,
+5.unique estimator,True,
+5.source reading,True,244.18286 / 244.18286
+6.method premium,True,-0.4658297872340425 / -0.46582978723404256
+6.method class,True,
+6.unique estimator,True,
+6.source reading,True,235.0 / 235.0
+7.method premium,True,-0.1194972198238698 / -0.11949721982386985
+7.method class,True,
+7.unique estimator,True,
+7.source reading,True,142.5662733 / 142.5662733
+8.method premium,True,-0.4676037571156631 / -0.46760375711566315
+8.method class,True,
+8.unique estimator,True,
+8.source reading,True,235.7830313 / 235.7830313
+9.method premium,True,-0.449833082192778 / -0.44983308219277807
+9.method class,True,
+9.unique estimator,True,
+9.source reading,True,228.1671179 / 228.1671179
+10.method premium,True,-0.6609682076246535 / -0.6609682076246535
+10.method class,True,
+10.unique estimator,True,
+10.source reading,True,370.2602612 / 370.2602612
+11.method premium,True,-0.757666156665412 / -0.757666156665412
+11.method class,True,
+11.unique estimator,True,
+11.source reading,True,518.0044119 / 518.0044119
+12.method premium,True,0.0046317709184962 / 0.004631770918496203
+12.method class,True,
+12.unique estimator,True,
+12.source reading,True,264.0669026 / 264.0669026
+13.method premium,True,0.1319893719216558 / 0.13198937192165583
+13.method class,True,
+13.unique estimator,True,
+13.source reading,True,234.357324 / 234.357324
+14.method premium,True,0.1117487547418658 / 0.11174875474186585
+14.method class,True,
+14.unique estimator,True,
+14.source reading,True,238.6240586 / 238.6240586
+15.method premium,True,-0.3319791110328828 / -0.3319791110328828
+15.method class,True,
+15.unique estimator,True,
+15.source reading,True,397.1283 / 397.1283
+16.method premium,True,-0.3209705904937417 / -0.32097059049374177
+16.method class,True,
+16.unique estimator,True,
+16.source reading,True,390.69 / 390.69
+17.method premium,True,-0.0510503467783571 / -0.05105034677835718
+17.method class,True,
+17.unique estimator,True,
+17.source reading,True,279.5617229 / 279.5617229
+18.method premium,True,0.1186916763838801 / 0.11869167638388012
+18.method class,True,
+18.unique estimator,True,
+18.source reading,True,237.1430892 / 237.1430892
+19.method premium,True,-0.4190162224009964 / -0.41901622240099645
+19.method class,True,
+19.unique estimator,True,
+19.source reading,True,456.6220439 / 456.6220439
+20.method premium,True,-0.4973937918161648 / -0.49739379181616483
+20.method class,True,
+20.unique estimator,True,
+20.source reading,True,1182.85447 / 1182.85447
+21.method premium,True,-0.4170843948244871 / -0.4170843948244872
+21.method class,True,
+21.unique estimator,True,
+21.source reading,True,1019.890349 / 1019.8903489999999
+22.method premium,True,-0.3163105363429129 / -0.31631053634291295
+22.method class,True,
+22.unique estimator,True,
+22.source reading,True,869.561448 / 869.561448
+23.method premium,True,-0.6193701421290879 / -0.6193701421290879
+23.method class,True,
+23.unique estimator,True,
+23.source reading,True,1561.9111 / 1561.9111
+24.method premium,True,-0.6164451612903226 / -0.6164451612903226
+24.method class,True,
+24.unique estimator,True,
+24.source reading,True,1550.0 / 1550.0
+25.method premium,True,-0.5441936317893927 / -0.5441936317893927
+25.method class,True,
+25.unique estimator,True,
+25.source reading,True,1304.303848 / 1304.303848
+26.method premium,True,-0.7891132775736225 / -0.7891132775736225
+26.method class,True,
+26.unique estimator,True,
+26.source reading,True,2819.0964 / 2819.0964
+27.method premium,True,-0.7515805304842893 / -0.7515805304842893
+27.method class,True,
+27.unique estimator,True,
+27.source reading,True,2393.169912 / 2393.169912
+28.method premium,True,0.0971820960996179 / 0.09718209609961792
+28.method class,True,
+28.unique estimator,True,
+28.source reading,True,541.8517146 / 541.8517146
+29.method premium,True,-0.6269509470583525 / -0.6269509470583525
+29.method class,True,
+29.unique estimator,True,
+29.source reading,True,1593.65101 / 1593.65101
+30.method premium,True,2.104804397799471 / 2.104804397799471
+30.method class,True,
+30.dual source,True,16.516338367835566 / 16.516338367835566
+31.method premium,True,0.6602847114534913 / 0.6602847114534913
+31.method class,True,
+31.dual source,True,30.88626887078125 / 30.88626887078125
+32.method premium,True,-0.3311109030148885 / -0.33111090301488855
+32.method class,True,
+32.special source,True,59.06808793577844 / 59.06808793577844
+33.method premium,True,-0.4952355641368632 / -0.4952355641368632
+33.method class,True,
+33.special source,True,161.085041304389 / 161.085041304389
+34.method premium,True,0.2536334740286876 / 0.25363347402868763
+34.method class,True,
+34.dual source,True,367.36415351131666 / 367.36415351131666
+35.method premium,True,-0.469474753852744 / -0.46947475385274406
+35.method class,True,
+35.dual source,True,868.0830994274108 / 868.0830994274108
+36.method premium,True,0.1927320405222785 / 0.19273204052227855
+36.method class,True,
+36.unique estimator,True,
+36.source reading,True,69.31146074 / 69.31146074
+37.method premium,True,-0.6977443667537782 / -0.6977443667537782
+37.method class,True,
+37.unique estimator,True,
+37.source reading,True,273.5102043 / 273.5102043
+38.method premium,True,-0.6977443667537782 / -0.6977443667537782
+38.method class,True,
+38.unique estimator,True,
+38.source reading,True,273.5102043 / 273.5102043
+39.method premium,True,-0.606673878835001 / -0.606673878835001
+39.method class,True,
+39.unique estimator,True,
+39.source reading,True,210.18182 / 210.18182000000002
+40.method premium,True,-0.596731707317073 / -0.596731707317073
+40.method class,True,
+40.unique estimator,True,
+40.source reading,True,204.99999999999997 / 204.99999999999997
+41.method premium,True,0.0045622774849669 / 0.004562277484966959
+41.method class,True,
+41.unique estimator,True,
+41.source reading,True,82.29454943 / 82.29454943
+42.method premium,True,2.4645928990692987 / 2.4645928990692987
+42.method class,True,
+42.unique estimator,True,
+42.source reading,True,23.86138932 / 23.86138932
+43.method premium,True,-0.5779781683466592 / -0.5779781683466592
+43.method class,True,
+43.unique estimator,True,
+43.source reading,True,38.36294425 / 38.36294425
+44.method premium,True,0.4031606959958898 / 0.4031606959958898
+44.method class,True,
+44.unique estimator,True,
+44.source reading,True,11.53823653 / 11.53823653
+45.method premium,True,0.6447007286041193 / 0.6447007286041193
+45.method class,True,
+45.unique estimator,True,
+45.source reading,True,9.843736139 / 9.843736139
+46.method premium,True,-0.5320809248554913 / -0.5320809248554913
+46.method class,True,
+46.unique estimator,True,
+46.source reading,True,34.6 / 34.6
+47.method premium,True,-0.5018461538461538 / -0.5018461538461538
+47.method class,True,
+47.unique estimator,True,
+47.source reading,True,32.5 / 32.5
+48.method premium,True,-0.7032961268337974 / -0.7032961268337974
+48.method class,True,
+48.unique estimator,True,
+48.source reading,True,54.56619028 / 54.56619028
+49.method premium,True,0.3494096548632179 / 0.34940965486321796
+49.method class,True,
+49.unique estimator,True,
+49.source reading,True,11.99783916 / 11.99783916
+50.method premium,True,-0.5166454314485156 / -0.5166454314485156
+50.method class,True,
+50.unique estimator,True,
+50.source reading,True,33.49508012 / 33.49508012
+51.method premium,True,1.5725080021826474 / 1.5725080021826474
+51.method class,True,
+51.dual source,True,55.35065386742782 / 55.35065386742782
+52.method premium,True,0.0770639356677467 / 0.07706393566774672
+52.method class,True,
+52.dual source,True,132.2019940364288 / 132.2019940364288
+53.method premium,True,2.893567563645261 / 2.893567563645261
+53.method class,True,
+53.dual source,True,13.87930198119031 / 13.87930198119031
+54.method premium,True,1.2903724863630464 / 1.2903724863630464
+54.method class,True,
+54.dual source,True,23.594415459387477 / 23.594415459387477
+55.method premium,True,-0.1575116539694583 / -0.15751165396945832
+55.method class,True,
+55.unique estimator,True,
+55.source reading,True,36.28536839 / 36.28536839
+56.method premium,True,-0.595528963454734 / -0.595528963454734
+56.method class,True,
+56.unique estimator,True,
+56.source reading,True,75.58019546 / 75.58019546
+57.method premium,True,-0.5936873879674713 / -0.5936873879674713
+57.method class,True,
+57.unique estimator,True,
+57.source reading,True,75.237635 / 75.237635
+58.method premium,True,-0.6306696646415315 / -0.6306696646415315
+58.method class,True,
+58.unique estimator,True,
+58.source reading,True,82.77143 / 82.77143
+59.method premium,True,-0.6603333333333333 / -0.6603333333333333
+59.method class,True,
+59.unique estimator,True,
+59.source reading,True,90.0 / 90.0
+60.method premium,True,-0.1623454419037086 / -0.1623454419037086
+60.method class,True,
+60.unique estimator,True,
+60.source reading,True,36.49475754 / 36.49475754
+61.method premium,True,-0.1991766133554948 / -0.19917661335549486
+61.method class,True,
+61.unique estimator,True,
+61.source reading,True,38.17321086 / 38.17321086
+62.method premium,True,0.2094803442023911 / 0.20948034420239114
+62.method class,True,
+62.unique estimator,True,
+62.source reading,True,25.27531774 / 25.27531774
+63.method premium,True,1.8974365605340964 / 1.8974365605340964
+63.method class,True,
+63.unique estimator,True,
+63.source reading,True,10.55070555 / 10.55070555
+64.method premium,True,-0.1542923341399846 / -0.15429233413998467
+64.method class,True,
+64.unique estimator,True,
+64.source reading,True,86.34189206 / 86.34189206
+65.method premium,True,0.9883372615669832 / 0.9883372615669832
+65.method class,True,
+65.unique estimator,True,
+65.source reading,True,36.72415209 / 36.72415209
+66.method premium,True,0.4229063455121133 / 0.42290634551211337
+66.method class,True,
+66.unique estimator,True,
+66.source reading,True,51.31750254 / 51.31750254
+67.method premium,True,-0.4953697304768486 / -0.4953697304768486
+67.method class,True,
+67.unique estimator,True,
+67.source reading,True,144.7 / 144.7
+68.method premium,True,-0.4784285714285714 / -0.4784285714285714
+68.method class,True,
+68.unique estimator,True,
+68.source reading,True,140.0 / 140.0
+69.method premium,True,0.0847319082125226 / 0.08473190821252263
+69.method class,True,
+69.unique estimator,True,
+69.source reading,True,67.31617227 / 67.31617227
+70.method premium,True,0.1436607619544534 / 0.14366076195445343
+70.method class,True,
+70.unique estimator,True,
+70.source reading,True,63.84760449000001 / 63.84760449000001
+71.method premium,True,0.350494203616273 / 0.35049420361627304
+71.method class,True,
+71.unique estimator,True,
+71.source reading,True,54.06909545 / 54.06909545
+72.method premium,True,0.3903724158652191 / 0.3903724158652191
+72.method class,True,
+72.unique estimator,True,
+72.source reading,True,52.51830313 / 52.51830313
+73.method premium,True,-0.2186520801326975 / -0.21865208013269755
+73.method class,True,
+73.unique estimator,True,
+73.source reading,True,93.45388673 / 93.45388673
+74.method premium,True,-0.1662437373017473 / -0.16624373730174735
+74.method class,True,
+74.unique estimator,True,
+74.source reading,True,313.1730599 / 313.1730599
+75.method premium,True,-0.0552905768818361 / -0.05529057688183614
+75.method class,True,
+75.unique estimator,True,
+75.source reading,True,276.3918657 / 276.3918657
+76.method premium,True,0.0961165737082627 / 0.09611657370826276
+76.method class,True,
+76.unique estimator,True,
+76.source reading,True,238.213714 / 238.213714
+77.method premium,True,-0.5743060933360505 / -0.5743060933360505
+77.method class,True,
+77.unique estimator,True,
+77.source reading,True,613.375 / 613.375
+78.method premium,True,-0.5805461847389558 / -0.5805461847389558
+78.method class,True,
+78.unique estimator,True,
+78.source reading,True,622.5 / 622.5
+79.method premium,True,-0.2421883725514975 / -0.2421883725514975
+79.method class,True,
+79.unique estimator,True,
+79.source reading,True,344.5579225 / 344.5579225
+80.method premium,True,0.0087605658647296 / 0.00876056586472962
+80.method class,True,
+80.unique estimator,True,
+80.source reading,True,123.4485211 / 123.4485211
+81.method premium,True,3.178462831354942 / 3.178462831354942
+81.method class,True,
+81.unique estimator,True,
+81.source reading,True,29.80282583 / 29.80282583
+82.method premium,True,1.6558059755073131 / 1.6558059755073131
+82.method class,True,
+82.unique estimator,True,
+82.source reading,True,46.88972054 / 46.88972054
+83.method premium,True,-0.3462992125984252 / -0.3462992125984252
+83.method class,True,
+83.unique estimator,True,
+83.source reading,True,190.5 / 190.5
+84.method premium,True,-0.3678680203045685 / -0.36786802030456855
+84.method class,True,
+84.unique estimator,True,
+84.source reading,True,197.0 / 197.0
+85.method premium,True,0.4321061316965169 / 0.4321061316965169
+85.method class,True,
+85.unique estimator,True,
+85.source reading,True,86.95584583 / 86.95584583
+86.method premium,True,0.4820391198853289 / 0.4820391198853289
+86.method class,True,
+86.unique estimator,True,
+86.source reading,True,84.02612207 / 84.02612207
+87.method premium,True,0.3915533442588548 / 0.3915533442588548
+87.method class,True,
+87.unique estimator,True,
+87.source reading,True,89.48992183 / 89.48992183
+88.method premium,True,0.0324197339213339 / 0.032419733921333904
+88.method class,True,
+88.unique estimator,True,
+88.source reading,True,120.6195464 / 120.6195464
+89.method premium,True,-0.1781891394983131 / -0.17818913949831316
+89.method class,True,
+89.unique estimator,True,
+89.source reading,True,151.5312172 / 151.5312172
+90.method premium,True,0.5034479995428964 / 0.5034479995428964
+90.method class,True,
+90.dual source,True,81.33304247115805 / 81.33304247115805
+91.method premium,True,-0.3043851432422577 / -0.30438514324225774
+91.method class,True,
+91.dual source,True,175.7869298104795 / 175.7869298104795
+92.method premium,True,-0.2640365888295393 / -0.2640365888295393
+92.method class,True,
+92.unique estimator,True,
+92.source reading,True,56.32073466000001 / 56.32073466000001
+93.method premium,True,-0.3236259244852608 / -0.32362592448526084
+93.method class,True,
+93.unique estimator,True,
+93.source reading,True,61.2826563 / 61.2826563
+94.method premium,True,0.3730951390269248 / 0.3730951390269246
+94.method class,True,
+94.unique estimator,True,
+94.source reading,True,30.18727459 / 30.187274589999998
+95.method premium,True,-0.5573300798963137 / -0.5573300798963137
+95.method class,True,
+95.unique estimator,True,
+95.source reading,True,93.63636 / 93.63636
+96.method premium,True,-0.5854999999999999 / -0.5854999999999999
+96.method class,True,
+96.unique estimator,True,
+96.source reading,True,100.0 / 100.0
+97.method premium,True,-0.3347655526587003 / -0.33476555265870034
+97.method class,True,
+97.unique estimator,True,
+97.source reading,True,62.30885993 / 62.30885993
+98.method premium,True,-0.3320466397619994 / -0.33204663976199944
+98.method class,True,
+98.unique estimator,True,
+98.source reading,True,62.0552309 / 62.0552309
+99.method premium,True,1.1422926544648244 / 1.1422926544648244
+99.method class,True,
+99.unique estimator,True,
+99.source reading,True,19.34843025 / 19.34843025
+text:0,True,
+text:1,True,
+text:2,True,
+text:3,True,
+text:4,True,
+text:5,True,
+text:6,True,
+text:7,True,
+text:8,True,
+text:9,True,
+text:10,True,
+text:11,True,
+text:12,True,
+text:13,True,
+text:14,True,
+text:15,True,
+text:16,True,
+text:17,True,
+text:18,True,
+text:19,True,
+text:20,True,
+text:21,True,
+text:22,True,
+text:23,True,
+text:24,True,
+text:25,True,
+text:26,True,
+text:27,True,
+text:28,True,
+text:29,True,
+text:30,True,
+text:31,True,
+text:32,True,
+text:33,True,
+text:34,True,
+text:35,True,
+text:36,True,
+text:37,True,
+text:38,True,
+text:39,True,
+text:40,True,
+text:41,True,
+text:42,True,
+text:43,True,
+text:44,True,
+text:45,True,
+text:46,True,
+text:47,True,
+text:48,True,
+text:49,True,
+text:50,True,
+text:51,True,
+text:52,True,
+text:53,True,
+text:54,True,
+text:55,True,
+text:56,True,
+text:57,True,
+text:58,True,
+text:59,True,
+text:60,True,
+text:61,True,
+text:62,True,
+text:63,True,
+text:64,True,
+text:65,True,
+text:66,True,
+text:67,True,
+text:68,True,
+text:69,True,
+text:70,True,
+text:71,True,
+text:72,True,
+text:73,True,
+text:74,True,
+text:75,True,
+text:76,True,
+text:77,True,
+text:78,True,
+text:79,True,
+text:80,True,
+text:81,True,
+text:82,True,
+text:83,True,
+text:84,True,
+text:85,True,
+text:86,True,
+text:87,True,
+text:88,True,
+text:89,True,
+text:90,True,
+text:91,True,
+text:92,True,
+text:93,True,
+text:94,True,
+text:95,True,
+text:96,True,
+text:97,True,
+text:98,True,
+text:99,True,
+text:100,True,
+text:101,True,
+text:102,True,
+text:103,True,
+text:104,True,
+text:105,True,
+text:106,True,
+text:107,True,
+text:108,True,
+text:109,True,
+text:110,True,
+text:111,True,
+text:112,True,
+text:113,True,
+text:114,True,
+text:115,True,
+text:116,True,
+text:117,True,
+text:118,True,
+text:119,True,
+no universal cheap claim,True,
+scope honest,True,
+source distinction,True,

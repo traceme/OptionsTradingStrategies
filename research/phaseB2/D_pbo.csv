@@ -1,0 +1,5 @@
+series,metric,S,n_comb,N,pbo,median_oos_rank_pct,p_oos_best_loss,mean_is_best_ann_pct,mean_oos_best_ann_pct,mean_is_best,mean_oos_best,slope_oos_on_is,most_selected,most_selected_share
+arith,mean,16,12870,460,0.193629,0.856833,0.371795,10.7262,-4.99667,0.000425645,-0.00019828,-1.74087,ivrv21>=1.2|x8|60d,0.402953
+arith,sharpe,16,12870,460,0.138462,0.830803,0.344056,,,0.0444277,0.000188636,-0.481685,ivrv63>=1.5|x8|30d,0.149806
+dlogW,mean,16,12870,460,0.206294,0.904555,0.224942,15.457,-1.33796,0.000613372,-5.30938e-05,-1.57239,ivrv21>=1.2|x8|60d,0.418337
+dlogW,sharpe,16,12870,460,0.156099,0.822126,0.168221,,,0.0549781,0.0105917,-0.484971,ivrv21>=1.2|x8|60d,0.132012

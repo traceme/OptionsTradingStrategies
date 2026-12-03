@@ -1,0 +1,118 @@
+{
+  "asof": "2026-11-20",
+  "valuation_exit": "2027-12-31",
+  "units": "金额十亿美元，股份百万股，股价美元",
+  "historical_multiple_note": "Moelis 历史材料：2027E 调整后营业利润20–24倍、调整后折旧前利润9–13倍；基于2025年夏季分析，不是2026年11月同业实时倍数。本次作为退出倍数情景，并扣股权薪酬、再折现，非重现原投行目标价。",
+  "tax_rate": 0.22,
+  "q4": {
+    "revenue_full_year": 13.15,
+    "adj_operating_income_full_year": 1.325,
+    "adj_ebitda_margin": 0.62,
+    "sbc": 0.15,
+    "interest": 1.1,
+    "deployment_capex_full_year": 38,
+    "cip_change": 0,
+    "net_customer_prepayments": 4,
+    "nwc_increase": 0.3
+  },
+  "scenarios": {
+    "bear": {
+      "revenue": 24,
+      "adj_ebit_margin": 0.17,
+      "adj_ebitda_margin": 0.58,
+      "sbc_margin": 0.035,
+      "deployment_capex": 42,
+      "cip_change": 4,
+      "net_prepayments": 2,
+      "nwc_increase": 2,
+      "new_debt_rate": 0.105,
+      "equity_discount_rate": 0.22,
+      "ebit_multiple": 16
+    },
+    "base": {
+      "revenue": 27,
+      "adj_ebit_margin": 0.22,
+      "adj_ebitda_margin": 0.62,
+      "sbc_margin": 0.03,
+      "deployment_capex": 38,
+      "cip_change": 0,
+      "net_prepayments": 4,
+      "nwc_increase": 1.5,
+      "new_debt_rate": 0.08,
+      "equity_discount_rate": 0.18,
+      "ebit_multiple": 22
+    },
+    "bull": {
+      "revenue": 30,
+      "adj_ebit_margin": 0.27,
+      "adj_ebitda_margin": 0.64,
+      "sbc_margin": 0.025,
+      "deployment_capex": 36,
+      "cip_change": -4,
+      "net_prepayments": 6,
+      "nwc_increase": 1,
+      "new_debt_rate": 0.075,
+      "equity_discount_rate": 0.15,
+      "ebit_multiple": 26
+    }
+  },
+  "base_ebit_multiple_range": [
+    20,
+    22,
+    24
+  ],
+  "historical_ebitda_multiples": [
+    9,
+    11,
+    13
+  ],
+  "ebitda_multiple_retained_fraction": 0.7,
+  "nav": [
+    {
+      "name": "设备折价压力",
+      "ppe_recovery": 0.8,
+      "ar_recovery": 0.8
+    },
+    {
+      "name": "有形账面",
+      "ppe_recovery": 1.0,
+      "ar_recovery": 1.0
+    },
+    {
+      "name": "设备重置溢价",
+      "ppe_recovery": 1.1,
+      "ar_recovery": 1.0
+    }
+  ],
+  "renewal": {
+    "annual_revenue_2027_cohort": 4,
+    "annual_revenue_2028_cohort": 6,
+    "cohort_note": "公司称2027续租接近4、含2028合计接近10，故第二批取差额6；非已锁定全部合同。每批年中启动，零期末残值；不与整体估值相加。",
+    "bear": {
+      "realization": 0.6,
+      "cash_margin_before_tax": 0.55,
+      "maintenance_revenue_ratio": 0.04,
+      "service_years": 2,
+      "discount": 0.2
+    },
+    "base": {
+      "realization": 0.8,
+      "cash_margin_before_tax": 0.65,
+      "maintenance_revenue_ratio": 0.03,
+      "service_years": 3,
+      "discount": 0.16
+    },
+    "bull": {
+      "realization": 1.0,
+      "cash_margin_before_tax": 0.72,
+      "maintenance_revenue_ratio": 0.02,
+      "service_years": 4,
+      "discount": 0.13
+    }
+  },
+  "equity_raise_stress": {
+    "proceeds": 5,
+    "discount_to_current_quote": 0.2,
+    "assumed_issue_date": "2027-01-01"
+  }
+}

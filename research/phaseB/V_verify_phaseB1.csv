@@ -1,0 +1,19 @@
+check,reported,recomputed,match
+NVDA uncond x10 30d n_pnl,965,965,True
+NVDA uncond x10 30d P_assigned (all starts),0.31405,0.31404959,True
+NVDA uncond x10 30d E[tot] R0 bid,-0.234585,-0.23458491,True
+NVDA uncond x10 30d E[tot] R1 bid,-0.0525974,-0.052597245,True
+INTC ivrv63>=1.2 x10 30d n_avail,1185,1185,True
+INTC ivrv63>=1.2 x10 30d n_trig,126,126,True
+INTC ivrv63>=1.2 x10 30d trig_rate,0.106329,0.10632911,True
+INTC ivrv63>=1.2 x10 30d n_pnl,123,123,True
+INTC ivrv63>=1.2 x10 30d E[tot] R0 bid,0.0282392,0.028239023,True
+INTC ivrv63>=1.2 x10 30d E[tot] R1 bid,-0.0127578,-0.012757999,True
+MU pct252>=80 x10 30d n_avail,1128,1128,True
+MU pct252>=80 x10 30d n_trig,337,337,True
+MU pct252>=80 x10 30d trig_rate,0.298759,0.29875887,True
+MU pct252>=80 x10 30d E[tot] R0 bid,-0.619236,-0.61923609,True
+MU signals pct252 == own pct252 (max abs diff; csv 存 6 位有效数字),0,5e-05,True
+HAR forecast(t) 截断到 t 与全样本之差 (max over 3 t),0,0,True
+iv60 v2 source_date−date 最大天数 (须 ≤4 = 周末/假日戳偏移),3,3,True
+iv60 v2 source_date<date 行数,0,0,True

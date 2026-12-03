@@ -1,0 +1,668 @@
+check,status,detail
+hash:research/valuation/crwv_alt_2026-11-13/facts.json,passed,
+hash:research/valuation/crwv_alt_2026-11-13/assumptions.json,passed,
+hash:research/valuation/crwv_alt_2026-11-13/evidence.json,passed,
+hash:research/valuation/crwv_alt_2026-11-13/reused_inputs.json,passed,
+hash:research/valuation/crwv_alt_2026-11-13/sources.json,passed,
+hash:research/valuation/crwv_alt_2026-11-13/SPEC.md,passed,
+hash:src/valuation/crwv_alt/model.py,passed,
+hash:src/valuation/crwv_alt/inputs.py,passed,
+hash:src/valuation/crwv_alt/report.py,passed,
+hash:src/valuation/neocloud/model.py,passed,
+hash:research/valuation/neocloud_2026-11-12/source_manifest.json,passed,
+hash:research/valuation/crwv_alt_2026-11-13/raw/proxy_2025/source.txt,passed,
+hash:research/valuation/crwv_alt_2026-11-13/raw/call_2026q3/source.txt,passed,
+hash:research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.txt,passed,
+hash:research/valuation/neocloud_2026-11-12/facts.json,passed,
+hash:research/valuation/neocloud_2026-11-12/evidence.json,passed,
+hash:research/valuation/crwv_alt_2026-11-13/raw/slides_2026q3/source.txt,passed,
+hash:research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt,passed,
+required source:call_2026q3,passed,
+required source:slides_2026q3,passed,
+required source:proxy_2025,passed,
+source:call_2026q3:path,passed,
+source:call_2026q3:text_path,passed,
+source:slides_2026q3:path,passed,
+source:slides_2026q3:text_path,passed,
+source:proxy_2025:path,passed,
+source:proxy_2025:text_path,passed,
+source:bofa_yahoo_20261112:path,passed,
+source:bofa_yahoo_20261112:text_path,passed,
+reused source:crwv_resultspath,passed,
+reused source:crwv_resultstext_path,passed,
+reused source:crwv_10qpath,passed,
+reused source:crwv_10qtext_path,passed,
+reused source:crwv_2031_termspath,passed,
+reused source:crwv_2031_termstext_path,passed,
+reused source:crwv_historypath,passed,
+reused source:crwv_historytext_path,passed,
+reused source:yf_CRWVpath,passed,
+inherited fact:revenue_q3,passed,
+inherited fact:revenue_ytd,passed,
+inherited fact:cash,passed,
+inherited fact:ppe,passed,
+inherited fact:ar,passed,
+inherited fact:dr_current,passed,
+inherited fact:dr_long,passed,
+inherited fact:da_q3,passed,
+inherited fact:da_ytd,passed,
+inherited fact:cfo_q3,passed,
+inherited fact:cfo_ytd,passed,
+inherited fact:capex_cash_ytd,passed,
+inherited fact:dr_flow_ytd,passed,
+inherited fact:sbc_q3,passed,
+inherited fact:securities,passed,
+inherited fact:recourse_current,passed,
+inherited fact:recourse_long,passed,
+inherited fact:nonrecourse_current,passed,
+inherited fact:nonrecourse_long,passed,
+inherited fact:financelease_current,passed,
+inherited fact:financelease_long,passed,
+inherited fact:restricted_current,passed,
+inherited fact:restricted_long,passed,
+inherited fact:ap,passed,
+inherited fact:accrued,passed,
+inherited fact:revenue_2026_guidance_low,passed,
+inherited fact:revenue_2026_guidance_high,passed,
+inherited fact:capex_2026_guidance_low,passed,
+inherited fact:capex_2026_guidance_high,passed,
+inherited fact:prepayments_3m_outlook,passed,
+inherited fact:shares_A,passed,
+inherited fact:shares_B,passed,
+inherited fact:debt_face,passed,
+inherited fact:debt_due_2027,passed,
+inherited fact:existing_options,passed,
+inherited fact:existing_warrants,passed,
+inherited fact:prepaid,passed,
+inherited fact:accrued_purchases,passed,
+inherited fact:accrued_interest,passed,
+inherited fact:other_accrued,passed,
+inherited fact:customer_liabilities,passed,
+inherited fact:notes,passed,
+inherited fact:close,passed,
+inherited fact:dr,passed,
+inherited fact:working_prepaid,passed,
+inherited fact:working_payables,passed,
+inherited fact:prepayment_liabilities,passed,
+inherited fact:shares,passed,
+inherited fact:debt_book,passed,
+inherited fact:financelease,passed,
+inherited fact:investments,passed,
+evidence hash:book_equity,passed,
+evidence quote:book_equity,passed,
+evidence value:book_equity,passed,4.025 vs 4.025
+evidence hash:goodwill,passed,
+evidence quote:goodwill,passed,
+evidence value:goodwill,passed,1.101 vs 1.101
+evidence hash:intangibles,passed,
+evidence quote:intangibles,passed,
+evidence value:intangibles,passed,0.233 vs 0.233
+evidence hash:adj_ebit_ytd,passed,
+evidence quote:adj_ebit_ytd,passed,
+evidence value:adj_ebit_ytd,passed,0.528 vs 0.528
+evidence hash:adj_ebit_2026_guidance_low,passed,
+evidence quote:adj_ebit_2026_guidance_low,passed,
+evidence value:adj_ebit_2026_guidance_low,passed,1.275 vs 1.275
+evidence hash:adj_ebit_2026_guidance_high,passed,
+evidence quote:adj_ebit_2026_guidance_high,passed,
+evidence value:adj_ebit_2026_guidance_high,passed,1.375 vs 1.375
+evidence hash:interest_q4_guidance_midpoint,passed,
+evidence quote:interest_q4_guidance_midpoint,passed,
+evidence value:interest_q4_guidance_midpoint,passed,1.1 vs 1.1
+evidence hash:adj_ebitda_q3,passed,
+evidence quote:adj_ebitda_q3,passed,
+evidence value:adj_ebitda_q3,passed,2.256 vs 2.256
+evidence hash:deployment_capex_ytd,passed,
+evidence quote:deployment_capex_ytd,passed,
+evidence value:deployment_capex_ytd,passed,30.65 vs 30.65
+evidence hash:cip,passed,
+evidence quote:cip,passed,
+evidence value:cip,passed,9.339 vs 9.339
+evidence hash:rpo,passed,
+evidence quote:rpo,passed,
+evidence value:rpo,passed,132.3 vs 132.3
+evidence hash:rpo_24m_fraction,passed,
+evidence quote:rpo_24m_fraction,passed,
+evidence value:rpo_24m_fraction,passed,0.36 vs 0.36
+evidence hash:renewal_2027_annual,passed,
+evidence quote:renewal_2027_annual,passed,
+evidence value:renewal_2027_annual,passed,4 vs 4
+evidence hash:renewal_combined_annual,passed,
+evidence quote:renewal_combined_annual,passed,
+evidence value:renewal_combined_annual,passed,10 vs 10
+evidence hash:historical_ebit_multiple_low,passed,
+evidence quote:historical_ebit_multiple_low,passed,
+evidence value:historical_ebit_multiple_low,passed,20 vs 20
+evidence hash:historical_ebit_multiple_high,passed,
+evidence quote:historical_ebit_multiple_high,passed,
+evidence value:historical_ebit_multiple_high,passed,24 vs 24
+evidence hash:historical_ebitda_multiple_low,passed,
+evidence quote:historical_ebitda_multiple_low,passed,
+evidence value:historical_ebitda_multiple_low,passed,9 vs 9
+evidence hash:historical_ebitda_multiple_high,passed,
+evidence quote:historical_ebitda_multiple_high,passed,
+evidence value:historical_ebitda_multiple_high,passed,13 vs 13
+capex definition,passed,
+guidance revenue midpoint,passed,13.15 vs 13.15
+guidance deployment midpoint,passed,38 vs 38.0
+guidance operating profit midpoint,passed,1.325 vs 1.325
+quarter interest midpoint,passed,1.1 vs 1.1
+quarter CSV:revenue,passed,4.836 vs 4.836
+quarter CSV:ebit,passed,0.6469999999999999 vs 0.6469999999999999
+quarter CSV:ebitda,passed,2.84832 vs 2.84832
+quarter CSV:deployed_capex,passed,7.350000000000001 vs 7.350000000000001
+quarter CSV:ppe_additions,passed,7.350000000000001 vs 7.350000000000001
+quarter CSV:interest,passed,1.1 vs 1.1
+quarter CSV:tax,passed,0.0 vs 0.0
+quarter CSV:funding_gap,passed,1.9016800000000016 vs 1.9016800000000016
+quarter CSV:adj_ebit_margin,passed,0.1648056244830438 vs 0.1648056244830438
+historical EBIT low,passed,20 vs 20
+historical EBIT high,passed,24 vs 24
+historical EBITDA low,passed,9 vs 9
+historical EBITDA high,passed,13 vs 13
+renewal first,passed,4 vs 4
+renewal next,passed,6 vs 6
+scenarios.csv:0:revenue,passed,24 vs 24
+scenarios.csv:0:adj_ebit_margin,passed,0.17 vs 0.17
+scenarios.csv:0:sbc,passed,0.8400000000000001 vs 0.8400000000000001
+scenarios.csv:0:ebit,passed,3.24 vs 3.24
+scenarios.csv:0:ebitda,passed,13.079999999999998 vs 13.079999999999998
+scenarios.csv:0:deployment_capex,passed,42 vs 42
+scenarios.csv:0:cip_change,passed,4 vs 4
+scenarios.csv:0:ppe_additions,passed,46 vs 46
+scenarios.csv:0:interest,passed,6.4678627968337565 vs 6.467862796833773
+scenarios.csv:0:tax,passed,0.0 vs 0.0
+scenarios.csv:0:net_prepayments,passed,2 vs 2
+scenarios.csv:0:nwc_increase,passed,2 vs 2
+scenarios.csv:0:funding_2027,passed,39.38786279683376 vs 39.38786279683377
+scenarios.csv:0:q4_funding,passed,1.9016800000000016 vs 1.9016800000000016
+scenarios.csv:0:debt_increment,passed,41.28954279683376 vs 41.28954279683377
+scenarios.csv:0:net_debt_floor_exit,passed,85.87754279683377 vs 85.87754279683378
+scenarios.csv:0:shares_m,passed,583.125724 vs 583.125724
+scenarios.csv:0:equity_raise,passed,0.0 vs 0.0
+scenarios.csv:0:ebit_multiple,passed,16 vs 16.0
+scenarios.csv:0:exit_ev,passed,51.84 vs 51.84
+scenarios.csv:0:exit_price,passed,0.0 vs 0.0
+scenarios.csv:0:discount_factor,passed,1.2528131313201547 vs 1.2528131313201547
+scenarios.csv:0:fair,passed,0.0 vs 0.0
+scenarios.csv:0:close,passed,56.599998474121094 vs 56.599998474121094
+scenarios.csv:0:interest_coverage,passed,0.500938269993311 vs 0.5009382699933097
+scenarios.csv:0:ebitda_net_debt,passed,6.565561375904723 vs 6.565561375904724
+scenarios.csv:0:required_equity_return,passed,0.22 vs 0.22
+scenarios.csv:0:funding conservation,passed,39.38786279683377 vs 39.38786279683377
+scenarios.csv:1:revenue,passed,27 vs 27
+scenarios.csv:1:adj_ebit_margin,passed,0.22 vs 0.22
+scenarios.csv:1:sbc,passed,0.8099999999999999 vs 0.8099999999999999
+scenarios.csv:1:ebit,passed,5.130000000000001 vs 5.130000000000001
+scenarios.csv:1:ebitda,passed,15.929999999999998 vs 15.929999999999998
+scenarios.csv:1:deployment_capex,passed,38 vs 38
+scenarios.csv:1:cip_change,passed,0 vs 0
+scenarios.csv:1:ppe_additions,passed,38 vs 38
+scenarios.csv:1:interest,passed,5.398749999999992 vs 5.398750000000001
+scenarios.csv:1:tax,passed,0.0 vs 0.0
+scenarios.csv:1:net_prepayments,passed,4 vs 4
+scenarios.csv:1:nwc_increase,passed,1.5 vs 1.5
+scenarios.csv:1:funding_2027,passed,24.968749999999993 vs 24.96875
+scenarios.csv:1:q4_funding,passed,1.9016800000000016 vs 1.9016800000000016
+scenarios.csv:1:debt_increment,passed,26.870429999999995 vs 26.870430000000002
+scenarios.csv:1:net_debt_floor_exit,passed,71.45843 vs 71.45843
+scenarios.csv:1:shares_m,passed,583.125724 vs 583.125724
+scenarios.csv:1:equity_raise,passed,0.0 vs 0.0
+scenarios.csv:1:ebit_multiple,passed,22 vs 22.0
+scenarios.csv:1:exit_ev,passed,112.86000000000001 vs 112.86000000000001
+scenarios.csv:1:exit_price,passed,70.99938880418867 vs 70.99938880418867
+scenarios.csv:1:discount_factor,passed,1.2063577401800125 vs 1.2063577401800125
+scenarios.csv:1:fair,passed,58.8543401674483 vs 58.8543401674483
+scenarios.csv:1:close,passed,56.599998474121094 vs 56.599998474121094
+scenarios.csv:1:interest_coverage,passed,0.9502199583236877 vs 0.9502199583236861
+scenarios.csv:1:ebitda_net_debt,passed,4.485777150031389 vs 4.485777150031389
+scenarios.csv:1:required_equity_return,passed,0.18 vs 0.18
+scenarios.csv:1:funding conservation,passed,24.96875 vs 24.96875
+scenarios.csv:1:capital conservation,passed,117.04400000000001 vs 117.04400000000001
+scenarios.csv:2:revenue,passed,30 vs 30
+scenarios.csv:2:adj_ebit_margin,passed,0.27 vs 0.27
+scenarios.csv:2:sbc,passed,0.75 vs 0.75
+scenarios.csv:2:ebit,passed,7.350000000000001 vs 7.350000000000001
+scenarios.csv:2:ebitda,passed,18.45 vs 18.45
+scenarios.csv:2:deployment_capex,passed,36 vs 36
+scenarios.csv:2:cip_change,passed,-4 vs -4
+scenarios.csv:2:ppe_additions,passed,32 vs 32
+scenarios.csv:2:interest,passed,4.925328354365174 vs 4.925328354365182
+scenarios.csv:2:tax,passed,0.533427762039662 vs 0.5334277620396602
+scenarios.csv:2:net_prepayments,passed,6 vs 6
+scenarios.csv:2:nwc_increase,passed,1 vs 1
+scenarios.csv:2:funding_2027,passed,14.008756116404843 vs 14.008756116404843
+scenarios.csv:2:q4_funding,passed,1.9016800000000016 vs 1.9016800000000016
+scenarios.csv:2:debt_increment,passed,15.910436116404846 vs 15.910436116404846
+scenarios.csv:2:net_debt_floor_exit,passed,60.49843611640485 vs 60.49843611640486
+scenarios.csv:2:shares_m,passed,583.125724 vs 583.125724
+scenarios.csv:2:equity_raise,passed,0.0 vs 0.0
+scenarios.csv:2:ebit_multiple,passed,26 vs 26.0
+scenarios.csv:2:exit_ev,passed,191.10000000000002 vs 191.10000000000002
+scenarios.csv:2:exit_price,passed,222.05674482561932 vs 222.05674482561943
+scenarios.csv:2:discount_factor,passed,1.17165350165712 vs 1.17165350165712
+scenarios.csv:2:fair,passed,189.52424459241143 vs 189.52424459241152
+scenarios.csv:2:close,passed,56.599998474121094 vs 56.599998474121094
+scenarios.csv:2:interest_coverage,passed,1.4922862946763564 vs 1.492286294676354
+scenarios.csv:2:ebitda_net_debt,passed,3.2790480279894227 vs 3.2790480279894236
+scenarios.csv:2:required_equity_return,passed,0.15 vs 0.15
+scenarios.csv:2:funding conservation,passed,14.008756116404843 vs 14.008756116404843
+scenarios.csv:2:capital conservation,passed,195.28400000000005 vs 195.28400000000005
+main_valuation.csv:0:revenue,passed,27 vs 27
+main_valuation.csv:0:adj_ebit_margin,passed,0.22 vs 0.22
+main_valuation.csv:0:sbc,passed,0.8099999999999999 vs 0.8099999999999999
+main_valuation.csv:0:ebit,passed,5.130000000000001 vs 5.130000000000001
+main_valuation.csv:0:ebitda,passed,15.929999999999998 vs 15.929999999999998
+main_valuation.csv:0:deployment_capex,passed,38 vs 38
+main_valuation.csv:0:cip_change,passed,0 vs 0
+main_valuation.csv:0:ppe_additions,passed,38 vs 38
+main_valuation.csv:0:interest,passed,5.398749999999992 vs 5.398750000000001
+main_valuation.csv:0:tax,passed,0.0 vs 0.0
+main_valuation.csv:0:net_prepayments,passed,4 vs 4
+main_valuation.csv:0:nwc_increase,passed,1.5 vs 1.5
+main_valuation.csv:0:funding_2027,passed,24.968749999999993 vs 24.96875
+main_valuation.csv:0:q4_funding,passed,1.9016800000000016 vs 1.9016800000000016
+main_valuation.csv:0:debt_increment,passed,26.870429999999995 vs 26.870430000000002
+main_valuation.csv:0:net_debt_floor_exit,passed,71.45843 vs 71.45843
+main_valuation.csv:0:shares_m,passed,583.125724 vs 583.125724
+main_valuation.csv:0:equity_raise,passed,0.0 vs 0.0
+main_valuation.csv:0:ebit_multiple,passed,20 vs 20.0
+main_valuation.csv:0:exit_ev,passed,102.60000000000002 vs 102.60000000000002
+main_valuation.csv:0:exit_price,passed,53.40455534422627 vs 53.40455534422628
+main_valuation.csv:0:discount_factor,passed,1.2063577401800125 vs 1.2063577401800125
+main_valuation.csv:0:fair,passed,44.269252449325066 vs 44.26925244932507
+main_valuation.csv:0:close,passed,56.599998474121094 vs 56.599998474121094
+main_valuation.csv:0:interest_coverage,passed,0.9502199583236877 vs 0.9502199583236861
+main_valuation.csv:0:ebitda_net_debt,passed,4.485777150031389 vs 4.485777150031389
+main_valuation.csv:0:required_equity_return,passed,0.18 vs 0.18
+main_valuation.csv:0:funding conservation,passed,24.96875 vs 24.96875
+main_valuation.csv:0:capital conservation,passed,106.78400000000002 vs 106.78400000000002
+main_valuation.csv:1:revenue,passed,27 vs 27
+main_valuation.csv:1:adj_ebit_margin,passed,0.22 vs 0.22
+main_valuation.csv:1:sbc,passed,0.8099999999999999 vs 0.8099999999999999
+main_valuation.csv:1:ebit,passed,5.130000000000001 vs 5.130000000000001
+main_valuation.csv:1:ebitda,passed,15.929999999999998 vs 15.929999999999998
+main_valuation.csv:1:deployment_capex,passed,38 vs 38
+main_valuation.csv:1:cip_change,passed,0 vs 0
+main_valuation.csv:1:ppe_additions,passed,38 vs 38
+main_valuation.csv:1:interest,passed,5.398749999999992 vs 5.398750000000001
+main_valuation.csv:1:tax,passed,0.0 vs 0.0
+main_valuation.csv:1:net_prepayments,passed,4 vs 4
+main_valuation.csv:1:nwc_increase,passed,1.5 vs 1.5
+main_valuation.csv:1:funding_2027,passed,24.968749999999993 vs 24.96875
+main_valuation.csv:1:q4_funding,passed,1.9016800000000016 vs 1.9016800000000016
+main_valuation.csv:1:debt_increment,passed,26.870429999999995 vs 26.870430000000002
+main_valuation.csv:1:net_debt_floor_exit,passed,71.45843 vs 71.45843
+main_valuation.csv:1:shares_m,passed,583.125724 vs 583.125724
+main_valuation.csv:1:equity_raise,passed,0.0 vs 0.0
+main_valuation.csv:1:ebit_multiple,passed,22 vs 22.0
+main_valuation.csv:1:exit_ev,passed,112.86000000000001 vs 112.86000000000001
+main_valuation.csv:1:exit_price,passed,70.99938880418867 vs 70.99938880418867
+main_valuation.csv:1:discount_factor,passed,1.2063577401800125 vs 1.2063577401800125
+main_valuation.csv:1:fair,passed,58.8543401674483 vs 58.8543401674483
+main_valuation.csv:1:close,passed,56.599998474121094 vs 56.599998474121094
+main_valuation.csv:1:interest_coverage,passed,0.9502199583236877 vs 0.9502199583236861
+main_valuation.csv:1:ebitda_net_debt,passed,4.485777150031389 vs 4.485777150031389
+main_valuation.csv:1:required_equity_return,passed,0.18 vs 0.18
+main_valuation.csv:1:funding conservation,passed,24.96875 vs 24.96875
+main_valuation.csv:1:capital conservation,passed,117.04400000000001 vs 117.04400000000001
+main_valuation.csv:2:revenue,passed,27 vs 27
+main_valuation.csv:2:adj_ebit_margin,passed,0.22 vs 0.22
+main_valuation.csv:2:sbc,passed,0.8099999999999999 vs 0.8099999999999999
+main_valuation.csv:2:ebit,passed,5.130000000000001 vs 5.130000000000001
+main_valuation.csv:2:ebitda,passed,15.929999999999998 vs 15.929999999999998
+main_valuation.csv:2:deployment_capex,passed,38 vs 38
+main_valuation.csv:2:cip_change,passed,0 vs 0
+main_valuation.csv:2:ppe_additions,passed,38 vs 38
+main_valuation.csv:2:interest,passed,5.398749999999992 vs 5.398750000000001
+main_valuation.csv:2:tax,passed,0.0 vs 0.0
+main_valuation.csv:2:net_prepayments,passed,4 vs 4
+main_valuation.csv:2:nwc_increase,passed,1.5 vs 1.5
+main_valuation.csv:2:funding_2027,passed,24.968749999999993 vs 24.96875
+main_valuation.csv:2:q4_funding,passed,1.9016800000000016 vs 1.9016800000000016
+main_valuation.csv:2:debt_increment,passed,26.870429999999995 vs 26.870430000000002
+main_valuation.csv:2:net_debt_floor_exit,passed,71.45843 vs 71.45843
+main_valuation.csv:2:shares_m,passed,583.125724 vs 583.125724
+main_valuation.csv:2:equity_raise,passed,0.0 vs 0.0
+main_valuation.csv:2:ebit_multiple,passed,24 vs 24.0
+main_valuation.csv:2:exit_ev,passed,123.12000000000002 vs 123.12000000000002
+main_valuation.csv:2:exit_price,passed,88.59422226415106 vs 88.59422226415107
+main_valuation.csv:2:discount_factor,passed,1.2063577401800125 vs 1.2063577401800125
+main_valuation.csv:2:fair,passed,73.43942788557152 vs 73.43942788557153
+main_valuation.csv:2:close,passed,56.599998474121094 vs 56.599998474121094
+main_valuation.csv:2:interest_coverage,passed,0.9502199583236877 vs 0.9502199583236861
+main_valuation.csv:2:ebitda_net_debt,passed,4.485777150031389 vs 4.485777150031389
+main_valuation.csv:2:required_equity_return,passed,0.18 vs 0.18
+main_valuation.csv:2:funding conservation,passed,24.96875 vs 24.96875
+main_valuation.csv:2:capital conservation,passed,127.304 vs 127.30400000000002
+EBITDA multiple:0,passed,6.3 vs 6.3
+EBITDA EV:0,passed,100.35899999999998 vs 100.35899999999998
+EBITDA price:0,passed,41.08356223720862 vs 41.08356223720862
+EBITDA multiple:1,passed,7.699999999999999 vs 7.699999999999999
+EBITDA EV:1,passed,122.66099999999997 vs 122.66099999999997
+EBITDA price:1,passed,72.78693711923438 vs 72.78693711923438
+EBITDA multiple:2,passed,9.1 vs 9.1
+EBITDA EV:2,passed,144.96299999999997 vs 144.96299999999997
+EBITDA price:2,passed,104.49031200126021 vs 104.49031200126016
+sensitivity:0:fair,passed,2.0492616863367035 vs 2.0492616863367137
+sensitivity:0:ebit,passed,4.05 vs 4.05
+sensitivity:0:interest,passed,5.39874999999999 vs 5.398750000000001
+sensitivity:0:net_debt_floor_exit,passed,71.45843 vs 71.45843
+sensitivity:1:fair,passed,25.078347557057608 vs 25.078347557057615
+sensitivity:1:ebit,passed,4.05 vs 4.05
+sensitivity:1:interest,passed,5.39874999999999 vs 5.398750000000001
+sensitivity:1:net_debt_floor_exit,passed,71.45843 vs 71.45843
+sensitivity:2:fair,passed,48.10743342777851 vs 48.107433427778524
+sensitivity:2:ebit,passed,4.05 vs 4.05
+sensitivity:2:interest,passed,5.39874999999999 vs 5.398750000000001
+sensitivity:2:net_debt_floor_exit,passed,71.45843 vs 71.45843
+sensitivity:3:fair,passed,29.684164731201815 vs 29.68416473120183
+sensitivity:3:ebit,passed,5.130000000000001 vs 5.130000000000001
+sensitivity:3:interest,passed,5.398749999999992 vs 5.398750000000001
+sensitivity:3:net_debt_floor_exit,passed,71.45843 vs 71.45843
+sensitivity:4:fair,passed,58.8543401674483 vs 58.8543401674483
+sensitivity:4:ebit,passed,5.130000000000001 vs 5.130000000000001
+sensitivity:4:interest,passed,5.398749999999992 vs 5.398750000000001
+sensitivity:4:net_debt_floor_exit,passed,71.45843 vs 71.45843
+sensitivity:5:fair,passed,88.02451560369475 vs 88.02451560369477
+sensitivity:5:ebit,passed,5.130000000000001 vs 5.130000000000001
+sensitivity:5:interest,passed,5.398749999999992 vs 5.398750000000001
+sensitivity:5:net_debt_floor_exit,passed,71.45843 vs 71.45843
+sensitivity:6:fair,passed,57.057186200490605 vs 57.05718620049058
+sensitivity:6:ebit,passed,6.210000000000001 vs 6.210000000000001
+sensitivity:6:interest,passed,5.406118909991714 vs 5.406118909991743
+sensitivity:6:net_debt_floor_exit,passed,71.64265274979356 vs 71.64265274979357
+sensitivity:7:fair,passed,92.36845120226263 vs 92.36845120226265
+sensitivity:7:ebit,passed,6.210000000000001 vs 6.210000000000001
+sensitivity:7:interest,passed,5.406118909991714 vs 5.406118909991743
+sensitivity:7:net_debt_floor_exit,passed,71.64265274979356 vs 71.64265274979357
+sensitivity:8:fair,passed,127.6797162040347 vs 127.6797162040347
+sensitivity:8:ebit,passed,6.210000000000001 vs 6.210000000000001
+sensitivity:8:interest,passed,5.406118909991714 vs 5.406118909991743
+sensitivity:8:net_debt_floor_exit,passed,71.64265274979356 vs 71.64265274979357
+funding stress:0:fair,passed,58.8543401674483 vs 58.8543401674483
+funding stress:0:shares_m,passed,583.125724 vs 583.125724
+funding stress:0:net_debt_floor_exit,passed,71.45843 vs 71.45843
+funding stress:1:fair,passed,58.09914252122487 vs 58.099142521224806
+funding stress:1:shares_m,passed,583.125724 vs 583.125724
+funding stress:1:net_debt_floor_exit,passed,71.98967999999996 vs 71.98968
+funding stress:2:fair,passed,52.93122137353858 vs 52.93122137353861
+funding stress:2:shares_m,passed,583.125724 vs 583.125724
+funding stress:2:net_debt_floor_exit,passed,75.62509666666668 vs 75.62509666666668
+funding stress:3:fair,passed,52.93122137353858 vs 52.93122137353861
+funding stress:3:shares_m,passed,583.125724 vs 583.125724
+funding stress:3:net_debt_floor_exit,passed,75.62509666666668 vs 75.62509666666668
+funding stress:4:fair,passed,55.70888475882506 vs 55.70888475882506
+funding stress:4:shares_m,passed,693.5497552454717 vs 693.5497552454717
+funding stress:4:net_debt_floor_exit,passed,66.25009666666666 vs 66.25009666666668
+NAV equity:设备折价压力,passed,-9.520599999999996 vs -9.520599999999996
+NAV price:设备折价压力,passed,0.0 vs 0.0
+NAV equity:有形账面,passed,2.6910000000000003 vs 2.6910000000000003
+NAV price:有形账面,passed,4.6147852671304905 vs 4.6147852671304905
+NAV equity:设备重置溢价,passed,8.368800000000006 vs 8.368800000000006
+NAV price:设备重置溢价,passed,14.351622052605597 vs 14.351622052605597
+renewal:bear:2027:2027:fraction,passed,0.5 vs 0.5
+renewal:bear:2027:2027:revenue,passed,1.2 vs 1.2
+renewal:bear:2027:2027:cash_operating_profit,passed,0.66 vs 0.66
+renewal:bear:2027:2027:tax,passed,0.1452 vs 0.1452
+renewal:bear:2027:2027:maintenance,passed,0.048 vs 0.048
+renewal:bear:2027:2027:fcff,passed,0.46680000000000005 vs 0.46680000000000005
+renewal:bear:2027:2027:pv,passed,0.3796481277957415 vs 0.3796481277957415
+renewal:bear:2027:2028:fraction,passed,1.0 vs 1
+renewal:bear:2027:2028:revenue,passed,2.4 vs 2.4
+renewal:bear:2027:2028:cash_operating_profit,passed,1.32 vs 1.32
+renewal:bear:2027:2028:tax,passed,0.2904 vs 0.2904
+renewal:bear:2027:2028:maintenance,passed,0.096 vs 0.096
+renewal:bear:2027:2028:fcff,passed,0.9336000000000001 vs 0.9336000000000001
+renewal:bear:2027:2028:pv,passed,0.6325100381725989 vs 0.6325100381725989
+renewal:bear:2027:2029:fraction,passed,0.5 vs 0.5
+renewal:bear:2027:2029:revenue,passed,1.2 vs 1.2
+renewal:bear:2027:2029:cash_operating_profit,passed,0.66 vs 0.66
+renewal:bear:2027:2029:tax,passed,0.1452 vs 0.1452
+renewal:bear:2027:2029:maintenance,passed,0.048 vs 0.048
+renewal:bear:2027:2029:fcff,passed,0.46680000000000005 vs 0.46680000000000005
+renewal:bear:2027:2029:pv,passed,0.2635787397846371 vs 0.2635787397846371
+renewal:bear:2028:2028:fraction,passed,0.5 vs 0.5
+renewal:bear:2028:2028:revenue,passed,1.7999999999999998 vs 1.7999999999999998
+renewal:bear:2028:2028:cash_operating_profit,passed,0.99 vs 0.99
+renewal:bear:2028:2028:tax,passed,0.2178 vs 0.2178
+renewal:bear:2028:2028:maintenance,passed,0.072 vs 0.072
+renewal:bear:2028:2028:fcff,passed,0.7002 vs 0.7002
+renewal:bear:2028:2028:pv,passed,0.47438252862944913 vs 0.47438252862944913
+renewal:bear:2028:2029:fraction,passed,1.0 vs 1
+renewal:bear:2028:2029:revenue,passed,3.5999999999999996 vs 3.5999999999999996
+renewal:bear:2028:2029:cash_operating_profit,passed,1.98 vs 1.98
+renewal:bear:2028:2029:tax,passed,0.4356 vs 0.4356
+renewal:bear:2028:2029:maintenance,passed,0.144 vs 0.144
+renewal:bear:2028:2029:fcff,passed,1.4004 vs 1.4004
+renewal:bear:2028:2029:pv,passed,0.7907362193539111 vs 0.7907362193539111
+renewal:bear:2028:2030:fraction,passed,0.5 vs 0.5
+renewal:bear:2028:2030:revenue,passed,1.7999999999999998 vs 1.7999999999999998
+renewal:bear:2028:2030:cash_operating_profit,passed,0.99 vs 0.99
+renewal:bear:2028:2030:tax,passed,0.2178 vs 0.2178
+renewal:bear:2028:2030:maintenance,passed,0.072 vs 0.072
+renewal:bear:2028:2030:fcff,passed,0.7002 vs 0.7002
+renewal:bear:2028:2030:pv,passed,0.329514543044293 vs 0.329514543044293
+service years:bear:2027,passed,2.0 vs 2
+service years:bear:2028,passed,2.0 vs 2
+renewal total:bear,passed,2.8703701967806308 vs 2.8703701967806308
+renewal per share:bear,passed,4.922386508849387 vs 4.922386508849387
+renewal:base:2027:2027:fraction,passed,0.5 vs 0.5
+renewal:base:2027:2027:revenue,passed,1.6 vs 1.6
+renewal:base:2027:2027:cash_operating_profit,passed,1.04 vs 1.04
+renewal:base:2027:2027:tax,passed,0.2288 vs 0.2288
+renewal:base:2027:2027:maintenance,passed,0.048 vs 0.048
+renewal:base:2027:2027:fcff,passed,0.7632 vs 0.7632
+renewal:base:2027:2027:pv,passed,0.6450258950850972 vs 0.6450258950850972
+renewal:base:2027:2028:fraction,passed,1.0 vs 1
+renewal:base:2027:2028:revenue,passed,3.2 vs 3.2
+renewal:base:2027:2028:cash_operating_profit,passed,2.08 vs 2.08
+renewal:base:2027:2028:tax,passed,0.4576 vs 0.4576
+renewal:base:2027:2028:maintenance,passed,0.096 vs 0.096
+renewal:base:2027:2028:fcff,passed,1.5264 vs 1.5264
+renewal:base:2027:2028:pv,passed,1.1117747318082436 vs 1.1117747318082436
+renewal:base:2027:2029:fraction,passed,1.0 vs 1
+renewal:base:2027:2029:revenue,passed,3.2 vs 3.2
+renewal:base:2027:2029:cash_operating_profit,passed,2.08 vs 2.08
+renewal:base:2027:2029:tax,passed,0.4576 vs 0.4576
+renewal:base:2027:2029:maintenance,passed,0.096 vs 0.096
+renewal:base:2027:2029:fcff,passed,1.5264 vs 1.5264
+renewal:base:2027:2029:pv,passed,0.9585238624731572 vs 0.9585238624731572
+renewal:base:2027:2030:fraction,passed,0.5 vs 0.5
+renewal:base:2027:2030:revenue,passed,1.6 vs 1.6
+renewal:base:2027:2030:cash_operating_profit,passed,1.04 vs 1.04
+renewal:base:2027:2030:tax,passed,0.2288 vs 0.2288
+renewal:base:2027:2030:maintenance,passed,0.048 vs 0.048
+renewal:base:2027:2030:fcff,passed,0.7632 vs 0.7632
+renewal:base:2027:2030:pv,passed,0.4131988111639 vs 0.4131988111639
+renewal:base:2028:2028:fraction,passed,0.5 vs 0.5
+renewal:base:2028:2028:revenue,passed,2.4000000000000004 vs 2.4000000000000004
+renewal:base:2028:2028:cash_operating_profit,passed,1.5600000000000003 vs 1.5600000000000003
+renewal:base:2028:2028:tax,passed,0.34320000000000006 vs 0.34320000000000006
+renewal:base:2028:2028:maintenance,passed,0.07200000000000001 vs 0.07200000000000001
+renewal:base:2028:2028:fcff,passed,1.1448 vs 1.1448
+renewal:base:2028:2028:pv,passed,0.8338310488561828 vs 0.8338310488561828
+renewal:base:2028:2029:fraction,passed,1.0 vs 1
+renewal:base:2028:2029:revenue,passed,4.800000000000001 vs 4.800000000000001
+renewal:base:2028:2029:cash_operating_profit,passed,3.1200000000000006 vs 3.1200000000000006
+renewal:base:2028:2029:tax,passed,0.6864000000000001 vs 0.6864000000000001
+renewal:base:2028:2029:maintenance,passed,0.14400000000000002 vs 0.14400000000000002
+renewal:base:2028:2029:fcff,passed,2.2896 vs 2.2896
+renewal:base:2028:2029:pv,passed,1.437785793709736 vs 1.437785793709736
+renewal:base:2028:2030:fraction,passed,1.0 vs 1
+renewal:base:2028:2030:revenue,passed,4.800000000000001 vs 4.800000000000001
+renewal:base:2028:2030:cash_operating_profit,passed,3.1200000000000006 vs 3.1200000000000006
+renewal:base:2028:2030:tax,passed,0.6864000000000001 vs 0.6864000000000001
+renewal:base:2028:2030:maintenance,passed,0.14400000000000002 vs 0.14400000000000002
+renewal:base:2028:2030:fcff,passed,2.2896 vs 2.2896
+renewal:base:2028:2030:pv,passed,1.2395964334917 vs 1.2395964334917
+renewal:base:2028:2031:fraction,passed,0.5 vs 0.5
+renewal:base:2028:2031:revenue,passed,2.4000000000000004 vs 2.4000000000000004
+renewal:base:2028:2031:cash_operating_profit,passed,1.5600000000000003 vs 1.5600000000000003
+renewal:base:2028:2031:tax,passed,0.34320000000000006 vs 0.34320000000000006
+renewal:base:2028:2031:maintenance,passed,0.07200000000000001 vs 0.07200000000000001
+renewal:base:2028:2031:fcff,passed,1.1448 vs 1.1448
+renewal:base:2028:2031:pv,passed,0.5343630896368264 vs 0.5343630896368264
+service years:base:2027,passed,3.0 vs 3
+service years:base:2028,passed,3.0 vs 3
+renewal total:base,passed,7.174099666224844 vs 7.174099666224844
+renewal per share:base,passed,12.302835170799025 vs 12.302835170799025
+renewal:bull:2027:2027:fraction,passed,0.5 vs 0.5
+renewal:bull:2027:2027:revenue,passed,2.0 vs 2.0
+renewal:bull:2027:2027:cash_operating_profit,passed,1.44 vs 1.44
+renewal:bull:2027:2027:tax,passed,0.31679999999999997 vs 0.31679999999999997
+renewal:bull:2027:2027:maintenance,passed,0.04 vs 0.04
+renewal:bull:2027:2027:fcff,passed,1.0832 vs 1.0832
+renewal:bull:2027:2027:pv,passed,0.9430740960758306 vs 0.9430740960758306
+renewal:bull:2027:2028:fraction,passed,1.0 vs 1
+renewal:bull:2027:2028:revenue,passed,4.0 vs 4.0
+renewal:bull:2027:2028:cash_operating_profit,passed,2.88 vs 2.88
+renewal:bull:2027:2028:tax,passed,0.6335999999999999 vs 0.6335999999999999
+renewal:bull:2027:2028:maintenance,passed,0.08 vs 0.08
+renewal:bull:2027:2028:fcff,passed,2.1664 vs 2.1664
+renewal:bull:2027:2028:pv,passed,1.6687388525270757 vs 1.6687388525270757
+renewal:bull:2027:2029:fraction,passed,1.0 vs 1
+renewal:bull:2027:2029:revenue,passed,4.0 vs 4.0
+renewal:bull:2027:2029:cash_operating_profit,passed,2.88 vs 2.88
+renewal:bull:2027:2029:tax,passed,0.6335999999999999 vs 0.6335999999999999
+renewal:bull:2027:2029:maintenance,passed,0.08 vs 0.08
+renewal:bull:2027:2029:fcff,passed,2.1664 vs 2.1664
+renewal:bull:2027:2029:pv,passed,1.476883587665749 vs 1.476883587665749
+renewal:bull:2027:2030:fraction,passed,1.0 vs 1
+renewal:bull:2027:2030:revenue,passed,4.0 vs 4.0
+renewal:bull:2027:2030:cash_operating_profit,passed,2.88 vs 2.88
+renewal:bull:2027:2030:tax,passed,0.6335999999999999 vs 0.6335999999999999
+renewal:bull:2027:2030:maintenance,passed,0.08 vs 0.08
+renewal:bull:2027:2030:fcff,passed,2.1664 vs 2.1664
+renewal:bull:2027:2030:pv,passed,1.3070859638782593 vs 1.3070859638782593
+renewal:bull:2027:2031:fraction,passed,0.5 vs 0.5
+renewal:bull:2027:2031:revenue,passed,2.0 vs 2.0
+renewal:bull:2027:2031:cash_operating_profit,passed,1.44 vs 1.44
+renewal:bull:2027:2031:tax,passed,0.31679999999999997 vs 0.31679999999999997
+renewal:bull:2027:2031:maintenance,passed,0.04 vs 0.04
+renewal:bull:2027:2031:fcff,passed,1.0832 vs 1.0832
+renewal:bull:2027:2031:pv,passed,0.5784050047126068 vs 0.5784050047126068
+renewal:bull:2028:2028:fraction,passed,0.5 vs 0.5
+renewal:bull:2028:2028:revenue,passed,3.0 vs 3.0
+renewal:bull:2028:2028:cash_operating_profit,passed,2.16 vs 2.16
+renewal:bull:2028:2028:tax,passed,0.4752 vs 0.4752
+renewal:bull:2028:2028:maintenance,passed,0.06 vs 0.06
+renewal:bull:2028:2028:fcff,passed,1.6248 vs 1.6248
+renewal:bull:2028:2028:pv,passed,1.251554139395307 vs 1.251554139395307
+renewal:bull:2028:2029:fraction,passed,1.0 vs 1
+renewal:bull:2028:2029:revenue,passed,6.0 vs 6.0
+renewal:bull:2028:2029:cash_operating_profit,passed,4.32 vs 4.32
+renewal:bull:2028:2029:tax,passed,0.9504 vs 0.9504
+renewal:bull:2028:2029:maintenance,passed,0.12 vs 0.12
+renewal:bull:2028:2029:fcff,passed,3.2496 vs 3.2496
+renewal:bull:2028:2029:pv,passed,2.2153253814986233 vs 2.2153253814986233
+renewal:bull:2028:2030:fraction,passed,1.0 vs 1
+renewal:bull:2028:2030:revenue,passed,6.0 vs 6.0
+renewal:bull:2028:2030:cash_operating_profit,passed,4.32 vs 4.32
+renewal:bull:2028:2030:tax,passed,0.9504 vs 0.9504
+renewal:bull:2028:2030:maintenance,passed,0.12 vs 0.12
+renewal:bull:2028:2030:fcff,passed,3.2496 vs 3.2496
+renewal:bull:2028:2030:pv,passed,1.960628945817389 vs 1.960628945817389
+renewal:bull:2028:2031:fraction,passed,1.0 vs 1
+renewal:bull:2028:2031:revenue,passed,6.0 vs 6.0
+renewal:bull:2028:2031:cash_operating_profit,passed,4.32 vs 4.32
+renewal:bull:2028:2031:tax,passed,0.9504 vs 0.9504
+renewal:bull:2028:2031:maintenance,passed,0.12 vs 0.12
+renewal:bull:2028:2031:fcff,passed,3.2496 vs 3.2496
+renewal:bull:2028:2031:pv,passed,1.7352150141378204 vs 1.7352150141378204
+renewal:bull:2028:2032:fraction,passed,0.5 vs 0.5
+renewal:bull:2028:2032:revenue,passed,3.0 vs 3.0
+renewal:bull:2028:2032:cash_operating_profit,passed,2.16 vs 2.16
+renewal:bull:2028:2032:tax,passed,0.4752 vs 0.4752
+renewal:bull:2028:2032:maintenance,passed,0.06 vs 0.06
+renewal:bull:2028:2032:fcff,passed,1.6248 vs 1.6248
+renewal:bull:2028:2032:pv,passed,0.7676015923957872 vs 0.7676015923957872
+service years:bull:2027,passed,4.0 vs 4
+service years:bull:2028,passed,4.0 vs 4
+renewal total:bull,passed,13.904512578104447 vs 13.904512578104447
+renewal per share:bull,passed,23.844793679697872 vs 23.844793679697872
+summary:close,passed,56.599998474121094 vs 56.599998474121094
+summary:low,passed,44.269252449325066 vs 44.26925244932507
+summary:high,passed,73.43942788557152 vs 73.43942788557153
+summary:midpoint,passed,58.85434016744829 vs 58.8543401674483
+summary:over,passed,-0.0383037459414769 vs -0.03830374594147701
+summary:premium_boundary,passed,64.73977418419312 vs 64.73977418419314
+summary:low_boundary,passed,52.96890615070346 vs 52.96890615070347
+summary:rpo_next24,passed,47.628 vs 47.628
+summary:q4_guided_adj_margin,passed,0.1648056244830438 vs 0.1648056244830438
+reverse valuation,passed,56.59999847412113 vs 56.599998474121094
+classification,passed,
+price independent of quote,passed,58.8543401674483 vs 58.8543401674483
+no renewal double counting,passed,58.8543401674483 vs 58.8543401674483
+monotonic:{'deployment_capex': 42},passed,
+monotonic:{'cip_change': 4},passed,
+monotonic:{'new_debt_rate': 0.12},passed,
+monotonic:{'net_prepayments': 0},passed,
+monotonic:{'sbc_margin': 0.04},passed,
+monotonic:{'ebit_multiple': 26},passed,
+boundary:{'deployment_capex': 0}fair,passed,114.06465445201238 vs 114.06465445201239
+boundary:{'deployment_capex': 0}interest,passed,4.4 vs 4.4
+boundary:{'deployment_capex': 0}tax,passed,0.1606000000000001 vs 0.1606000000000001
+boundary:{'deployment_capex': 0}funding_2027,passed,-13.869399999999997 vs -13.869399999999999
+boundary:{'adj_ebit_margin': 0.4}fair,passed,204.62057707253643 vs 204.6205770725364
+boundary:{'adj_ebit_margin': 0.4}interest,passed,5.44045417010732 vs 5.440454170107349
+boundary:{'adj_ebit_margin': 0.4}tax,passed,1.0009000825763896 vs 1.0009000825763832
+boundary:{'adj_ebit_margin': 0.4}funding_2027,passed,26.01135425268371 vs 26.011354252683734
+boundary:{'ebit_multiple': 60}fair,passed,312.63559217645593 vs 312.6355921764561
+boundary:{'ebit_multiple': 60}interest,passed,5.398749999999992 vs 5.398750000000001
+boundary:{'ebit_multiple': 60}tax,passed,0.0 vs 0.0
+boundary:{'ebit_multiple': 60}funding_2027,passed,24.968749999999993 vs 24.96875
+boundary:{'ebit_multiple': 0}fair,passed,0.0 vs 0.0
+boundary:{'ebit_multiple': 0}interest,passed,5.398749999999992 vs 5.398750000000001
+boundary:{'ebit_multiple': 0}tax,passed,0.0 vs 0.0
+boundary:{'ebit_multiple': 0}funding_2027,passed,24.968749999999993 vs 24.96875
+table mapping to upstream,passed,
+doc:1CRWV,passed,
+doc:2旧主值（停止采用）,passed,
+doc:3公司披露,passed,
+doc:4保守经营／融资压力,passed,
+doc:4基准经营,passed,
+doc:4积极经营,passed,
+doc:520倍,passed,
+doc:522倍,passed,
+doc:524倍,passed,
+doc:66.3倍,passed,
+doc:67.7倍,passed,
+doc:69.1倍,passed,
+doc:7设备折价压力,passed,
+doc:7有形账面,passed,
+doc:7设备重置溢价,passed,
+doc:8保守经营／融资压力,passed,
+doc:8基准经营,passed,
+doc:8积极经营,passed,
+doc:9基准,passed,
+doc:9新增借款利率升高,passed,
+doc:9在建工程继续增加,passed,
+doc:9预付款净增归零,passed,
+doc:9折价股权融资,passed,
+doc:10组合 1,passed,
+doc:10组合 2,passed,
+doc:10组合 3,passed,
+doc:10组合 4,passed,
+doc:10组合 5,passed,
+doc:10组合 6,passed,
+doc:10组合 7,passed,
+doc:10组合 8,passed,
+doc:10组合 9,passed,
+doc:11当前价格的经营要求,passed,
+doc:12季度桥接,passed,
+doc:12次年融资,passed,
+doc:14全年收入指引中点,passed,
+doc:14全年调整后营业利润指引中点,passed,
+doc:14季度利息指引中点,passed,
+doc:14基准股权要求回报率,passed,
+doc:14基准新增借款利率,passed,
+doc:14基准股权薪酬比例,passed,
+doc:14基准客户预付款净增,passed,
+doc:14基准营运资金净占用增加,passed,
+doc:14季度客户预付款净增,passed,
+doc:14新增股权资金压力,passed,
+doc:14新增股权发行折价,passed,
+doc:14所得税率,passed,
+card data matches summary,passed,
+old CRWV superseded,passed,

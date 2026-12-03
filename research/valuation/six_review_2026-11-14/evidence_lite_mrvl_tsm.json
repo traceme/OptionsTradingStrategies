@@ -1,0 +1,1954 @@
+{
+  "as_of": "2026-11-13",
+  "review_date": "2026-11-14",
+  "sources": {
+    "lite_q": {
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "bytes": 1971192,
+      "kind": "primary_SEC_filing"
+    },
+    "lite_earnings": {
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm",
+      "sha256": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+      "bytes": 359217,
+      "kind": "primary_SEC_filing"
+    },
+    "mrvl_q": {
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "bytes": 2026553,
+      "kind": "primary_SEC_filing"
+    },
+    "mrvl_earnings": {
+      "path": "data/cc14/raw/events/sec/filings/MRVL_2026-08-27_000183563226000022_q227_8kx812026ex-991.htm",
+      "sha256": "50c8ff5a4f7582e8ee7aee0b00a63c3c6ce9b63b1aad0efb24dfe4cff4d34099",
+      "bytes": 471592,
+      "kind": "primary_SEC_filing"
+    },
+    "mrvl_facts": {
+      "path": "data/cc14/valuation/raw/sec/snap/2026-11-13/MRVL_companyfacts.json",
+      "sha256": "2190d7525c2749e96636b0f95376c5f7d73d9cb47a7452b3a94f70e156ec1169",
+      "bytes": 1329277,
+      "kind": "primary_SEC_filing"
+    },
+    "mrvl_revolver": {
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/MRVL_000119312526430424_d147430d8k.htm",
+      "sha256": "3414c2eb1abfd1f17641fd0248b17874e88f9417af79946fb3fecef5b9f81383",
+      "bytes": 29509,
+      "kind": "primary_SEC_filing"
+    },
+    "deal_release": {
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000119312526442758_d163169dex991.htm",
+      "sha256": "dca35c63a74f4e6e3277d9c28bd9685dba188cd7585ad0d3025be323b93a3403",
+      "bytes": 39949,
+      "kind": "primary_SEC_filing"
+    },
+    "deal_slides": {
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000119312526442758_d163169dex992.htm",
+      "sha256": "6dd5b6da24c46f8e9d7c3eb0656a8ae4b9c8aeca57da117fd8b76f2082329dc8",
+      "bytes": 34269,
+      "kind": "primary_SEC_filing"
+    },
+    "deal_8k": {
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000119312526442758_d163169d8k.htm",
+      "sha256": "49b41c179df2aae8dc16d1102046529d8a82f1970f47c519400e26a76ac875ac",
+      "bytes": 68671,
+      "kind": "primary_SEC_filing"
+    },
+    "deal_contract": {
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "bytes": 807090,
+      "kind": "primary_SEC_filing"
+    },
+    "tsm_q": {
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "bytes": 4899111,
+      "kind": "primary_SEC_filing"
+    },
+    "tsm_earnings": {
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000726_a3q26e_withguidancexfinal.htm",
+      "sha256": "4594af42de8cdaf72c782e77cdec1250014d3a18dbf48ef10187aed079c2ea9c",
+      "bytes": 28000,
+      "kind": "primary_SEC_filing"
+    },
+    "tw_quote": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/TW_2330_history.csv",
+      "sha256": "b82fa6ec72d503cde08fb2652b55412ab95ef31464f0d3ede6b60829190fbf91",
+      "bytes": 202493,
+      "kind": "secondary_market_data"
+    },
+    "fx_quote": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/FX_TWDX_history.csv",
+      "sha256": "0a9f0faa0708a12158cd6263e53b3f7e64763217bc68997d3a6b68ee8f21b2ba",
+      "bytes": 875,
+      "kind": "secondary_market_data"
+    },
+    "LITE_revenue_estimate": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/LITE_revenue_estimate.csv",
+      "sha256": "0f266dfafd7d47cd36fcf15fa53b3ad2aef14a341c3d786b1c23293d58f1ba06",
+      "bytes": 289,
+      "kind": "secondary_Yahoo_estimate_or_quote"
+    },
+    "LITE_earnings_estimate": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/LITE_earnings_estimate.csv",
+      "sha256": "55345adf49db5b134231c7b51c67284536c3be6f800f5cfb01b9ba0c41109f78",
+      "bytes": 210,
+      "kind": "secondary_Yahoo_estimate_or_quote"
+    },
+    "LITE_info": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/LITE_info.json",
+      "sha256": "f989136b60d1221b3f079d69a9b271e2c6d1c31c563f991262ca26cde5d8cc3d",
+      "bytes": 8230,
+      "kind": "secondary_Yahoo_estimate_or_quote"
+    },
+    "MRVL_revenue_estimate": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/MRVL_revenue_estimate.csv",
+      "sha256": "deb5e6bfc63b76c679a82735c01644803f96e6a243cb2dcb4ba375ef1178c76b",
+      "bytes": 296,
+      "kind": "secondary_Yahoo_estimate_or_quote"
+    },
+    "MRVL_earnings_estimate": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/MRVL_earnings_estimate.csv",
+      "sha256": "86fd832fe75780bf8c2abb49ba8b0b47b6b92253445c214a46b16f5f0eb97ca6",
+      "bytes": 219,
+      "kind": "secondary_Yahoo_estimate_or_quote"
+    },
+    "MRVL_info": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/MRVL_info.json",
+      "sha256": "3ef56b919fac7c512724c97cd929074f8bf89e791e8cace84f1646ccb18a981b",
+      "bytes": 9744,
+      "kind": "secondary_Yahoo_estimate_or_quote"
+    },
+    "TSM_revenue_estimate": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/TSM_revenue_estimate.csv",
+      "sha256": "751e59a46f4f6395203af4d0119ef8380f3ece08576f0c21c5a38049a61453b1",
+      "bytes": 336,
+      "kind": "secondary_Yahoo_estimate_or_quote"
+    },
+    "TSM_earnings_estimate": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/TSM_earnings_estimate.csv",
+      "sha256": "98bf14de8dd59a0232fb3888ea044d07b030d9b6d240e23847e35e1d8defd4ed",
+      "bytes": 214,
+      "kind": "secondary_Yahoo_estimate_or_quote"
+    },
+    "TSM_info": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/TSM_info.json",
+      "sha256": "23e923ae7198813eb0ba2c47d42b9ae543e078e3ba9f96b5e350643d203a3755",
+      "bytes": 8832,
+      "kind": "secondary_Yahoo_estimate_or_quote"
+    }
+  },
+  "facts": {
+    "lite_revenue": {
+      "value": 1262.6,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_earnings",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm",
+      "sha256": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+      "excerpt": "ber 26, 2026 GAAP Results ($ in millions) Q1 Q4 Q1 Change FY 2027 FY 2026 FY 2026 Q/Q Y/Y Net revenue $ 1,262.6 $ 1,006.3 $ 533.8 25.5% 136.5% GAAP gross margin 51.0 % 47.4 % 34.0 % 360 bps 1,700 bps GAAP ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 2748,
+      "normalized_text_match_end": 2773
+    },
+    "lite_gaap_ebit": {
+      "value": 359.8,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_earnings",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm",
+      "sha256": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+      "excerpt": " charges — 8.3 Gain on sale of business, net (6.9) — Total operating expenses 284.2 174.8 Income from operations 359.8 6.7 Other income (expense), net: Interest expense (2.4) (5.7) Interest and other income, ne",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 9652,
+      "normalized_text_match_end": 9682
+    },
+    "lite_net_income": {
+      "value": 360.3,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_earnings",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm",
+      "sha256": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+      "excerpt": "pense), net 10.5 (1.5) Income before income taxes 370.3 5.2 Income tax provision 10.0 1.0 Net income $ 360.3 $ 4.2 Net income per share: Basic $ 3.90 $ 0.06 Diluted $ 3.54 $ 0.05 Shares used to compute ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 9895,
+      "normalized_text_match_end": 9917
+    },
+    "lite_cash": {
+      "value": 1272.2,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_earnings",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm",
+      "sha256": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+      "excerpt": "cept per share data) (unaudited ) September 26, 2026 June 27, 2026 ASSETS Current assets: Cash and cash equivalents $ 1,272.2 $ 2,043.5 Short-term investments 707.4 694.9 Accounts receivable, net 625.7 520.3 Accrued acc",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 10286,
+      "normalized_text_match_end": 10325
+    },
+    "lite_short_investments": {
+      "value": 707.4,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_earnings",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm",
+      "sha256": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+      "excerpt": ", 2026 June 27, 2026 ASSETS Current assets: Cash and cash equivalents $ 1,272.2 $ 2,043.5 Short-term investments 707.4 694.9 Accounts receivable, net 625.7 520.3 Accrued accounts receivable 100.0 — Inventories ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 10332,
+      "normalized_text_match_end": 10362
+    },
+    "lite_current_debt": {
+      "value": 1360.3,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_earnings",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm",
+      "sha256": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+      "excerpt": "737.1 $ 567.4 Accrued payroll and related expenses 132.7 146.3 Accrued expenses 58.0 64.9 Current portion of long-term debt 1,360.3 1,596.9 Operating lease liabilities, current 13.8 13.5 Other current liabilities 89.7 91.5 ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 10984,
+      "normalized_text_match_end": 11027
+    },
+    "lite_long_debt": {
+      "value": 39.3,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_earnings",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm",
+      "sha256": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+      "excerpt": "t 13.8 13.5 Other current liabilities 89.7 91.5 Total current liabilities 2,391.6 2,480.5 Long-term debt 39.3 40.5 Operating lease liabilities, non-current 16.8 20.3 Deferred tax liability 7.3 7.1 Othe",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 11159,
+      "normalized_text_match_end": 11180
+    },
+    "lite_non_gaap_ebit": {
+      "value": 534.4,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_earnings",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm",
+      "sha256": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+      "excerpt": "ff — 2.5 — Gain on sale of business, net (2) (6.9) — — Other charges, net (3) 1.7 0.5 3.4 Income from operations on non-GAAP basis $ 534.4 $ 368.8 $ 99.8 Operating margin on non-GAAP basis 42.3 % 36.6 % 18.7 % Total other income",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 17168,
+      "normalized_text_match_end": 17216
+    },
+    "lite_non_gaap_net_income": {
+      "value": 461.1,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_earnings",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm",
+      "sha256": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+      "excerpt": "026 was $533.8 million, with GAAP net income of $4.2 million, or $0.05 per diluted share. Non-GAAP net income for the first quarter of fiscal year 2027 was $461.1 million, or $4.57 per diluted share. Non-GAAP net income for the fourth quarter of fiscal",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 2046,
+      "normalized_text_match_end": 2118
+    },
+    "lite_diluted_shares": {
+      "value": 101.7,
+      "unit": "million shares",
+      "classification": "reported_fact",
+      "source": "lite_earnings",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm",
+      "sha256": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+      "excerpt": " income per share - common stock and preferred stock assuming conversion: Basic 92.5 70.3 Diluted 101.7 78.3 LUMENTUM HOLDINGS INC. CONDENSED CONSOLIDATED BALANCE SHEETS (in millions, except per sha",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 10100,
+      "normalized_text_match_end": 10118
+    },
+    "lite_sbc": {
+      "value": 132.5,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": "9 $ 8.5 Research and development 100.0 10.3 Selling, general and administrative 25.6 23.6 Total stock-based compensation $ 132.5 $ 42.4 Our stock-based compensation by equity awards for the periods presented were as fo",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 114430,
+      "normalized_text_match_end": 114468
+    },
+    "lite_accelerated_sbc": {
+      "value": 89.4,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": "ensation - Stock Compensation, we accounted for the change as a modification resulting in acceleration of $ 89.4 million of stock-based compensation out of the total $ 132.5 million stock-based compensation recorded during the three month",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 116178,
+      "normalized_text_match_end": 116236
+    },
+    "lite_sbc_payroll_addback": {
+      "value": 146.7,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_earnings",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm",
+      "sha256": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+      "excerpt": "3) (0.1) (3.8) Selling, general and administrative on non-GAAP basis $ 51.5 $ 50.6 $ 41.5 Income from operations on GAAP basis $ 359.8 $ 279.3 $ 6.7 Stock-based compensation and related payroll taxes (1) 146.7 50.1 46.5 Amortization of acquired intangibles 32.8 33.5 34.4 Acquisition related costs, ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 16734,
+      "normalized_text_match_end": 16853
+    },
+    "lite_debt_extinguishment_loss": {
+      "value": 7756.6,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": "accordance with ASC 470-50 Debt Modifications and Extinguishment, wherein we recognized a loss on debt extinguishment of $ 7,756.6 million in our consolidated statements of operations for the year ended June 27, 2026. The loss c",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 58157,
+      "normalized_text_match_end": 58205
+    },
+    "lite_conversion_excess": {
+      "value": 7755.1,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": "illion in our consolidated statements of operations for the year ended June 27, 2026. The loss consisted primarily of $ 7,755.1 million of conversion value in excess of principal amounts, $ 3.1 million of related transaction costs and $ 2.9 mill",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 58289,
+      "normalized_text_match_end": 58354
+    },
+    "lite_cfo": {
+      "value": 267.7,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": "ties ( 3.2 ) 1.7 Accrued expenses and other current and non-current liabilities 38.5 24.8 Net cash provided by operating activities 267.7 57.9 INVESTING ACTIVITIES: Payments for acquisition of property, plant and equipment ( 22",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 8606,
+      "normalized_text_match_end": 8653
+    },
+    "lite_capex": {
+      "value": 229.8,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": "ties 38.5 24.8 Net cash provided by operating activities 267.7 57.9 INVESTING ACTIVITIES: Payments for acquisition of property, plant and equipment ( 229.8 ) ( 76.2 ) Purchase of investment ( 5.0 ) — Proceeds from sale of business, net of selling ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 8681,
+      "normalized_text_match_end": 8748
+    },
+    "lite_da": {
+      "value": 43.6,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": "3 $ 4.2 Adjustments to reconcile net income to net cash provided by operating activities: Depreciation expense 43.6 27.8 Stock-based compensation 132.5 42.4 Bad debt recovery — ( 0.1 ) Change in valuation ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 7669,
+      "normalized_text_match_end": 7694
+    },
+    "lite_unpaid_capex": {
+      "value": 253.5,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": " interest 2.7 0.1 Supplemental disclosure of non-cash investing and financing activities: Unpaid property, plant and equipment in accounts payable and accrued expenses 253.5 66.6 Unpaid debt issuance costs related to the issuance of 2032 Notes — 1.1 Right-of-use ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 10133,
+      "normalized_text_match_end": 10216
+    },
+    "lite_withholding_cash": {
+      "value": 306.9,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": "purchase of 2026 Notes — ( 843.1 ) Payment for 2032 Notes capped call options — ( 102.0 ) Payment of withholding taxes related to net share settlement of restricted stock units ( 306.9 ) ( 47.4 ) Principal payments on term loans ( 4.7 ) ( 2.6 ) Payment for conversions of co",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 9356,
+      "normalized_text_match_end": 9450
+    },
+    "lite_conversion_cash": {
+      "value": 493.3,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": "estricted stock units ( 306.9 ) ( 47.4 ) Principal payments on term loans ( 4.7 ) ( 2.6 ) Payment for conversions of convertible notes ( 493.3 ) — Net cash (used in) provided by financing activities ( 804.4 ) 262.1 (Decrease) increa",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 9511,
+      "normalized_text_match_end": 9563
+    },
+    "lite_note_principal": {
+      "value": 1317.5,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": "ted ( in millions ): September 26, 2026 2026 Notes 2028 Notes 2029 Notes 2032 Notes Total Principal $ 4.2 $ 21.1 $ 27.2 $ 1,265.0 $ 1,317.5 Unamortized debt issuance costs 0.0 0.0 ( 0.1 ) ( 8.6 ) ( 8.7 ) Net carrying amount of th",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 85704,
+      "normalized_text_match_end": 85753
+    },
+    "lite_note_book": {
+      "value": 1308.8,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": " 27.2 $ 1,265.0 $ 1,317.5 Unamortized debt issuance costs 0.0 0.0 ( 0.1 ) ( 8.6 ) ( 8.7 ) Net carrying amount of the liability component $ 4.2 $ 21.1 $ 27.1 $ 1,256.4 $ 1,308.8 June 27, 2026 2026 Notes 2028 Notes 2029 Notes 2032 Notes Total Principal $ 54.8 $ 179.6 ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 85818,
+      "normalized_text_match_end": 85904
+    },
+    "lite_all_note_terms": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "四系列本金/票息/到期/转换价格见原文；实际稀释随转换时点、股票价值、支付方式和make-whole条款变化。",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": "28 Notes in March 2022 and the 2026 Notes in December 2019. As of September 26, 2026, the aggregate principal amounts of the 2032 Notes, 2029 Notes, 2028 Notes and 2026 Notes were $1,265.0 million, $27.2 million, $21.1 million, and $4.2 million, respectively, and bear interest at […] ll mature on March 15, 2032, December 15, 2029, June 15, 2028 and December 15, 2026, respectively, unless earlier repurchased by us or converted pursuant to their terms, at a conversion price of approximately $187.77 per share for the 2032 Notes, $69.54 per share for the 2029 Notes, $131.03 per share for the 2028 Notes and $99.29 per share for the 2026 Notes. In connection with the issuance of the 2032 Notes, we entered into the 2032 Capped Call ",
+      "excerpt_abridged": true,
+      "normalized_text_match_start": 187600,
+      "normalized_text_match_end": 188572
+    },
+    "lite_2032_conversion_price": {
+      "value": 187.77,
+      "unit": "USD per share",
+      "classification": "reported_fact",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": " of common stock per $1,000 principal amount of the 2032 Notes (which is equivalent to an initial conversion price of approximately $ 187.77 per share). The conversion rate is subject to adjustment upon the occurrence of certain e",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 62017,
+      "normalized_text_match_end": 62067
+    },
+    "lite_2032_cap_price": {
+      "value": 268.24,
+      "unit": "USD per share",
+      "classification": "reported_fact",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": "d 2032 Notes, as the case may be, with such reduction and/or offset subject to a cap. The cap price of the 2032 Capped Call Options was initially $ 268.24 per share, and is subject to certain adjustments under the terms of the 2032 Capped Call ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 66515,
+      "normalized_text_match_end": 66579
+    },
+    "lite_conversion_cash_policy": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "本金必须现金偿付；超额可以现金或股，不能把全部本金转换股数与净债扣除重复计入。",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": ", we are required to satisfy our conversion obligation with respect to converted notes by paying cash equal to the principal amount of such converted notes and paying or delivering, as the case may be, cash, shares of common stock or a combination of cash and shares of common stock, at our election, with respect to any conversion value in excess thereof. Refer to “Note 9. Debt” for more details. Our outstanding capped call options are anti-dilutive under GAAP as they are speci",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 26116,
+      "normalized_text_match_end": 26417
+    },
+    "lite_make_whole": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "特定根本变更可提高债券转换率；不是普通股并购交换率自动调整。精确额外股数须到期/交割时依债券契约和通知计算。",
+      "source": "lite_q",
+      "path": "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm",
+      "sha256": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+      "excerpt": "ot be adjusted for any accrued and unpaid interest. In addition, upon the occurrence of a make-whole fundamental change (as defined in the 2032 Indenture) or our issuance of a notice of redemption, we will, in certain circumstances, increase the conversion rate by a number of additional shares for a holder that elects to convert the 2032 Notes in connection with such make-whole fundamental change or notice of redemption. Prior to the close of business on the business day immed",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 62295,
+      "normalized_text_match_end": 62596
+    },
+    "lite_next_quarter_guidance": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "Q2 FY2027独立经营指引，不是合并公司收入；非GAAP利润率45–46%、EPS5.90–6.20不是经济股东利润。",
+      "source": "lite_earnings",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm",
+      "sha256": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+      "excerpt": "ness Outlook Lumentum expects the following for the second quarter of fiscal year 2027: • Net revenue in the range of $1.575 billion to $1.625 billion • Non-GAAP operating margin of 45.0% to 46.0% • Non-GAAP diluted earnings per share of $5.90 to $6.20 We have not provided reconciliations from GAAP to non-GAAP financial measures or the equivalent GAAP measure for non-GAAP financial measures in our outlook, as they cannot be provided wit",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 3814,
+      "normalized_text_match_end": 4074
+    },
+    "lite_guidance_reconciliation": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "未来非GAAP EPS没有完整可验证GAAP调节表，不能把分析师EPS视为一手GAAP盈利。",
+      "source": "lite_earnings",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm",
+      "sha256": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+      "excerpt": "perating margin of 45.0% to 46.0% • Non-GAAP diluted earnings per share of $5.90 to $6.20 We have not provided reconciliations from GAAP to non-GAAP financial measures or the equivalent GAAP measure for non-GAAP financial measures in our outlook, as they cannot be provided without unreasonable effort. A large portion of non-GAAP adjustments, such as stock-based compensation and related payroll taxes, acquisition related costs, net, integration related costs, restructuring and related charges, foreign exchange losses (gains), net, non-GAAP income tax reconciling adjustments, and other non-GAAP adjustments are by their nature highly volatile and we have low visibility as to the range that ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 3977,
+      "normalized_text_match_end": 4493
+    },
+    "lite_customer_commitments": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "承诺不是本季度已实现收入；没有本地完整交付排程，不按5bn一次性计收入。",
+      "source": "lite_earnings",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm",
+      "sha256": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+      "excerpt": "ding contributors. During the quarter, we secured our second major NPO/CPO win, backed by purchase commitments exceeding $5 billion. Additionally, our OCS demand visibility has expanded significantly in recent months, positioning optical switching to become a multi-billion-dollar annual revenue stream. Finally, we continue to see strength in our cloud modules business which is showing imp",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 939,
+      "normalized_text_match_end": 1150
+    },
+    "mrvl_revenue": {
+      "value": 2739.3,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "Months Ended Six Months Ended August 1, 2026 August 2, 2025 August 1, 2026 August 2, 2025 Net revenue $ 2,739.3 $ 2,006.1 $ 5,157.1 $ 3,901.4 Cost of goods sold 1,283.7 995.5 2,440.7 1,938.4 Gross profit 1",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 5695,
+      "normalized_text_match_end": 5720
+    },
+    "mrvl_gaap_ebit": {
+      "value": 459.7,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "(gains), net ( 2.8 ) 8.7 7.9 ( 3.6 ) Total operating expenses 995.9 720.5 1,917.3 1,402.3 Operating income 459.7 290.1 799.1 560.7 Interest expense ( 61.6 ) ( 51.9 ) ( 114.4 ) ( 100.6 ) Other expense, net",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 6094,
+      "normalized_text_match_end": 6118
+    },
+    "mrvl_net_income": {
+      "value": 308.0,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "fore income taxes 378.3 233.7 461.6 449.6 Provision for income taxes 70.3 38.9 119.1 76.9 Net income $ 308.0 $ 194.8 $ 342.5 $ 372.7 Net income per share — basic $ 0.34 $ 0.23 $ 0.39 $ 0.43 Net income p",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 6411,
+      "normalized_text_match_end": 6433
+    },
+    "mrvl_cash": {
+      "value": 3932.8,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "lions, except par value per share) August 1, 2026 January 31, 2026 ASSETS Current assets: Cash and cash equivalents $ 3,932.8 $ 2,638.8 Accounts receivable, net 2,218.4 2,186.6 Inventories 1,360.6 1,388.0 Prepaid ex",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 4097,
+      "normalized_text_match_end": 4132
+    },
+    "mrvl_debt": {
+      "value": 4962.9,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "ompensation 275.8 309.8 Short-term debt — 499.8 Total current liabilities 2,499.5 3,220.5 Long-term debt 4,962.9 3,970.8 Other non-current liabilities 1,560.6 785.6 Total liabilities 9,023.0 7,976.9 Com",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 4765,
+      "normalized_text_match_end": 4787
+    },
+    "mrvl_debt_face": {
+      "value": 4999.9,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "5.450 % 2035 Senior Notes 5.531 % 500.0 500.0 5.300 % 2036 Senior Notes 5.358 % 1,000.0 — Total borrowings $ 4,999.9 $ 4,499.9 Less: Unamortized debt discount and issuance cost ( 37.0 ) ( 29.3 ) Net carryin",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 47187,
+      "normalized_text_match_end": 47213
+    },
+    "mrvl_diluted_shares": {
+      "value": 921.2,
+      "unit": "million shares",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "ing - common stock and preferred stock assuming conversion: Basic 897.4 862.6 889.6 863.7 Diluted 921.2 870.4 907.1 873.0 See accompanying notes to unaudited condensed consolidated financial statemen",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 6692,
+      "normalized_text_match_end": 6711
+    },
+    "mrvl_sbc": {
+      "value": 533.8,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "14.9 243.7 440.1 489.4 Restructuring related charges (gains), net ( 3.0 ) 8.7 5.7 ( 3.6 ) Stock-based compensation 326.2 153.6 533.8 295.7 Engineering design related costs 86.9 66.0 159.5 116.7 Interest expense 61.6 51.9 1",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 76700,
+      "normalized_text_match_end": 76742
+    },
+    "mrvl_cfo_6m": {
+      "value": 1244.3,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "sation ( 40.1 ) ( 90.8 ) Accrued liabilities and other non-current liabilities 41.9 140.9 Net cash provided by operating activities 1,244.3 794.5 Cash flows from investing activities: Purchases of technology licenses ( 5.0 ) ( 2.",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 11861,
+      "normalized_text_match_end": 11910
+    },
+    "mrvl_capex_6m": {
+      "value": 282.4,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": ".5 Cash flows from investing activities: Purchases of technology licenses ( 5.0 ) ( 2.2 ) Purchases of property and equipment ( 282.4 ) ( 166.3 ) Proceeds from sales of property and equipment — 27.3 Acquisitions, net of cas",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 12004,
+      "normalized_text_match_end": 12047
+    },
+    "mrvl_tech_purchase_6m": {
+      "value": 5.0,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "cash provided by operating activities 1,244.3 794.5 Cash flows from investing activities: Purchases of technology licenses ( 5.0 ) ( 2.2 ) Purchases of property and equipment ( 282.4 ) ( 166.3 ) Proceeds from sales of ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 11955,
+      "normalized_text_match_end": 11993
+    },
+    "mrvl_tech_principal_6m": {
+      "value": 56.6,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "hare settlement ( 365.2 ) ( 100.9 ) Dividend payments to stockholders ( 107.7 ) ( 103.5 ) Payments on technology license obligations ( 56.6 ) ( 54.3 ) Proceeds from borrowings 998.9 1,198.6 Principal payments of debt ( 500.0 ) ( ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 12572,
+      "normalized_text_match_end": 12621
+    },
+    "mrvl_revenue_6m": {
+      "value": 5157.1,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "Months Ended Six Months Ended August 1, 2026 August 2, 2025 August 1, 2026 August 2, 2025 Net revenue $ 2,739.3 $ 2,006.1 $ 5,157.1 $ 3,901.4 Cost of goods sold 1,283.7 995.5 2,440.7 1,938.4 Gross profit 1,455.6 1,010.6 2",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 5695,
+      "normalized_text_match_end": 5736
+    },
+    "mrvl_contingent_cash_max": {
+      "value": 233.0,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "e contingent consideration liability. Under the contingent consideration arrangement, the maximum potential settlement is approximately $ 233.0 million of undiscounted cash consideration and approximately 22.4 million shares of the C",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 43389,
+      "normalized_text_match_end": 43442
+    },
+    "mrvl_contingent_shares_max": {
+      "value": 22.4,
+      "unit": "million shares",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "eration arrangement, the maximum potential settlement is approximately $ 233.0 million of undiscounted cash consideration and approximately 22.4 million shares of the Company’s common stock. See “Note 4 – Business Combinations” for further informati",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 43454,
+      "normalized_text_match_end": 43523
+    },
+    "mrvl_contingent_liability": {
+      "value": 749.5,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "47.6 $ — Initial measurement on acquisition date — 315.8 Change in fair value 101.9 433.7 Balance at August 1, 2026 $ 749.5 $ 749.5 In April 2026, the Company entered into a cash‑settled forward stock purchase contract to",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 43901,
+      "normalized_text_match_end": 43942
+    },
+    "mrvl_non_gaap_ebit": {
+      "value": 1003.2,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_earnings",
+      "path": "data/cc14/raw/events/sec/filings/MRVL_2026-08-27_000183563226000022_q227_8kx812026ex-991.htm",
+      "sha256": "50c8ff5a4f7582e8ee7aee0b00a63c3c6ce9b63b1aad0efb24dfe4cff4d34099",
+      "excerpt": "— 0.5 Other (b) 5.4 66.0 2.7 71.4 3.4 Total special items 543.5 507.5 408.7 1,051.0 785.4 Non-GAAP operating income $ 1,003.2 $ 846.9 $ 698.8 $ 1,850.1 $ 1,346.1 GAAP operating margin 16.8 % 14.0 % 14.5 % 15.5 % 14.",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 24233,
+      "normalized_text_match_end": 24268
+    },
+    "mrvl_q2_sbc": {
+      "value": 326.2,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_earnings",
+      "path": "data/cc14/raw/events/sec/filings/MRVL_2026-08-27_000183563226000022_q227_8kx812026ex-991.htm",
+      "sha256": "50c8ff5a4f7582e8ee7aee0b00a63c3c6ce9b63b1aad0efb24dfe4cff4d34099",
+      "excerpt": ".9) (729.6) (423.5) Non-GAAP operating expenses $ 610.8 $ 576.9 $ 492.6 $ 1,187.7 $ 978.8 GAAP operating income $ 459.7 $ 339.4 $ 290.1 $ 799.1 $ 560.7 Special items - expenses (income): Stock-based compensation 326.2 207.6 153.6 533.8 295.7 Amortization of acquired intangible assets 214.9 225.2 243.7 440.",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 23821,
+      "normalized_text_match_end": 23948
+    },
+    "mrvl_non_gaap_net_income": {
+      "value": 865.9,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_earnings",
+      "path": "data/cc14/raw/events/sec/filings/MRVL_2026-08-27_000183563226000022_q227_8kx812026ex-991.htm",
+      "sha256": "50c8ff5a4f7582e8ee7aee0b00a63c3c6ce9b63b1aad0efb24dfe4cff4d34099",
+      "excerpt": "ome for the second quarter of fiscal 2027 was $308.0 million, or $0.33 per diluted share. Non-GAAP net income for the second quarter of fiscal 2027 was $865.9 million, or $0.94 per diluted share. Cash flow from operations for the second quarter was",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 882,
+      "normalized_text_match_end": 950
+    },
+    "mrvl_data_center": {
+      "value": 2171.5,
+      "unit": "USD million",
+      "classification": "reported_fact",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "% of Total August 1, 2026 % of Total August 2, 2025 % of Total Net revenue by end market: Data center $ 2,171.5 79 % $ 1,490.5 74 % $ 4,004.2 78 % $ 2,931.1 75 % Communications and other 567.8 21 % 515",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 22705,
+      "normalized_text_match_end": 22726
+    },
+    "mrvl_fy2026_gain_sale": {
+      "value": 1830.4,
+      "unit": "USD million",
+      "classification": "reported_SEC_XBRL_fact",
+      "source": "mrvl_facts",
+      "path": "data/cc14/valuation/raw/sec/snap/2026-11-13/MRVL_companyfacts.json",
+      "sha256": "2190d7525c2749e96636b0f95376c5f7d73d9cb47a7452b3a94f70e156ec1169",
+      "concept": "GainLossOnSaleOfBusiness",
+      "excerpt": "{\"start\": \"2025-02-02\", \"end\": \"2026-01-31\", \"val\": 1830400000, \"accn\": \"0001835632-26-000011\", \"fy\": 2026, \"fp\": \"FY\", \"form\": \"10-K\", \"filed\": \"2026-03-11\", \"frame\": \"CY2025\"}"
+    },
+    "mrvl_fy2026_net_income": {
+      "value": 2670.1,
+      "unit": "USD million",
+      "classification": "reported_SEC_XBRL_fact",
+      "source": "mrvl_facts",
+      "path": "data/cc14/valuation/raw/sec/snap/2026-11-13/MRVL_companyfacts.json",
+      "sha256": "2190d7525c2749e96636b0f95376c5f7d73d9cb47a7452b3a94f70e156ec1169",
+      "concept": "NetIncomeLoss",
+      "excerpt": "{\"start\": \"2025-02-02\", \"end\": \"2026-01-31\", \"val\": 2670100000, \"accn\": \"0001835632-26-000011\", \"fy\": 2026, \"fp\": \"FY\", \"form\": \"10-K\", \"filed\": \"2026-03-11\"}"
+    },
+    "mrvl_completed_acquisitions": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "Celestial和XConn已于2026年2月完成，当前报表和股数已纳入；与尚未交割LITE区别处理。",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "arter consist of 14 weeks. Fiscal 2026 had a 52-week year. Fiscal 2027 is a 52-week year. On February 2, 2026, the Company completed the acquisition of Celestial AI, Inc. (“Celestial”), a provider of a Photonic Fabric TM technology platform purpose-built for next-generation scale-up interconnect. The acquisition of Celestial is expected to accelerate the Company’s connectivity strategy for next-generation AI and cl",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 15374,
+      "normalized_text_match_end": 15612
+    },
+    "mrvl_contingent_remeasurement": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "排除重估费用可帮助正常化经营，但不能删除实际或有现金/股份资本索偿；现金结算远期不是无成本取消该索偿。",
+      "source": "mrvl_q",
+      "path": "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm",
+      "sha256": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+      "excerpt": "ock-based compensation 533.8 295.7 Amortization of acquired intangible assets 440.1 489.4 Change in fair value of contingent consideration liability 433.7 — Change in fair value of forward stock purchase contract ( 131.0 ) — Restructuring related charges (gains), net — ( 14.0 ) Deferred income taxes 38.7 ( 9.2 ) Other expense, net 58.3 80.8 Changes in assets and liabilities, net of acquisitions: Accounts receiv",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 11285,
+      "normalized_text_match_end": 11519
+    },
+    "mrvl_revolver_undrawn": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "2026-10-22是循环信贷安排（额度3bn），并非LITE收购公告；未提款额度不是债务余额或可加到权益价值的现金。",
+      "source": "mrvl_revolver",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/MRVL_000119312526430424_d147430d8k.htm",
+      "sha256": "3414c2eb1abfd1f17641fd0248b17874e88f9417af79946fb3fecef5b9f81383",
+      "excerpt": "ve Agent, which provided for a $1.5 billion revolving credit facility maturing June 2030. As of the effective date of the Revolving Credit Agreement, no Revolving Loans were outstanding. Amounts borrowed under the Revolving Credit Agreement bear interest, at the Company’s el",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 3100,
+      "normalized_text_match_end": 3195
+    },
+    "mrvl_next_guidance": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "Q3指引非GAAP EPS1.10、稀释921m；11-02收入确认中点不变，区间收窄到±2%。",
+      "source": "mrvl_earnings",
+      "path": "data/cc14/raw/events/sec/filings/MRVL_2026-08-27_000183563226000022_q227_8kx812026ex-991.htm",
+      "sha256": "50c8ff5a4f7582e8ee7aee0b00a63c3c6ce9b63b1aad0efb24dfe4cff4d34099",
+      "excerpt": "ur Investor Day on October 6 th , 2026.” Third Quarter of Fiscal 2027 Financial Outlook • Net revenue is expected to be $3.150 billion +/- 5%. • GAAP gross margin is expected to be 52.9% to 53.9%. • Non-GAAP gross margin is expected to be 57.5% to 58.5%. • GAAP operating expenses […] eighted-average shares outstanding are expected to be 921 million. • GAAP diluted net income per share is expected to be $0.53 +/- $0.05 per share. • Non-GAAP diluted net income per share is expected to be $1.10 +/- $0.05 per share. GAAP diluted EPS is calculated using basic weighted-average shares outstanding when there is a GAAP net loss, and calculated using diluted weighted-average shares outstanding when there is a GAAP net income. Non-GAAP ",
+      "excerpt_abridged": true,
+      "normalized_text_match_start": 2078,
+      "normalized_text_match_end": 2842
+    },
+    "deal_ratio": {
+      "value": 4.5,
+      "unit": "MRVL shares per LITE common share",
+      "classification": "reported_fact",
+      "source": "deal_release",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000119312526442758_d163169dex991.htm",
+      "sha256": "dca35c63a74f4e6e3277d9c28bd9685dba188cd7585ad0d3025be323b93a3403",
+      "excerpt": "stock transaction. Under the terms of the agreement, Lumentum stockholders will receive a fixed exchange ratio of 4.500 shares of Marvell common stock for each share of Lumentum common stock they own. The transaction",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 1332,
+      "normalized_text_match_end": 1368
+    },
+    "deal_timing": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "不是已完成合并；需要双方股东与监管批准，时间为管理层预期。",
+      "source": "deal_release",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000119312526442758_d163169dex991.htm",
+      "sha256": "dca35c63a74f4e6e3277d9c28bd9685dba188cd7585ad0d3025be323b93a3403",
+      "excerpt": "ill join Marvell’s Board, which currently consists of seven directors. The transaction is expected to close in the first half of calendar year 2028, subject to approval by Marvell and Lumentum stockholders, receipt of regulatory approvals and other customary closing conditions. Marvell Reports Preliminary Revenue for the Fiscal Third Quarter 2027 and Lumentum Issues Fiscal First Quart",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 7958,
+      "normalized_text_match_end": 8165
+    },
+    "deal_ownership": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "67/33是公告时完全稀释近似数，不是仅普通流通股的静态比率或永久权利。",
+      "source": "deal_release",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000119312526442758_d163169dex991.htm",
+      "sha256": "dca35c63a74f4e6e3277d9c28bd9685dba188cd7585ad0d3025be323b93a3403",
+      "excerpt": "arding a potential transaction began. Post-closing, current Marvell stockholders will own approximately 67% of the combined company on a fully diluted basis, while Lumentum stockholders will own approximately 33%. The AI infrastructure industry is at an inflection point. Rapidly growing bandwidth requ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 1846,
+      "normalized_text_match_end": 1968
+    },
+    "deal_synergies": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "管理层前瞻目标而非已实现利润；主要为销售成本，单列实现率/时滞/整合现金支出。",
+      "source": "deal_release",
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000119312526442758_d163169dex991.htm",
+      "sha256": "dca35c63a74f4e6e3277d9c28bd9685dba188cd7585ad0d3025be323b93a3403",
+      "excerpt": "th, non-GAAP gross margin and non-GAAP operating margin profile, provide line of sight to more than $1 billion in annual run-rate cost synergies, and is expected to be accretive to Marvell non-GAAP earnings per share in year one post-close SANTA CLARA, Calif. and SAN JOSE, Calif. – November 2, 2026 – Marvell Technology, Inc. (NASDAQ: MRVL) and Lumentum (NASDAQ: LITE) toda",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 853,
+      "normalized_text_match_end": 1047
+    },
+    "deal_capital_conversion": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "§6.16保留债券契约下的转换权，转换标的承接为合并对价。",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": "he Company Convertible Notes Indentures, to provide that on and after the Effective Time, each holder of Company Convertible -70- Notes shall have the right to convert such Company Convertible Notes into the Common Stock Merger Consideration in accordance with, and subject to, the provisions of the Company Convertible Notes Indenture governing the conversion of the Company Convertible Notes) and any other documents required to be delivered in connection therewith and the delivery of Parent’s counsel of opinions of counsel to each trustee under such ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 303087,
+      "normalized_text_match_end": 303462
+    },
+    "deal_capped_settlement": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "封顶看涨保护可在交割时结算；不能假定对所有股价永久完全抵消可转债。",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": "otes; (c) use reasonable efforts, if requested by Parent, to take all actions required to facilitate the settlement of the Company Capped Call Confirmations in connection with the Closing (it being understood that (i) any such settlement will be subject to the terms of the Company Capped Call Confirmations, as such terms may be amended or modified from time to time in accordance with the following clause (d) and (ii) no such settlement will be effective prior to, and any such settlement shall be contingent on the occurrence of, the Effective Time); and (d) not amend, modify or terminate the Company Capped Call Confirmations without first consulting with Parent (other than any modification, adjustment or ter",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 303716,
+      "normalized_text_match_end": 304252
+    },
+    "deal_ratio_adjustment": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "§3.3针对拆并股等资本重组保持等经济效果，普通的债券转换不是提高每股4.5比例的理由。",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": "nd or stock distribution with a record date during such period, the Merger Consideration, the Exchange Ratio and any other similarly dependent items, as the case may be, shall be appropriately adjusted to provide the same economic effect as contemplated by this Agreement prior to such event; provided that nothing in this Sect",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 54743,
+      "normalized_text_match_end": 54890
+    },
+    "lite_common": {
+      "value": 90684914.0,
+      "unit": "shares",
+      "classification": "reported_fact",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": " ”). As of 1:00 p.m. Pacific Time on October 29, 2026 (the “ Company Measurement Date ”), (A) 90,684,914 shares of Company Common Stock were issued -14- and outstanding (for the avoidance of doubt, excluding shares of Company Common Stoc",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 64848,
+      "normalized_text_match_end": 64905
+    },
+    "lite_preferred": {
+      "value": 2876415.0,
+      "unit": "shares",
+      "classification": "reported_fact",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": "treasury), (B) 0 shares of Company Common Stock were held by the Company in its treasury, (C) 2,876,415 shares of Company Series A Preferred Stock, and no other shares of Company Preferred Stock, were issued and outstanding, (D) 203,017",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 65114,
+      "normalized_text_match_end": 65170
+    },
+    "lite_options": {
+      "value": 203017.0,
+      "unit": "shares",
+      "classification": "reported_fact",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": "erred Stock, and no other shares of Company Preferred Stock, were issued and outstanding, (D) 203,017 shares of Company Common Stock were subject to issuance pursuant to outstanding Company Options, (E) 1,565,041 shares of",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 65249,
+      "normalized_text_match_end": 65291
+    },
+    "lite_rsus": {
+      "value": 1565041.0,
+      "unit": "shares",
+      "classification": "reported_fact",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": "of Company Common Stock were subject to issuance pursuant to outstanding Company Options, (E) 1,565,041 shares of Company Common Stock were subject to issuance pursuant to outstanding Company RSU Awards, (F) 693,004 shares o",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 65358,
+      "normalized_text_match_end": 65402
+    },
+    "lite_psus_target": {
+      "value": 693004.0,
+      "unit": "shares",
+      "classification": "reported_fact",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": "Company Common Stock were subject to issuance pursuant to outstanding Company RSU Awards, (F) 693,004 shares of Company Common Stock were subject to issuance pursuant to outstanding Company PSU Awards (assuming satisfactio",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 65472,
+      "normalized_text_match_end": 65514
+    },
+    "lite_convertible_reserved": {
+      "value": 7271887.0,
+      "unit": "shares",
+      "classification": "reported_fact",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": " Company Common Stock were reserved and available for issuance under the Company ESPP and (H) 7,271,887 shares of Company Common Stock subject to issuance upon conversion of the Company Convertible Notes. As of the date of t",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 65774,
+      "normalized_text_match_end": 65818
+    },
+    "mrvl_common": {
+      "value": 877987882.0,
+      "unit": "shares",
+      "classification": "reported_fact",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": "k ”). As of 1:00 p.m. Pacific Time on October 30, 2026 (the “ Parent Measurement Date ”), (A) 877,987,882 shares of Parent Common Stock were issued and outstanding (for the avoidance of doubt, excluding shares of Parent Common Stock held",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 138310,
+      "normalized_text_match_end": 138367
+    },
+    "mrvl_preferred": {
+      "value": 2000000.0,
+      "unit": "shares",
+      "classification": "reported_fact",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": " its treasury), (B) no shares of Parent Common Stock were held by Parent in its treasury, (C) 2,000,000 shares of Parent Series A Preferred Stock, and no other shares of Parent Preferred Stock, were issued and outstanding, (D) 2,838,47",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 138560,
+      "normalized_text_match_end": 138615
+    },
+    "mrvl_preferred_ratio": {
+      "value": 10.889,
+      "unit": "ratio_or_USD_per_share",
+      "classification": "reported_fact",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": "ent Warrants at a per share exercise price of $87.7706. As of the date of this Agreement, each outstanding share of Parent Series A Preferred Stock is convertible into 10.8890 shares of Parent Common Stock pursuant to the terms of the Parent Series A Certificate of",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 139636,
+      "normalized_text_match_end": 139721
+    },
+    "mrvl_options": {
+      "value": 2838472.0,
+      "unit": "shares",
+      "classification": "reported_fact",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": "ferred Stock, and no other shares of Parent Preferred Stock, were issued and outstanding, (D) 2,838,472 shares of Parent Common Stock were subject to issuance pursuant to outstanding Parent Options, (E) 19,282,005 shares of",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 138693,
+      "normalized_text_match_end": 138736
+    },
+    "mrvl_rsus": {
+      "value": 19282005.0,
+      "unit": "shares",
+      "classification": "reported_fact",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": "s of Parent Common Stock were subject to issuance pursuant to outstanding Parent Options, (E) 19,282,005 shares of Parent Common Stock were subject to issuance pursuant to outstanding Parent RSU Awards, (F) 3,779,463 shares ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 138802,
+      "normalized_text_match_end": 138846
+    },
+    "mrvl_psus_target": {
+      "value": 3779463.0,
+      "unit": "shares",
+      "classification": "reported_fact",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": "f Parent Common Stock were subject to issuance pursuant to outstanding Parent RSU Awards, (F) 3,779,463 shares of Parent Common Stock were subject to issuance pursuant to outstanding Parent PSU Awards (assuming satisfaction",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 138915,
+      "normalized_text_match_end": 138958
+    },
+    "mrvl_large_warrant": {
+      "value": 58970907.0,
+      "unit": "shares",
+      "classification": "reported_fact",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": "Awards (assuming satisfaction of any performance vesting conditions at target levels) and (G) (i) 58,970,907 shares of Parent Common Stock were subject to issuance pursuant to the exercise of the Parent Warrants at an exercise p",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 139109,
+      "normalized_text_match_end": 139157
+    },
+    "mrvl_large_warrant_strike": {
+      "value": 206.58,
+      "unit": "ratio_or_USD_per_share",
+      "classification": "reported_fact",
+      "source": "deal_contract",
+      "path": "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm",
+      "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+      "excerpt": "07 shares of Parent Common Stock were subject to issuance pursuant to the exercise of the Parent Warrants at an exercise price of $206.58 per share, (ii) 1,045,171 shares of Parent Common Stock were subject to issuance pursuant to the ex",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 139215,
+      "normalized_text_match_end": 139272
+    },
+    "tsm_revenue_q": {
+      "value": 1494243.284,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "he Nine Months Ended September 30 2026 2025 2026 2025 Amount % Amount % Amount % Amount % NET REVENUE (Notes 20, 31 and 37) $ 1,494,243,284 100 $ 989,918,318 100 $ 3,898,726,974 100 $ 2,762,963,851 100 COST OF REVENUE (Notes 12, ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 9730,
+      "normalized_text_match_end": 9779
+    },
+    "tsm_revenue_9m": {
+      "value": 3898726.974,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "he Nine Months Ended September 30 2026 2025 2026 2025 Amount % Amount % Amount % Amount % NET REVENUE (Notes 20, 31 and 37) $ 1,494,243,284 100 $ 989,918,318 100 $ 3,898,726,974 100 $ 2,762,963,851 100 COST OF REVENUE (Notes 12, 27, 31 and 34) 501,864,634 34 401,375,",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 9730,
+      "normalized_text_match_end": 9817
+    },
+    "tsm_ebit_q": {
+      "value": 876445.164,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "COME AND EXPENSES, NET (Notes 14, 27 and 34) 502,951 - (93,566) - 7,453,368 - (659,039) - INCOME FROM OPERATIONS (Note 37) 876,445,164 59 500,684,818 51 2,302,013,957 59 1,371,189,264 50 NON-OPERATING INCOME AND EXPENSES Sha",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 10468,
+      "normalized_text_match_end": 10512
+    },
+    "tsm_ebit_9m": {
+      "value": 2302013.957,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "COME AND EXPENSES, NET (Notes 14, 27 and 34) 502,951 - (93,566) - 7,453,368 - (659,039) - INCOME FROM OPERATIONS (Note 37) 876,445,164 59 500,684,818 51 2,302,013,957 59 1,371,189,264 50 NON-OPERATING INCOME AND EXPENSES Share of profits of associates 1,50",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 10468,
+      "normalized_text_match_end": 10544
+    },
+    "tsm_cash": {
+      "value": 3621893.991,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "026 December 31, 2025 September 30, 2025 Amount % Amount % Amount % ASSETS CURRENT ASSETS Cash and cash equivalents (Note 6) $ 3,621,893,991 36 $ 2,767,856,402 35 $ 2,470,759,384 34 Financial assets at fair value through profit or",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 4748,
+      "normalized_text_match_end": 4798
+    },
+    "tsm_liquid_fvoci_current": {
+      "value": 187366.007,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "nancial assets at fair value through profit or loss (Note 7) 236,536 - 100,200 - 20,955 - Financial assets at fair value through other comprehensive income (Note 8) 187,366,007 2 175,692,690 2 171,753,602 2 Financial assets at amortized cost (Note 9) 207,462,769 2 1",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 4932,
+      "normalized_text_match_end": 5018
+    },
+    "tsm_liquid_amortized_current": {
+      "value": 207462.769,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "lue through other comprehensive income (Note 8) 187,366,007 2 175,692,690 2 171,753,602 2 Financial assets at amortized cost (Note 9) 207,462,769 2 124,945,519 2 108,521,394 2 Hedging financial assets (Note 10) 19,384 - - - 1,333 - Not",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 5049,
+      "normalized_text_match_end": 5104
+    },
+    "tsm_bonds_noncurrent": {
+      "value": 770315.125,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "ent liabilities 1,967,745,043 20 1,458,019,289 18 1,275,906,624 18 NONCURRENT LIABILITIES Bonds payable (Notes 17 and 29) 770,315,125 8 856,227,503 11 880,432,755 12 Long-term bank loans (Note 18) 48,065,708 - 39,834,496 1 ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 7840,
+      "normalized_text_match_end": 7883
+    },
+    "tsm_bank_noncurrent": {
+      "value": 48065.708,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "T LIABILITIES Bonds payable (Notes 17 and 29) 770,315,125 8 856,227,503 11 880,432,755 12 Long-term bank loans (Note 18) 48,065,708 - 39,834,496 1 37,795,501 1 Deferred income tax liabilities (Note 4) 3,903,918 - 3,888,79",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 7916,
+      "normalized_text_match_end": 7957
+    },
+    "tsm_debt_current": {
+      "value": 213198.411,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "060 4 259,325,990 4 Income tax payable (Note 4) 232,940,082 2 202,337,872 2 116,731,894 2 Long-term liabilities - current portion (Notes 17, 18 and 29) 213,198,411 2 136,925,710 2 76,225,613 1 Accrued expenses and other current liabilities (Notes 15, 20",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 7526,
+      "normalized_text_match_end": 7599
+    },
+    "tsm_leases_noncurrent": {
+      "value": 34409.118,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "37,795,501 1 Deferred income tax liabilities (Note 4) 3,903,918 - 3,888,795 - 3,961,495 - Lease liabilities (Note 15) 34,409,118 - 31,594,992 - 30,978,996 - Net defined benefit liability (Note 4) 5,867,956 - 6,012,286 ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 8063,
+      "normalized_text_match_end": 8101
+    },
+    "tsm_cfo_9m": {
+      "value": 2402116.725,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "from operations 2,789,380,929 1,815,616,658 Income taxes paid (387,264,204) (266,149,820) Net cash generated by operating activities 2,402,116,725 1,549,466,838 (Continued) - 8 - Taiwan Semiconductor Manufacturing Company Limited and Su",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 20839,
+      "normalized_text_match_end": 20895
+    },
+    "tsm_capex_9m": {
+      "value": 1289970.777,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "s at amortized cost (213,562,133) (129,397,259) Hedging financial instruments - (631,620) Property, plant and equipment (1,289,970,777) (915,504,525) Right-of-use assets (9,441,034) - Intangible assets (9,133,746) (5,594,917)",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 21446,
+      "normalized_text_match_end": 21491
+    },
+    "tsm_intangible_capex_9m": {
+      "value": 9133.746000000001,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "erty, plant and equipment (1,289,970,777) (915,504,525) Right-of-use assets (9,441,034) - Intangible assets (9,133,746) (5,594,917) Proceeds from disposal or redemption of: Financial instruments at fair value ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 21540,
+      "normalized_text_match_end": 21569
+    },
+    "tsm_da_9m": {
+      "value": 577300.259,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "TING ACTIVITIES Income before income tax $ 2,461,268,543 $ 1,449,299,639 Adjustments for: Depreciation expense 577,300,259 519,704,707 Amortization expense 6,891,921 6,279,555 Expected credit losses recognized (r",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 18818,
+      "normalized_text_match_end": 18850
+    },
+    "tsm_grants_9m": {
+      "value": 167586.589,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "n of hedging financial instruments 28,904 570,358 Interest received 88,095,028 72,794,719 Proceeds from government grants - property, plant and equipment 167,586,589 71,897,986 Other dividends received 2,040,185 587,139 Dividends received from investments",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 22272,
+      "normalized_text_match_end": 22347
+    },
+    "tsm_vis_gain": {
+      "value": 63202.285,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "sified as financial assets at FVTOCI since the date of disposal. The Company recognized a gain on disposal of NT$63,202,285 thousand in the second quarter of 2026. This included the remeasurement of its remaining interest ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 48659,
+      "normalized_text_match_end": 48701
+    },
+    "tsm_bonds_current": {
+      "value": 208685.84100000001,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": ",938,000 442,699,500 Less: Discounts on bonds payable (2,101,034) (2,292,509) (2,318,688) Less: Current portion (208,685,841) (135,805,988) (74,760,057) $ 770,315,125 $ 856,227,503 $ 880,432,755 The Company issued d",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 58101,
+      "normalized_text_match_end": 58136
+    },
+    "tsm_bank_current": {
+      "value": 4512.57,
+      "unit": "TWD million",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "loans 51,790,500 39,253,500 37,008,000 Less: Discounts on government grants - (115) (277) Less: Current portion (4,512,570) (1,119,722) (1,465,556) $ 48,065,708 $ 39,834,496 $ 37,795,501 Loan content Annual intere",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 60669,
+      "normalized_text_match_end": 60702
+    },
+    "tsm_ads_outstanding_thousands": {
+      "value": 1062645.0,
+      "unit": "thousand ADS",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "er to Note 26 for information on RSAs. As of September 30, 2026 , TSMC’s total issued and outstanding ADSs were 1,062,645 thousand units, representing 5,313,225 thousand common shares. b. Capital surplus The categories of uses",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 63218,
+      "normalized_text_match_end": 63264
+    },
+    "tsm_ads_common_equivalent_thousands": {
+      "value": 5313225.0,
+      "unit": "thousand common shares",
+      "classification": "reported_fact",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "er to Note 26 for information on RSAs. As of September 30, 2026 , TSMC’s total issued and outstanding ADSs were 1,062,645 thousand units, representing 5,313,225 thousand common shares. b. Capital surplus The categories of uses and the sources of capital surplus based on re",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 63218,
+      "normalized_text_match_end": 63311
+    },
+    "tsm_diluted_shares": {
+      "value": 25932.0,
+      "unit": "million common shares",
+      "classification": "reported_fact",
+      "source": "tsm_earnings",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000726_a3q26e_withguidancexfinal.htm",
+      "sha256": "4594af42de8cdaf72c782e77cdec1250014d3a18dbf48ef10187aed079c2ea9c",
+      "excerpt": "7.44 c 68.7 27.25 b 8.0 a: 3Q2026 figures have not been approved by Board of Directors b: Based on 25,932 million weighted average outstanding shares c: Based on 25,930 million weighted average outstanding shares About TSMC TSMC pioneered ",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 2552,
+      "normalized_text_match_end": 2611
+    },
+    "tsm_eps_twd": {
+      "value": 29.43,
+      "unit": "TWD per common share",
+      "classification": "reported_fact",
+      "source": "tsm_earnings",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000726_a3q26e_withguidancexfinal.htm",
+      "sha256": "4594af42de8cdaf72c782e77cdec1250014d3a18dbf48ef10187aed079c2ea9c",
+      "excerpt": "nounced consolidated revenue of NT$1,494.24 billion, net income of NT$763.06 billion, and diluted earnings per share of NT$29.43 (US$4.60 per ADR unit) for the third quarter ended September 30, 2026. Year-over-year, th",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 269,
+      "normalized_text_match_end": 307
+    },
+    "tsm_eps_adr_usd": {
+      "value": 4.6,
+      "unit": "USD per ADR",
+      "classification": "reported_fact",
+      "source": "tsm_earnings",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000726_a3q26e_withguidancexfinal.htm",
+      "sha256": "4594af42de8cdaf72c782e77cdec1250014d3a18dbf48ef10187aed079c2ea9c",
+      "excerpt": ".24 billion, net income of NT$763.06 billion, and diluted earnings per share of NT$29.43 (US$4.60 per ADR unit) for the third quarter ended September 30, 2026. Year-over-year, third quarter revenue in",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 309,
+      "normalized_text_match_end": 329
+    },
+    "tsm_guidance": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "Q4 CY2026指引基于31.8 TWD/USD；不能把财务报表台币收入与美元每ADS盈利直接相除。",
+      "source": "tsm_earnings",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000726_a3q26e_withguidancexfinal.htm",
+      "sha256": "4594af42de8cdaf72c782e77cdec1250014d3a18dbf48ef10187aed079c2ea9c",
+      "excerpt": "k, management expects the overall performance for fourth quarter 2026 to be as follows: • Revenue is expected to be between US$52.3 billion and US$54.3 billion; And, based on the exchange rate assumption of 1 US dollar to 31.8 NT dollars, • Gross profit margin is expected to be between 65% and 67%; • Operating profit margin is expected to be between 56.5% and 58.5%. TSMC’s 2026 third quarter consolidated results: (Unit: NT$ million, except for EPS) 3Q26 Amount a 3Q25 Amount YoY Inc. (Dec.) % 2Q26 Amount QoQ Inc. (Dec.) % Net sales 1,494,243 98",
+      "excerpt_abridged": false,
+      "normalized_text_match_start": 1759,
+      "normalized_text_match_end": 2128
+    },
+    "tsm_vis_gain_note": {
+      "classification": "primary_disclosure_with_research_interpretation",
+      "interpretation": "VIS失去重大影响，剩余持股公允价值重估也进入处置收益；不是持续代工利润或全额现金流。",
+      "source": "tsm_q",
+      "path": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "sha256": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+      "excerpt": "sinchu, Taiwan - 18,166,267 17,386,164 - 28 % 28 % $ 18,604,328 $ 38,033,271 $ 36,016,415 In May 2026, the Company disposed of 152,000 thousand common shares of VIS, resulting in a decrease in the Company’s shareholding to 19% and the loss of significant influence over VIS. Accor […] l of NT$63,202,285 thousand in the second quarter of 2026. This included the remeasurement of its remaining interest in VIS to a fair value of NT$56,398,783 thousand on the disposal date, compared with its carrying amount, resulting in a non-cash remeasurement gain. The market prices of the associates’ ownership held by the Company in publicly traded stocks calculated base on the closing price are summarized as follows. The closing price represen",
+      "excerpt_abridged": true,
+      "normalized_text_match_start": 48341,
+      "normalized_text_match_end": 49034
+    }
+  },
+  "derived": {
+    "LITE": {
+      "net_cash_excluding_leases_usdm": 580.0,
+      "net_cash_note_principal_adjusted_excluding_leases_usdm": 571.3,
+      "debt_book_excluding_leases_usdm": 1399.6,
+      "quarter_gaap_ebit_margin": 0.28496752732456837,
+      "quarter_non_gaap_ebit_margin": 0.42325360367495646,
+      "quarter_recurring_sbc_after_disclosed_acceleration_usdm": 43.099999999999994,
+      "quarter_recurring_sbc_including_payroll_proxy_usdm": 57.29999999999998,
+      "quarter_normalized_ebit_after_recurring_sbc_proxy_usdm": 477.1,
+      "quarter_normalized_ebit_margin_proxy": 0.3778710597180422,
+      "quarter_cfo_less_cash_capex_usdm": 37.89999999999998,
+      "quarter_cfo_less_cash_capex_less_all_sbc_usdm": -94.60000000000002,
+      "quarter_capex_to_sales": 0.18200538571202282,
+      "common_plus_pref_shares_m": 93.561329,
+      "reserved_awards_and_convertibles_gross_share_count_m_NOT_fd": 103.294278
+    },
+    "MRVL": {
+      "quarter_revenue_growth_yoy": 0.3654852699267237,
+      "data_center_share_of_revenue": 0.7927207680794363,
+      "quarter_gaap_ebit_margin": 0.1678165954805972,
+      "quarter_non_gaap_ebit_margin": 0.3662249479794108,
+      "quarter_ebit_after_sbc_proxy_usdm": 677.0,
+      "quarter_ebit_after_sbc_margin_proxy": 0.24714343080348994,
+      "six_month_cfo_less_capex_usdm": 961.9,
+      "six_month_owner_cash_proxy_usdm": 366.5,
+      "net_debt_excluding_leases_contingent_and_licenses_usdm": 1030.0999999999995,
+      "net_debt_face_excluding_leases_contingent_and_licenses_usdm": 1067.0999999999995,
+      "common_plus_asconverted_pref_shares_m": 899.765882,
+      "large_warrant_max_gross_dilution_vs_common": 0.06716596915400251,
+      "annual_disposal_gain_over_gaap_net_income_NOT_aftertax_fraction": 0.6855173963521966
+    },
+    "TSM": {
+      "adr_ratio_verified": 5.0,
+      "local_close_twd": 2350.0,
+      "fx_spot_twd_per_usd": 32.875,
+      "local_adr_equivalent_usd": 357.41444866920153,
+      "adr_premium_diagnostic_not_value_input": 0.11559563829787245,
+      "quarter_ebit_margin": 0.5865478355397447,
+      "nine_month_cfo_less_ppe_intangibles_twdm": 1103012.202,
+      "nine_month_cash_ppe_capex_to_sales": 0.3308697391745083,
+      "nine_month_depreciation_to_sales": 0.14807404130884902,
+      "debt_current_plus_noncurrent_excl_leases_twdm": 1031579.244,
+      "cash_current_financial_assets_less_debt_twdm_NOT_all_excess_cash": 2985143.523,
+      "cash_current_financial_assets_less_debt_usdm_NOT_all_excess_cash": 90802.84480608365,
+      "vendor_debt_missing_current_component_usdm": 6485.122768060836,
+      "vis_gain_normalization_tax_sensitivity_0_to_20pct_twdm": [
+        50561.82800000001,
+        63202.285
+      ]
+    },
+    "transaction": {
+      "common_and_preferred_only_combined_shares_m_NOT_fd": 1320.7918625,
+      "quarter_average_diluted_share_proxy_m_NOT_closing_cap_table": 1378.8500000000001,
+      "lite_ownership_using_quarter_average_proxy": 0.3319070239692497,
+      "combined_annualized_revenue_slide_usdb": 17.7,
+      "combined_annualized_adjusted_ebit_using_slide_margins_usdb": 6.804,
+      "combined_annualized_adjusted_margin_using_slide": 0.384406779661017,
+      "warning": "Slides combine MRVL Q3 guidance annualized with LITE Q1 actual annualized, not FY2028 forecast. Share proxies mix fiscal quarter dates and are audit checks only."
+    }
+  },
+  "secondary_estimates": {
+    "LITE": {
+      "revenue_estimate": [
+        {
+          "period": "0q",
+          "avg": "1587085260",
+          "low": "1500000000",
+          "high": "1613100000",
+          "numberOfAnalysts": "18",
+          "yearAgoRevenue": "665500000",
+          "growth": "1.3848"
+        },
+        {
+          "period": "+1q",
+          "avg": "1796737300",
+          "low": "1676393530",
+          "high": "1895900000",
+          "numberOfAnalysts": "17",
+          "yearAgoRevenue": "808400000",
+          "growth": "1.2226"
+        },
+        {
+          "period": "0y",
+          "avg": "6664425250",
+          "low": "6261280160",
+          "high": "6954800000",
+          "numberOfAnalysts": "21",
+          "yearAgoRevenue": "3014000000",
+          "growth": "1.2112"
+        },
+        {
+          "period": "+1y",
+          "avg": "10525471320",
+          "low": "8627900000",
+          "high": "11788000000",
+          "numberOfAnalysts": "21",
+          "yearAgoRevenue": "6664425250",
+          "growth": "0.5794"
+        }
+      ],
+      "earnings_estimate": [
+        {
+          "period": "0q",
+          "avg": "5.97699",
+          "low": "5.15",
+          "high": "6.18",
+          "yearAgoEps": "1.67",
+          "numberOfAnalysts": "19",
+          "growth": "2.579"
+        },
+        {
+          "period": "+1q",
+          "avg": "6.82365",
+          "low": "6.12",
+          "high": "7.507",
+          "yearAgoEps": "2.37",
+          "numberOfAnalysts": "18",
+          "growth": "1.8792"
+        },
+        {
+          "period": "0y",
+          "avg": "24.93987",
+          "low": "21.2",
+          "high": "27.078",
+          "yearAgoEps": "8.67",
+          "numberOfAnalysts": "21",
+          "growth": "1.8766"
+        },
+        {
+          "period": "+1y",
+          "avg": "40.13453",
+          "low": "32.03",
+          "high": "49.3",
+          "yearAgoEps": "24.93987",
+          "numberOfAnalysts": "22",
+          "growth": "0.6093"
+        }
+      ],
+      "info": {
+        "currentPrice": 596.62,
+        "sharesOutstanding": 90684914,
+        "impliedSharesOutstanding": 90684914,
+        "totalDebt": 1430200064,
+        "totalCash": 1979600000,
+        "trailingEps": -89.62,
+        "forwardEps": 40.13453,
+        "financialCurrency": "USD",
+        "currency": "USD"
+      }
+    },
+    "MRVL": {
+      "revenue_estimate": [
+        {
+          "period": "0q",
+          "avg": "3156204700",
+          "low": "3110000000",
+          "high": "3227800000",
+          "numberOfAnalysts": "30",
+          "yearAgoRevenue": "2074500000",
+          "growth": "0.5214"
+        },
+        {
+          "period": "+1q",
+          "avg": "3740423050",
+          "low": "3620000000",
+          "high": "3918259000",
+          "numberOfAnalysts": "29",
+          "yearAgoRevenue": "2218700000",
+          "growth": "0.6859"
+        },
+        {
+          "period": "0y",
+          "avg": "12069087340",
+          "low": "11941000000",
+          "high": "12398000000",
+          "numberOfAnalysts": "40",
+          "yearAgoRevenue": "8194600000",
+          "growth": "0.4728"
+        },
+        {
+          "period": "+1y",
+          "avg": "19778430020",
+          "low": "18050000000",
+          "high": "22047000000",
+          "numberOfAnalysts": "37",
+          "yearAgoRevenue": "12069087340",
+          "growth": "0.6388"
+        }
+      ],
+      "earnings_estimate": [
+        {
+          "period": "0q",
+          "avg": "1.10098",
+          "low": "1.07628",
+          "high": "1.14",
+          "yearAgoEps": "0.76",
+          "numberOfAnalysts": "32",
+          "growth": "0.44869998"
+        },
+        {
+          "period": "+1q",
+          "avg": "1.35624",
+          "low": "1.25052",
+          "high": "1.42",
+          "yearAgoEps": "0.8",
+          "numberOfAnalysts": "31",
+          "growth": "0.6953"
+        },
+        {
+          "period": "0y",
+          "avg": "4.21961",
+          "low": "3.92",
+          "high": "4.61405",
+          "yearAgoEps": "2.84",
+          "numberOfAnalysts": "41",
+          "growth": "0.48580003"
+        },
+        {
+          "period": "+1y",
+          "avg": "7.3499",
+          "low": "6.22",
+          "high": "8.23",
+          "yearAgoEps": "4.21961",
+          "numberOfAnalysts": "42",
+          "growth": "0.7418"
+        }
+      ],
+      "info": {
+        "currentPrice": 156.76,
+        "sharesOutstanding": 877987882,
+        "impliedSharesOutstanding": 899765882,
+        "totalDebt": 5286099968,
+        "totalCash": 3932800000,
+        "trailingEps": 3.04,
+        "forwardEps": 7.3499,
+        "financialCurrency": "USD",
+        "currency": "USD"
+      }
+    },
+    "TSM": {
+      "revenue_estimate": [
+        {
+          "period": "0q",
+          "avg": "1707801676350",
+          "low": "1647305000000",
+          "high": "1753006000000",
+          "numberOfAnalysts": "26",
+          "yearAgoRevenue": "1046090000000",
+          "growth": "0.6326"
+        },
+        {
+          "period": "+1q",
+          "avg": "1731735924800",
+          "low": "1623355000000",
+          "high": "1862039143700",
+          "numberOfAnalysts": "21",
+          "yearAgoRevenue": "1134103000000",
+          "growth": "0.527"
+        },
+        {
+          "period": "0y",
+          "avg": "5582137421670",
+          "low": "5157000000000",
+          "high": "5728468066000",
+          "numberOfAnalysts": "40",
+          "yearAgoRevenue": "3809054000000",
+          "growth": "0.4655"
+        },
+        {
+          "period": "+1y",
+          "avg": "7691236274060",
+          "low": "6879000000000",
+          "high": "8534416432000",
+          "numberOfAnalysts": "41",
+          "yearAgoRevenue": "5582137421670",
+          "growth": "0.3778"
+        }
+      ],
+      "earnings_estimate": [
+        {
+          "period": "0q",
+          "avg": "5.1641",
+          "low": "5.102",
+          "high": "5.28",
+          "yearAgoEps": "3.14",
+          "numberOfAnalysts": "8",
+          "growth": "0.6446"
+        },
+        {
+          "period": "+1q",
+          "avg": "5.19402",
+          "low": "4.95",
+          "high": "5.4",
+          "yearAgoEps": "3.49",
+          "numberOfAnalysts": "10",
+          "growth": "0.48830003"
+        },
+        {
+          "period": "0y",
+          "avg": "17.50426",
+          "low": "17.182",
+          "high": "17.95",
+          "yearAgoEps": "10.65",
+          "numberOfAnalysts": "11",
+          "growth": "0.6436"
+        },
+        {
+          "period": "+1y",
+          "avg": "23.38529",
+          "low": "21.45",
+          "high": "25.87",
+          "yearAgoEps": "17.50426",
+          "numberOfAnalysts": "13",
+          "growth": "0.336"
+        }
+      ],
+      "info": {
+        "currentPrice": 398.73,
+        "sharesOutstanding": 5186472994,
+        "impliedSharesOutstanding": 5186472994,
+        "totalDebt": 818380013568,
+        "totalCash": 4016980099072,
+        "trailingEps": 15.43,
+        "forwardEps": 23.38529,
+        "financialCurrency": "TWD",
+        "currency": "USD"
+      }
+    }
+  },
+  "scenarios": {
+    "LITE": {
+      "horizon": "FY2028 standalone counterfactual; June 2028 fiscal year end",
+      "revenue_unit": "USD billion",
+      "revenue": [
+        8.5,
+        10.5,
+        11.8
+      ],
+      "normalized_ebit_margin": [
+        0.32,
+        0.4,
+        0.44
+      ],
+      "tax": [
+        0.2,
+        0.18,
+        0.165
+      ],
+      "cash_capex_to_sales": [
+        0.16,
+        0.13,
+        0.1
+      ],
+      "depreciation_to_sales": [
+        0.035,
+        0.03,
+        0.025
+      ],
+      "incremental_nwc_to_incremental_sales": [
+        0.18,
+        0.15,
+        0.12
+      ],
+      "discount_rate": [
+        0.13,
+        0.115,
+        0.1
+      ],
+      "terminal_growth": [
+        0.02,
+        0.03,
+        0.035
+      ],
+      "terminal_roic": [
+        0.15,
+        0.2,
+        0.25
+      ],
+      "normalized_pe": [
+        20,
+        26,
+        32
+      ],
+      "rationale": "收入锚：二手FY2028区间8.628–11.788bn，中点10.525bn；一手Q2 FY2027收入1.575–1.625bn、非GAAP利润率45–46%。先扣经常SBC/工资税，熊情景再压利润率；当前现金capex18.2%不支持无再投资高增长。倍数/贴现率均研究敏感性，非一手事实。",
+      "methods": [
+        "正常化盈利资本化（保留经常股权激励，剔除历史债转股会计损失；用价值相关的稀释股数与可转债索偿桥）",
+        "制造业FCFF DCF（营运资金、扩产现金支出、已承诺未付capex、经常股权激励均保留）；交易成功分支用合并公司联动而非独立永续"
+      ],
+      "classification": "research_sensitivity_not_price_calibrated",
+      "scenario_order": [
+        "bear",
+        "base",
+        "bull"
+      ],
+      "nopat_in_revenue_unit": [
+        2.176,
+        3.4440000000000004,
+        4.33532
+      ],
+      "terminal_reinvestment_fraction": [
+        0.13333333333333333,
+        0.15,
+        0.14
+      ],
+      "note": "NOPAT是经营参数核算，不是目标价；PE适用净利润而非NOPAT，须另桥接利息、非经营资产与资本索偿。"
+    },
+    "MRVL": {
+      "horizon": "FY2028 standalone LITE-excluded; January 2028 fiscal year end",
+      "revenue_unit": "USD billion",
+      "revenue": [
+        18.0,
+        19.8,
+        22.0
+      ],
+      "normalized_ebit_margin": [
+        0.27,
+        0.32,
+        0.36
+      ],
+      "tax": [
+        0.16,
+        0.14,
+        0.12
+      ],
+      "cash_capex_including_technology_to_sales": [
+        0.075,
+        0.065,
+        0.055
+      ],
+      "depreciation_to_sales": [
+        0.04,
+        0.035,
+        0.03
+      ],
+      "incremental_nwc_to_incremental_sales": [
+        0.2,
+        0.15,
+        0.1
+      ],
+      "discount_rate": [
+        0.125,
+        0.11,
+        0.095
+      ],
+      "terminal_growth": [
+        0.02,
+        0.03,
+        0.035
+      ],
+      "terminal_roic": [
+        0.18,
+        0.24,
+        0.3
+      ],
+      "normalized_pe": [
+        22,
+        28,
+        34
+      ],
+      "rationale": "二手FY2028收入18.05–22.047bn，均值19.778bn；一手Q3收入指引3.15bn、非GAAP毛利率57.5–58.5%。Q2扣SBC后的调整经营利润率24.7%，27/32/36%要求不同程度经营杠杆与SBC摊薄，不能直接沿用高非GAAP净利率。未含LITE、已含Celestial/XConn。",
+      "methods": [
+        "经常盈利/股东现金收益资本化：剔除汽车以太网处置及或有对价重估，保留股权激励、技术许可证和真正收购索偿",
+        "分业务收入驱动FCFF DCF：数据中心/通信其他分别增长，成本按实际产品组合；无分部利润披露时不得编造分部毛利，再以合并总利润和现金流约束"
+      ],
+      "classification": "research_sensitivity_not_price_calibrated",
+      "scenario_order": [
+        "bear",
+        "base",
+        "bull"
+      ],
+      "nopat_in_revenue_unit": [
+        4.0824,
+        5.4489600000000005,
+        6.9696
+      ],
+      "terminal_reinvestment_fraction": [
+        0.11111111111111112,
+        0.125,
+        0.11666666666666668
+      ],
+      "note": "NOPAT是经营参数核算，不是目标价；PE适用净利润而非NOPAT，须另桥接利息、非经营资产与资本索偿。"
+    },
+    "TSM": {
+      "horizon": "CY2027, domestic common-share valuation, no ADR-premium add-on",
+      "revenue_unit": "TWD trillion",
+      "revenue": [
+        6.88,
+        7.69,
+        8.53
+      ],
+      "normalized_ebit_margin": [
+        0.5,
+        0.56,
+        0.59
+      ],
+      "tax": [
+        0.18,
+        0.17,
+        0.165
+      ],
+      "cash_capex_to_sales": [
+        0.36,
+        0.32,
+        0.3
+      ],
+      "depreciation_to_sales": [
+        0.17,
+        0.15,
+        0.14
+      ],
+      "incremental_nwc_to_incremental_sales": [
+        0.1,
+        0.08,
+        0.06
+      ],
+      "discount_rate": [
+        0.1,
+        0.09,
+        0.08
+      ],
+      "terminal_growth": [
+        0.025,
+        0.03,
+        0.035
+      ],
+      "terminal_roic": [
+        0.18,
+        0.23,
+        0.28
+      ],
+      "normalized_pe": [
+        18,
+        23,
+        28
+      ],
+      "rationale": "二手CY2027收入6.879–8.534TWD trillion，均值7.691；一手Q3经营利润率58.7%、Q4指引56.5–58.5%，熊情景测试正常化至50%。9个月现金PPE资本开支33.1%收入，折旧14.8%，不可把折旧当全部维持capex。",
+      "methods": [
+        "台股每普通股正常化EPS×研究倍数，再以每ADS五普通股及统一汇率翻译成美元；剔除VIS处置/重估收益，禁止把ADR溢价当内在价值",
+        "台币收入与现金再投资驱动FCFF DCF：资本开支/折旧/补助分开，经营利润率跨周期正常化，净债含流动部分；最后统一换算ADS美元"
+      ],
+      "classification": "research_sensitivity_not_price_calibrated",
+      "scenario_order": [
+        "bear",
+        "base",
+        "bull"
+      ],
+      "nopat_in_revenue_unit": [
+        2.8208,
+        3.5743120000000004,
+        4.202304499999999
+      ],
+      "terminal_reinvestment_fraction": [
+        0.1388888888888889,
+        0.13043478260869565,
+        0.125
+      ],
+      "note": "NOPAT是经营参数核算，不是目标价；PE适用净利润而非NOPAT，须另桥接利息、非经营资产与资本索偿。"
+    }
+  },
+  "model_constraints": {
+    "all_parameters_are_research_assumptions": true,
+    "no_fair_value_or_valuation_classification_produced": true,
+    "perimeter": "LITE FY2028 = year ending June 2028 standalone counterfactual; MRVL FY2028 = year ending Jan 2028; TSM CY2027. Do not sum unmatched fiscal periods. Successful deal requires calendarized cash flows before/after actual close.",
+    "probability": "Do not infer success probability from market spread; use p=0,0.5,1 sensitivity labels, not estimated probabilities.",
+    "linkage": "At the same successful-close date V_LITE = 4.5 * V_combined_MRVL (common shares). Before close use separately discounted success/failure cash-flow branches; no perpetual independence without explicitly labeling failed-deal counterfactual.",
+    "shares": "Combined diluted shares = MRVL old common + preferred equivalents + already-granted equity/contingent/warrant dilution + 4.5*(LITE common + preferred equivalents + already-granted equity/convertible premium dilution). Do not add those again to a diluted share starting point.",
+    "convertible": "For principal-cash settlement subtract debt principal in EV-to-equity bridge and add only above-principal stock-settled conversion value, net of capped-call benefit if substantiated. Alternative full-conversion equity model removes converted debt. No double subtraction.",
+    "warrants": "For intrinsic-value sensitivity, gross n shares must add n*K exercise proceeds; treasury-stock proxy n*max(1-K/V,0) is an approximation requiring vesting checks. V is scenario intrinsic value, not current trading price. 58.970907m warrants are conditional and not all automatically diluted.",
+    "mrvl_contingent": "Either deduct fair-value liability or scenario cash+shares (up to 233m cash and 22.4m shares), never both. If using fair value, separate associated cash-settled forward asset. S-4/formal close cap table still required.",
+    "sbc": "Normalize genuinely accelerated recognition separately; retain recurring compensation economic cost. Existing granted dilution and future compensation policy differ. Avoid expensing future SBC and adding same hypothetical issuance again without equivalent repurchase/financing treatment.",
+    "tsm_cash": "Cash plus eligible investments must deduct current debt, operating liquidity reserve, and appropriate noncontrolling claims. Do not add cash on top of PE that already capitalizes interest income without adjustment.",
+    "terminal": "Explicit operating forecasts must fade to mature growth; terminal reinvestment = g/ROIC, FCFF = NOPAT*(1-g/ROIC). Do not assume growth with zero reinvestment. The coordinator owns the unified 10-year rolling-NTM model and EV/EBIT cross-check; these are evidence-based parameter ranges only."
+  },
+  "unresolved_evidence": [
+    "LITE各系列债券make-whole表、交割时转换通知及封顶看涨结算价未完整核准，故不输出精确交割稀释数。完整合并协议已核准，足以确认4.5比率与承接关系。",
+    "MRVL 58.970907m、206.58美元认股权的全部分期归属条件未在本次资料闭环；协议证明其存在，不把全部直接视为当期稀释。",
+    "MRVL汽车以太网处置收益1.8304bn由SEC companyfacts的10-K条目核准；本地未找到该年度10-K原文税务附注，不对处置税后收益给伪精确单点。",
+    "TSM Q3完整合并报表已核准。全年资本开支口头指引未从现有文字附件核准；不以董事会单次批准额度冒充全年实际资本支出。",
+    "Yahoo forward EPS可能为调整后EPS；TWD收入/美元ADS EPS混币已由一手收入EPS验证。所有分析师预测只作二手边界，不视为公司承诺。",
+    "正式S-4、未公开交易披露附表与交割净债/期权奖励表尚不足，条件模型必须保留未决项。"
+  ]
+}

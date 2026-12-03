@@ -1,0 +1,429 @@
+{
+ "script": "src/cc14/study/vol_study.py",
+ "generated_at": "2026-09-28T14:44:12+00:00",
+ "python": "3.12.0",
+ "numpy": "2.4.2",
+ "pandas": "2.3.3",
+ "params": {
+  "sample_start": "2018-01-01",
+  "eval": [
+   "2020-01-01",
+   "2026-08-31"
+  ],
+  "horizons": [
+   21,
+   42
+  ],
+  "ewma_lambda": 0.94,
+  "garch_min_obs": 500,
+  "f5_fe_min_rows": 126,
+  "f5_fe_own_min": 22,
+  "f5_analog_set": [
+   "NBIS",
+   "CRWV",
+   "TEM"
+  ],
+  "f5_analog_targets": [
+   "CBRS",
+   "NBIS",
+   "TEM",
+   "CRWV"
+  ],
+  "f7_pct": [
+   1.0,
+   99.0
+  ],
+  "event_lookahead_days": 30,
+  "target_min_frac": 0.75,
+  "n_boot": 2000,
+  "seed": 20260928,
+  "f7_rel_gain": 0.05,
+  "f7_p": 0.05,
+  "xi_h_grid": [
+   10,
+   15,
+   20,
+   25,
+   30,
+   35,
+   40,
+   45,
+   50
+  ],
+  "xi_entry_lag": 63,
+  "asof": "2026-09-25",
+  "f5_f7_fit_date_for_asof": "2026-08-31",
+  "iv30_spot": "close_raw(ASOF)",
+  "iv30_forward": "parity",
+  "par_band": 0.1,
+  "par_max_dev": 0.02,
+  "s_dev_warn": 0.005,
+  "log_bias_correction": "duan_smearing (v0.3); before = exp(0.5*s2) (v0.2)",
+  "xi_pit_mean": "expanding mean of diffusion returns through t (window start), min obs",
+  "xi_pit_min_obs": 63,
+  "bias_min_obs": 21,
+  "bias_flag": 1.1
+ },
+ "cc14_dolthub_complete": true,
+ "iv_tickers": [
+  "ADI",
+  "AMAT",
+  "AMD",
+  "AVGO",
+  "ENTG",
+  "FORM",
+  "GOOGL",
+  "INTC",
+  "KLAC",
+  "LITE",
+  "LRCX",
+  "MCHP",
+  "MRVL",
+  "MU",
+  "MXL",
+  "NVDA",
+  "NXPI",
+  "ON",
+  "QCOM",
+  "TSM",
+  "TXN",
+  "WDC"
+ ],
+ "dolthub_alignment": {
+  "MRVL": {
+   "t": {
+    "mad": 0.09170247789562022,
+    "corr": 0.818032892536044,
+    "n": 61
+   },
+   "t_minus_1": {
+    "mad": 0.08823989324293484,
+    "corr": 0.823253655922441,
+    "n": 61
+   }
+  },
+  "MU": {
+   "t": {
+    "mad": 0.05027043549231059,
+    "corr": 0.9408963980915008,
+    "n": 1184
+   },
+   "t_minus_1": {
+    "mad": 0.0487176930744457,
+    "corr": 0.9453967890355273,
+    "n": 1184
+   }
+  },
+  "INTC": {
+   "t": {
+    "mad": 0.06241623366095567,
+    "corr": 0.91681901802402,
+    "n": 1188
+   },
+   "t_minus_1": {
+    "mad": 0.06080425533710633,
+    "corr": 0.921677651575893,
+    "n": 1188
+   }
+  },
+  "LITE": {
+   "t": {
+    "mad": 0.06417615807988336,
+    "corr": 0.9433275806708593,
+    "n": 1190
+   },
+   "t_minus_1": {
+    "mad": 0.061786780890290716,
+    "corr": 0.9466883509850763,
+    "n": 1190
+   }
+  },
+  "NVDA": {
+   "t": {
+    "mad": 0.04617861461702032,
+    "corr": 0.9232536407111482,
+    "n": 1189
+   },
+   "t_minus_1": {
+    "mad": 0.04519317857074499,
+    "corr": 0.9283164529563264,
+    "n": 1189
+   }
+  },
+  "GOOGL": {
+   "t": {
+    "mad": 0.0341220101657578,
+    "corr": 0.895607418487692,
+    "n": 1187
+   },
+   "t_minus_1": {
+    "mad": 0.033191909732049336,
+    "corr": 0.9024954431984749,
+    "n": 1187
+   }
+  },
+  "TSM": {
+   "t": {
+    "mad": 0.06232564803718062,
+    "corr": 0.8588644702854102,
+    "n": 138
+   },
+   "t_minus_1": {
+    "mad": 0.05937288373444421,
+    "corr": 0.8745531829356921,
+    "n": 138
+   }
+  },
+  "AMD": {
+   "t": {
+    "mad": 0.05797221937993387,
+    "corr": 0.8904206427990699,
+    "n": 1190
+   },
+   "t_minus_1": {
+    "mad": 0.055089228494788124,
+    "corr": 0.9000857033251826,
+    "n": 1190
+   }
+  },
+  "QCOM": {
+   "t": {
+    "mad": 0.04478527334408244,
+    "corr": 0.9310145420250785,
+    "n": 1186
+   },
+   "t_minus_1": {
+    "mad": 0.0421625029572022,
+    "corr": 0.9407735714695785,
+    "n": 1186
+   }
+  },
+  "TXN": {
+   "t": {
+    "mad": 0.03660535814057241,
+    "corr": 0.9201388678430691,
+    "n": 1186
+   },
+   "t_minus_1": {
+    "mad": 0.03520031499341639,
+    "corr": 0.9246826541271305,
+    "n": 1186
+   }
+  },
+  "AVGO": {
+   "t": {
+    "mad": 0.05041770807402332,
+    "corr": 0.9086304060616295,
+    "n": 1189
+   },
+   "t_minus_1": {
+    "mad": 0.04911716374393608,
+    "corr": 0.9132737149943844,
+    "n": 1189
+   }
+  },
+  "AMAT": {
+   "t": {
+    "mad": 0.047914297445470745,
+    "corr": 0.9224098819655757,
+    "n": 1191
+   },
+   "t_minus_1": {
+    "mad": 0.045970881649613826,
+    "corr": 0.930740821040825,
+    "n": 1191
+   }
+  },
+  "LRCX": {
+   "t": {
+    "mad": 0.04470361195750859,
+    "corr": 0.9405833240984627,
+    "n": 1188
+   },
+   "t_minus_1": {
+    "mad": 0.04350426829235248,
+    "corr": 0.9457863968603755,
+    "n": 1188
+   }
+  },
+  "KLAC": {
+   "t": {
+    "mad": 0.04634954257846461,
+    "corr": 0.933461429503517,
+    "n": 1188
+   },
+   "t_minus_1": {
+    "mad": 0.044615020106480295,
+    "corr": 0.9387975920506257,
+    "n": 1188
+   }
+  },
+  "ADI": {
+   "t": {
+    "mad": 0.03508471835765514,
+    "corr": 0.9200029749659928,
+    "n": 1191
+   },
+   "t_minus_1": {
+    "mad": 0.033558153697681684,
+    "corr": 0.9280027203829275,
+    "n": 1191
+   }
+  },
+  "MCHP": {
+   "t": {
+    "mad": 0.04618644655570157,
+    "corr": 0.9306183237307715,
+    "n": 1188
+   },
+   "t_minus_1": {
+    "mad": 0.044792803710187436,
+    "corr": 0.9366824742754848,
+    "n": 1188
+   }
+  },
+  "ON": {
+   "t": {
+    "mad": 0.057401021450173575,
+    "corr": 0.8802220913396691,
+    "n": 820
+   },
+   "t_minus_1": {
+    "mad": 0.05612769075887455,
+    "corr": 0.8886208035765685,
+    "n": 820
+   }
+  },
+  "NXPI": {
+   "t": {
+    "mad": 0.04098314523140979,
+    "corr": 0.894386649637343,
+    "n": 999
+   },
+   "t_minus_1": {
+    "mad": 0.03977584662104753,
+    "corr": 0.8996722221243909,
+    "n": 999
+   }
+  },
+  "FORM": {
+   "t": {
+    "mad": 0.06439935344054004,
+    "corr": 0.9055668345407567,
+    "n": 1189
+   },
+   "t_minus_1": {
+    "mad": 0.06297890123344896,
+    "corr": 0.9138396446917343,
+    "n": 1189
+   }
+  },
+  "WDC": {
+   "t": {
+    "mad": 0.054388915915039734,
+    "corr": 0.9401074271667922,
+    "n": 1186
+   },
+   "t_minus_1": {
+    "mad": 0.052109310729300466,
+    "corr": 0.9459259283178832,
+    "n": 1186
+   }
+  },
+  "MXL": {
+   "t": {
+    "mad": 0.0888991018424258,
+    "corr": 0.908979265256405,
+    "n": 1184
+   },
+   "t_minus_1": {
+    "mad": 0.083948509394722,
+    "corr": 0.9174466651896027,
+    "n": 1184
+   }
+  },
+  "ENTG": {
+   "t": {
+    "mad": 0.07170583641879803,
+    "corr": 0.8636771786742516,
+    "n": 370
+   },
+   "t_minus_1": {
+    "mad": 0.06968716825562446,
+    "corr": 0.8714514417487839,
+    "n": 370
+   }
+  },
+  "_summary": {
+   "n_names": 22,
+   "n_names_t_minus_1_closer": 22
+  }
+ },
+ "inputs": {
+  "data/cc14/prices_daily.csv": "5e12830acb6658db5f22c1cd8eadcc611473db1ca6a8999518411ce98e10bfc5",
+  "data/cc14/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55",
+  "data/cc14/ticker_meta.csv": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c",
+  "data/cc14/earnings_dates.csv": "7e05bc71fae7cc3f31566b7cee09ed6464862f3bfd8c0273ba796f4c81fe0ae3",
+  "data/cc14/dividends.csv": "851d66fc029d295128ea3121f8277ee251324b94f470e8a09a227e6121808089",
+  "data/aux/dtb3_daily.csv": "1f156b45bfe9ff1279542015b82ce016ff3e6cc9bdc8570c17a5410e1e7d210f",
+  "data/options/iv_history/raw/dolthub/volatility_history_MRVL.csv": "5470c0706aa2217bf9e3ca15415f5be5a29d8b96904291316aa4061a4488ea5a",
+  "data/options/iv_history/raw/dolthub/volatility_history_MU.csv": "cb937e2beba27e04de9b5dab0ac217d7236b83573efd710496ebc19bfe2c4a01",
+  "data/options/iv_history/raw/dolthub/volatility_history_INTC.csv": "545a2840c2ef173d8c5f6a72cef8964fa2e31e0afc28f6caf013f984f7cb5ef0",
+  "data/options/iv_history/raw/dolthub/volatility_history_LITE.csv": "ac03608b9589bdd9e37dba068642063f6b2a401b40731f13e251d792cc57ddcf",
+  "data/options/iv_history/raw/dolthub/volatility_history_NVDA.csv": "d5e1c5a0ae01ae15543342839f84645bdc890fef11c15853565e18e3af4ebbaf",
+  "data/options/iv_history/raw/dolthub/volatility_history_GOOGL.csv": "7cd5645bea3b366f06ca8ea00102f44b2cf2163091b18754fdccdc62f61189f3",
+  "data/options/iv_history/raw/dolthub/volatility_history_TSM.csv": "2cb6269e685796509e8c97b20ad8ae08ccb4754d17e08be3ad42e29c28bdcc48",
+  "data/options/iv_history/raw/dolthub/volatility_history_AMD.csv": "ac5ef898e8bfca2c59377b77e819e5dd325f5a6af9729cb60c55123e96e4bae6",
+  "data/options/iv_history/raw/dolthub/volatility_history_QCOM.csv": "74ad6be77c3316790a160a84c1cded6e5f5a056a1d8f046d68a537892dd99040",
+  "data/options/iv_history/raw/dolthub/volatility_history_TXN.csv": "c44a6d48448b5877c4a82a14c1c2fbbac88d1f62fd2542b7d6f3a15b642604ca",
+  "data/options/iv_history/raw/dolthub/volatility_history_AVGO.csv": "821293cf609b7247e16277ae7c61690c26ecddc15ab6a41f53350118f499edd4",
+  "data/options/iv_history/raw/dolthub/volatility_history_AMAT.csv": "c2a43382d0b2be8f77b53ca3780699c8ffc51dfd6d42ab0d92e32788d89f42ad",
+  "data/options/iv_history/raw/dolthub/volatility_history_LRCX.csv": "62c47fb34b108853e2dabbb3a124117ae7e4abdcf17b2543b794d9538866e22f",
+  "data/options/iv_history/raw/dolthub/volatility_history_KLAC.csv": "829112e535dc7bde8b8466f6475498211ea2cc7219d7fc45e7d8f0163318e21f",
+  "data/options/iv_history/raw/dolthub/volatility_history_ADI.csv": "ea7d8e6ddf5c398bc895baea2a16081e64f9cc5ad055a85fb623ac4d28c054be",
+  "data/options/iv_history/raw/dolthub/volatility_history_MCHP.csv": "fd9b2f942691304695d7c4e173f58016f26696f2bba66edcfed3e0f376df04d4",
+  "data/options/iv_history/raw/dolthub/volatility_history_ON.csv": "5cd600d9254bb7bb4f868795d8a314cffdba3c1628115f3b93b950ff85582155",
+  "data/options/iv_history/raw/dolthub/volatility_history_NXPI.csv": "6d35de60f9050cbe4cb3702978102c32abe97382e432ebc667443b06243328f3",
+  "data/cc14/raw/dolthub/volatility_history_FORM.csv": "fc39ed3eb60f1ac73a7ccc68bbf024709a1572593f58ee970ce23658d961a7e0",
+  "data/cc14/raw/dolthub/volatility_history_WDC.csv": "803d15c4be2bfe8bbaaddec24fab0e23edb18ad9732f598d0c6bd786d8d22985",
+  "data/cc14/raw/dolthub/volatility_history_MXL.csv": "715e5e2b5d95bd8e0b7d7a36c06ea6f6febb64f10ac123885986f91dc9d4f927",
+  "data/cc14/raw/dolthub/volatility_history_ENTG.csv": "e8ebfe475139f8b5fc0ba9769d01f6cf4fb5077a2bd94015e3552135393c3b6c",
+  "data/cc14/chains/2026-09-25/BE.parquet": "d8b5d34038d501e5be7001510c4c27422ece91c4fed8ee0960cd50202e12f91f",
+  "data/cc14/chains/2026-09-25/TEM.parquet": "ab094ee415146922181b3586dfe668cf2b084408de1ba7c369a2388e506df805",
+  "data/cc14/chains/2026-09-25/AXTI.parquet": "dac709af003ace73a1aa9a86d1f4d1f2bac626f8e066da5f99fccff9bfe03986",
+  "data/cc14/chains/2026-09-25/FORM.parquet": "f89bd57aab439dd4a154611c97ef0a600fc27a795db05a8d09d0efd8c05734bb",
+  "data/cc14/chains/2026-09-25/WDC.parquet": "e03e7efd6f594000943d7d366bb18c7d5b2fb3249d6be288ad97d3f073d14b93",
+  "data/cc14/chains/2026-09-25/ENTG.parquet": "f0aa39e04311c231bc8fad2bad96c52903fe7d543f165e0adad57a775b2c48ea",
+  "data/cc14/chains/2026-09-25/MRVL.parquet": "cf2457bb4cc5a6f967380ab2d250e368602ae6c9c8c8c2bf5afe5e79e53480f7",
+  "data/cc14/chains/2026-09-25/MXL.parquet": "f5968c2a0b1be2f33d90818d023d1d5c04649c6820324e419f4914b27bc7c968",
+  "data/options/chains/MU_2026-09-27.parquet": "08fe9b7c041a4779b3476feb7dac9297e959e1c030d218d755050439f61c80e3",
+  "data/forward/2026-09-25/cboe/chains/HBM.parquet": "e69899c0e7af0dc0b49da40f6476ce03d4e35c7f804ba92a6219260429d09580",
+  "data/options/chains/INTC_2026-09-27.parquet": "27b1e579d051b12abc0f5be7932090bd32a97f68ddeb4ce79b225816c5ed942e",
+  "data/options/chains/NBIS_2026-09-27.parquet": "be638409724a9db20a6c6978fc2012dfb90cab0d3881639282f792134aea0010",
+  "data/options/chains/LITE_2026-09-27.parquet": "57bc5b2c2784f5d7921f21c2cb564062732f48bd6f6db1f443d09c77085204ff",
+  "data/options/chains/CBRS_2026-09-27.parquet": "e2183c0e42e9afa10e8347af30ddb4d62bf33c1938db7a80ac67b8c5e9237f72",
+  "src/cc14/model/common.py": "b40dde7d34ff99bd3df9a0c8ccff76ea7706bb47ebcfe9ba99a037cb4ff18067",
+  "src/cc14/model/core.py": "c1c6eee161b6236b30a01663e2bcc0b867b537a72821451ef17ee2cf9cc5ca04",
+  "src/cc14/model/vol.py": "eb3c1489614ac160b46760db66e436757f5107e6088481218adbf841eacc54c5",
+  "src/cc14/model/xi.py": "93fda066e752172f28501fce2bb2a46a1b207e5db64c1c823f647ac9f7f378ae",
+  "src/cc14/study/vol_study.py": "a3a3493fbb193468e37c79977ca5260d549ac19a235afdb8f9316a0862f3d2db"
+ },
+ "runtime_s": 194.4,
+ "outputs": {
+  "research/cc14/vol/forecast_eval_pooled.csv": "f89ecad6c532d39132960341e119b525b9f36e065c2ec2783f78b25461c37e36",
+  "research/cc14/vol/forecast_eval_by_name.csv": "0adfe27fa5ef254a9574ceb44473f861cdc0e84da78352f6eaa18bc9e43a03c9",
+  "research/cc14/vol/dm_tests.csv": "02488653b1d8299e63bc146c9a9084eedfda3926701dd502b930ea3be45881cb",
+  "research/cc14/vol/selection.json": "be7181f678bdaae63aed46d2f80a2ea001962e727c51b45b5efb361d581dca61",
+  "research/cc14/vol/sigma_current.csv": "262a160061bc72736b155edb8aa3e3a32b8139e1e29ab1de85d854db42cd73ac",
+  "research/cc14/vol/vrp_history.csv": "8c8ef62db1c5b4f01eac09eaadfbe4035a29cddd728fed38b29aa0f4facd9630",
+  "research/cc14/vol/xi_summary.csv": "934c9f35e028345a97875e406c5452db834c45340e6ef5a1ba5dd132d623472f",
+  "research/cc14/vol/f5_fe_rule_check.csv": "a87601856f5e44a8f8c1e1a9c570a627a76d8fc1ecc9936303ea634b12a6f386",
+  "research/cc14/vol/smearing_revision.csv": "b928ae95091c9815f7fbb8fddd6fe782ff6e2ca4e3b4cea612fcbc90b0525f0e",
+  "research/cc14/vol/bias_by_name_period.csv": "5365f301f9f7b1223413ad3064a63a155e94071db5080d56f4f150c31324496c",
+  "research/cc14/vol/smear_factors.csv": "2bca4c4599f10a6de8869bf43c946db324d45fdfb4752d8ea8f18e0e2e098dae",
+  "data/cc14/model/vol_forecasts.parquet": "9bec5fa4cfd7ffcc4c2150b7f57a69ffba1c100f13f6b1f5bab2df8118d85fb4",
+  "data/cc14/model/vol_fit_params.csv": "e4935fb8315c005a81b19d9c11f8dda7e838be894c3bb8b715163eea8d8b9aab",
+  "data/cc14/model/xi_pool.parquet": "8b3f1d03a4941eca96d86ac4db7d72b065070f58adf5be2c2c1acaf8311d6c6c",
+  "research/cc14/vol/VOL_STUDY.md": "c425e376d5ec6ab48966af111448fa6801fa9d9cc82990ecdb5f8b29b943a68e"
+ }
+}

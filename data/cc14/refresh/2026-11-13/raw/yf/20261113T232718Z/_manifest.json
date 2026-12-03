@@ -1,0 +1,268 @@
+{
+ "schema": "cc14-sell-yf-raw/1",
+ "source": "Yahoo Finance 非官方接口，经 yfinance 库",
+ "yfinance_version": "1.2.0",
+ "http_client_note": "yfinance 库默认会话：yfinance 1.x 用 curl_cffi 以 Chrome 浏览器指纹（impersonate='chrome'）访问 Yahoo 非官方接口，本项目没有另设 User-Agent，与 src/cc14/data/fetch_prices.py 的既有用法相同；是否符合数据源规定待法务确认",
+ "request": {
+  "start": "2016-01-01",
+  "end_exclusive": "2026-11-15",
+  "auto_adjust": false,
+  "actions": true,
+  "back_adjust": false,
+  "repair": false,
+  "interval": "1d"
+ },
+ "started_at_utc": "2026-11-13T23:27:18+00:00",
+ "files": {
+  "BE": {
+   "csv": "BE.csv",
+   "rows": 2089,
+   "first": "2018-07-25",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:27:21+00:00",
+   "sha256": "20f081a5dd16e944d8896d2b581531e81d933a91d1883417c35f346806ef7635"
+  },
+  "TEM": {
+   "csv": "TEM.csv",
+   "rows": 607,
+   "first": "2024-06-14",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:27:24+00:00",
+   "sha256": "5bf153d9852287b7b1040d9071a226dc80bff66940c926824200aba15d97b20f"
+  },
+  "AXTI": {
+   "csv": "AXTI.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:27:28+00:00",
+   "sha256": "5791cde4029e2e67a31f111244daefdd83ba83514f93f45689f10b6f76eea655"
+  },
+  "FORM": {
+   "csv": "FORM.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:27:31+00:00",
+   "sha256": "ca247dcfc95f64136ca6422ca5c9423cc51056a0e502f9d935ab65f9942ff15c"
+  },
+  "WDC": {
+   "csv": "WDC.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:27:35+00:00",
+   "sha256": "9c12547f6ac969d459bb2d2c019a974c448569d9942a6a4de96270134ef23e78"
+  },
+  "ENTG": {
+   "csv": "ENTG.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:27:38+00:00",
+   "sha256": "7749a615f23eede915a66c2ec26e9785770c07afd4785f1e5d2977bbe2e3cd6b"
+  },
+  "MRVL": {
+   "csv": "MRVL.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:27:41+00:00",
+   "sha256": "473dc3449e2ad8c175ef2706369b86cba3136cb5a2f4150b33f7e6ff18942256"
+  },
+  "MXL": {
+   "csv": "MXL.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:27:45+00:00",
+   "sha256": "a7f068c0dfe1df268181f95a1b1ca5806af0c361f4bbd2d82e47c40e4da8d958"
+  },
+  "MU": {
+   "csv": "MU.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:27:48+00:00",
+   "sha256": "9c68fdcc710307ac1af7fd5f9087390d25a8f8e07109511ab06484d03cd3eca9"
+  },
+  "HBM": {
+   "csv": "HBM.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:27:52+00:00",
+   "sha256": "4a7b679153e148a83342c566d166c0a3fcb9dc5e2c6eac452fdc91706ece93cb"
+  },
+  "INTC": {
+   "csv": "INTC.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:27:55+00:00",
+   "sha256": "0049a589ef7aec6685544cf5a8cb439ba83f715f23c8a4c2e91c6505223bec42"
+  },
+  "NBIS": {
+   "csv": "NBIS.csv",
+   "rows": 519,
+   "first": "2024-10-21",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:27:58+00:00",
+   "sha256": "ed0d671f444aa37d7ba3d4d504012a1288f02efaa2ffc4d5db80b61b85cc5d94"
+  },
+  "LITE": {
+   "csv": "LITE.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:01+00:00",
+   "sha256": "9da9997354e98d148b26c2435d0f49b7c2bc33c7d31fd169c9cba717cdd11112"
+  },
+  "CBRS": {
+   "csv": "CBRS.csv",
+   "rows": 128,
+   "first": "2026-05-14",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:04+00:00",
+   "sha256": "6a5b50f0315b272a2f3a921a6fa79982b0ec2fee1aac30d341453c1c397f37e5"
+  },
+  "TSM": {
+   "csv": "TSM.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:07+00:00",
+   "sha256": "fcf111293e68a8cadfb71e54bca6efd0331d07fbb1d14e050399ecf4fc5a981a"
+  },
+  "NVDA": {
+   "csv": "NVDA.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:11+00:00",
+   "sha256": "88786a655285568e61d258abb6c3f5bff9a4530cc9f2edf9516330360cc4d9c8"
+  },
+  "GOOGL": {
+   "csv": "GOOGL.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:14+00:00",
+   "sha256": "07cef0d5dbb37dbda8f9a4e18585b68e0d5846a8653ce8bbce4da5ecbf199c5d"
+  },
+  "CRWV": {
+   "csv": "CRWV.csv",
+   "rows": 411,
+   "first": "2025-03-28",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:18+00:00",
+   "sha256": "4d7de74718fe690b342391762b6f82f4b8a34e30db0215afa56d7f9e88562a17"
+  },
+  "AMD": {
+   "csv": "AMD.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:21+00:00",
+   "sha256": "64559a3dd419ead9d1ca1467f63a770e0d806bc51b5d32bf8ab7fc3eeb4df59a"
+  },
+  "QCOM": {
+   "csv": "QCOM.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:25+00:00",
+   "sha256": "c4b0819c9fc7ccca3f1a5d096a4a15d7f15f1ee258cdb357448da810d87e7d24"
+  },
+  "TXN": {
+   "csv": "TXN.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:28+00:00",
+   "sha256": "56f1abdd06df622f9d7f2e24e70f2058b029f2600f6a430354dd5d82026e5314"
+  },
+  "AVGO": {
+   "csv": "AVGO.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:31+00:00",
+   "sha256": "ca76b2be12abd9fe933133f660861081fcd25586352202be18eb5a98988f5f99"
+  },
+  "AMAT": {
+   "csv": "AMAT.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:35+00:00",
+   "sha256": "60e34d0450dee36c5d78e1c7a996d9b208f83eb4dfe7e1558bfead67ee164144"
+  },
+  "LRCX": {
+   "csv": "LRCX.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:38+00:00",
+   "sha256": "949ab4c0f0285b24a4145f5e50291eb9f812597ee4b1fb8b138ebd608658be29"
+  },
+  "KLAC": {
+   "csv": "KLAC.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:42+00:00",
+   "sha256": "967fe7b9df3c0f4e1ad3bc3f4bdb11b282f5e321b1d52037a0520a8642a7caae"
+  },
+  "ADI": {
+   "csv": "ADI.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:45+00:00",
+   "sha256": "36402a4a5d848809c0f5af0b0e4f46949a8d33e3717586775b175881e0065fbd"
+  },
+  "MCHP": {
+   "csv": "MCHP.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:49+00:00",
+   "sha256": "8fe2d9ca2d1f36cd989a5ac0b5bebf7ba3ff5e894af9d7a94ca0ffaa5511d5d5"
+  },
+  "ON": {
+   "csv": "ON.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:52+00:00",
+   "sha256": "5d98a24dfddc7f719cd5dff8c5d5742195bee5aacee5ac60216ddb966bcc73d2"
+  },
+  "NXPI": {
+   "csv": "NXPI.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:55+00:00",
+   "sha256": "084bf589fc96349f38517f4c3d3b4299aee7c64ad37955d2f6f3807f356dd582"
+  },
+  "SPY": {
+   "csv": "SPY.csv",
+   "rows": 2733,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:28:59+00:00",
+   "sha256": "ad2610d913ebfa7624b330f6438a4575822b177777c97e2bea0c09fd56598d2d"
+  },
+  "^IRX": {
+   "csv": "_IRX.csv",
+   "rows": 2732,
+   "first": "2016-01-04",
+   "last": "2026-11-13",
+   "fetched_at_utc": "2026-11-13T23:29:02+00:00",
+   "sha256": "6e3602362be1b9822722270afbb336c050b926e0a1ddad3c82d24dd5fa2151ce"
+  }
+ },
+ "complete": true,
+ "finished_at_utc": "2026-11-13T23:29:04+00:00"
+}

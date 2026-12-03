@@ -1,0 +1,189 @@
+{
+ "asof": "2026-09-25",
+ "fetched_at_utc": "2026-09-28T10:06:05+00:00",
+ "fetched_at_et": "2026-09-28T06:06:05-04:00",
+ "source": "Cboe delayed quotes (cdn.cboe.com)",
+ "tickers": {
+  "BE": {
+   "status": "ok",
+   "rows": 2300,
+   "calls": 1150,
+   "roots_seen": {
+    "BE": 2300
+   },
+   "underlying_fields": {
+    "current_price": 278.04,
+    "close": 288.7,
+    "prev_day_close": 288.7,
+    "open": 269.0,
+    "high": 292.72,
+    "low": 264.014,
+    "iv30": 81.92,
+    "last_trade_time": "2026-09-25T15:59:59"
+   },
+   "expiries": 20,
+   "underlying_price": 288.7,
+   "quote_time": "2026-09-28 10:05:00",
+   "underlying_current_price": 278.04
+  },
+  "TEM": {
+   "status": "ok",
+   "rows": 1110,
+   "calls": 555,
+   "roots_seen": {
+    "TEM": 1110
+   },
+   "underlying_fields": {
+    "current_price": 84.57,
+    "close": 85.01,
+    "prev_day_close": 85.01,
+    "open": 83.615,
+    "high": 85.46,
+    "low": 80.31,
+    "iv30": 79.432,
+    "last_trade_time": "2026-09-25T15:59:59"
+   },
+   "expiries": 18,
+   "underlying_price": 85.01,
+   "quote_time": "2026-09-27 00:57:05",
+   "underlying_current_price": 84.57
+  },
+  "AXTI": {
+   "status": "ok",
+   "rows": 1154,
+   "calls": 577,
+   "roots_seen": {
+    "AXTI": 1154
+   },
+   "underlying_fields": {
+    "current_price": 75.61,
+    "close": 78.94,
+    "prev_day_close": 78.94,
+    "open": 77.58,
+    "high": 80.435,
+    "low": 75.0,
+    "iv30": 114.697,
+    "last_trade_time": "2026-09-25T15:59:59"
+   },
+   "expiries": 14,
+   "underlying_price": 78.94,
+   "quote_time": "2026-09-28 10:03:15",
+   "underlying_current_price": 75.61
+  },
+  "FORM": {
+   "status": "ok",
+   "rows": 366,
+   "calls": 183,
+   "roots_seen": {
+    "FORM": 366
+   },
+   "underlying_fields": {
+    "current_price": 129.5,
+    "close": 129.69,
+    "prev_day_close": 129.69,
+    "open": 130.85,
+    "high": 133.06,
+    "low": 128.2163,
+    "iv30": 72.707,
+    "last_trade_time": "2026-09-25T15:59:59"
+   },
+   "expiries": 6,
+   "underlying_price": 129.69,
+   "quote_time": "2026-09-27 10:55:25",
+   "underlying_current_price": 129.5
+  },
+  "WDC": {
+   "status": "ok",
+   "rows": 3294,
+   "calls": 1647,
+   "roots_seen": {
+    "WDC": 3294,
+    "WDC1": 106
+   },
+   "underlying_fields": {
+    "current_price": 442.44,
+    "close": 456.81,
+    "prev_day_close": 456.81,
+    "open": 455.24,
+    "high": 461.98,
+    "low": 447.69,
+    "iv30": 70.262,
+    "last_trade_time": "2026-09-25T15:59:59"
+   },
+   "expiries": 17,
+   "underlying_price": 456.81,
+   "quote_time": "2026-09-28 09:31:28",
+   "underlying_current_price": 442.44
+  },
+  "ENTG": {
+   "status": "ok",
+   "rows": 674,
+   "calls": 337,
+   "roots_seen": {
+    "ENTG": 674
+   },
+   "underlying_fields": {
+    "current_price": 152.37,
+    "close": 151.89,
+    "prev_day_close": 151.89,
+    "open": 149.15,
+    "high": 153.6,
+    "low": 148.0,
+    "iv30": 63.803,
+    "last_trade_time": "2026-09-25T15:59:59"
+   },
+   "expiries": 9,
+   "underlying_price": 151.89,
+   "quote_time": "2026-09-28 08:13:49",
+   "underlying_current_price": 152.37
+  },
+  "MRVL": {
+   "status": "ok",
+   "rows": 2276,
+   "calls": 1138,
+   "roots_seen": {
+    "MRVL": 2276
+   },
+   "underlying_fields": {
+    "current_price": 253.0,
+    "close": 261.935,
+    "prev_day_close": 261.93,
+    "open": 263.6,
+    "high": 267.4799,
+    "low": 257.431,
+    "iv30": 64.27,
+    "last_trade_time": "2026-09-25T15:59:59"
+   },
+   "expiries": 20,
+   "underlying_price": 261.935,
+   "quote_time": "2026-09-28 09:25:38",
+   "underlying_current_price": 253.0
+  },
+  "MXL": {
+   "status": "ok",
+   "rows": 530,
+   "calls": 265,
+   "roots_seen": {
+    "MXL": 530
+   },
+   "underlying_fields": {
+    "current_price": 89.25,
+    "close": 93.84,
+    "prev_day_close": 93.84,
+    "open": 87.59,
+    "high": 96.22,
+    "low": 85.6097,
+    "iv30": 100.584,
+    "last_trade_time": "2026-09-25T15:59:59"
+   },
+   "expiries": 9,
+   "underlying_price": 93.84,
+   "quote_time": "2026-09-28 10:01:39",
+   "underlying_current_price": 89.25
+  }
+ },
+ "rebuilt_from_raw": {
+  "at_utc": "2026-09-28T14:11:39+00:00",
+  "reason": "underlying_price 由 current_price（盘前/盘后最新成交）改为 ASOF 收盘（close 字段）"
+ }
+}

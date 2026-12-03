@@ -1,0 +1,398 @@
+{
+ "asof": "2026-10-09",
+ "fetched_at_utc": "2026-10-10T06:29:13+00:00",
+ "fetched_at_et": "2026-10-10T02:29:13-04:00",
+ "source": "Cboe delayed quotes (cdn.cboe.com)",
+ "tickers": {
+  "BE": {
+   "status": "ok",
+   "rows": 2530,
+   "calls": 1265,
+   "roots_seen": {
+    "BE": 2530
+   },
+   "underlying_fields": {
+    "current_price": 279.16,
+    "close": 280.5,
+    "prev_day_close": 280.5,
+    "open": 276.5,
+    "high": 280.5,
+    "low": 271.0,
+    "iv30": 78.299,
+    "last_trade_time": "2026-10-09T16:00:00"
+   },
+   "expiries": 22,
+   "underlying_price": 280.5,
+   "quote_time": "2026-10-10 03:44:07"
+  },
+  "TEM": {
+   "status": "ok",
+   "rows": 1108,
+   "calls": 554,
+   "roots_seen": {
+    "TEM": 1108
+   },
+   "underlying_fields": {
+    "current_price": 71.1858,
+    "close": 70.93,
+    "prev_day_close": 70.93,
+    "open": 70.2,
+    "high": 72.96,
+    "low": 69.2,
+    "iv30": 80.888,
+    "last_trade_time": "2026-10-09T15:59:59"
+   },
+   "expiries": 18,
+   "underlying_price": 70.93,
+   "quote_time": "2026-10-10 23:09:25"
+  },
+  "AXTI": {
+   "status": "ok",
+   "rows": 1334,
+   "calls": 667,
+   "roots_seen": {
+    "AXTI": 1334
+   },
+   "underlying_fields": {
+    "current_price": 68.8,
+    "close": 68.46,
+    "prev_day_close": 71.66,
+    "open": 73.76,
+    "high": 75.49,
+    "low": 68.2,
+    "iv30": 112.677,
+    "last_trade_time": "2026-10-09T15:59:59"
+   },
+   "expiries": 17,
+   "underlying_price": 68.46,
+   "quote_time": "2026-10-10 00:21:58"
+  },
+  "FORM": {
+   "status": "ok",
+   "rows": 400,
+   "calls": 200,
+   "roots_seen": {
+    "FORM": 400
+   },
+   "underlying_fields": {
+    "current_price": 140.2,
+    "close": 139.67,
+    "prev_day_close": 139.67,
+    "open": 140.615,
+    "high": 142.81,
+    "low": 137.68,
+    "iv30": 77.119,
+    "last_trade_time": "2026-10-09T15:59:59"
+   },
+   "expiries": 6,
+   "underlying_price": 139.67,
+   "quote_time": "2026-10-10 23:32:21"
+  },
+  "WDC": {
+   "status": "ok",
+   "rows": 3462,
+   "calls": 1731,
+   "roots_seen": {
+    "WDC": 3462,
+    "WDC1": 106
+   },
+   "underlying_fields": {
+    "current_price": 395.7296,
+    "close": 397.28,
+    "prev_day_close": 397.28,
+    "open": 397.1,
+    "high": 398.28,
+    "low": 386.01,
+    "iv30": 62.064,
+    "last_trade_time": "2026-10-09T15:59:59"
+   },
+   "expiries": 18,
+   "underlying_price": 397.28,
+   "quote_time": "2026-10-10 03:44:08"
+  },
+  "ENTG": {
+   "status": "ok",
+   "rows": 698,
+   "calls": 349,
+   "roots_seen": {
+    "ENTG": 698
+   },
+   "underlying_fields": {
+    "current_price": 165.79,
+    "close": 165.79,
+    "prev_day_close": 162.19,
+    "open": 165.15,
+    "high": 166.165,
+    "low": 159.43,
+    "iv30": 63.568,
+    "last_trade_time": "2026-10-09T15:59:56"
+   },
+   "expiries": 9,
+   "underlying_price": 165.79,
+   "quote_time": "2026-10-09 23:44:17"
+  },
+  "MRVL": {
+   "status": "ok",
+   "rows": 2592,
+   "calls": 1296,
+   "roots_seen": {
+    "MRVL": 2592
+   },
+   "underlying_fields": {
+    "current_price": 274.71,
+    "close": 275.28,
+    "prev_day_close": 275.28,
+    "open": 278.8,
+    "high": 283.78,
+    "low": 267.7025,
+    "iv30": 57.076,
+    "last_trade_time": "2026-10-09T15:59:59"
+   },
+   "expiries": 21,
+   "underlying_price": 275.28,
+   "quote_time": "2026-10-10 03:44:04"
+  },
+  "MXL": {
+   "status": "ok",
+   "rows": 580,
+   "calls": 290,
+   "roots_seen": {
+    "MXL": 580
+   },
+   "underlying_fields": {
+    "current_price": 96.75,
+    "close": 96.16,
+    "prev_day_close": 93.7,
+    "open": 97.09,
+    "high": 101.1999,
+    "low": 91.65,
+    "iv30": 104.051,
+    "last_trade_time": "2026-10-09T15:59:59"
+   },
+   "expiries": 9,
+   "underlying_price": 96.16,
+   "quote_time": "2026-10-10 00:04:27"
+  },
+  "MU": {
+   "status": "ok",
+   "rows": 12398,
+   "calls": 6199,
+   "roots_seen": {
+    "MU": 12398
+   },
+   "underlying_fields": {
+    "current_price": 1028.4979,
+    "close": 1029.0,
+    "prev_day_close": 1029.0,
+    "open": 1053.0,
+    "high": 1054.17,
+    "low": 1017.0,
+    "iv30": 45.18,
+    "last_trade_time": "2026-10-09T15:59:59"
+   },
+   "expiries": 27,
+   "underlying_price": 1029.0,
+   "quote_time": "2026-10-10 03:44:14"
+  },
+  "HBM": {
+   "status": "ok",
+   "rows": 116,
+   "calls": 58,
+   "roots_seen": {
+    "HBM": 116
+   },
+   "underlying_fields": {
+    "current_price": 26.12,
+    "close": 26.12,
+    "prev_day_close": 26.12,
+    "open": 26.05,
+    "high": 26.46,
+    "low": 25.92,
+    "iv30": 56.502,
+    "last_trade_time": "2026-10-09T15:59:59"
+   },
+   "expiries": 6,
+   "underlying_price": 26.12,
+   "quote_time": "2026-10-10 23:44:42"
+  },
+  "INTC": {
+   "status": "ok",
+   "rows": 2804,
+   "calls": 1402,
+   "roots_seen": {
+    "INTC": 2804
+   },
+   "underlying_fields": {
+    "current_price": 104.4269,
+    "close": 104.7,
+    "prev_day_close": 104.7,
+    "open": 108.31,
+    "high": 108.38,
+    "low": 104.0,
+    "iv30": 63.853,
+    "last_trade_time": "2026-10-09T15:59:59"
+   },
+   "expiries": 23,
+   "underlying_price": 104.7,
+   "quote_time": "2026-10-10 03:44:07"
+  },
+  "NBIS": {
+   "status": "ok",
+   "rows": 2188,
+   "calls": 1094,
+   "roots_seen": {
+    "NBIS": 2188
+   },
+   "underlying_fields": {
+    "current_price": 221.3345,
+    "close": 221.07,
+    "prev_day_close": 221.07,
+    "open": 222.3,
+    "high": 225.3,
+    "low": 218.5,
+    "iv30": 70.49,
+    "last_trade_time": "2026-10-09T15:59:59"
+   },
+   "expiries": 21,
+   "underlying_price": 221.07,
+   "quote_time": "2026-10-10 03:44:05"
+  },
+  "LITE": {
+   "status": "ok",
+   "rows": 5878,
+   "calls": 2939,
+   "roots_seen": {
+    "LITE": 5878
+   },
+   "underlying_fields": {
+    "current_price": 1105.9,
+    "close": 1103.355,
+    "prev_day_close": 1048.6,
+    "open": 1116.0,
+    "high": 1143.0,
+    "low": 1077.375,
+    "iv30": 75.75,
+    "last_trade_time": "2026-10-09T15:59:59"
+   },
+   "expiries": 21,
+   "underlying_price": 1103.355,
+   "quote_time": "2026-10-09 23:10:36"
+  },
+  "CBRS": {
+   "status": "ok",
+   "rows": 1628,
+   "calls": 814,
+   "roots_seen": {
+    "CBRS": 1628
+   },
+   "underlying_fields": {
+    "current_price": 164.35,
+    "close": 164.17,
+    "prev_day_close": 167.92,
+    "open": 169.99,
+    "high": 170.11,
+    "low": 162.48,
+    "iv30": 68.797,
+    "last_trade_time": "2026-10-09T15:59:59"
+   },
+   "expiries": 16,
+   "underlying_price": 164.17,
+   "quote_time": "2026-10-09 21:14:23"
+  },
+  "TSM": {
+   "status": "ok",
+   "rows": 2652,
+   "calls": 1326,
+   "roots_seen": {
+    "TSM": 2652
+   },
+   "underlying_fields": {
+    "current_price": 453.295,
+    "close": 453.31,
+    "prev_day_close": 453.31,
+    "open": 464.3,
+    "high": 464.83,
+    "low": 449.75,
+    "iv30": 31.9,
+    "last_trade_time": "2026-10-09T15:59:59"
+   },
+   "expiries": 20,
+   "underlying_price": 453.31,
+   "quote_time": "2026-10-10 03:44:07"
+  },
+  "NVDA": {
+   "status": "ok",
+   "rows": 4410,
+   "calls": 2205,
+   "roots_seen": {
+    "NVDA": 4410
+   },
+   "underlying_fields": {
+    "current_price": 229.33,
+    "close": 229.28,
+    "prev_day_close": 229.28,
+    "open": 233.87,
+    "high": 233.92,
+    "low": 229.11,
+    "iv30": 29.642,
+    "last_trade_time": "2026-10-09T15:59:59"
+   },
+   "expiries": 26,
+   "underlying_price": 229.28,
+   "quote_time": "2026-10-10 03:44:06"
+  },
+  "GOOGL": {
+   "status": "ok",
+   "rows": 4862,
+   "calls": 2431,
+   "roots_seen": {
+    "GOOGL": 4862
+   },
+   "underlying_fields": {
+    "current_price": 351.6,
+    "close": 351.66,
+    "prev_day_close": 351.66,
+    "open": 351.29,
+    "high": 354.7,
+    "low": 350.31,
+    "iv30": 35.597,
+    "last_trade_time": "2026-10-09T16:00:00"
+   },
+   "expiries": 24,
+   "underlying_price": 351.66,
+   "quote_time": "2026-10-10 03:44:13"
+  },
+  "CRWV": {
+   "status": "ok",
+   "rows": 1806,
+   "calls": 903,
+   "roots_seen": {
+    "CRWV": 1806
+   },
+   "underlying_fields": {
+    "current_price": 82.48,
+    "close": 82.08,
+    "prev_day_close": 82.08,
+    "open": 82.73,
+    "high": 83.45,
+    "low": 81.21,
+    "iv30": 69.045,
+    "last_trade_time": "2026-10-09T15:59:59"
+   },
+   "expiries": 21,
+   "underlying_price": 82.08,
+   "quote_time": "2026-10-10 03:44:13"
+  }
+ },
+ "later_batches": [
+  {
+   "fetched_at_utc": "2026-10-10T23:51:53+00:00",
+   "fetched_at_et": "2026-10-10T19:51:53-04:00",
+   "tickers": [
+    "FORM",
+    "HBM",
+    "TEM"
+   ]
+  }
+ ]
+}

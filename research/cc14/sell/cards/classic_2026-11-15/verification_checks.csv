@@ -1,0 +1,395 @@
+check,passed
+inputs:research/cc14/sell/cards/revision_2026-11-15/summary.csv,True
+inputs:research/cc14/sell/cards/revision_2026-11-15/contracts.csv,True
+inputs:research/cc14/sell/cards/revision_2026-11-15/other_valuations.csv,True
+inputs:research/cc14/sell/cards/revision_2026-11-15/run_manifest.json,True
+inputs:research/cc14/sell/cards/cards_2026-10-14.png,True
+inputs:research/cc14/sell/options/surface_INTC.csv,True
+inputs:research/cc14/sell/options/surface_BE.csv,True
+inputs:research/cc14/sell/options/surface_TEM.csv,True
+code:src/cc14/sell/classic_card.py,True
+code:src/cc14/sell/cards.py,True
+outputs:research/cc14/sell/cards/classic_2026-11-15/metrics.csv,True
+outputs:research/cc14/sell/cards/classic_2026-11-15/layout_check.json,True
+outputs:research/cc14/sell/cards/classic_2026-11-15/palette_check.json,True
+outputs:research/cc14/sell/cards/classic_2026-11-15/README.md,True
+outputs:research/cc14/sell/cards/classic_2026-11-15/cards_data.json,True
+outputs:research/cc14/sell/cards/classic_2026-11-15/display_lines.csv,True
+outputs:research/cc14/sell/cards/cards_2026-11-13-r3.html,True
+outputs:research/cc14/sell/cards/cards_2026-11-13-r3.png,True
+same selected contracts,True
+INTC 2027-01-15 C70.iv,True
+INTC 2027-01-15 C70.spread,True
+INTC 2027-01-15 C70.annual_bid,True
+INTC 2027-01-15 C70.p_assign,True
+INTC 2027-01-15 C70.premium_per_contract,True
+INTC 2027-01-15 C70.effective_price,True
+INTC 2027-01-15 C70.effective_vs_price,True
+INTC 2027-01-15 C70.days20,True
+INTC 2027-01-15 C70.probability upstream,True
+INTC 2027-01-15 C80.iv,True
+INTC 2027-01-15 C80.spread,True
+INTC 2027-01-15 C80.annual_bid,True
+INTC 2027-01-15 C80.p_assign,True
+INTC 2027-01-15 C80.premium_per_contract,True
+INTC 2027-01-15 C80.effective_price,True
+INTC 2027-01-15 C80.effective_vs_price,True
+INTC 2027-01-15 C80.days20,True
+INTC 2027-01-15 C80.probability upstream,True
+INTC 2027-01-15 C95.iv,True
+INTC 2027-01-15 C95.spread,True
+INTC 2027-01-15 C95.annual_bid,True
+INTC 2027-01-15 C95.p_assign,True
+INTC 2027-01-15 C95.premium_per_contract,True
+INTC 2027-01-15 C95.effective_price,True
+INTC 2027-01-15 C95.effective_vs_price,True
+INTC 2027-01-15 C95.days20,True
+INTC 2027-01-15 C95.probability upstream,True
+BE 2027-01-15 C260.iv,True
+BE 2027-01-15 C260.spread,True
+BE 2027-01-15 C260.annual_bid,True
+BE 2027-01-15 C260.p_assign,True
+BE 2027-01-15 C260.premium_per_contract,True
+BE 2027-01-15 C260.effective_price,True
+BE 2027-01-15 C260.effective_vs_price,True
+BE 2027-01-15 C260.days20,True
+BE 2027-01-15 C260.probability upstream,True
+BE 2027-01-15 C270.iv,True
+BE 2027-01-15 C270.spread,True
+BE 2027-01-15 C270.annual_bid,True
+BE 2027-01-15 C270.p_assign,True
+BE 2027-01-15 C270.premium_per_contract,True
+BE 2027-01-15 C270.effective_price,True
+BE 2027-01-15 C270.effective_vs_price,True
+BE 2027-01-15 C270.days20,True
+BE 2027-01-15 C270.probability upstream,True
+BE 2027-01-15 C310.iv,True
+BE 2027-01-15 C310.spread,True
+BE 2027-01-15 C310.annual_bid,True
+BE 2027-01-15 C310.p_assign,True
+BE 2027-01-15 C310.premium_per_contract,True
+BE 2027-01-15 C310.effective_price,True
+BE 2027-01-15 C310.effective_vs_price,True
+BE 2027-01-15 C310.days20,True
+BE 2027-01-15 C310.probability upstream,True
+TEM 2027-01-15 C90.iv,True
+TEM 2027-01-15 C90.spread,True
+TEM 2027-01-15 C90.annual_bid,True
+TEM 2027-01-15 C90.p_assign,True
+TEM 2027-01-15 C90.premium_per_contract,True
+TEM 2027-01-15 C90.effective_price,True
+TEM 2027-01-15 C90.effective_vs_price,True
+TEM 2027-01-15 C90.days20,True
+TEM 2027-01-15 C90.probability upstream,True
+TEM 2027-01-15 C100.iv,True
+TEM 2027-01-15 C100.spread,True
+TEM 2027-01-15 C100.annual_bid,True
+TEM 2027-01-15 C100.p_assign,True
+TEM 2027-01-15 C100.premium_per_contract,True
+TEM 2027-01-15 C100.effective_price,True
+TEM 2027-01-15 C100.effective_vs_price,True
+TEM 2027-01-15 C100.days20,True
+TEM 2027-01-15 C100.probability upstream,True
+TEM 2027-01-15 C115.iv,True
+TEM 2027-01-15 C115.spread,True
+TEM 2027-01-15 C115.annual_bid,True
+TEM 2027-01-15 C115.p_assign,True
+TEM 2027-01-15 C115.premium_per_contract,True
+TEM 2027-01-15 C115.effective_price,True
+TEM 2027-01-15 C115.effective_vs_price,True
+TEM 2027-01-15 C115.days20,True
+TEM 2027-01-15 C115.probability upstream,True
+six names only,True
+INTC.card,True
+INTC.status,True
+INTC.value.quote_price,True
+INTC.value.dcf,True
+INTC.value.earnings,True
+INTC.one representative,True
+INTC.nearest strike,True
+INTC.representative.63%,True
+INTC.representative.28%,True
+INTC.representative.26%,True
+INTC.representative.284,True
+INTC.representative.72.90,True
+INTC 2027-01-15 C70.action line,True
+INTC 2027-01-15 C80.action line,True
+INTC 2027-01-15 C95.action line,True
+INTC.not approved stop,True
+BE.card,True
+BE.status,True
+BE.value.quote_price,True
+BE.value.dcf,True
+BE.value.earnings,True
+BE.one representative,True
+BE.nearest strike,True
+BE.representative.86%,True
+BE.representative.26%,True
+BE.representative.20%,True
+BE.representative.850,True
+BE.representative.276.10,True
+BE 2027-01-15 C260.action line,True
+BE 2027-01-15 C270.action line,True
+BE 2027-01-15 C310.action line,True
+BE.not approved stop,True
+TEM.card,True
+TEM.status,True
+TEM.value.quote_price,True
+TEM.value.dcf,True
+TEM.value.earnings,True
+TEM.one representative,True
+TEM.nearest strike,True
+TEM.representative.78%,True
+TEM.representative.25%,True
+TEM.representative.24%,True
+TEM.representative.315,True
+TEM.representative.96.35,True
+TEM 2027-01-15 C90.action line,True
+TEM 2027-01-15 C100.action line,True
+TEM 2027-01-15 C115.action line,True
+TEM.not approved stop,True
+MRVL.card,True
+MRVL.status,True
+MRVL.value.quote_price,True
+MRVL.value.dcf,True
+MRVL.value.earnings,True
+MRVL.no option metrics,True
+LITE.card,True
+LITE.status,True
+LITE.value.quote_price,True
+LITE.value.dcf,True
+LITE.value.earnings,True
+LITE.no option metrics,True
+TSM.card,True
+TSM.status,True
+TSM.value.quote_price,True
+TSM.value.dcf,True
+TSM.value.earnings,True
+TSM.no option metrics,True
+doc.0,True
+html.0,True
+doc.1,True
+html.1,True
+doc.2,True
+html.2,True
+doc.3,True
+html.3,True
+doc.4,True
+html.4,True
+doc.5,True
+html.5,True
+doc.6,True
+html.6,True
+doc.7,True
+html.7,True
+doc.8,True
+html.8,True
+doc.9,True
+html.9,True
+doc.10,True
+html.10,True
+doc.11,True
+html.11,True
+doc.12,True
+html.12,True
+doc.13,True
+html.13,True
+doc.14,True
+html.14,True
+doc.15,True
+html.15,True
+doc.16,True
+html.16,True
+doc.17,True
+html.17,True
+doc.18,True
+html.18,True
+doc.19,True
+html.19,True
+doc.20,True
+html.20,True
+doc.21,True
+html.21,True
+doc.22,True
+html.22,True
+doc.23,True
+html.23,True
+doc.24,True
+html.24,True
+doc.25,True
+html.25,True
+doc.26,True
+html.26,True
+doc.27,True
+html.27,True
+doc.28,True
+html.28,True
+doc.29,True
+html.29,True
+doc.30,True
+html.30,True
+doc.31,True
+html.31,True
+doc.32,True
+html.32,True
+doc.33,True
+html.33,True
+doc.34,True
+html.34,True
+doc.35,True
+html.35,True
+doc.36,True
+html.36,True
+doc.37,True
+html.37,True
+doc.38,True
+html.38,True
+doc.39,True
+html.39,True
+doc.40,True
+html.40,True
+doc.41,True
+html.41,True
+doc.42,True
+html.42,True
+doc.43,True
+html.43,True
+doc.44,True
+html.44,True
+doc.45,True
+html.45,True
+doc.46,True
+html.46,True
+doc.47,True
+html.47,True
+doc.48,True
+html.48,True
+doc.49,True
+html.49,True
+doc.50,True
+html.50,True
+doc.51,True
+html.51,True
+doc.52,True
+html.52,True
+doc.53,True
+html.53,True
+doc.54,True
+html.54,True
+doc.55,True
+html.55,True
+doc.56,True
+html.56,True
+doc.57,True
+html.57,True
+doc.58,True
+html.58,True
+doc.59,True
+html.59,True
+doc.60,True
+html.60,True
+doc.61,True
+html.61,True
+doc.62,True
+html.62,True
+doc.63,True
+html.63,True
+doc.64,True
+html.64,True
+doc.65,True
+html.65,True
+doc.66,True
+html.66,True
+doc.67,True
+html.67,True
+doc.68,True
+html.68,True
+doc.69,True
+html.69,True
+doc.70,True
+html.70,True
+doc.71,True
+html.71,True
+doc.72,True
+html.72,True
+doc.73,True
+html.73,True
+doc.74,True
+html.74,True
+doc.75,True
+html.75,True
+doc.76,True
+html.76,True
+doc.77,True
+html.77,True
+doc.78,True
+html.78,True
+doc.79,True
+html.79,True
+doc.80,True
+html.80,True
+doc.81,True
+html.81,True
+doc.82,True
+html.82,True
+doc.83,True
+html.83,True
+doc.84,True
+html.84,True
+doc.85,True
+html.85,True
+doc.86,True
+html.86,True
+doc.87,True
+html.87,True
+doc.88,True
+html.88,True
+doc.89,True
+html.89,True
+doc.90,True
+html.90,True
+doc.91,True
+html.91,True
+doc.92,True
+html.92,True
+doc.93,True
+html.93,True
+doc.94,True
+html.94,True
+doc.95,True
+html.95,True
+doc.96,True
+html.96,True
+doc.97,True
+html.97,True
+doc.98,True
+html.98,True
+doc.99,True
+html.99,True
+doc.100,True
+html.100,True
+doc.101,True
+html.101,True
+doc.102,True
+html.102,True
+doc.103,True
+html.103,True
+doc.104,True
+html.104,True
+doc.105,True
+html.105,True
+doc.106,True
+html.106,True
+doc.107,True
+html.107,True
+doc.108,True
+html.108,True
+doc.109,True
+html.109,True
+full 18 coverage,True
+Chinese option terms,True
+layout,True
+status contrast 有条件卖,True
+status contrast 先等待,True
+status contrast 先观察,True
+text contrast,True

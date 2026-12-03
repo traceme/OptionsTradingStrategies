@@ -1,0 +1,32 @@
+check,passed
+inputs:research/cc14/sell/cards/cards_2026-11-13-r3.html,True
+inputs:research/cc14/sell/cards/classic_2026-11-15/run_manifest.json,True
+inputs:research/valuation/six_review_2026-11-14/assumptions.json,True
+inputs:src/valuation/six_review/model.py,True
+code:src/cc14/sell/card_methods.py,True
+code:src/cc14/sell/cards.py,True
+outputs:research/cc14/sell/cards/methods_2026-11-15/methods.csv,True
+outputs:research/cc14/sell/cards/methods_2026-11-15/layout_check.json,True
+outputs:research/cc14/sell/cards/methods_2026-11-15/README.md,True
+outputs:research/cc14/sell/cards/cards_2026-11-13-r4.html,True
+outputs:research/cc14/sell/cards/cards_2026-11-13-r4.png,True
+one methods panel,True
+two methods,True
+method.0.limit,True
+method.0.title,True
+method.0.text,True
+method.0.doc,True
+method.1.limit,True
+method.1.title,True
+method.1.text,True
+method.1.doc,True
+original card text unchanged,True
+INTC.content unchanged,True
+BE.content unchanged,True
+TEM.content unchanged,True
+MRVL.content unchanged,True
+LITE.content unchanged,True
+TSM.content unchanged,True
+method assumptions disclosed,True
+projection horizon matches,True
+layout and dimensions,True

@@ -1,0 +1,233 @@
+{
+ "script": "src/cc14/study/jump_study.py",
+ "model_module": "src/cc14/model/jumps.py",
+ "spec": "research/cc14/MODEL_SPEC.md v0.3 §5",
+ "run_at_utc": "2026-09-28T15:25:59+00:00",
+ "asof": "2026-09-25",
+ "inputs": {
+  "data/cc14/prices_daily.csv": "5e12830acb6658db5f22c1cd8eadcc611473db1ca6a8999518411ce98e10bfc5",
+  "data/cc14/earnings_dates.csv": "7e05bc71fae7cc3f31566b7cee09ed6464862f3bfd8c0273ba796f4c81fe0ae3",
+  "data/cc14/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55",
+  "data/cc14/ticker_meta.csv": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c",
+  "data/cc14/dividends.csv": "851d66fc029d295128ea3121f8277ee251324b94f470e8a09a227e6121808089",
+  "data/aux/dtb3_daily.csv": "1f156b45bfe9ff1279542015b82ce016ff3e6cc9bdc8570c17a5410e1e7d210f",
+  "data/options/iv_history/raw/dolthub/_COMPLETE.json": "19e28b697d98289a5a38d1944c40e6cc8afca98450a32a1ab25bdd0135db99ad",
+  "src/cc14/model/vol.py": "eb3c1489614ac160b46760db66e436757f5107e6088481218adbf841eacc54c5",
+  "src/cc14/model/jumps.py": "0afcbc55ff4c56677d67d6753df2c1dd0888c2dc86de4ed7acefad68eb6c4937",
+  "src/cc14/model/common.py": "b40dde7d34ff99bd3df9a0c8ccff76ea7706bb47ebcfe9ba99a037cb4ff18067",
+  "src/cc14/model/core.py": "c1c6eee161b6236b30a01663e2bcc0b867b537a72821451ef17ee2cf9cc5ca04",
+  "src/cc14/study/jump_study.py": "6c5c7b948300aa06ab10db93a04390c82c473fd3c853dadef682b56e101b6cb1",
+  "data/cc14/raw/dolthub/_COMPLETE.json": "c762059d8340d23d99e65e77ff1218b52912354790add10ac3cf4ddf24cb12e6",
+  "data/cc14/chains/2026-09-25/BE.parquet": "d8b5d34038d501e5be7001510c4c27422ece91c4fed8ee0960cd50202e12f91f",
+  "data/cc14/chains/2026-09-25/TEM.parquet": "ab094ee415146922181b3586dfe668cf2b084408de1ba7c369a2388e506df805",
+  "data/cc14/chains/2026-09-25/AXTI.parquet": "dac709af003ace73a1aa9a86d1f4d1f2bac626f8e066da5f99fccff9bfe03986",
+  "data/cc14/chains/2026-09-25/FORM.parquet": "f89bd57aab439dd4a154611c97ef0a600fc27a795db05a8d09d0efd8c05734bb",
+  "data/cc14/chains/2026-09-25/WDC.parquet": "e03e7efd6f594000943d7d366bb18c7d5b2fb3249d6be288ad97d3f073d14b93",
+  "data/cc14/chains/2026-09-25/ENTG.parquet": "f0aa39e04311c231bc8fad2bad96c52903fe7d543f165e0adad57a775b2c48ea",
+  "data/cc14/chains/2026-09-25/MRVL.parquet": "cf2457bb4cc5a6f967380ab2d250e368602ae6c9c8c8c2bf5afe5e79e53480f7",
+  "data/cc14/chains/2026-09-25/MXL.parquet": "f5968c2a0b1be2f33d90818d023d1d5c04649c6820324e419f4914b27bc7c968",
+  "data/options/chains/MU_2026-09-27.parquet": "08fe9b7c041a4779b3476feb7dac9297e959e1c030d218d755050439f61c80e3",
+  "data/forward/2026-09-25/cboe/chains/HBM.parquet": "e69899c0e7af0dc0b49da40f6476ce03d4e35c7f804ba92a6219260429d09580",
+  "data/options/chains/INTC_2026-09-27.parquet": "27b1e579d051b12abc0f5be7932090bd32a97f68ddeb4ce79b225816c5ed942e",
+  "data/options/chains/NBIS_2026-09-27.parquet": "be638409724a9db20a6c6978fc2012dfb90cab0d3881639282f792134aea0010",
+  "data/options/chains/LITE_2026-09-27.parquet": "57bc5b2c2784f5d7921f21c2cb564062732f48bd6f6db1f443d09c77085204ff",
+  "data/options/chains/CBRS_2026-09-27.parquet": "e2183c0e42e9afa10e8347af30ddb4d62bf33c1938db7a80ac67b8c5e9237f72"
+ },
+ "dolthub_chain_files": {
+  "count": 3251,
+  "combined_sha256": "b162b6eb781d5c9025fd8282034d44c30051d37d186a0a23b18906dc7e9fcd46",
+  "by_ticker": {
+   "ADI": 128,
+   "AMAT": 132,
+   "AMD": 139,
+   "AVGO": 138,
+   "ENTG": 173,
+   "FORM": 169,
+   "GOOGL": 233,
+   "INTC": 250,
+   "KLAC": 144,
+   "LITE": 247,
+   "LRCX": 135,
+   "MCHP": 145,
+   "MRVL": 5,
+   "MU": 231,
+   "MXL": 145,
+   "NVDA": 222,
+   "NXPI": 94,
+   "ON": 68,
+   "QCOM": 141,
+   "TSM": 37,
+   "TXN": 133,
+   "WDC": 142
+  }
+ },
+ "parameters": {
+  "K_SHRINK": 8,
+  "MIN_SHAPE_EVENTS": 12,
+  "MIN_SD_EVENTS": 4,
+  "SPECIAL_NAMES": [
+   "CBRS",
+   "NBIS",
+   "TEM"
+  ],
+  "SPECIAL_REF": [
+   "NBIS",
+   "CRWV",
+   "TEM"
+  ],
+  "FLAG_RATIO": 1.5,
+  "PRICE_FIELD": "adj_close",
+  "JUMP_START": "2018-01-01",
+  "PERIODS": {
+   "P1": [
+    "1900-01-01",
+    "2022-12-31"
+   ],
+   "P2": [
+    "2023-01-01",
+    "2024-12-31"
+   ],
+   "P3": [
+    "2025-01-01",
+    "2026-09-30"
+   ]
+  },
+  "PIT_START": "2020-01-01",
+  "K_SENS": [
+   0,
+   4,
+   8,
+   16
+  ],
+  "vol.IV_PRE_MIN_DTE": 7,
+  "vol.IV_MAX_DTE": 150,
+  "vol.PAR_BAND": 0.1,
+  "vol.PAR_MAX_DEV": 0.02,
+  "implied_routine": "vol.atm_term + vol.iv30_ex_event（当前链经 vol.chain_iv30）",
+  "ATM_MAX_DEV": 0.05,
+  "HIST_LOOKBACK_DAYS": 21,
+  "HIST_MAX_STALE": 5,
+  "PARITY_TOL": 0.02,
+  "TWO_DAY": 0.007936507936507936,
+  "N_BOOT": 2000,
+  "SEED": 20260928,
+  "MIN_QBLOCKS": 8,
+  "PIT_PERIODS": [
+   "all",
+   "P1",
+   "P2",
+   "P3",
+   "P23"
+  ],
+  "RATIO_BAND": [
+   0.8,
+   1.25
+  ],
+  "TOP_SHARE_Q": 0.05,
+  "N_RECENT": 12,
+  "VOLNORM_WIN": 63
+ },
+ "qc": {
+  "cc14_tree_complete": true,
+  "parity_drop": 72,
+  "no_stamp": 23,
+  "no_canon": 31,
+  "straddle_missing": 14,
+  "straddle_split_drop": 0
+ },
+ "shape_summary": {
+  "n_events": 872,
+  "n_names": 25,
+  "names": [
+   "BE",
+   "AXTI",
+   "FORM",
+   "WDC",
+   "ENTG",
+   "MRVL",
+   "MXL",
+   "MU",
+   "HBM",
+   "INTC",
+   "LITE",
+   "NVDA",
+   "GOOGL",
+   "TSM",
+   "AMD",
+   "QCOM",
+   "TXN",
+   "AVGO",
+   "AMAT",
+   "LRCX",
+   "KLAC",
+   "ADI",
+   "MCHP",
+   "ON",
+   "NXPI"
+  ],
+  "mean": -1.0185532336010611e-18,
+  "sd": 0.9855608937195904,
+  "skew": -0.01909208877476301,
+  "excess_kurtosis": 0.4147419573412603,
+  "q": {
+   "0.005": -2.80420740164218,
+   "0.01": -2.579662899033891,
+   "0.05": -1.6809203991796604,
+   "0.5": -0.021001468700248174,
+   "0.95": 1.5456602084369033,
+   "0.99": 2.513141442460809,
+   "0.995": 2.9118300071465213
+  },
+  "min": -3.1297271696753834,
+  "max": 3.314651871765235,
+  "share_abs_gt_2": 0.047018348623853214,
+  "share_abs_gt_3": 0.006880733944954129
+ },
+ "s_pool_all": 0.08241073948723854,
+ "s_pool_special": 0.16512170044722155,
+ "outputs": {
+  "research/cc14/jumps/events_hist.csv": {
+   "rows": 897,
+   "sha256": "78297ff42999d7dbfe7a369e45e835234818c27464b6b780fbab0868473bec86"
+  },
+  "research/cc14/jumps/name_stats.csv": {
+   "rows": 116,
+   "sha256": "03ef7ec84a98a27c6a05b79e8772129c9c0dd328cb70afc6eff1e91ed44ac88a"
+  },
+  "research/cc14/jumps/shape_sample.csv": {
+   "rows": 872,
+   "sha256": "8de2eae63e2a872d6f14926482b3610910ab7bd15e7c7fbc09d4750673b1e306"
+  },
+  "research/cc14/jumps/jump_nodes_current.csv": {
+   "rows": 12590,
+   "sha256": "59932c2f0cf8c0d9eed07889360194be185b3c09bb0033749e967ee6506dc370"
+  },
+  "research/cc14/jumps/next_event.csv": {
+   "rows": 14,
+   "sha256": "f03ba46994921fdaf7c53749e50eb78da105663a90834f31fdb45d00ce16d356"
+  },
+  "research/cc14/jumps/scale_pit_eval.csv": {
+   "rows": 14,
+   "sha256": "ead6c3695ee8baa690df765466109749f933c7a576bceba61ced96d3e9e59f6a"
+  },
+  "research/cc14/jumps/scale_pit_events.csv": {
+   "rows": 699,
+   "sha256": "4adf16892b90d31c1640137c94cca77152bf2dde63e2caaf451f735c68dd1f49"
+  },
+  "research/cc14/jumps/implied_vs_realized_current.csv": {
+   "rows": 14,
+   "sha256": "bd886df69afe59b75bf86d4a24246cb7267a3b0ae96a88787d07a592bfaa5945"
+  },
+  "research/cc14/jumps/implied_vs_realized_hist.csv": {
+   "rows": 559,
+   "sha256": "f973220263977e6a46a735316ef79e8a44cc91cfded638c2691c66b09fd266a2"
+  },
+  "research/cc14/jumps/implied_vs_realized_hist_summary.csv": {
+   "rows": 278,
+   "sha256": "ecfe68b08206e8ba4bc3d147d9c57e18d80b4e5a7a615fc0142e111dd434d016"
+  },
+  "research/cc14/jumps/JUMP_STUDY.md": {
+   "sha256": "a0404510500a307d64f454ac7e1ddca63ad0fe21a69217bed2fde47e0857fc08"
+  }
+ }
+}

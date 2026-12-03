@@ -1,0 +1,15 @@
+{
+ "script": "src/cc14/doc/tests/test_build_doc.py",
+ "run_at": "2026-09-29T01:43:21+00:00",
+ "tests_run": 56,
+ "failures": 0,
+ "errors": 0,
+ "skipped": 0,
+ "ok": true,
+ "inputs_sha256": {
+  "src/cc14/doc/build_doc.py": "79b0525e8a822c24dd68ff1743e480ebfc57ff2c9063c2d63d9d1bb6036844c7",
+  "src/cc14/doc/template.md": "2832f5dc20d830a3db5ffd8eb104848c1fe8b2e50f33da6860e9d8f0423e6d1d",
+  "src/cc14/verify_cc14_doc.py": "6ef41d9fc7b8a7dc1b27a0d7a3b069e0b2519a58d3daf23f609609ffc0323fc8",
+  "src/cc14/doc/tests/test_build_doc.py": "6e0d3928bcfc82f00f8623661517ed64775333c536a69923c87eeb8f2bd4a3a8"
+ }
+}

@@ -1,0 +1,331 @@
+{
+ "schema": "cc14-sell-yf-events/1",
+ "yfinance_version": "1.2.0",
+ "http_client_note": "yfinance 库默认会话：yfinance 1.x 用 curl_cffi 以 Chrome 浏览器指纹（impersonate='chrome'）访问 Yahoo 非官方接口，本项目没有另设 User-Agent，与 src/cc14/data/fetch_prices.py 的既有用法相同；是否符合数据源规定待法务确认",
+ "files": {
+  "BE_earnings_dates.csv": {
+   "source": "yfinance Ticker('BE')",
+   "retrieved_at_utc": "2026-11-13T23:50:55+00:00",
+   "sha256": "b93da5b347a4bfc67e526b70346e0c4c31340fa8c22995c6fcfa47cb5457162a",
+   "bytes": 1127
+  },
+  "BE_calendar.json": {
+   "source": "yfinance Ticker('BE')",
+   "retrieved_at_utc": "2026-11-13T23:50:57+00:00",
+   "sha256": "d25de498de8a0e53b50f729e0ea8f7ce61ddca17801279df350e45a425a766d0",
+   "bytes": 209
+  },
+  "BE_actions.csv": {
+   "source": "yfinance Ticker('BE')",
+   "retrieved_at_utc": "2026-11-13T23:50:58+00:00",
+   "sha256": "5c31be02319e19c99c358494a460e0c2f9489df2fdb7e64b9caf55cd4b19e5bd",
+   "bytes": 28
+  },
+  "TEM_earnings_dates.csv": {
+   "source": "yfinance Ticker('TEM')",
+   "retrieved_at_utc": "2026-11-13T23:51:00+00:00",
+   "sha256": "340e15cf32e6be39586ecf2d9c1375544318fdf3f0070ea299022825233e893d",
+   "bytes": 523
+  },
+  "TEM_calendar.json": {
+   "source": "yfinance Ticker('TEM')",
+   "retrieved_at_utc": "2026-11-13T23:51:01+00:00",
+   "sha256": "a30371560f43ae8032d60f8db7d0bd689402c4c54e90e04ad47b8fca770f7baa",
+   "bytes": 204
+  },
+  "TEM_actions.csv": {
+   "source": "yfinance Ticker('TEM')",
+   "retrieved_at_utc": "2026-11-13T23:51:02+00:00",
+   "sha256": "5c31be02319e19c99c358494a460e0c2f9489df2fdb7e64b9caf55cd4b19e5bd",
+   "bytes": 28
+  },
+  "AXTI_earnings_dates.csv": {
+   "source": "yfinance Ticker('AXTI')",
+   "retrieved_at_utc": "2026-11-13T23:51:05+00:00",
+   "sha256": "ac282f37cf86199387c37fca72043e2500f7bd3fd32da35bc923f8ce66e6097b",
+   "bytes": 1118
+  },
+  "AXTI_calendar.json": {
+   "source": "yfinance Ticker('AXTI')",
+   "retrieved_at_utc": "2026-11-13T23:51:05+00:00",
+   "sha256": "3d765e5ac16684c3514d2ff2aa1fe969e2feab39d803203e399f6812ff438941",
+   "bytes": 198
+  },
+  "AXTI_actions.csv": {
+   "source": "yfinance Ticker('AXTI')",
+   "retrieved_at_utc": "2026-11-13T23:51:06+00:00",
+   "sha256": "5c31be02319e19c99c358494a460e0c2f9489df2fdb7e64b9caf55cd4b19e5bd",
+   "bytes": 28
+  },
+  "FORM_earnings_dates.csv": {
+   "source": "yfinance Ticker('FORM')",
+   "retrieved_at_utc": "2026-11-13T23:51:09+00:00",
+   "sha256": "ea1e062b2aec94e0d0b1cf7397b4bcf8284eef3c6a8bee113abe07de26ed6c71",
+   "bytes": 1083
+  },
+  "FORM_calendar.json": {
+   "source": "yfinance Ticker('FORM')",
+   "retrieved_at_utc": "2026-11-13T23:51:10+00:00",
+   "sha256": "d4b13070a355e3673d9d8cb464ba0071fbd330d333e81247ed99ab27c5046188",
+   "bytes": 201
+  },
+  "FORM_actions.csv": {
+   "source": "yfinance Ticker('FORM')",
+   "retrieved_at_utc": "2026-11-13T23:51:11+00:00",
+   "sha256": "5c31be02319e19c99c358494a460e0c2f9489df2fdb7e64b9caf55cd4b19e5bd",
+   "bytes": 28
+  },
+  "WDC_earnings_dates.csv": {
+   "source": "yfinance Ticker('WDC')",
+   "retrieved_at_utc": "2026-11-13T23:51:13+00:00",
+   "sha256": "da4d9b0428c369f0a6d3cddd41cb21e1a3936866e747a7fa273288f044811082",
+   "bytes": 1088
+  },
+  "WDC_calendar.json": {
+   "source": "yfinance Ticker('WDC')",
+   "retrieved_at_utc": "2026-11-13T23:51:14+00:00",
+   "sha256": "40c426650b3885ff548ece8f13de0225621cffefd21b75e6ff1a4177b65fe92f",
+   "bytes": 277
+  },
+  "WDC_actions.csv": {
+   "source": "yfinance Ticker('WDC')",
+   "retrieved_at_utc": "2026-11-13T23:51:15+00:00",
+   "sha256": "daa9a4027bbe456a888e68f630f995fa583031d842f1cfa3f4b5e6c4fb7e7ade",
+   "bytes": 274
+  },
+  "ENTG_earnings_dates.csv": {
+   "source": "yfinance Ticker('ENTG')",
+   "retrieved_at_utc": "2026-11-13T23:51:18+00:00",
+   "sha256": "4aefa372da42ec7b25d98edef9c3a6c4ea3422eace5deaa4867fe2c1d5d5d0ec",
+   "bytes": 1076
+  },
+  "ENTG_calendar.json": {
+   "source": "yfinance Ticker('ENTG')",
+   "retrieved_at_utc": "2026-11-13T23:51:19+00:00",
+   "sha256": "79c79599baf2e3f0ea500f9e0e0855e653cd0fdee402e6eaad88189d7a7d5ded",
+   "bytes": 276
+  },
+  "ENTG_actions.csv": {
+   "source": "yfinance Ticker('ENTG')",
+   "retrieved_at_utc": "2026-11-13T23:51:20+00:00",
+   "sha256": "d1c5f8d41460c132fb4665d6595c0c057509125875fa6f9992a3419abf24aeaa",
+   "bytes": 300
+  },
+  "MRVL_earnings_dates.csv": {
+   "source": "yfinance Ticker('MRVL')",
+   "retrieved_at_utc": "2026-11-13T23:51:22+00:00",
+   "sha256": "92232d3bf75dd783b6b075f665ca9aac5b82ac03d29ac3ee56b41b8b6de878ca",
+   "bytes": 1065
+  },
+  "MRVL_calendar.json": {
+   "source": "yfinance Ticker('MRVL')",
+   "retrieved_at_utc": "2026-11-13T23:51:23+00:00",
+   "sha256": "71c6a41a52cbd9c65bf31df9a50bb37af13b556829467150fee357b5eaea3f10",
+   "bytes": 277
+  },
+  "MRVL_actions.csv": {
+   "source": "yfinance Ticker('MRVL')",
+   "retrieved_at_utc": "2026-11-13T23:51:24+00:00",
+   "sha256": "6ae130ac329b6bfd9c5d9ddc8cfbce7516ce5a973b2383376e3a74a3951fc3a5",
+   "bytes": 308
+  },
+  "MXL_earnings_dates.csv": {
+   "source": "yfinance Ticker('MXL')",
+   "retrieved_at_utc": "2026-11-13T23:51:27+00:00",
+   "sha256": "1a78ac2a2aa6428d07c089e9d6f9f3f1f63ab6a6ae24ec31ed720da060a5413f",
+   "bytes": 1085
+  },
+  "MXL_calendar.json": {
+   "source": "yfinance Ticker('MXL')",
+   "retrieved_at_utc": "2026-11-13T23:51:27+00:00",
+   "sha256": "4ca24ef3a0f8fd98fdce427443d3fa210c44294ab136ded869ec3c6b8b9865f5",
+   "bytes": 202
+  },
+  "MXL_actions.csv": {
+   "source": "yfinance Ticker('MXL')",
+   "retrieved_at_utc": "2026-11-13T23:51:28+00:00",
+   "sha256": "5c31be02319e19c99c358494a460e0c2f9489df2fdb7e64b9caf55cd4b19e5bd",
+   "bytes": 28
+  },
+  "MU_earnings_dates.csv": {
+   "source": "yfinance Ticker('MU')",
+   "retrieved_at_utc": "2026-11-13T23:51:31+00:00",
+   "sha256": "53db2594e782f24e85f4e8bcc289ca27fab38c6b678f288ce8750fa73395f6c4",
+   "bytes": 1099
+  },
+  "MU_calendar.json": {
+   "source": "yfinance Ticker('MU')",
+   "retrieved_at_utc": "2026-11-13T23:51:32+00:00",
+   "sha256": "62d06bea814c89dd0a1becd7a5d4ce9fa33402333609641016df34cddd4b8ce0",
+   "bytes": 280
+  },
+  "MU_actions.csv": {
+   "source": "yfinance Ticker('MU')",
+   "retrieved_at_utc": "2026-11-13T23:51:33+00:00",
+   "sha256": "3d792793c429347904afe3c34657d4de8725b519bb8bc1a80ed2fc8cc9ffb378",
+   "bytes": 277
+  },
+  "HBM_earnings_dates.csv": {
+   "source": "yfinance Ticker('HBM')",
+   "retrieved_at_utc": "2026-11-13T23:51:35+00:00",
+   "sha256": "b1a657c09e2e0621fdf0d5552e638548819004722ffb069b94c7bb3db20c7c32",
+   "bytes": 1096
+  },
+  "HBM_calendar.json": {
+   "source": "yfinance Ticker('HBM')",
+   "retrieved_at_utc": "2026-11-13T23:51:36+00:00",
+   "sha256": "5cea4ea6561a1a3f36f1a3bb87b18ffbfd26377c3d59b4f7b63894b21ef84aa5",
+   "bytes": 271
+  },
+  "HBM_actions.csv": {
+   "source": "yfinance Ticker('HBM')",
+   "retrieved_at_utc": "2026-11-13T23:51:37+00:00",
+   "sha256": "62566492f03f308e52b68fe8c0a31c5a6f04ef55029f7492cc1fc26f8d71679d",
+   "bytes": 172
+  },
+  "INTC_earnings_dates.csv": {
+   "source": "yfinance Ticker('INTC')",
+   "retrieved_at_utc": "2026-11-13T23:51:40+00:00",
+   "sha256": "4656ff14edc02e3379b54c73c5eb8bbe019a9c35d96f2108fbb345243437821a",
+   "bytes": 1102
+  },
+  "INTC_calendar.json": {
+   "source": "yfinance Ticker('INTC')",
+   "retrieved_at_utc": "2026-11-13T23:51:41+00:00",
+   "sha256": "bc2f7e7faffdfed9bd63b1e591fb7f3de77a3584ba6e123a4cd6eb4484cf2ed7",
+   "bytes": 277
+  },
+  "INTC_actions.csv": {
+   "source": "yfinance Ticker('INTC')",
+   "retrieved_at_utc": "2026-11-13T23:51:41+00:00",
+   "sha256": "5c31be02319e19c99c358494a460e0c2f9489df2fdb7e64b9caf55cd4b19e5bd",
+   "bytes": 28
+  },
+  "NBIS_earnings_dates.csv": {
+   "source": "yfinance Ticker('NBIS')",
+   "retrieved_at_utc": "2026-11-13T23:51:44+00:00",
+   "sha256": "4b59650b3718c36e2d222bc08b7668ad7d8a82be5fd6e939dbb32ffabbf7c9a7",
+   "bytes": 1111
+  },
+  "NBIS_calendar.json": {
+   "source": "yfinance Ticker('NBIS')",
+   "retrieved_at_utc": "2026-11-13T23:51:45+00:00",
+   "sha256": "8b370f8d774fad49320eba72c08f009de42a3bfdc5e8effd884e6e38b62be127",
+   "bytes": 210
+  },
+  "NBIS_actions.csv": {
+   "source": "yfinance Ticker('NBIS')",
+   "retrieved_at_utc": "2026-11-13T23:51:46+00:00",
+   "sha256": "5c31be02319e19c99c358494a460e0c2f9489df2fdb7e64b9caf55cd4b19e5bd",
+   "bytes": 28
+  },
+  "LITE_earnings_dates.csv": {
+   "source": "yfinance Ticker('LITE')",
+   "retrieved_at_utc": "2026-11-13T23:51:48+00:00",
+   "sha256": "afbf95c2d0120a259f922922ad25e4004ef1773b0da5934efad6c8cf92157a3b",
+   "bytes": 1066
+  },
+  "LITE_calendar.json": {
+   "source": "yfinance Ticker('LITE')",
+   "retrieved_at_utc": "2026-11-13T23:51:49+00:00",
+   "sha256": "70b6945856a5e28d5abea88ad0d14773a3d262d9d320f1d4882d005b1d9a2279",
+   "bytes": 207
+  },
+  "LITE_actions.csv": {
+   "source": "yfinance Ticker('LITE')",
+   "retrieved_at_utc": "2026-11-13T23:51:50+00:00",
+   "sha256": "5c31be02319e19c99c358494a460e0c2f9489df2fdb7e64b9caf55cd4b19e5bd",
+   "bytes": 28
+  },
+  "CBRS_earnings_dates.csv": {
+   "source": "yfinance Ticker('CBRS')",
+   "retrieved_at_utc": "2026-11-13T23:51:52+00:00",
+   "sha256": "2b21bdd7e06e426fa30d450a106fbd9172ca52cf2dde5a5d7e81e4a78bf016c3",
+   "bytes": 173
+  },
+  "CBRS_calendar.json": {
+   "source": "yfinance Ticker('CBRS')",
+   "retrieved_at_utc": "2026-11-13T23:51:53+00:00",
+   "sha256": "99f4204c9f212d8ad335dbb1392850e70ed78b217a4010811e838b36f69229a4",
+   "bytes": 208
+  },
+  "CBRS_actions.csv": {
+   "source": "yfinance Ticker('CBRS')",
+   "retrieved_at_utc": "2026-11-13T23:51:54+00:00",
+   "sha256": "5c31be02319e19c99c358494a460e0c2f9489df2fdb7e64b9caf55cd4b19e5bd",
+   "bytes": 28
+  },
+  "TSM_earnings_dates.csv": {
+   "source": "yfinance Ticker('TSM')",
+   "retrieved_at_utc": "2026-11-13T23:51:56+00:00",
+   "sha256": "3d5d6251b1f1dfcfcaa1a2c091f86d21dbbd205aec6f6ef33cc7c7cca172111a",
+   "bytes": 1069
+  },
+  "TSM_calendar.json": {
+   "source": "yfinance Ticker('TSM')",
+   "retrieved_at_utc": "2026-11-13T23:51:57+00:00",
+   "sha256": "0923f65ed89db71b00c5a94a79c33900aea489b9861815e30731d10083397a07",
+   "bytes": 283
+  },
+  "TSM_actions.csv": {
+   "source": "yfinance Ticker('TSM')",
+   "retrieved_at_utc": "2026-11-13T23:51:58+00:00",
+   "sha256": "3a2d96c7ddb90ab142a042c471bb3901834081dcd96b7d72856c56448fabdc7c",
+   "bytes": 279
+  },
+  "NVDA_earnings_dates.csv": {
+   "source": "yfinance Ticker('NVDA')",
+   "retrieved_at_utc": "2026-11-13T23:52:01+00:00",
+   "sha256": "b86bb683b2f55c6bdb11029c38bd285cac1d24706383594338c86ad85d3b9279",
+   "bytes": 1072
+  },
+  "NVDA_calendar.json": {
+   "source": "yfinance Ticker('NVDA')",
+   "retrieved_at_utc": "2026-11-13T23:52:01+00:00",
+   "sha256": "a8a985d60f1d4172a6e50b0e3ceb67cd16cf93188b5d77b7952f8cc227b5b669",
+   "bytes": 282
+  },
+  "NVDA_actions.csv": {
+   "source": "yfinance Ticker('NVDA')",
+   "retrieved_at_utc": "2026-11-13T23:52:03+00:00",
+   "sha256": "979b66d465e8282809124c46a2a798cb26da461e9fa0b63b24996ed0ab5f08de",
+   "bytes": 273
+  },
+  "GOOGL_earnings_dates.csv": {
+   "source": "yfinance Ticker('GOOGL')",
+   "retrieved_at_utc": "2026-11-13T23:52:05+00:00",
+   "sha256": "281c0a7a0c29d41c64258612c717a1606747e0e2979d74367b7f9b0729495a68",
+   "bytes": 1083
+  },
+  "GOOGL_calendar.json": {
+   "source": "yfinance Ticker('GOOGL')",
+   "retrieved_at_utc": "2026-11-13T23:52:06+00:00",
+   "sha256": "060e0bcce675097de914ee639243a4ad697aa7b192803c643d60edd54ca84c30",
+   "bytes": 283
+  },
+  "GOOGL_actions.csv": {
+   "source": "yfinance Ticker('GOOGL')",
+   "retrieved_at_utc": "2026-11-13T23:52:07+00:00",
+   "sha256": "7dad66755241d1276aad193e450d581c43778c110c73b0729f08d3b00b7e4930",
+   "bytes": 272
+  },
+  "CRWV_earnings_dates.csv": {
+   "source": "yfinance Ticker('CRWV')",
+   "retrieved_at_utc": "2026-11-13T23:52:09+00:00",
+   "sha256": "c9dbebf0e9761f6d2241a2aa4824a75e8305dc238501a2c002a864bf0fbdf1b7",
+   "bytes": 431
+  },
+  "CRWV_calendar.json": {
+   "source": "yfinance Ticker('CRWV')",
+   "retrieved_at_utc": "2026-11-13T23:52:10+00:00",
+   "sha256": "e28ea721c2a0a23fc25d5d1817e036439e0567b1164c409193706502b660de26",
+   "bytes": 210
+  },
+  "CRWV_actions.csv": {
+   "source": "yfinance Ticker('CRWV')",
+   "retrieved_at_utc": "2026-11-13T23:52:11+00:00",
+   "sha256": "5c31be02319e19c99c358494a460e0c2f9489df2fdb7e64b9caf55cd4b19e5bd",
+   "bytes": 28
+  }
+ }
+}

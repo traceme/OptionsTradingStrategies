@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>NVDA Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic NVDA</description>
+  <language>en</language>
+  <item>
+   <title>Google Just Started Paying SpaceX $920 Million a Month. Here's What That's Worth per Share.</title>
+   <link>https://www.nasdaq.com/articles/google-just-started-paying-spacex-920-million-month-heres-what-thats-worth-share</link>
+   <description>
+        Key PointsGoogle is renting compute from SpaceX for $920 million per month.
+    </description>
+   <pubDate>Thu, 15 Oct 2026 06:25:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/google-just-started-paying-spacex-920-million-month-heres-what-thats-worth-share?time=1792045500</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>GOOGL,NVDA,GOOG</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Sharply Lower on Inflation Woes and Slumping Chipmakers</title>
+   <link>https://www.nasdaq.com/articles/stocks-sharply-lower-inflation-woes-and-slumping-chipmakers</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down by -1.11% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down by -0.09%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -2.02%.  December E-mini S&amp;P futures (ESZ26 ) fell -1.16%, and December E-mini...
+    </description>
+   <pubDate>Thu, 15 Oct 2026 03:47:41 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-sharply-lower-inflation-woes-and-slumping-chipmakers?time=1792036061</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,GOOGL,AAPL,SNDK,GLXY,LITE,AMGN,COIN,PFE,STT,TSLA,STX,WDC,AMD,SPY,META,UHS,HCA,CAH,QQQ,IREN,FTNT,ZS,CNC,MCHP,PGR,HPE,HOOD,MRVL,AMAT,CVS,MRK,UNH,MSFT,BMNR,NTAP,S,LRCX,LLY,DIA,DELL,PANW,MARA,NVDA,HUM,LQDA,CRWD,BAC,CI,VRTX,OKTA,INTC,SOXX,RIOT,GILD,NET,REGN,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>History Says Nvidia Stock Usually Rises in the Fourth Quarter -- It Has in 20 of the Last 27</title>
+   <link>https://www.nasdaq.com/articles/history-says-nvidia-stock-usually-rises-fourth-quarter-it-has-20-last-27</link>
+   <description>
+        Key PointsNvidia stock climbed in the October-to-December quarter in 20 of the 27 years from 1999 through 2025.
+    </description>
+   <pubDate>Thu, 15 Oct 2026 00:11:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/history-says-nvidia-stock-usually-rises-fourth-quarter-it-has-20-last-27?time=1792023062</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Prediction: Alphabet Will Soar After Oct. 28</title>
+   <link>https://www.nasdaq.com/articles/prediction-alphabet-will-soar-after-oct-28</link>
+   <description>
+        Key PointsAlphabet has some factors that will boost its growth rate this quarter.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 23:20:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/prediction-alphabet-will-soar-after-oct-28?time=1792020000</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>GOOG,GOOG,GOOGL,AAPL,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks and Bonds Fall on a Strong CPI Report</title>
+   <link>https://www.nasdaq.com/articles/stocks-and-bonds-fall-strong-cpi-report</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -0.75% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down by -0.14%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.11%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.80%, and December E-mini...
+    </description>
+   <pubDate>Wed, 14 Oct 2026 23:04:21 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-and-bonds-fall-strong-cpi-report?time=1792019061</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,SNDK,GLXY,LITE,AMGN,COIN,PFE,STT,JAZZ,WDC,AMD,SPY,QQQ,TOL,IREN,GEN,FTNT,ZS,MCHP,PGR,HPE,HOOD,MRVL,BLK,AMAT,DHI,BLDR,MRK,IONS,KBH,BMNR,NTAP,S,PHM,LRCX,LLY,DIA,DELL,PANW,MARA,NVDA,LQDA,CRWD,BAC,NXPI,VRTX,OKTA,ACN,LEN,INTC,ALB,RIOT,GILD,NET,REGN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>SpaceX Stock Looks Expensive. Here's the Valuation Case for and Against.</title>
+   <link>https://www.nasdaq.com/articles/spacex-stock-looks-expensive-heres-valuation-case-and-against</link>
+   <description>
+        Key PointsSpaceX stock will look cheap if it can hit Elon Musk's future revenue targets.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 22:50:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/spacex-stock-looks-expensive-heres-valuation-case-and-against?time=1792018200</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>TSLA,NVDA,PLTR</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Microsoft Just Unveiled a Brand-New AI Chip. Could It Be the &amp;quot;Nvidia Killer&amp;quot; Everyone's Been Looking For?</title>
+   <link>https://www.nasdaq.com/articles/microsoft-just-unveiled-brand-new-ai-chip-could-it-be-nvidia-killer-everyones-been-looking</link>
+   <description>
+        Key PointsMicrosoft just unveiled its Maia 300 AI architecture on Monday.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 21:17:06 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/microsoft-just-unveiled-brand-new-ai-chip-could-it-be-nvidia-killer-everyones-been-looking?time=1792012626</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>MSFT,MSFT,NVDA,INTC,AMD</nasdaq:tickers>
+  </item>
+  <item>
+   <title>After Hours Most Active for Oct 14, 2026 :  MMED, RBLX, MDT, T, RIG, NVDA, VZ, GOOG, AAPL, SNAP, INTC, QQQ</title>
+   <link>https://www.nasdaq.com/articles/after-hours-most-active-oct-14-2026-mmed-rblx-mdt-t-rig-nvda-vz-goog-aapl-snap-intc-qqq</link>
+   <description>
+        The NASDAQ 100 After Hours Indicator is down -38.35 to 29,912.47.  The total After hours volume is currently 144,510,982 shares traded.The following are the most active stocks for the after hours session: MiniMed Group, Inc. (MMED) is +0.01 at $16.82, with 18,212,731 shares trade
+    </description>
+   <pubDate>Wed, 14 Oct 2026 20:24:55 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/after-hours-most-active-oct-14-2026-mmed-rblx-mdt-t-rig-nvda-vz-goog-aapl-snap-intc-qqq?time=1792009495</guid>
+   <dc:creator>NASDAQ.com</dc:creator>
+   <category>After-Hours</category>
+   <nasdaq:tickers>MMED,MMED,RBLX,MDT,T,RIG,NVDA,VZ,GOOG,AAPL,SNAP,INTC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Nvidia Talked Up Generative AI 2 Weeks Before ChatGPT. The Clues Hold Up.</title>
+   <link>https://www.nasdaq.com/articles/nvidia-talked-generative-ai-2-weeks-chatgpt-clues-hold</link>
+   <description>
+        Key PointsNvidia&amp;rsquo;s data center sales rose 31% in late 2022 while gaming revenue fell by half.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 19:39:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nvidia-talked-generative-ai-2-weeks-chatgpt-clues-hold?time=1792006742</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA,META,MSFT</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Is Nvidia Still the Best AI Stock to Buy in 2026, or Is This Challenger? </title>
+   <link>https://www.nasdaq.com/articles/nvidia-still-best-ai-stock-buy-2026-or-challenger</link>
+   <description>
+        Key PointsNvidia dominates the GPU market, and this has resulted in triple-digit earnings growth.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 16:25:01 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nvidia-still-best-ai-stock-buy-2026-or-challenger?time=1791995101</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>As AI Devours Memory Chips, the Companies That Make Them Hold the Pricing Power</title>
+   <link>https://www.nasdaq.com/articles/ai-devours-memory-chips-companies-make-them-hold-pricing-power</link>
+   <description>
+        Key PointsMicron, Sandisk, and SK Hynix are capturing huge margins from a genuine memory shortage.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 16:05:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/ai-devours-memory-chips-companies-make-them-hold-pricing-power?time=1791993900</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>MU,MU,AAPL,NVDA,SMCI,WDC,SNDK</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Honeywell Technologies Launches Forge Cognition With NVIDIA And Dell </title>
+   <link>https://www.nasdaq.com/articles/honeywell-technologies-launches-forge-cognition-nvidia-and-dell</link>
+   <description>
+        (RTTNews) - On Wednesday, Honeywell Technologies (HON) launched Forge Cognition, an agentic AI and simulation platform developed with NVIDIA (NVDA) and Dell Technologies to manage operations across buildings, campuses and industrial facilities.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 15:31:39 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/honeywell-technologies-launches-forge-cognition-nvidia-and-dell?time=1791991899</guid>
+   <dc:creator>RTTNews</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>HON,HON,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Broadcom vs. Nvidia: If I Could Only Own One for the Next 5 Years, It Would Be This One</title>
+   <link>https://www.nasdaq.com/articles/broadcom-vs-nvidia-if-i-could-only-own-one-next-5-years-it-would-be-one</link>
+   <description>
+        Key PointsNvidia is the world's largest company and continues to post triple-digit revenue growth.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 15:20:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/broadcom-vs-nvidia-if-i-could-only-own-one-next-5-years-it-would-be-one?time=1791991200</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA,AVGO</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Not Nvidia. Not Micron. This Under-the-Radar Artificial Intelligence (AI) Chip Stock Could Be the Biggest Winner in 2027.</title>
+   <link>https://www.nasdaq.com/articles/not-nvidia-not-micron-under-radar-artificial-intelligence-ai-chip-stock-could-be-biggest</link>
+   <description>
+        Key PointsMany semiconductor stocks have become multibaggers thanks to AI-driven growth.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 14:50:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/not-nvidia-not-micron-under-radar-artificial-intelligence-ai-chip-stock-could-be-biggest?time=1791989400</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>MRVL,MRVL,NVDA,MU</nasdaq:tickers>
+  </item>
+  <item>
+   <title>SPYM, MUY: Big ETF Inflows  </title>
+   <link>https://www.nasdaq.com/articles/spym-muy-big-etf-inflows</link>
+   <description>
+        Comparing units outstanding versus one week ago at the coverage universe of ETFs at ETF Channel, the biggest inflow was seen in the Tradr 2X Long SPY Monthly ETF, which added 43,450,000 units, or a 2.2% increase week over week.  Among the largest underlying components of SPYM, i
+    </description>
+   <pubDate>Wed, 14 Oct 2026 14:49:16 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/spym-muy-big-etf-inflows?time=1791989356</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,ETFs</category>
+   <nasdaq:tickers>SPYM,SPYM,MUY,NVDA,AAPL</nasdaq:tickers>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/cheaper-stocks-than-insiders/">10 Bargains You Can Buy Cheaper Than Insiders Did</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-stocks-below-book/">10 Stocks Crossing Below Book Value</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-oversold-stocks/">10 Oversold Stocks You Need To Know About</nasdaq:partnerlink>
+  </item>
+ </channel>
+</rss>

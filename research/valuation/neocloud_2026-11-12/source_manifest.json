@@ -1,0 +1,94 @@
+{
+  "nbis_results": {
+    "url": "https://assets.nebius.com/assets/508584f1-b73d-484f-b64f-f96a5bc3b515/Nebius%20Q3%202026%20Financial%20Results%20Press%20Release.pdf",
+    "retrieved_utc": "2026-11-13T12:37:41.419872+00:00",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_results/source.pdf",
+    "sha256": "b046024af42ebc2877fc34c044b938ac2beea256268236670d29726209d4d408",
+    "text_path": "research/valuation/neocloud_2026-11-12/raw/nbis_results/source.txt",
+    "text_sha256": "50bf15b24fd3de8cab08bb9602135558ba8f392656fb7475fb73e4dc99404f22"
+  },
+  "nbis_letter": {
+    "url": "https://assets.nebius.com/assets/65994da2-e220-40cd-bb5d-72e9654a237d/SHL.pdf",
+    "retrieved_utc": "2026-11-13T12:37:59.645446+00:00",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_letter/source.pdf",
+    "sha256": "2dbad9ec047e0e46773aaa289bc048b561bf832647c492bd45b195112c7bd500",
+    "text_path": "research/valuation/neocloud_2026-11-12/raw/nbis_letter/source.txt",
+    "text_sha256": "c55746a03176b1a1a9d8bffebe6fbe945c571bbea1c7a48779f47a85b9212223"
+  },
+  "crwv_results": {
+    "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx",
+    "retrieved_utc": "2026-11-13T12:38:01.186066+00:00",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.html",
+    "sha256": "2b53a6a66e1d4bc1fba41e067909ac0108318a890d4a09b9a7652f2fdf510f33",
+    "text_path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "text_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  "crwv_10q": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+    "retrieved_utc": "2026-11-13T12:38:02.845961+00:00",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.html",
+    "sha256": "ca56bdd4701ca8a926a5d05323c5cf89fea8c21f157d9bf8030f0bb4899febbf",
+    "text_path": "research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.txt",
+    "text_sha256": "f324f469aa7147f2de141cfa662706b3936ec5e46ab7cb0f21a0a6a91a258115"
+  },
+  "nbis_sec_letter": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+    "retrieved_utc": "2026-11-13T12:38:03.775509+00:00",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_letter/source.html",
+    "sha256": "585e67238ea0968cd83e9d01d966c37fc789e417267a531a9879d522c9100f71",
+    "text_path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_letter/source.txt",
+    "text_sha256": "8913f40c907941080a908ef0c2e9a1d323391b077c20304712cf702b166468b0"
+  },
+  "nbis_history": {
+    "url": "https://stockanalysis.com/stocks/nbis/history/",
+    "retrieved_utc": "2026-11-13T12:38:04.683762+00:00",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_history/source.html",
+    "sha256": "56b7ca503e10e9ca9ac14a88e0e56fbe55fa65f1f158cac9a9b93d8f5ca51a83",
+    "text_path": "research/valuation/neocloud_2026-11-12/raw/nbis_history/source.txt",
+    "text_sha256": "25d6b202fe164ee117b4f12f09b9975db80a36e41348bb5cd94551618b9c48f5"
+  },
+  "crwv_history": {
+    "url": "https://stockanalysis.com/stocks/crwv/history/",
+    "retrieved_utc": "2026-11-13T12:38:05.196794+00:00",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_history/source.html",
+    "sha256": "eb747d8ab941b7b99840839005460cfe4ed6c727702a3d9f1afa043c83a581c6",
+    "text_path": "research/valuation/neocloud_2026-11-12/raw/crwv_history/source.txt",
+    "text_sha256": "b6c3dd4aba449eb1178556fbabedebcb20f176fa712e05c6f8dc08a62776e4ec"
+  },
+  "yf_NBIS": {
+    "url": "https://finance.yahoo.com/quote/NBIS/history/",
+    "retrieved_utc": "2026-11-13T12:38:09.469251+00:00",
+    "path": "research/valuation/neocloud_2026-11-12/raw/yf_NBIS/history.csv",
+    "sha256": "5a1367645a3fbd5a4c15861993acf1d6ec5f5e2febf61e5ade270203aa407b2c"
+  },
+  "yf_CRWV": {
+    "url": "https://finance.yahoo.com/quote/CRWV/history/",
+    "retrieved_utc": "2026-11-13T12:38:09.837765+00:00",
+    "path": "research/valuation/neocloud_2026-11-12/raw/yf_CRWV/history.csv",
+    "sha256": "54eb4b7c6b8980a6317075acf26ff2dec020aa722a342227b9a0a3570a50fa87"
+  },
+  "nbis_sec_results": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm",
+    "retrieved_utc": "2026-11-13T12:39:42.893075+00:00",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.html",
+    "sha256": "d38637ae38eb7aa760a5e09d963d28c00260637957c5ad95af3fa8fb82c3e126",
+    "text_path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "text_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  "nbis_filing_index": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/0001104659-26-126008-index.html",
+    "retrieved_utc": "2026-11-13T12:39:44.356454+00:00",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_filing_index/source.html",
+    "sha256": "3283f24f6d595121c8b346e7ac940a8d4cdd4e1aa98a396f41a23017bf0946a9",
+    "text_path": "research/valuation/neocloud_2026-11-12/raw/nbis_filing_index/source.txt",
+    "text_sha256": "183e3caa261c3bd29e429380a5ab3cb3a5fa2086b561147b9746d9181d7cc22e"
+  },
+  "crwv_2031_terms": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000105/crwv-20251208.htm",
+    "retrieved_utc": "2026-11-13T12:51:43.062175+00:00",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_2031_terms/source.html",
+    "sha256": "2575330161b3ea012089f01d84513b9b497ea9a4ce408b81a0101223d1916e60",
+    "text_path": "research/valuation/neocloud_2026-11-12/raw/crwv_2031_terms/source.txt",
+    "text_sha256": "b6529dd1dc1d86a2f210f07b0ac9aa1c332a4f3c6fc721fbbc1aef0a1b24a40f"
+  }
+}

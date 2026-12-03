@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>MU Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic MU</description>
+  <language>en</language>
+  <item>
+   <title>Unfortunate News for Micron Stock and Sandisk Stock Investors</title>
+   <link>https://www.nasdaq.com/articles/unfortunate-news-micron-stock-and-sandisk-stock-investors</link>
+   <description>
+        Competition from China is intensifying.
+    </description>
+   <pubDate>Thu, 15 Oct 2026 04:00:19 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/unfortunate-news-micron-stock-and-sandisk-stock-investors?time=1792036819</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>MU,MU,SNDK</nasdaq:tickers>
+  </item>
+  <item>
+   <title>3 Trillion-Dollar Giants That Could Be the Next Big Stock-Split Plays</title>
+   <link>https://www.nasdaq.com/articles/3-trillion-dollar-giants-could-be-next-big-stock-split-plays</link>
+   <description>
+        Key PointsMicron's soaring share price and record fiscal 2026 results make it one of the clearest split candidates amid the AI boom.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 20:35:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/3-trillion-dollar-giants-could-be-next-big-stock-split-plays?time=1792010100</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>MSFT,MSFT,META,MU</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Finish Lower Ahead of Wednesday’s CPI Report</title>
+   <link>https://www.nasdaq.com/articles/stocks-finish-lower-ahead-wednesdays-cpi-report</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down by -0.02% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down by -0.35%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.31%.  December E-mini S&amp;P futures (ESZ26 ) fell -0.02%, and December E-mini...
+    </description>
+   <pubDate>Wed, 14 Oct 2026 17:48:27 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-finish-lower-ahead-wednesdays-cpi-report?time=1792000107</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AMAT,MPC,RARE,CVX,VZ,MRK,JNJ,IONS,SNDX,AMGN,ASML,DPZ,S,FANG,T,JAZZ,WDC,LRCX,LLY,VLO,SPY,DIA,KLAC,META,COP,MU,VRTX,ALNY,ASTS,QQQ,TMUS,APA,AS,CMCSA,PSX,XOM,GILD,REGN,CHTR,DVN,OLLI</nasdaq:tickers>
+  </item>
+  <item>
+   <title>As AI Devours Memory Chips, the Companies That Make Them Hold the Pricing Power</title>
+   <link>https://www.nasdaq.com/articles/ai-devours-memory-chips-companies-make-them-hold-pricing-power</link>
+   <description>
+        Key PointsMicron, Sandisk, and SK Hynix are capturing huge margins from a genuine memory shortage.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 16:05:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/ai-devours-memory-chips-companies-make-them-hold-pricing-power?time=1791993900</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>MU,MU,AAPL,NVDA,SMCI,WDC,SNDK</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Not Nvidia. Not Micron. This Under-the-Radar Artificial Intelligence (AI) Chip Stock Could Be the Biggest Winner in 2027.</title>
+   <link>https://www.nasdaq.com/articles/not-nvidia-not-micron-under-radar-artificial-intelligence-ai-chip-stock-could-be-biggest</link>
+   <description>
+        Key PointsMany semiconductor stocks have become multibaggers thanks to AI-driven growth.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 14:50:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/not-nvidia-not-micron-under-radar-artificial-intelligence-ai-chip-stock-could-be-biggest?time=1791989400</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>MRVL,MRVL,NVDA,MU</nasdaq:tickers>
+  </item>
+  <item>
+   <title>AI Memory Chip Selloff Looks Overblown: 2 Stocks to Buy on the Dip  </title>
+   <link>https://www.nasdaq.com/articles/ai-memory-chip-selloff-looks-overblown-2-stocks-buy-dip</link>
+   <description>
+        Micron and Sandisk emerge as attractive buy-the-dip opportunities despite the memory stock sell-off, backed by strong AI demand and long-term growth prospects.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 14:09:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/ai-memory-chip-selloff-looks-overblown-2-stocks-buy-dip?time=1791986940</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MU,SNDK,WDC,STX</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Zacks.com featured highlights include Micron Technology, Casey's General Stores, Ganesco, Plains Group and Vince</title>
+   <link>https://www.nasdaq.com/articles/zackscom-featured-highlights-include-micron-technology-caseys-general-stores-ganesco</link>
+   <description>
+        Micron Technology, Casey's, Genesco, Plains Group and Vince stand out as low-leverage stocks, backed by strong earnings growth, revenue gains and strategic expansion.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 12:13:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/zackscom-featured-highlights-include-micron-technology-caseys-general-stores-ganesco?time=1791979980</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>MU,GCO,CASY,VNCE,PAGP</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Zacks Investment Ideas feature highlights: Meta Platform, Micron, SK Hynix, SanDisk and and ASML</title>
+   <link>https://www.nasdaq.com/articles/zacks-investment-ideas-feature-highlights-meta-platform-micron-sk-hynix-sandisk-and-and</link>
+   <description>
+        Micron, SK Hynix and SanDisk face AI-driven selling, but disputed revenue figures, overstated slowdowns and China's chipmaking limits may ease investor fears.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 11:19:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/zacks-investment-ideas-feature-highlights-meta-platform-micron-sk-hynix-sandisk-and-and?time=1791976740</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>MU,SNDK,ASML,META</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Micron Technology and Krispy Kreme have been highlighted as Zacks Bull and Bear of the Day</title>
+   <link>https://www.nasdaq.com/articles/micron-technology-and-krispy-kreme-have-been-highlighted-zacks-bull-and-bear-day</link>
+   <description>
+        Micron Technology benefits from surging AI-driven memory demand, tight DRAM supply and soaring margins, while Krispy Kreme faces mounting pressure from GLP-1 adoption and rising debt.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 11:06:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/micron-technology-and-krispy-kreme-have-been-highlighted-zacks-bull-and-bear-day?time=1791975960</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>MU,DNUT,SMR,NNE,OKLO</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Micron's Customer Contracts Just Took the Memory Cycle Off the Table</title>
+   <link>https://www.nasdaq.com/articles/microns-customer-contracts-just-took-memory-cycle-table</link>
+   <description>
+        Key PointsMicron has now inked a total of 26 strategic customer agreements that provide long-term pricing frameworks, up from 16 three months ago.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 08:15:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/microns-customer-contracts-just-took-memory-cycle-table?time=1791965700</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>MU,MU</nasdaq:tickers>
+  </item>
+  <item>
+   <title>No Single Customer Accounts for 10% of Micron's Sales Anymore, and That Lowers One Risk in the Stock</title>
+   <link>https://www.nasdaq.com/articles/no-single-customer-accounts-10-microns-sales-anymore-and-lowers-one-risk-stock</link>
+   <description>
+        Key PointsMicron's annual report shows no customer made up 10% or more of its revenue in fiscal 2026.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 07:33:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/no-single-customer-accounts-10-microns-sales-anymore-and-lowers-one-risk-stock?time=1791963182</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>MU,MU</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Bull of the Day: Micron (MU) </title>
+   <link>https://www.nasdaq.com/articles/bull-day-micron-mu-0</link>
+   <description>
+        Amid critical DRAM bottlenecks, surging gross margins, and expanding enterprise agreements, Micron is well positioned to continue benefiting from the ongoing AI infrastructure boom. 
+    </description>
+   <pubDate>Wed, 14 Oct 2026 07:00:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/bull-day-micron-mu-0?time=1791961200</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks,Investing,How to Invest</category>
+   <nasdaq:tickers>MU</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Forget Selling Netflix: NFLX Is the Streaming Stock I'm Buying More Of</title>
+   <link>https://www.nasdaq.com/articles/forget-selling-netflix-nflx-streaming-stock-im-buying-more</link>
+   <description>
+        Key PointsNetflix stock is down 42% over the past year and trades at 22 times trailing earnings.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 04:45:11 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/forget-selling-netflix-nflx-streaming-stock-im-buying-more?time=1791953111</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NFLX,NFLX,DIS,CMCSA,SONY,MU,SKYD,LION</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Decline as Chipmakers Retreat</title>
+   <link>https://www.nasdaq.com/articles/stocks-decline-chipmakers-retreat</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -0.13% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down by -0.12%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.59%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.19%, and December E-mini...
+    </description>
+   <pubDate>Tue, 13 Oct 2026 23:03:33 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-decline-chipmakers-retreat?time=1791932613</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AMAT,SNDK,INTU,JNJ,SNDX,LITE,ASML,MSFT,S,IBM,STX,WDC,LRCX,SPY,DIA,KLAC,META,MU,YETI,ORCL,ASTS,QQQ,NOW,SOXX,TEAM,ARM,MRVL,CRM,OLLI</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Mixed on Lower Crude Prices and Weakness in Chipmakers</title>
+   <link>https://www.nasdaq.com/articles/stocks-mixed-lower-crude-prices-and-weakness-chipmakers</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up by +0.04% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up by +0.39%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.37%.  December E-mini S&amp;P futures (ESZ26 ) are up +0.04%, and December E-mini...
+    </description>
+   <pubDate>Tue, 13 Oct 2026 23:03:33 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-mixed-lower-crude-prices-and-weakness-chipmakers?time=1791932613</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AMAT,SNDK,INTU,DDOG,JNJ,SNDX,TRI,LITE,MSFT,VFC,S,IBM,STX,WDC,AMD,LRCX,SPY,DIA,KLAC,META,MU,ORCL,GS,ASTS,QQQ,NOW,ADBE,SOXX,TEAM,ARM,MRVL,CRM,OLLI</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

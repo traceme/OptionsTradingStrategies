@@ -1,0 +1,249 @@
+{
+ "run_at": "2026-09-27 21:36:50",
+ "fred_errors": [
+  "attempt 1: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)",
+  "attempt 2: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)",
+  "attempt 3: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+ ],
+ "rate_source": "FRED DTB3 unreachable (see fred_errors) -> yfinance ^IRX fallback",
+ "rates": {
+  "source": "yfinance ^IRX (13w T-bill discount yield)",
+  "n": 2195,
+  "first": "2018-01-02",
+  "last": "2026-09-25"
+ },
+ "prices": {
+  "INTC": {
+   "n_days": 2195,
+   "first": "2018-01-02",
+   "last": "2026-09-25",
+   "n_div": 27,
+   "div_match": true,
+   "splits": {},
+   "split_match": true
+  },
+  "AMD": {
+   "n_days": 2195,
+   "first": "2018-01-02",
+   "last": "2026-09-25",
+   "n_div": 0,
+   "div_match": true,
+   "splits": {},
+   "split_match": true
+  },
+  "QCOM": {
+   "n_days": 2195,
+   "first": "2018-01-02",
+   "last": "2026-09-25",
+   "n_div": 35,
+   "div_match": true,
+   "splits": {},
+   "split_match": true
+  },
+  "TXN": {
+   "n_days": 2195,
+   "first": "2018-01-02",
+   "last": "2026-09-25",
+   "n_div": 35,
+   "div_match": true,
+   "splits": {},
+   "split_match": true
+  },
+  "AVGO": {
+   "n_days": 2195,
+   "first": "2018-01-02",
+   "last": "2026-09-25",
+   "n_div": 35,
+   "div_match": true,
+   "splits": {
+    "2024-07-15": 10.0
+   },
+   "split_match": true
+  },
+  "MRVL": {
+   "n_days": 2195,
+   "first": "2018-01-02",
+   "last": "2026-09-25",
+   "n_div": 34,
+   "div_match": true,
+   "splits": {},
+   "split_match": true
+  },
+  "AMAT": {
+   "n_days": 2195,
+   "first": "2018-01-02",
+   "last": "2026-09-25",
+   "n_div": 35,
+   "div_match": true,
+   "splits": {},
+   "split_match": true
+  },
+  "LRCX": {
+   "n_days": 2195,
+   "first": "2018-01-02",
+   "last": "2026-09-25",
+   "n_div": 35,
+   "div_match": true,
+   "splits": {
+    "2024-10-03": 10.0
+   },
+   "split_match": true
+  },
+  "KLAC": {
+   "n_days": 2195,
+   "first": "2018-01-02",
+   "last": "2026-09-25",
+   "n_div": 35,
+   "div_match": true,
+   "splits": {
+    "2026-06-12": 10.0
+   },
+   "split_match": true
+  },
+  "ADI": {
+   "n_days": 2195,
+   "first": "2018-01-02",
+   "last": "2026-09-25",
+   "n_div": 35,
+   "div_match": true,
+   "splits": {},
+   "split_match": true
+  },
+  "MCHP": {
+   "n_days": 2195,
+   "first": "2018-01-02",
+   "last": "2026-09-25",
+   "n_div": 35,
+   "div_match": true,
+   "splits": {
+    "2021-10-13": 2.0
+   },
+   "split_match": true
+  },
+  "ON": {
+   "n_days": 2195,
+   "first": "2018-01-02",
+   "last": "2026-09-25",
+   "n_div": 0,
+   "div_match": true,
+   "splits": {},
+   "split_match": true
+  },
+  "NXPI": {
+   "n_days": 2195,
+   "first": "2018-01-02",
+   "last": "2026-09-25",
+   "n_div": 33,
+   "div_match": true,
+   "splits": {},
+   "split_match": true
+  }
+ },
+ "intc_adjclose_vs_prices_close_maxrel": 5.379097725022319e-07,
+ "intc_closeraw_vs_parity_spot": {
+  "n": 1231,
+  "median_logdev": -0.0012251953368388468,
+  "p05": -0.004669304288967351,
+  "p95": 0.006621065664727298,
+  "share_abs_gt_3pct": 0.012997562956945572
+ },
+ "peer_earnings": {
+  "AMD": {
+   "n": 44,
+   "n_confirmed": 43,
+   "first": "2016-01-19",
+   "last": "2026-11-03",
+   "gap_min": 85,
+   "gap_max": 103
+  },
+  "QCOM": {
+   "n": 44,
+   "n_confirmed": 43,
+   "first": "2016-01-27",
+   "last": "2026-11-04",
+   "gap_min": 84,
+   "gap_max": 105
+  },
+  "TXN": {
+   "n": 44,
+   "n_confirmed": 43,
+   "first": "2016-01-27",
+   "last": "2026-10-27",
+   "gap_min": 85,
+   "gap_max": 98
+  },
+  "AVGO": {
+   "n": 44,
+   "n_confirmed": 43,
+   "first": "2016-03-03",
+   "last": "2026-12-09",
+   "gap_min": 83,
+   "gap_max": 104
+  },
+  "MRVL": {
+   "n": 44,
+   "n_confirmed": 43,
+   "first": "2016-07-19",
+   "last": "2026-12-01",
+   "gap_min": 8,
+   "gap_max": 105
+  },
+  "AMAT": {
+   "n": 44,
+   "n_confirmed": 43,
+   "first": "2016-02-18",
+   "last": "2026-11-12",
+   "gap_min": 90,
+   "gap_max": 98
+  },
+  "LRCX": {
+   "n": 44,
+   "n_confirmed": 43,
+   "first": "2016-01-27",
+   "last": "2026-10-21",
+   "gap_min": 82,
+   "gap_max": 100
+  },
+  "KLAC": {
+   "n": 44,
+   "n_confirmed": 43,
+   "first": "2016-01-28",
+   "last": "2026-10-28",
+   "gap_min": 84,
+   "gap_max": 98
+  },
+  "ADI": {
+   "n": 44,
+   "n_confirmed": 43,
+   "first": "2016-02-17",
+   "last": "2026-11-24",
+   "gap_min": 83,
+   "gap_max": 105
+  },
+  "MCHP": {
+   "n": 44,
+   "n_confirmed": 43,
+   "first": "2016-02-03",
+   "last": "2026-11-05",
+   "gap_min": 85,
+   "gap_max": 96
+  },
+  "ON": {
+   "n": 44,
+   "n_confirmed": 43,
+   "first": "2016-02-06",
+   "last": "2026-11-02",
+   "gap_min": 84,
+   "gap_max": 105
+  },
+  "NXPI": {
+   "n": 44,
+   "n_confirmed": 43,
+   "first": "2016-02-03",
+   "last": "2026-10-26",
+   "gap_min": 82,
+   "gap_max": 105
+  }
+ },
+ "dolthub_earnings_crosscheck": "skipped: DoltHub fetch lock held by another process (global single-fetcher rule)"
+}

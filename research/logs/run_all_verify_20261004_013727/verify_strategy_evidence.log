@@ -1,0 +1,106 @@
+============================== T：目标价减仓执行 ==============================
+面板起点 30,694（报告 30,694）
+状态 d（CC 行权但 LMT 未成交）: 0 例
+  [OK] 状态 d（CC 行权但 LMT 未成交）不存在
+T1 合并: {'both': 30694, 'left_only': 0, 'right_only': 0}
+T1 状态不一致 0 行；|ΔV_CC_e| max 5.00e-06，|ΔV_LMT_e| max 5.00e-06，|ΔV_CC_e+126| max 5.00e-06，|ΔV_LMT_e+126| max 5.00e-06
+  [OK] T1 起点集合与 T_trim_detail.csv 完全一致 — 独立 30694，明细 30694，合并 30694
+  [OK] T1 状态逐行一致
+  [OK] T1 V 值逐行一致（CSV 6 位小数舍入内） — max |Δ| 5.00e-06
+T2 EW5 30d x=10%: P(LMT) 48.6%  P(CC) 28.0%  比 1.74  回落占比 20.6%  回落/LMT成交 42.5%  CC−LMT@e -0.28%  CC−LMT@e+126 +8.00%
+T2 EW5 60d x=10%: P(LMT) 64.3%  P(CC) 39.5%  比 1.63  回落占比 24.8%  回落/LMT成交 38.6%  CC−LMT@e +0.06%  CC−LMT@e+126 +7.62%
+T2 P(LMT)/P(CC) 6 组合范围 1.613–1.738
+T2 INTC 60d 10% CC−LMT@e -1.56%（报告 −1.56%）
+T2 NVDA 60d 10% 不跨财报 CC−LMT@e +1.09%（报告 +1.09%）
+  [OK] T2 EW5 30d x=10% 成交概率 / 行权概率 / 回落占比 = T_trim_exec.csv — 独立 [np.float64(0.4862), np.float64(0.2797), np.float64(0.2065)] vs CSV [0.4862, 0.2797, 0.2065]
+  [OK] T2 EW5 30d x=10% CC−LMT@e = T_trim_summary.csv — -0.2750% vs -0.2750%
+  [OK] T2 EW5 30d x=10% CC−LMT@e+126 = T_trim_summary.csv — +8.0046% vs +8.0046%
+  [OK] T2 EW5 60d x=10% 成交概率 / 行权概率 / 回落占比 = T_trim_exec.csv — 独立 [np.float64(0.6428), np.float64(0.3946), np.float64(0.2482)] vs CSV [0.6428, 0.3946, 0.2482]
+  [OK] T2 EW5 60d x=10% CC−LMT@e = T_trim_summary.csv — +0.0633% vs +0.0633%
+  [OK] T2 EW5 60d x=10% CC−LMT@e+126 = T_trim_summary.csv — +7.6191% vs +7.6191%
+  [OK] T2 INTC 60d 10% CC−LMT@e = T_trim_summary.csv — -1.5596% vs -1.5596%
+T3 INTC 60d 10% CC−LMT@e 独立季度块 CI [-2.73%, -0.47%]
+  [OK] T3 INTC 60d 10% CC−LMT@e 独立 CI 与脚本 CI 对 0 的位置相同 — 独立 [-2.73%, -0.47%] vs 脚本 [-2.69%, -0.48%]
+T3 EW5 30d 10% CC−LMT@e 独立季度块 CI [-0.73%, +0.13%]
+  [OK] T3 EW5 30d 10% CC−LMT@e 独立 CI 与脚本 CI 对 0 的位置相同 — 独立 [-0.73%, +0.13%] vs 脚本 [-0.75%, +0.12%]
+T3 EW5 60d 10% CC−LMT@e 独立季度块 CI [-0.68%, +0.80%]
+  [OK] T3 EW5 60d 10% CC−LMT@e 独立 CI 与脚本 CI 对 0 的位置相同 — 独立 [-0.68%, +0.80%] vs 脚本 [-0.65%, +0.79%]
+T4 EW5 CC−LMT@e 6 组合：均值 -0.32%~+0.27%，CI 跨 0 的 6/6；最接近 0 的上限 +0.0025%（30d 15%）
+T4 EW5 LMT−NOW@e 均值 +2.25%~+4.77%，ci_lo>0 的 6/6
+T4 EW5 NOW−HOLD@e 均值 -4.11%~-8.76%
+T4 独立重算 EW5 LMT−NOW@e 30/10 +2.60%，60/10 +3.62%；NOW−HOLD 30/10 -4.14%
+  [OK] T4 "五只等权 6 个组合 CC−限价单 CI 全部跨 0" — 6/6
+  [OK] T4 "限价单 − 立即卖出 CI 下限全部 > 0" — 6/6
+  [OK] T4 EW5 30d 10% LMT−NOW@e 独立 = T_trim_summary.csv — +2.6030% vs +2.6030%
+  [OK] T4 EW5 60d 10% LMT−NOW@e 独立 = T_trim_summary.csv — +3.6229% vs +3.6229%
+T4 EW5 miss_lmt_e+63 范围 0.2440–0.3549（结论写 24–36%，报告第 1 节写 24%–35%）；miss_cc_e+63 0.3667–0.5405
+T5 EW5 x=10% 判断正确时 CC−LMT：-4.00% ~ -0.85%（全部时点，两期限）；e+126: 30d -2.89% / 60d -4.00%
+T5 名字层面 e+126 判断正确时 CC−LMT 范围 -7.45% ~ -0.35%
+T5 独立 EW5 30d 10% e+126 right: CC−LMT -2.89%；wrong +15.34%
+  [OK] T5 EW5 30d 10% e+126 判断对/错时 CC−LMT 与 T_trim_skill_split.csv 同到 0.1 个百分点（权重分母口径不同，见上注） — right -2.89% vs -2.89%；wrong +15.34% vs +15.37%
+T6 INTC 60d 10% 相位 0 非重叠 n=46，CC−LMT@e 均值 -0.05%
+T6 INTC 多相位 6 组合均值 [-0.0131, -0.0121, -0.01, -0.0078, -0.005, -0.0028]，为负 6/6
+  [OK] T6 "INTC 非重叠多相位 6/6 为负" — 6/6
+T7 bid×adj_factor/close_adj − premium_bid_pct（B-1）: 均值 -0.00000，|max| 0.00356
+  [OK] T7 权利金尺度与 B-1 premium_bid_pct 一致（均值差 < 1e-4，最大差 < 0.5%）
+T8 earnings_dates.csv 行数 314，confirmed 分布 {True: 308, False: 6}（历史行为事后真实日期；分层用于描述，不进入交易规则的前视只在财报日边界）
+T9 AMC 在 t 日且面板 ein=0 的起点 371（1.2%）；这些行 CC−LMT@e 均值 -0.17%
+T9 MU 60d 8% 不跨财报 CC−LMT@e：面板口径 +1.38% → 修正后 +1.51%
+T9 MU 60d 10% 不跨财报 CC−LMT@e：面板口径 +1.33% → 修正后 +1.38%
+T9 NVDA 60d 10% 不跨财报 CC−LMT@e：面板口径 +1.09% → 修正后 +1.11%
+T9 EW5 60d 10% 不跨财报起点：面板 1697 → 修正 1641 / 4213
+T9 T_trim_detail.csv amc_on_t 行数 371
+  [OK] T9 t 日盘后财报起点数 = T_trim_detail.csv amc_on_t — 371 vs 371
+  [OK] T9 MU 60d 8% 不跨财报（含 t 日盘后）CC−LMT@e = T_trim_rule_matrix.csv ein=0 — +1.5133% vs +1.5133%
+  [OK] T9 MU 60d 10% 不跨财报（含 t 日盘后）CC−LMT@e = T_trim_rule_matrix.csv ein=0 — +1.3787% vs +1.3787%
+  [OK] T9 NVDA 60d 8% 不跨财报（含 t 日盘后）CC−LMT@e = T_trim_rule_matrix.csv ein=0 — +1.3076% vs +1.3076%
+  [OK] T9 NVDA 60d 10% 不跨财报（含 t 日盘后）CC−LMT@e = T_trim_rule_matrix.csv ein=0 — +1.1121% vs +1.1121%
+============================== K：容量与状态 ==============================
+K1 TSM 2026-10-30 K495: OI 131 vol 68 bid/ask 4.35/5.15 spread/mid 16.8%；need25 2773；cap 13；天数 214
+  [OK] K1 TSM 2026-10-30 K495 单日上限、天数、价差 = K_capacity_by_strike.csv — cap 13/13，天数 214/214
+K1 TSM 2026-11-20 K500: OI 2813 vol 254 bid/ask 7.7/8.55 spread/mid 10.5%；need25 2773；cap 50；天数 56
+  [OK] K1 TSM 2026-11-20 K500 单日上限、天数、价差 = K_capacity_by_strike.csv — cap 50/50，天数 56/56
+K1 2026-09-28→2026-11-20 日历日 53，工作日 40
+K2 TSM 区间 x=10%: 序列 22，OI 11325，量 2296，cap 459，天数 7，占 OI 24.5%
+  [OK] K2 TSM 区间 x=10% 上限、天数、占 OI = K_capacity_summary.csv — cap 459/459，天数 7/7
+K3 HBM spot 26.63；10-16/11-20 call 行权价 [np.float64(7.5), np.float64(10.0), np.float64(12.5), np.float64(15.0), np.float64(17.5), np.float64(20.0), np.float64(22.5), np.float64(25.0), np.float64(30.0), np.float64(35.0), np.float64(40.0), np.float64(45.0)]；K30 价外 12.7%
+K3 HBM 2026-10-16 K30 OI 2372 vol 46 spread/mid 46%
+K3 HBM 2026-11-20 K30 OI 1975 vol 70 spread/mid 12%
+K3 HBM need25 327，天数 24，占 OI 16.6%
+  [OK] K3 HBM 11-20 K30 单日上限与天数 = K_capacity_summary.csv（60 天单一行权价） — cap 14，天数 24
+K4 25% 股数 / 63 日中位量：min 0.02%（GOOGL） max 2.42%（TSM）；09-25 量/中位 0.57–1.06
+K5 NVDA: IV30 0.304 RV63 0.386 IV/RV 0.79
+K5 TSM: IV30 0.319 RV63 0.400 IV/RV 0.80
+K5 INTC: IV30 0.733 RV63 0.754 IV/RV 0.97
+K5 NBIS: IV30 0.754 RV63 1.330 IV/RV 0.57
+K5 IV30/RV63（HBM 无 CBOE）: TSM 0.80, INTC 0.97, NVDA 0.79, MU 0.77, NBIS 0.57, CRWV 0.67, LITE 0.71, GOOGL 0.93, CBRS 0.64, HBM nan, SOXX 0.76, SMH 0.78, QQQ 0.90
+  [OK] K5 IV30/RV63 与 K_state_snapshot.csv 一致到 0.005（快照 iv_summary_2026-09-27 对 CBOE 名字） — all match
+K5 真实 IV 最后日期: {'CBRS': datetime.date(2026, 9, 25), 'CRWV': datetime.date(2026, 9, 25), 'GOOGL': datetime.date(2026, 9, 25), 'INTC': datetime.date(2026, 9, 25), 'LITE': datetime.date(2026, 9, 25), 'MU': datetime.date(2026, 9, 25), 'NBIS': datetime.date(2026, 9, 25), 'NVDA': datetime.date(2026, 9, 25), 'QQQ': datetime.date(2026, 9, 25), 'SMH': datetime.date(2026, 9, 25), 'SOXX': datetime.date(2026, 9, 25), 'TSM': datetime.date(2026, 9, 25)}
+K5 NVDA: signals 2026-09-25 iv30_pct_252obs 0.0（source_used dolthub；master 该日 ['direct_db']）；主表近 252 真实观测独立百分位 0
+  [OK] K5 NVDA IV 自身百分位：signals 与独立重算都与 K_state_snapshot.csv 相差 ≤ 1 — signals 0.0，独立 0，快照表 0
+K5 LITE: signals 2026-09-25 iv30_pct_252obs 4.4（source_used dolthub；master 该日 ['direct_db']）；主表近 252 真实观测独立百分位 4
+  [OK] K5 LITE IV 自身百分位：signals 与独立重算都与 K_state_snapshot.csv 相差 ≤ 1 — signals 4.4，独立 4，快照表 4
+K5 MU: signals 2026-09-25 iv30_pct_252obs 14.7（source_used dolthub；master 该日 ['direct_db']）；主表近 252 真实观测独立百分位 15
+  [OK] K5 MU IV 自身百分位：signals 与独立重算都与 K_state_snapshot.csv 相差 ≤ 1 — signals 14.7，独立 15，快照表 15
+K5 GOOGL: signals 2026-09-25 iv30_pct_252obs 35.3（source_used dolthub；master 该日 ['direct_db']）；主表近 252 真实观测独立百分位 36
+  [OK] K5 GOOGL IV 自身百分位：signals 与独立重算都与 K_state_snapshot.csv 相差 ≤ 1 — signals 35.3，独立 36，快照表 35
+K5 INTC: signals 2026-09-25 iv30_pct_252obs 63.5（source_used dolthub；master 该日 ['direct_db']）；主表近 252 真实观测独立百分位 63
+  [OK] K5 INTC IV 自身百分位：signals 与独立重算都与 K_state_snapshot.csv 相差 ≤ 1 — signals 63.5，独立 63，快照表 63
+K6 MU 下次财报 2026-09-30 confirmed=True；≤10-30 True；≤11-20 True
+  [OK] K6 MU 下次财报日 earnings_dates.csv = K_state_snapshot.csv — 2026-09-30 vs 2026-09-30
+K6 TSM 下次财报 2026-10-15 confirmed=True；≤10-30 True；≤11-20 True
+  [OK] K6 TSM 下次财报日 earnings_dates.csv = K_state_snapshot.csv — 2026-10-15 vs 2026-10-15
+K6 INTC 下次财报 2026-10-22 confirmed=False；≤10-30 True；≤11-20 True
+  [OK] K6 INTC 下次财报日 earnings_dates.csv = K_state_snapshot.csv — 2026-10-22 vs 2026-10-22
+K6 GOOGL 下次财报 2026-10-28 confirmed=False；≤10-30 True；≤11-20 True
+  [OK] K6 GOOGL 下次财报日 earnings_dates.csv = K_state_snapshot.csv — 2026-10-28 vs 2026-10-28
+K6 NVDA 下次财报 2026-11-17 confirmed=True；≤10-30 False；≤11-20 True
+  [OK] K6 NVDA 下次财报日 earnings_dates.csv = K_state_snapshot.csv — 2026-11-17 vs 2026-11-17
+K6 HBM 在 earnings_dates.csv: False
+K7 TSM TTM 3.853，/现价 0.86%，calendar Ex-Div 2026-12-10
+  [OK] K7 TSM 近 12 个月股息与下次除息日 = K_state_snapshot.csv — 3.853 vs 3.853；2026-12-10 vs 2026-12-10
+K7 INTC 最后除息 2024-08-07；MU 最后两次 [('2026-03-30', 0.15), ('2026-07-06', 0.15)]；MU 单次 0.15/现价 0.014%
+K7 MU TTM 股息率 0.049%
+K8 区间建 25% 天数（除 TSM/HBM）按 x: {0.08: {'CBRS': 2, 'CRWV': 6, 'GOOGL': 1, 'INTC': 5, 'LITE': 3, 'MU': 1, 'NBIS': 2, 'NVDA': 1}, 0.1: {'CBRS': 2, 'CRWV': 2, 'GOOGL': 1, 'INTC': 2, 'LITE': 3, 'MU': 1, 'NBIS': 3, 'NVDA': 1}, 0.15: {'CBRS': 2, 'CRWV': 3, 'GOOGL': 1, 'INTC': 2, 'LITE': 5, 'MU': 1, 'NBIS': 6, 'NVDA': 1}}
+K8 x=10% 占区间 OI 范围 0.09%–15.25%；全部 x 0.08%–15.25%；binding {'volume': 30}
+[V_status] passed: verify_strategy_evidence 42/42 checks -> research/strategy/V_status_verify_strategy_evidence.json

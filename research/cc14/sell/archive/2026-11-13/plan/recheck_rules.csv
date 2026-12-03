@@ -1,0 +1,8 @@
+key,kind,label,defensible,status,n_changed,changes,changes_focus,changes_other,n_changed_other,n_orig_band_over,n_fam3_band_over,fam3_over_list,fam3_over_not_sold_spec
+v1_avg,单项改法,V1 两项平均（分位取平均、相对中位数取几何平均）,是,建议,0,无,无,无,0,8,3,BE、MRVL、LITE,MRVL、LITE
+v2_group_median,单项改法,V2 改为相对同 industry 其他成员的 EV/NTM 营收中位数（组内其他成员 ≥ 5）,是,建议,0,无,无,无,0,8,3,BE、MRVL、LITE,MRVL、LITE
+v2_group_reg,单项改法,V2 改为同 industry 组内回归（组内 ≥ 10 只）,是,建议,0,无,无,无,0,8,3,BE、MRVL、LITE,MRVL、LITE
+v1_either,单项改法,V1 任一项满足即贵,是,可辩护，未建议,1,HBM（偏便宜→合理）,无,HBM（偏便宜→合理）,1,8,3,BE、MRVL、LITE,MRVL、LITE
+v1_avg+v2_group_median,两项同时改,V1 两项平均（分位取平均、相对中位数取几何平均），同时V2 改为相对同 industry 其他成员的 EV/NTM 营收中位数（组内其他成员 ≥ 5）,是,建议,0,无,无,无,0,8,3,BE、MRVL、LITE,MRVL、LITE
+v1_avg+v2_group_reg,两项同时改,V1 两项平均（分位取平均、相对中位数取几何平均），同时V2 改为同 industry 组内回归（组内 ≥ 10 只）,是,建议,0,无,无,无,0,8,3,BE、MRVL、LITE,MRVL、LITE
+band_fam3,用户 ±10% 口径的中点,用户 ±10% 口径的合理价中点改用不含 DCF 的三个家族中位数（原为合理价区间中点，即 V2 同业隐含价与 V3 一致预期 DCF 价的中点）,是,建议,8,TEM（高估→合理）、AXTI（低估→合理）、FORM（高估→合理）、WDC（合理→低估）、ENTG（高估→合理）、INTC（高估→合理）、TSM（高估→合理）、NVDA（合理→低估）,FORM（高估→合理）、ENTG（高估→合理）,TEM（高估→合理）、AXTI（低估→合理）、WDC（合理→低估）、INTC（高估→合理）、TSM（高估→合理）、NVDA（合理→低估）,6,8,3,BE、MRVL、LITE,MRVL、LITE

@@ -1,0 +1,65 @@
+[
+  {
+    "ticker": "NBIS",
+    "check": "专项之后无新增财务/融资申报",
+    "passed": true,
+    "latest_filings": [
+      {
+        "form": "4",
+        "filingDate": "2026-11-13",
+        "accessionNumber": "0001513845-26-000149"
+      },
+      {
+        "form": "144",
+        "filingDate": "2026-11-13",
+        "accessionNumber": "0001950047-26-011076"
+      },
+      {
+        "form": "6-K",
+        "filingDate": "2026-11-12",
+        "accessionNumber": "0001104659-26-126238"
+      },
+      {
+        "form": "6-K",
+        "filingDate": "2026-11-12",
+        "accessionNumber": "0001104659-26-126008"
+      }
+    ]
+  },
+  {
+    "ticker": "CRWV",
+    "check": "专项之后无新增财务/融资申报",
+    "passed": true,
+    "latest_filings": [
+      {
+        "form": "4",
+        "filingDate": "2026-11-13",
+        "accessionNumber": "0001769628-26-000466"
+      },
+      {
+        "form": "10-Q",
+        "filingDate": "2026-11-12",
+        "accessionNumber": "0001769628-26-000465"
+      }
+    ]
+  },
+  {
+    "ticker": "NBIS",
+    "check": "预融资权证",
+    "passed": true,
+    "excerpt": "Pre-Funded Warrants to purchase 21,065,936 Class A"
+  },
+  {
+    "ticker": "NBIS",
+    "check": "现金",
+    "passed": true,
+    "excerpt": "Cash and cash equivalents 4 3,678.1 ​ 7,425.6"
+  },
+  {
+    "ticker": "NBIS",
+    "check": "完整附注期后事项已审阅",
+    "passed": true,
+    "source": "data/cc14/refresh/2026-11-13/raw/sec/filings/NBIS_000110465926126238_nbis-ex99d2.htm",
+    "excerpt": "SUBSEQUENT EVENTS Acquisition of Inferize On October 1, 2026, the Group acquired a 100% ownership interest in Inferize Ltd., an inference optimization company whose technology shortens the time needed to launch and scale large AI models, to strengthen the production inference capabilities of Nebius Token Factory. The Group is in the process of determining the fair value of the consideration transferred and of the assets acquired and liabilities assumed, and accordingly the disclosures required by ASC 805 regarding the initial accounting for the business combination have not been completed as of the date these unaudited condensed consolidated financial statements were issued. Senior secured financing facility with Citi On October 22, 2026, the Group entered into a senior secured facility agreement with Citi in an aggregate principal amount of $3.5 billion (the “Citi Facility”). The Citi Facility has a maturity of 364 days and initially bears interest at Term SOFR plus 2.75% per annum, increasing up to a maximum of 3.50% per annum, and subject to other adjustments. The Group intends to use the proceeds for data center development and GPU procurement, as well as for general corporate purposes. F-41"
+  }
+]

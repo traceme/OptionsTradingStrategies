@@ -1,0 +1,116 @@
+[OK] D0 网格定义数: reported=46 recomputed=46 
+[OK] D0 网格规格数 N: reported=460 recomputed=460 
+[OK] D0 抽样 10 列逐日 d / Δlog W 与矩阵一致（最大相对差；矩阵按 %.6e 写出）: reported=— recomputed=4.91e-07 pct252>=80|x10|60d, ivrv21>=1.2|x8|60d, ivrv63>=1.2|x8|30d, pct252>=80&noearn|x10|60d + 6 随机
+[OK] D1 p_spa_c arith L=63: reported=0.4528 recomputed=0.4437（3 种子 0.4271–0.4563） B=10000×3 种子均值，独立实现
+[OK] D1 p_spa_l arith L=63: reported=0.4010 recomputed=0.3947（3 种子 0.3825–0.4034） B=10000×3 种子均值，独立实现
+[OK] D1 p_spa_u arith L=63: reported=0.4528 recomputed=0.4437（3 种子 0.4271–0.4563） B=10000×3 种子均值，独立实现
+[OK] D1 p_rc arith L=63: reported=0.6602 recomputed=0.6560（3 种子 0.6518–0.6610） B=10000×3 种子均值，独立实现
+[OK] D1 p_spa_c arith L=126: reported=0.3278 recomputed=0.3257（3 种子 0.3244–0.3273） B=10000×3 种子均值，独立实现
+[OK] D1 p_spa_l arith L=126: reported=0.2992 recomputed=0.2963（3 种子 0.2942–0.2989） B=10000×3 种子均值，独立实现
+[OK] D1 p_spa_u arith L=126: reported=0.3278 recomputed=0.3257（3 种子 0.3244–0.3273） B=10000×3 种子均值，独立实现
+[OK] D1 p_rc arith L=126: reported=0.5968 recomputed=0.5895（3 种子 0.5884–0.5903） B=10000×3 种子均值，独立实现
+[OK] D1 p_spa_c dlogW L=63: reported=0.2142 recomputed=0.2052（3 种子 0.2025–0.2092） B=10000×3 种子均值，独立实现
+[OK] D1 p_spa_l dlogW L=63: reported=0.2132 recomputed=0.2043（3 种子 0.2014–0.2083） B=10000×3 种子均值，独立实现
+[OK] D1 p_spa_u dlogW L=63: reported=0.2142 recomputed=0.2052（3 种子 0.2025–0.2092） B=10000×3 种子均值，独立实现
+[OK] D1 p_rc dlogW L=63: reported=0.4898 recomputed=0.4752（3 种子 0.4695–0.4796） B=10000×3 种子均值，独立实现
+[OK] D1 p_spa_c dlogW L=126: reported=0.1258 recomputed=0.1141（3 种子 0.1131–0.1149） B=10000×3 种子均值，独立实现
+[OK] D1 p_spa_l dlogW L=126: reported=0.1252 recomputed=0.1140（3 种子 0.1130–0.1148） B=10000×3 种子均值，独立实现
+[OK] D1 p_spa_u dlogW L=126: reported=0.1258 recomputed=0.1141（3 种子 0.1131–0.1149） B=10000×3 种子均值，独立实现
+[OK] D1 p_rc dlogW L=126: reported=0.4574 recomputed=0.4484（3 种子 0.4440–0.4512） B=10000×3 种子均值，独立实现
+[OK] D1 两种实现 6 种子均值 p_spa_c arith L=63: reported=原实现 0.4378（sd 0.0143） recomputed=独立实现 0.4413（sd 0.0190） 差 +0.0035，3×SE = 0.0291
+[OK] D1 两种实现 6 种子均值 p_rc arith L=63: reported=原实现 0.6473（sd 0.0080） recomputed=独立实现 0.6525（sd 0.0059） 差 +0.0052，3×SE = 0.0121
+[OK] D1 两种实现 6 种子均值 p_spa_c dlogW L=63: reported=原实现 0.2086（sd 0.0108） recomputed=独立实现 0.2068（sd 0.0126） 差 -0.0018，3×SE = 0.0203
+[OK] D1 两种实现 6 种子均值 p_rc dlogW L=63: reported=原实现 0.4794（sd 0.0110） recomputed=独立实现 0.4837（sd 0.0075） 差 +0.0043，3×SE = 0.0163
+   ω 口径敏感性 {'series': 'arith', 'L': 63, 'p_boot_omega': 0.4437, 'p_kernel_omega': 0.444, 'p_rc': 0.656, 'Tspa_boot': 1.8409480671533232, 'Tspa_kernel': 1.8468490549036345, 'best_t_kernel': 'ivrv63>=1.2|x8|30d', 'n_below_thr': 0, 'Tspa_reported': 1.83465}
+   ω 口径敏感性 {'series': 'arith', 'L': 126, 'p_boot_omega': 0.3256666666666666, 'p_kernel_omega': 0.3184, 'p_rc': 0.5894666666666667, 'Tspa_boot': 2.028960484227421, 'Tspa_kernel': 2.0188407978657827, 'best_t_kernel': 'ivrv21>=1.5|x8|60d', 'n_below_thr': 0, 'Tspa_reported': 2.0385}
+   ω 口径敏感性 {'series': 'dlogW', 'L': 63, 'p_boot_omega': 0.20523333333333335, 'p_kernel_omega': 0.2158, 'p_rc': 0.47523333333333334, 'Tspa_boot': 2.4797611657784255, 'Tspa_kernel': 2.466507552242241, 'best_t_kernel': 'ivrv63>=1.2|x8|30d', 'n_below_thr': 0, 'Tspa_reported': 2.44948}
+   ω 口径敏感性 {'series': 'dlogW', 'L': 126, 'p_boot_omega': 0.11406666666666666, 'p_kernel_omega': 0.1126, 'p_rc': 0.4484333333333333, 'Tspa_boot': 2.8108131502628737, 'Tspa_kernel': 2.819655722362305, 'best_t_kernel': 'ivrv21>=1.2|x8|60d', 'n_below_thr': 0, 'Tspa_reported': 2.75963}
+[OK] D1 SPA consistent 截断阈值: reported=-2.00 recomputed=-2.0020 
+[OK] D2 PBO arith mean: reported=0.193629 recomputed=0.193629 12870 组合，相差 +0 个组合
+[OK] D2 PBO arith sharpe: reported=0.138462 recomputed=0.138384 12870 组合，相差 -1 个组合（Sharpe 指标对近零方差列的浮点求和顺序敏感，诊断项）
+[OK] D2 PBO dlogW mean: reported=0.206294 recomputed=0.206294 12870 组合，相差 +0 个组合
+[OK] D2 PBO dlogW sharpe: reported=0.156099 recomputed=0.155944 12870 组合，相差 -2 个组合（Sharpe 指标对近零方差列的浮点求和顺序敏感，诊断项）
+[OK] D2 DSR H1（算术，N=460）: reported=0.000290 recomputed=0.000290 
+[OK] D3 安慰剂触发频率 = H1: reported=0.3512 recomputed=0.3512–0.3512 
+[OK] D3 安慰剂段数与段长分布 = H1: reported=57 段 recomputed=57–57 段，段长多重集全同 100% 
+[OK] D3 安慰剂触发日财报窗口占比 vs H1: reported=0.6877 recomputed=均值 0.6877（0.688–0.688） 精确匹配失败放宽 0 段次
+[OK] D3 开仓笔层面财报窗口占比（诊断）: reported=H1 0.909 recomputed=安慰剂中位 0.810（IQR 0.762–0.857） 触发日匹配 ≠ 开仓笔匹配，仅报告
+[OK] D3 安慰剂笔数中位 vs H1: reported=H1 22 recomputed=23 
+[OK] D3 H1 在分层安慰剂中的分位: reported=91.2 recomputed=92.2 独立生成器 1000 组；±4pp 为抽样误差
+[OK] D3 分层安慰剂中位超额 %V0: reported=-117.2 recomputed=-117.7 
+[OK] D3 财报窗口标签与原脚本一致: reported=407 天 recomputed=407 天 
+[OK] D3 原安慰剂 1,000 组逐组复现（超额最大差 pp）: reported=— recomputed=4.99e-04 D_placebo.csv 按 %.6g 写出
+[OK] D3 原安慰剂 H1 分位（复现）: reported=91.2 recomputed=91.2 
+[OK] D3 原安慰剂开仓笔层面财报窗口占比（诊断）: reported=H1 0.909 recomputed=中位 0.810（IQR 0.762–0.857；≥ H1 的组占 8.3%） 预注册只要求触发层面匹配；开仓笔层面 H1 更集中在财报窗口
+[OK] D3 开仓笔财报占比也接近 H1 的安慰剂子集中 H1 分位（诊断）: reported=全体 91.2 recomputed=子集 n=232：90.5，中位超额 -105.9 
+[OK] D4 2022 年初选择（截尾到 2021-12-31 的模拟）: reported=H1 recomputed=H1 H1 +10.32 / H2 +1.02 / H3 +1.02 / H4 +1.81
+[OK] D4 2023 年初选择（截尾到 2022-12-30 的模拟）: reported=H1 recomputed=H1 H1 +11.41 / H2 +7.98 / H3 +3.65 / H4 +6.53
+[OK] D4 2024 年初选择（截尾到 2023-12-29 的模拟）: reported=H4 recomputed=H4 H1 +2.96 / H2 +3.25 / H3 +3.84 / H4 +13.80
+[OK] D4 2025 年初选择（截尾到 2024-12-31 的模拟）: reported=H2 recomputed=H2 H1 +20.89 / H2 +21.76 / H3 +6.05 / H4 +10.43
+[OK] D4 2026 年初选择（截尾到 2025-12-31 的模拟）: reported=H2 recomputed=H2 H1 +55.30 / H2 +58.97 / H3 +14.66 / H4 +29.00
+[OK] D4 截尾模拟 vs 全样本模拟在截点的超额（最大差 pp）: reported=— recomputed=4.18e-05 D_walkforward.csv 按 %.4f 写出；差 < 5e-5 即逐位相同 → 年初数字只用到截点前数据
+[OK] D4 样本外逐笔合约来自当年选中规格且当日触发: reported=17 笔 recomputed=不符 0 笔 [] 
+[OK] D4 样本外每笔开仓日本身满足开仓条件: reported=17 笔 recomputed=17 笔满足 
+[OK] D4 样本外无"应开未开"的日子: reported=— recomputed=0 天 [] 
+[OK] D4 前推自 2021-01-04 起：样本外累计超额 %V0′: reported=（未报告） recomputed=+6.25（选中 H1/H1/H1/H4/H2/H2；固定 H1 -68.2 H2 +39.1 H3 +9.0 H4 +138.2；P=0.553） 诊断：不参与判定
+[OK] D4 前推自 2022-01-03 起：样本外累计超额 %V0′: reported=+1.76 recomputed=+1.76（选中 H1/H1/H4/H2/H2；固定 H1 -64.9 H2 +35.6 H3 +8.2 H4 +116.6；P=0.528） 诊断：不参与判定
+[OK] D5 邻域 27 格重跑 vs D_neighborhood.csv（最大差 pp）: reported=— recomputed=4.82e-05，笔数不符 0 csv 按 %.6g 写出
+[OK] D5 报告邻域表 27 格 vs csv（值、笔数、†）: reported=27 格 recomputed=不符 0 [] 
+[OK] D5 邻域超额 > 0 比例: reported=0.2963 recomputed=0.2963 
+part D done 166s
+[OK] E1 C4 同业数（MRVL 无数据）: reported=11 recomputed=11 
+[OK] E1 share_positive: reported=0.0909 recomputed=0.0909 
+[OK] E1 median %V0: reported=-279.04 recomputed=-279.04 
+[OK] E1 C4: reported=False recomputed=False 
+[OK] E2 AMD 2024-07-29 原始链文件: reported=— recomputed=2024-07-29.csv（候选 ['2024-07-29.csv']） 
+[OK] E2 AMD 2024-07-29 parity 现价: reported=140.025 recomputed=139.810 独立 parity（含贴现、4 个近价对中位）
+[OK] E2 AMD 2024-07-29 到期/行权价/bid/ask（原始链）: reported=2024-09-20 K=155.0 5.7/5.8 recomputed=2024-09-20 K=155.0 5.7/5.8 [ok]；用独立现价 K=155.0 
+[OK] E2 AMD 2024-07-29 触发 pct252≥80 且为周首日: reported=96.4 recomputed=week_first=True 
+[OK] E2 AMD 2024-07-29 开仓收盘（yfinance 成交口径）: reported=139.750 recomputed=139.750 
+[OK] E2 AMD 2024-07-29 到期交易日收盘与行权: reported=2024-09-20 155.95 assigned=1 recomputed=2024-09-20 155.95 assigned=1 
+[OK] E2 AMD 2024-07-29 R0 买回日: reported=2024-10-22 recomputed=2024-10-22 @ 154.09 
+[OK] E2 AMD 2024-07-29 此前 HOLD 期内触发的周首日均不可开: reported=HOLD 自 2024-06-24 recomputed=2024-07-08:no_expiry; 2024-07-15:no_expiry 
+[OK] E2 AMD 2025-04-21 原始链文件: reported=— recomputed=2025-04-21.csv（候选 ['2025-04-21.csv']） 
+[OK] E2 AMD 2025-04-21 parity 现价: reported=85.675 recomputed=85.584 独立 parity（含贴现、4 个近价对中位）
+[OK] E2 AMD 2025-04-21 到期/行权价/bid/ask（原始链）: reported=2025-06-20 K=95.0 4.6/4.7 recomputed=2025-06-20 K=95.0 4.6/4.7 [ok]；用独立现价 K=95.0 
+[OK] E2 AMD 2025-04-21 触发 pct252≥80 且为周首日: reported=98.0 recomputed=week_first=True 
+[OK] E2 AMD 2025-04-21 开仓收盘（yfinance 成交口径）: reported=85.560 recomputed=85.560 
+[OK] E2 AMD 2025-04-21 到期交易日收盘与行权: reported=2025-06-20 128.24 assigned=1 recomputed=2025-06-20 128.24 assigned=1 
+[OK] E2 AMD 2025-04-21 R0 至今未买回: reported=censored=1 recomputed=等待期最低 收盘/K(拆股调整) = 1.364（2025-06-23，收盘 129.58，K 95.00） 
+[OK] E2 AMD 2025-04-21 此前 HOLD 期内触发的周首日均不可开: reported=HOLD 自 2025-03-24 recomputed=2025-04-07:no_expiry; 2025-04-14:no_expiry 
+[OK] E2 AVGO 2022-05-16 原始链文件: reported=— recomputed=2022-05-16.csv（候选 ['2022-05-16.csv']） 
+[OK] E2 AVGO 2022-05-16 parity 现价: reported=583.200 recomputed=583.053 独立 parity（含贴现、4 个近价对中位）
+[OK] E2 AVGO 2022-05-16 到期/行权价/bid/ask（原始链）: reported=2022-07-15 K=640.0 11.8/13.3 recomputed=2022-07-15 K=640.0 11.8/13.3 [ok]；用独立现价 K=640.0 
+[OK] E2 AVGO 2022-05-16 触发 pct252≥80 且为周首日: reported=96.0 recomputed=week_first=True 
+[OK] E2 AVGO 2022-05-16 开仓收盘（yfinance 成交口径）: reported=582.670 recomputed=582.670 
+[OK] E2 AVGO 2022-05-16 到期交易日收盘与行权: reported=2022-07-15 494.46 assigned=0 recomputed=2022-07-15 494.46 assigned=0 
+[OK] E2 AVGO 2022-05-16 此前 HOLD 期内触发的周首日均不可开: reported=HOLD 自 2022-04-18 recomputed=2022-05-02:no_expiry; 2022-05-09:no_expiry 
+[OK] E2 AVGO 2022-10-24 原始链文件: reported=— recomputed=2022-10-24.csv（候选 ['2022-10-24.csv']） 
+[OK] E2 AVGO 2022-10-24 parity 现价: reported=457.200 recomputed=456.662 独立 parity（含贴现、4 个近价对中位）
+[OK] E2 AVGO 2022-10-24 到期/行权价/bid/ask（原始链）: reported=2022-12-16 K=500.0 10.4/11.0 recomputed=2022-12-16 K=500.0 10.4/11.0 [ok]；用独立现价 K=500.0 
+[OK] E2 AVGO 2022-10-24 触发 pct252≥80 且为周首日: reported=82.1 recomputed=week_first=True 
+[OK] E2 AVGO 2022-10-24 开仓收盘（yfinance 成交口径）: reported=456.520 recomputed=456.520 
+[OK] E2 AVGO 2022-10-24 到期交易日收盘与行权: reported=2022-12-16 555.91 assigned=1 recomputed=2022-12-16 555.91 assigned=1 
+[OK] E2 AVGO 2022-10-24 R0 至今未买回: reported=censored=1 recomputed=等待期最低 收盘/K(拆股调整) = 1.088（2022-12-20，收盘 544.02，K 500.00） 
+[OK] E2 AVGO 2022-10-24 此前 HOLD 期内触发的周首日均不可开: reported=HOLD 自 2022-10-24 recomputed=无触发日 
+[OK] E3 AVGO H1 复跑 = 报告: reported=-1073.61 recomputed=-1073.61 
+[OK] E3 splits.csv AVGO: reported=2024-07-15 ×10 recomputed={Timestamp('2024-07-15 00:00:00'): 10.0} 
+[OK] E3 拆股日持有腿股数 ×10、slice 残余股 ×10: reported=×10 recomputed=H×10.000000 N×nan（当日状态 CASH_WAIT） 
+[OK] E3 拆股日 NAV_hold 比 = 成交口径收盘比 × 10: reported=1.007956 recomputed=1.007956 
+[OK] E3 AVGO R0 等待：拆股前最低收盘 > 500、拆股后最低收盘 > 50: reported=K=500 → 50；censored=1 recomputed=前 544.02（2022-12-20）后 136.27（2024-08-07） 
+[OK] E3 AVGO 股息成交口径（拆股前 ~4–5.25、后 ~0.53）: reported=— recomputed=2022-03-21:4.100, 2022-06-21:4.100, 2022-09-21:4.100, 2022-12-19:4.600, 2023-03-21:4.600, 2023-06-21:4.600, 2023-09-20:4.600, 2023-12-19:5.250, 2024-03-20:5.250, 2024-06-24:5.250, 2024-09-19:0.530, 2024-12-23:0.590 
+[OK] E3 LRCX 拆股 2024-10-03 ×10：NAV_hold 连续: reported=0.996327 recomputed=0.996327 
+[OK] E3 KLAC 拆股 2026-06-12 ×10：NAV_hold 连续: reported=1.055464 recomputed=1.055464 
+[OK] E3 MCHP 拆股 2021-10-13 ×2：NAV_hold 连续: reported=0.996525 recomputed=0.996525 
+[OK] E4 同业周首日 = 每 ISO 周第一个 volatility_history 记录日（映射到交易日）: reported=11 只；链为空的 QCOM 2 天、ADI 1 天当周不开仓（E-D3） recomputed=不符 ['ADI:2024-01-22(链空,pct=19)', 'QCOM:2024-10-28(链空,pct=93),2025-01-27(链空,pct=85)'] 
+[OK] E4 INTC 周首日在链上: reported=344/344 recomputed=344/344 
+[OK] E4 INTC H1 周首日（独立日期集）: reported=40.61 recomputed=40.61 
+[OK] E4 INTC H1 决策日 = 全部链日 → 任务 A: reported=-34.27 recomputed=-34.27 
+[OK] E4 周首日中"戳与交易日跨 ISO 周"的日子（假日戳）: reported=— recomputed=0 个，其中被用来开仓 0 笔 诊断
+part E done 5s
+
+104/104 checks matched
+Empty DataFrame
+Columns: [check, reported, recomputed, match, note]
+Index: []
+[V_status] passed: verify_tests 104/104 checks -> research/phaseB2/V_status_verify_tests.json

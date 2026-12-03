@@ -1,0 +1,93 @@
+{
+  "ticker": "CBRS",
+  "name": "Cerebras Systems",
+  "config_version": "2026-09-28 初始配置（基础设施搭建者按 E 报告 §2 生成；情景参数为占位〔假设〕，待个股分析师复核）",
+  "valuation_date": "2026-09-25",
+  "price_source": "data/prices_close.csv",
+  "adr_ratio": 1,
+  "shares": {
+    "basic": "yf_implied",
+    "items": [
+      {
+        "name": "contingent_warrants_unvested",
+        "shares": 26108000,
+        "include": false,
+        "category": "事实（条件性）",
+        "source": "research/phaseA/E_fact_checks.csv：CBRS 10-Q 第 912–913 行，6/30 或有权证（未归属）",
+        "note": "条件性，单列情景"
+      }
+    ]
+  },
+  "bridge": {
+    "auto_from_yf": true,
+    "exclude_auto": [],
+    "items": []
+  },
+  "lens_a": {
+    "metric": "ev_sales",
+    "window_days": 252,
+    "min_denominator": 0.0,
+    "history_start": null,
+    "notes": "E 报告：阶段一不算分位数，用 IPO 锚（research/phaseA/E_valuation_methods.md §2）；上市约 95 个交易日，按协议 N/A"
+  },
+  "lens_b": {
+    "metric": "ev_sales_fwd",
+    "period": "ntm",
+    "growth_source": "revenue",
+    "growth": "fy2_over_fy1",
+    "method": "regression",
+    "peers": [
+      "NVDA",
+      "AMD",
+      "AVGO",
+      "MRVL",
+      "ALAB",
+      "CRDO",
+      "CRWV",
+      "NBIS"
+    ],
+    "peers_reference": [],
+    "notes": "E 报告 8 家截面回归 log(EV/S) ~ NTM 增速 + NTM 毛利率；协议统一为单变量（增速），毛利率不入回归"
+  },
+  "lens_c": {
+    "reverse_driver": "revenue",
+    "fcf_margin_start": "ttm",
+    "margin_ramp_years": 6,
+    "tax_rate": 0.21,
+    "fy3_growth": null,
+    "industry_max_growth": null,
+    "scenarios": {
+      "bear": {
+        "growth_scale": 0.5,
+        "fcf_margin_target": 0.05,
+        "decay_to_perp_by_year": 4
+      },
+      "base": {
+        "growth_scale": 1.0,
+        "fcf_margin_target": 0.2,
+        "decay_to_perp_by_year": 5
+      },
+      "bull": {
+        "growth_scale": 1.1,
+        "fcf_margin_target": 0.3,
+        "decay_to_perp_by_year": 6
+      }
+    },
+    "notes": "情景参数为占位〔假设〕；季报缺 2025Q3/Q4，TTM 取 2025 年报；初始规则（基础设施搭建者）：FY2 一致预期营收增速 > 100% 的名字（CRWV、NBIS、CBRS），按协议字面在第 10 年才衰减到永续会使 FY10 营收达到 FY2 的 18–316 倍；基准改为第 5 年衰减到永续，熊 0.5 倍增速、第 4 年到永续，牛 1.1 倍增速、第 6 年到永续。待分析师按合同/产能/backlog 复核"
+  },
+  "vetoes": {
+    "events": [],
+    "revision_basis": "ntm",
+    "revision_basis_reason": null,
+    "revision_manual": null
+  },
+  "key_assumptions": [],
+  "adjustment_notes": [
+    "yfinance 市值 = A+B+N 三类合计 237,564,041 股 × 价（与 10-Q 封面一致，E 报告 §6.3）",
+    "OpenAI 10 亿美元贷款应在总债务内（E 报告 §2），分析师核对 yfinance Total Debt 是否包含",
+    "7 月已行权的 OpenAI 权证 10,033,508 股已在封面股数内，不另加",
+    "解禁：9-30、10 月中、10-28 三波各约 1,940 万股，11-09 全部解禁（E 报告 §3）"
+  ],
+  "sources": [],
+  "analyst_notes": ""
+}

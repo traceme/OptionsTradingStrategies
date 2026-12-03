@@ -1,0 +1,31 @@
+{
+  "asof": "2026-11-20",
+  "updated": "2026-11-22",
+  "inputs": {
+    "research/cc14/sell/cards/cards_2026-11-20-final.html": "8f863b2a21b9c36c629a6e8fdcad8ae3580a860d922d341f0988890a48674300",
+    "research/cc14/sell/cards/cards_2026-11-20-final.png": "37ee27c8676e6bbc2530df22660020ca2bd45853ec7a8100b3a3b595e5dc55e4",
+    "research/cc14/sell/cards/weekly_2026-11-20/run_manifest.json": "d38b4e1172f6c07e1d6a878b7f59173e6dbd87cb7abd0ba383643e84f17280a5",
+    "research/cc14/sell/cards/weekly_2026-11-20/cards_data.json": "3959f9b31fe394c4d6bc93bbe5b0bb0df9f65e7a0f34cdef41f20da6a3195d20",
+    "research/cc14/sell/cards/weekly_2026-11-20/contracts.csv": "79b798e68ee7a2d3dada705bcf89ad2cc2f3810570a2fc36f8c737e54933aafc",
+    "research/cc14/sell/cards/weekly_2026-11-20/methods.csv": "cd14fbfca93c858659090cd38d4f650110f1e1de932b88ffff0e15979a2412e0",
+    "research/valuation/reassessment_2026-11-22/manifest.json": "52eb250f802ece05682e10175bc677c65f89221e41fb5ff194a2c286d67ef20a",
+    "research/valuation/reassessment_2026-11-22/summary.csv": "d6f5bc4b08d877b2a8ecfa4220350b165e32a84242801e1fdfbd61efc41fe045",
+    "research/valuation/reassessment_2026-11-22/REPORT.md": "91d10c747c0c423533e2a4ceea03952f7edc901367405484b0adb8dda117a98b"
+  },
+  "code": {
+    "src/cc14/sell/reassessed_card.py": "98986e0a5dc38b51d616aa9b25cdaf498fd52d52092ed055a37815e2b22346d6",
+    "src/cc14/sell/verify_reassessed_card.py": "115408da2c3d655209941087fca702cd5592e1678ec087988d2ab8ed30f77608",
+    "src/cc14/sell/test_reassessed_card.py": "4ae0f4446feab1797955d5a787b42547782775a0f7a0fed3d007ff3b19301db4",
+    "src/cc14/sell/classic_card.py": "fb9b71487b3cadca9e29765d2b459f76ff36ad0b4866a56861339a9e43ce7843",
+    "src/cc14/sell/cards.py": "18cee180ce106636589f34603984df9c1d985f15d3d395234807d7a9508e9e21"
+  },
+  "outputs": {
+    "research/cc14/sell/cards/reassessed_2026-11-22/layout_check.json": "ee3bd99a9c412c9ece4c7c149acb4a2393b5c80a087df640e7bfb2c57232f271",
+    "research/cc14/sell/cards/reassessed_2026-11-22/palette_check.json": "6df1c4d770fe91924d14d235a74a3940711d11eb614a56b151f82c652508a321",
+    "research/cc14/sell/cards/reassessed_2026-11-22/README.md": "cb86280719f5b3daae9b78e7a03dc247efcf1c2ac9ae272bf6b316a29e7a840a",
+    "research/cc14/sell/cards/reassessed_2026-11-22/other_assessments.csv": "1a46c9a0ce39aff8653170a3753f142bef9555122dbb305f1d85469777a50c28",
+    "research/cc14/sell/cards/reassessed_2026-11-22/display_lines.csv": "3d46c65684b736674de2e2c0ca48db78235e5815b3570598448cf1b35f8d062f",
+    "research/cc14/sell/cards/cards_2026-11-20-r2.html": "046b912180d0ac91d91a4734884a6ae9e4458882afc6f50c0fb06c11531276a5",
+    "research/cc14/sell/cards/cards_2026-11-20-r2.png": "d47b86ec567e5cd23eabe4146644203541de9770fc780d86f97794c71175eaa0"
+  }
+}

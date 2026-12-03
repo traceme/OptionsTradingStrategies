@@ -1,0 +1,183 @@
+{
+ "chain": "B-1 与 B-2（src/phaseB/build_premium_panel → build_signals → backtest_conditional → verify_phaseB1 → src/phaseB2/build_peers_panels → run_intc_specs → stats_intc → generalize_peers → intc_status_now → verify_seqsim → verify_tests）",
+ "clones": [
+  "/private/tmp/claude-501/-Users-mac-projects-InvestmentAround-OptionsTradingStrategies/72047cfe-9e33-4343-b234-8904f00d5522/scratchpad/impact_B_ctrl",
+  "/private/tmp/claude-501/-Users-mac-projects-InvestmentAround-OptionsTradingStrategies/72047cfe-9e33-4343-b234-8904f00d5522/scratchpad/impact_B_switch",
+  "/private/tmp/claude-501/-Users-mac-projects-InvestmentAround-OptionsTradingStrategies/72047cfe-9e33-4343-b234-8904f00d5522/scratchpad/impact_B_switch_opt3 (extra: switch + one-line build_signals filter, used to test the root-cause fix)"
+ ],
+ "main_head": "e728d5571d0809b6708df48dbd3aad9fa5c392b9 (status clean at 11:35; by ~12:00 other agents had modified RESEARCH_FINDINGS.md, STRATEGY_OPTION_SELLING.md, src/strategy/verify_doc_numbers.py, freeze_inputs.py, verify_inputs.py, data_providers/README.md, research/strategy/V_doc_numbers.csv + V_status json, data/sources/2026-09-28/V_status_verify_sources.json, and added research/BRIEFING.md and research/strategy/briefing_numbers.md. No CSV under data/ or research/phaseA|phaseB|phaseB2 changed versus HEAD. The B chain does not read research/strategy.)",
+ "master_diff_ok": true,
+ "master_diff_note": "In the switch copy, build_iv_master --exclude alphaquery --force exited 0 in 2.19 s. Compared cell by cell with MAIN's master (24,376 rows, same key set, key date+ticker, rtol 1e-12), only the 12 rows for 2026-09-25 changed, as the README says. iv30 changed for 7 names: CBRS 0.7508→0.708944, CRWV 0.71962→0.686888, NBIS 0.79246→0.754025, TSM 0.3494→0.319143, QQQ 0.2087→0.183175, SMH 0.3722→0.332647, SOXX 0.3722→0.386196. Their source_category moved from proxy_model or index_proxy to chain_computed and source_rank to 3. iv_call_25d and iv_put_25d went from NaN to snapshot values. iv30_adj changed too; QQQ and TSM also had level_adj_factor set to 1.0. iv60 changed for all 12, with iv60_source proxy→cboe_snapshot. For the five DoltHub names (GOOGL/INTC/LITE/MU/NVDA), n_sources_available and n_real_sources went up by 1; their iv30 and iv30_adj did not change. The run also rewrote phaseA files: F_coverage_matrix, F_iv_rv_ratio, F_level_adj_factors (n_overlap changes plus 12 new cboe_snapshot rows) and F_master_summary.json. These are outside this chain and were not analysed.",
+ "scripts_run": [
+  {
+   "script": "src/data_providers/build_iv_master.py --exclude alphaquery --force (switch only)",
+   "switch_rc": 0,
+   "seconds": 2.19,
+   "note": "only 2026-09-25 × 12 rows differ in master"
+  },
+  {
+   "script": "src/phaseB/build_premium_panel.py",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 52.5
+  },
+  {
+   "script": "src/phaseB/build_signals.py",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 4,
+   "note": "the only script whose outputs change"
+  },
+  {
+   "script": "src/phaseB/backtest_conditional.py",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 18.6
+  },
+  {
+   "script": "src/phaseB/verify_phaseB1.py",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 1.25,
+   "note": "18/18 both"
+  },
+  {
+   "script": "src/phaseB2/build_peers_panels.py",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 50.4
+  },
+  {
+   "script": "src/phaseB2/run_intc_specs.py",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 3.1
+  },
+  {
+   "script": "src/phaseB2/stats_intc.py",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 638,
+   "note": "ctrl 645.4 s, switch 631.0 s"
+  },
+  {
+   "script": "src/phaseB2/generalize_peers.py",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 11.1,
+   "note": "ctrl 10.6, switch 11.6"
+  },
+  {
+   "script": "src/phaseB2/intc_status_now.py",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 1.06
+  },
+  {
+   "script": "src/phaseB2/verify_seqsim.py",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 7,
+   "note": "uses cached verify_yf_INTC.csv, no network"
+  },
+  {
+   "script": "src/phaseB2/verify_tests.py",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 182.7,
+   "note": "104/104 both; part E makes live read-only yfinance requests (AMD/AVGO closes)"
+  },
+  {
+   "script": "src/strategy/verify_doc_numbers.py (copy's baseline version, and a snapshot of MAIN's current version run against MAIN-snapshot docs)",
+   "ctrl_rc": 1,
+   "switch_rc": 1,
+   "note": "ctrl fails only paths-STRATEGY, which points at the Codex sibling dir that does not exist next to the copies (environmental). Switch fails that plus RF2-11."
+  },
+  {
+   "script": "src/phaseB/build_signals.py with line-95 filter source_used != 'cboe_snapshot' (impact_B_switch_opt3)",
+   "switch_rc": 0,
+   "seconds": 4,
+   "note": "all 15 outputs byte-identical to ctrl"
+  }
+ ],
+ "rerun_reproducible": true,
+ "ctrl_vs_main": [
+  "Each copy wrote the same set of 94 files: research/phaseB 40, research/phaseB2 52, and data/options/premium_panel_dolthub.csv plus premium_panel_peers.csv. No writes to data/aux/cache: the seqsim chain-cache signature matched.",
+  "89 of 94 files are byte-identical to MAIN.",
+  "5 files differ only in timestamps. V_status_verify_phaseB1.json, V_status_verify_seqsim.json and V_status_verify_tests.json differ only in generated_at. D_grid_daily_d_arith.csv.gz and D_grid_daily_dlogW.csv.gz differ only in the gzip header MTIME (bytes 4–7); their decompressed sha256 matches in MAIN, ctrl and switch.",
+  "No differences from random seeds and no differences in numeric values. The B-1 and B-2 reruns reproduce MAIN exactly."
+ ],
+ "switch_effects": [
+  {
+   "file": "research/phaseB/signals_daily.csv",
+   "change": "6,329→6,330 rows. One new row (2026-09-25, TSM): source_used=cboe_snapshot, iv30 0.319143, iv_call_25d 0.336, iv_put_25d 0.3223, skew_25d +0.0137. iv60 and term_slope are NaN. iv30_pct_252obs is 38.95 and iv30_pct_126obs 16.67, both ranked against 2019–20 observations. rv63 0.3996, iv_over_rv63 0.799, vrp_exante 0.0350; rv_fwd21 and vrp_expost are NaN. earnings_in_30d is True (next earnings 2026-10-15). trig_skew_pos is True; all other triggers are False. Common rows: 0 cells changed.",
+   "cited_in": [
+    "verify_doc_numbers S0.6-1 / S2.3-1 / RF2-10 read vrp_expost for MAIN5 only: unaffected (they pass in switch)",
+    "research/BRIEFING.md does not cite this file directly"
+   ]
+  },
+  {
+   "file": "research/phaseB/S_signal_stats.csv",
+   "change": "TSM row, 16 cells: n 172→173, iv30_p50 0.3447→0.3445, skew_p50 −0.02855→−0.0281, vrpx_p50 0.02443→0.02449, e30_rate 0.3198→0.3237, e60_rate 0.6337→0.6358, and others.",
+   "cited_in": [
+    "src/strategy/verify_doc_numbers.py anchor RF2-11 (a_rf2_11 reads TSM n) → RESEARCH_FINDINGS §2 item 11 '2019–20 的 172 天'. After the switch the anchor expects '2019–20 的 173 天' and FAILS; this is the only anchor that changes status",
+    "research/BRIEFING.md lines 66 and 144 ('只有 2019–20 的 172 天'), mapped to RF2-11 in research/strategy/briefing_numbers.md item 91"
+   ]
+  },
+  {
+   "file": "research/phaseB/S_coverage.csv",
+   "change": "TSM row, 7 cells: n 172→173, end 2020-12-02→2026-09-25, n_2024_26_per_yr NaN→1, iv60_cov 0.4477→0.4451, iv60_bracketed_cov 0.1628→0.1618, expost_cov and spot_cov 1→0.9942.",
+   "cited_in": []
+  },
+  {
+   "file": "research/phaseB/S_trigger_freq.csv",
+   "change": "TSM row, 11 cells: n 172→173, trig_skew_pos_n 40→41, earnings_in_30d_n 55→56; every trigger share gets a denominator one larger.",
+   "cited_in": []
+  },
+  {
+   "file": "research/phaseB/S_trigger_regime.csv",
+   "change": "27→28 rows. New row (TSM, 2025-今): n=1, earnings_in_30d_n=1, all other triggers 0.",
+   "cited_in": []
+  },
+  {
+   "file": "research/phaseB/S_earnings_domination.csv",
+   "change": "TSM, 6 rows / 38 cells. Examples: ivpct252 lift 3.075→2.998; skew_pos n_trig 40→41, lift 1.276→1.337. The ranges RF §9.6 cites (57–83%, 2.3–9.8×, base 34%) use the five main names only and do not change.",
+   "cited_in": []
+  },
+  {
+   "file": "research/phaseB/S_signal_corr_by_ticker.csv",
+   "change": "TSM, 9 rows / 72 cells; largest change about 0.02.",
+   "cited_in": []
+  },
+  {
+   "file": "research/phaseB/S_signal_corr_pooled.csv",
+   "change": "72 cells; largest absolute difference 0.00025. No change at 2 decimals.",
+   "cited_in": []
+  },
+  {
+   "file": "research/phaseB/S_signals.md",
+   "change": "Line 3: panel rows 6,329→6,330. §0 point 6 now reads 'TSM 只有 173 个观测（2019-05→2020-12…）', which contradicts its own date range. TSM rows in the tables of §1–§5 change (172→173, end date, several shares). Line 300 is hardcoded in build_signals.py:679 and still says '172 个观测', so the file contradicts itself.",
+   "cited_in": [
+    "RF §9.6 header and the artefact lists in RF and STRATEGY name S_signals.md as a source; none of the changed TSM numbers is quoted in the canonical docs"
+   ]
+  }
+ ],
+ "doc_edits_needed": [
+  "DECISION FIRST. If the B chain is not rerun after the switch, no doc edit is needed and nothing fails. The cost is that signals_daily.csv no longer reproduces from the switched master: a rerun adds the TSM 2026-09-25 row. Of the 11 scripts, only build_signals.py produces different output.",
+  "Recommended (root cause, verified in impact_B_switch_opt3). In src/phaseB/build_signals.py line 95, change `m = m[m['source_category'].isin(REAL_CATEGORIES) & m['ticker'].isin(TICKERS)].copy()` to `m = m[m['source_category'].isin(REAL_CATEGORIES) & m['ticker'].isin(TICKERS) & (m['source_used'] != 'cboe_snapshot')].copy()`. With this line, all 15 build_signals outputs are byte-identical to ctrl, so after the switch the whole B-1/B-2 chain is byte-identical to MAIN. RF §2 item 11 and BRIEFING lines 66/144 need no change. To keep the report text accurate, also edit build_signals.py line 536: after '中 `source_category ∈ {direct_db, chain_computed}` 的行' add '（不含 source_used=cboe_snapshot 的单日快照行）'. This changes one sentence in S_signals.md §1.",
+  "Alternative if build_signals is rerun unchanged (1/2). In src/strategy/verify_doc_numbers.py, anchor RF2-11: change the sources list `[SST, B1U, B2V]` to `[SIG, B1U, B2V]`. Change the basis text '第 11 条：TSM 天数 = S_signal_stats TSM n；' to '第 11 条：TSM 天数 = signals_daily 中 TSM 在 2021-01-01 之前的行数（切换后 S_signal_stats 的 TSM n 含 2026-09-25 Cboe 快照一行）；'. In a_rf2_11, replace `n = int(csv(SST).set_index(\"ticker\").at[\"TSM\", \"n\"])` with `s = csv(SIG, usecols=[\"ticker\", \"date\"]); n = int(((s.ticker == \"TSM\") & (s.date < \"2021-01-01\")).sum())`. This gives 172 in both ctrl and switch. Leave RESEARCH_FINDINGS §2 item 11 '2019–20 的 172 天' and research/BRIEFING.md lines 66/144 unchanged: 172 is the true 2019–20 count, and changing the text to 173 would be false.",
+  "Alternative if build_signals is rerun unchanged (2/2). In src/phaseB/build_signals.py line 532 (write_report, §0 point 6), replace `f\"TSM 只有 {int(fr.loc['TSM', 'n'])} 个观测（2019-05→2020-12，DoltHub 2020-12 后无 ADR），占组合 52% 权重的名字在 Phase B 只能描述。\"` with `f\"TSM 只有 {int(((p['ticker'] == 'TSM') & (p['date'] < '2021-01-01')).sum())} 个观测（2019-05→2020-12，DoltHub 2020-12 后无 ADR）\" + (f\"，另有 {int(((p['ticker'] == 'TSM') & (p['source_used'] == 'cboe_snapshot')).sum())} 个 Cboe 快照日（2026-09-25，无链、无前瞻结果，不进回测）\" if ((p['ticker'] == 'TSM') & (p['source_used'] == 'cboe_snapshot')).any() else '') + \"，占组合 52% 权重的名字在 Phase B 只能描述。\"`. Without this, the regenerated S_signals.md says 173 on line 12 and 172 on line 300."
+ ],
+ "mechanism": "1) Only one row changes in B-1. build_signals.py:57 includes TSM in TICKERS, and lines 94–95 build the panel's date skeleton from master rows with source_category ∈ {direct_db, chain_computed}. The switch turns TSM 2026-09-25 from proxy_model into chain_computed (cboe_snapshot), so one TSM row enters signals_daily. Its percentiles (lines 116–126, `prior = x[max(0, i - win):i]`, counted in observations) rank the 2026 value against the 172 observations from 2019-05 to 2020-12 (38.95th pct), so the rank has no meaning. NBIS, CRWV, CBRS, QQQ, SMH and SOXX are not in TICKERS. Signals take iv60 from dolthub_chain_iv_daily_v2.csv iv60_kept (lines 102–110), not from master iv60, so the 12 iv60 changes do not propagate. 2) The premium panel does not change. build_premium_panel.py:88–93 takes only real-category iv30/hv30 and lines 258–259 left-join them onto chain rows. TSM's DoltHub chain files end at 2020-12-02.csv (176 files), so there is no TSM chain row on 2026-09-25 to receive the value. The five DoltHub names' iv30/hv30 are unchanged. 3) Backtests do not change. backtest_conditional.py:74–77 starts trades only from valid panel quotes and lines 165–168 left-join signals onto those rows, so the new TSM signal row never enters. 2026-09-25 is also the last price date (data/prices_close.csv and data/aux/prices_unadj.csv both end there), so no name has forward outcomes on that day. All B1_* files are byte-identical, and verify_phaseB1.py:84–88 uses only INTC master iv30, which did not change. 4) B-2 does not change. seqsim.py:259 and verify_seqsim.py:137–139 read only INTC iv30 and iv30_adj, which the switch does not change. INTC rows in signals_daily are unchanged. Peers are built from raw DoltHub files (build_peers_panels.py:40, generalize_peers.py:41), not from the master. Every A_/C_/D_/E_/F_/DE_ output and DEVIATIONS.md is byte-identical. 5) Documents: the changed files feed exactly one anchor. In doc checks run on the copies, the only difference between ctrl and switch is RF2-11 moving from passed to failed ('找不到：2019–20 的 173 天').",
+ "caveats": [
+  "verify_tests.py part E sent live read-only yfinance requests (AMD/AVGO closes, yf_close has no cache) in both copies. The script was on the required list and outside the forbidden network scripts, but it is network access. 104/104 checks passed in both copies.",
+  "The two copies ran in parallel, so the timings include CPU contention (stats_intc about 10.5 min each).",
+  "MAIN was edited by other agents during the run (docs and verify_doc_numbers.py). I searched MAIN docs as they stood around 11:55 and saved a snapshot to scratchpad/impact_B_docsnap/. Line numbers in the RF and STRATEGY citations may shift.",
+  "The doc checks run on the copies also fail paths-STRATEGY (L1254 `work/raw/2026-09-27-strategy/ibkr-exercise.txt`, which resolves through the Codex sibling directory absent next to the copies). This happens in both ctrl and switch and is unrelated to the switch.",
+  "Outside the B chain but found while searching: RF §8's coverage table ('TSM | 172 | 2019-05-10 → 2020-12-02', from phaseA F_coverage_2018plus_post_exclusion.csv), RF §6 data row 'TSM/新股为代理', and HANDOFF.md line 19 ('还没切换') will be stale after the switch. The phaseA and doc owners need to handle these; I did not verify them.",
+  "The recommended one-line filter would also keep future daily cboe_snapshot rows out of the B-1 signal panel if they are merged into data/options/iv_history. Today the forward snapshots go to data/forward/D/iv_master/, which build_signals does not read.",
+  "Extra files I wrote in the copies after the find analysis: src/strategy/_vdn_mainsnap.py in both copies, used to run MAIN's current anchors against copy data. The third copy impact_B_switch_opt3 is also left for cleanup.",
+  "Notes with every command, exit code, timing and comparison: /private/tmp/claude-501/-Users-mac-projects-InvestmentAround-OptionsTradingStrategies/72047cfe-9e33-4343-b234-8904f00d5522/scratchpad/impact_B_notes.md"
+ ],
+ "f_sources_md_edit": "Not in the B chain. F_iv_history_sources.md §0 (n_real +1 for 7 names, per the manifests README) belongs to phaseA and was not examined here."
+}

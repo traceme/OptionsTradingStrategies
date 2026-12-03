@@ -1,0 +1,84 @@
+{
+  "ticker": "MU",
+  "name": "Micron",
+  "config_version": "2026-09-28 初始配置（基础设施搭建者按 E 报告 §2 生成；情景参数为占位〔假设〕，待个股分析师复核）",
+  "valuation_date": "2026-09-25",
+  "price_source": "data/prices_close.csv",
+  "adr_ratio": 1,
+  "shares": {
+    "basic": "yf_implied",
+    "items": []
+  },
+  "bridge": {
+    "auto_from_yf": true,
+    "exclude_auto": [],
+    "items": []
+  },
+  "lens_a": {
+    "metric": "ev_sales",
+    "window_days": 756,
+    "min_denominator": 0.0,
+    "history_start": null,
+    "notes": "E 报告主指标 EV/NTM Sales，W = 756（research/phaseA/E_valuation_methods.md §2）；退到 EV/TTM 营收（年报 + 季报阶梯）"
+  },
+  "lens_b": {
+    "metric": "ev_sales_fwd",
+    "period": "ntm",
+    "growth_source": "revenue",
+    "growth": "fy2_over_fy1",
+    "method": "regression",
+    "peers": [
+      "000660.KS",
+      "005930.KS",
+      "SNDK",
+      "285A.T"
+    ],
+    "peers_reference": [
+      "WDC",
+      "STX"
+    ],
+    "notes": "E 报告：主判据 MU − SK Hynix 差值，辅 Hynix/Samsung（只用方向）/SNDK/Kioxia；同业只有 4 家，回归会退到 PEG。周期阶段变量优先于估值腿（E 报告 §3）"
+  },
+  "lens_c": {
+    "reverse_driver": "revenue",
+    "fcf_margin_start": "ttm",
+    "margin_ramp_years": 5,
+    "tax_rate": 0.21,
+    "fy3_growth": null,
+    "industry_max_growth": null,
+    "scenarios": {
+      "bear": {
+        "growth_override": [
+          0.4,
+          -0.25,
+          -0.1
+        ],
+        "fcf_margin_target": 0.12
+      },
+      "base": {
+        "growth_scale": 1.0,
+        "decay_to_perp_by_year": 4,
+        "fcf_margin_target": 0.2
+      },
+      "bull": {
+        "growth_scale": 1.0,
+        "decay_to_perp_by_year": 6,
+        "fcf_margin_target": 0.28
+      }
+    },
+    "notes": "情景参数为占位〔假设〕：存储周期股，基准在 FY2 一致预期后 2 年内衰减到永续，熊市含周期回落"
+  },
+  "vetoes": {
+    "events": [],
+    "revision_basis": "ntm",
+    "revision_basis_reason": null,
+    "revision_manual": null
+  },
+  "key_assumptions": [],
+  "adjustment_notes": [
+    "FY2026 已于 2026-08-31 结束、9/30 才公布：FY1 已结束，NTM 权重 w = 0，NTM = FY2027",
+    "下一次财报 2026-09-30（估值日后 3 个交易日），分母即将更新"
+  ],
+  "sources": [],
+  "analyst_notes": ""
+}

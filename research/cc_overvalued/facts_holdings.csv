@@ -1,0 +1,9 @@
+ticker,shares_13f,value_13f_usd_0630,pct_of_13f_total_0630,close_2026-09-25,cover_pct,shares_target,contracts,shares_covered,odd_lot_shares,notional_covered_usd_0925,notional_pct_of_13f_total_0630,src_shares,src_close,src_total
+INTC,1360958,190030566,0.116558,123.0,0.2,272191,2721,272100,91,33468300.0,0.020528225089825696,data/portfolio_weights.csv:3,data/prices_close.csv:2951（列 INTC）,data/himension_13f_2026Q2_full.csv（value 列合计，168 行）
+INTC,1360958,190030566,0.116558,123.0,0.3,408287,4082,408200,87,50208600.0,0.03079610981869478,data/portfolio_weights.csv:3,data/prices_close.csv:2951（列 INTC）,data/himension_13f_2026Q2_full.csv（value 列合计，168 行）
+NBIS,170681,47136972,0.028912,237.330002,0.2,34136,341,34100,36,8092953.068200001,0.004963919954864906,data/portfolio_weights.csv:6,data/prices_close.csv:2951（列 NBIS）,data/himension_13f_2026Q2_full.csv（value 列合计，168 行）
+NBIS,170681,47136972,0.028912,237.330002,0.3,51204,512,51200,4,12151296.102400001,0.007453158407304492,data/portfolio_weights.csv:6,data/prices_close.csv:2951（列 NBIS）,data/himension_13f_2026Q2_full.csv（value 列合计，168 行）
+LITE,17398,14928528,0.009157,941.650024,0.2,3479,34,3400,79,3201610.0816,0.0019637499486062937,data/portfolio_weights.csv:8,data/prices_close.csv:2951（列 LITE）,data/himension_13f_2026Q2_full.csv（value 列合计，168 行）
+LITE,17398,14928528,0.009157,941.650024,0.3,5219,52,5200,19,4896580.1248,0.003003382274339038,data/portfolio_weights.csv:8,data/prices_close.csv:2951（列 LITE）,data/himension_13f_2026Q2_full.csv（value 列合计，168 行）
+CBRS,21196,4684316,0.002873,206.75,0.2,4239,42,4200,39,868350.0,0.0005326139737229003,data/portfolio_weights.csv:10,data/prices_close.csv:2951（列 CBRS）,data/himension_13f_2026Q2_full.csv（value 列合计，168 行）
+CBRS,21196,4684316,0.002873,206.75,0.3,6358,63,6300,58,1302525.0,0.0007989209605843505,data/portfolio_weights.csv:10,data/prices_close.csv:2951（列 CBRS）,data/himension_13f_2026Q2_full.csv（value 列合计，168 行）

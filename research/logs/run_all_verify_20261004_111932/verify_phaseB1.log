@@ -1,0 +1,32 @@
+[OK ] NVDA uncond x10 30d n_pnl: reported=965.000000 recomputed=965.000000
+[OK ] NVDA uncond x10 30d P_assigned (all starts): reported=0.314050 recomputed=0.314050
+[OK ] NVDA uncond x10 30d E[tot] R0 bid: reported=-0.234585 recomputed=-0.234585
+[OK ] NVDA uncond x10 30d E[tot] R1 bid: reported=-0.052597 recomputed=-0.052597
+[OK ] INTC ivrv63>=1.2 x10 30d n_avail: reported=1185.000000 recomputed=1185.000000
+[OK ] INTC ivrv63>=1.2 x10 30d n_trig: reported=126.000000 recomputed=126.000000
+[OK ] INTC ivrv63>=1.2 x10 30d trig_rate: reported=0.106329 recomputed=0.106329
+[OK ] INTC ivrv63>=1.2 x10 30d n_pnl: reported=123.000000 recomputed=123.000000
+[OK ] INTC ivrv63>=1.2 x10 30d E[tot] R0 bid: reported=0.028239 recomputed=0.028239
+[OK ] INTC ivrv63>=1.2 x10 30d E[tot] R1 bid: reported=-0.012758 recomputed=-0.012758
+[OK ] MU pct252>=80 x10 30d n_avail: reported=1128.000000 recomputed=1128.000000
+[OK ] MU pct252>=80 x10 30d n_trig: reported=337.000000 recomputed=337.000000
+[OK ] MU pct252>=80 x10 30d trig_rate: reported=0.298759 recomputed=0.298759
+[OK ] MU pct252>=80 x10 30d E[tot] R0 bid: reported=-0.619236 recomputed=-0.619236
+[OK ] MU signals pct252 == own pct252 (max abs diff; csv 存 6 位有效数字): reported=0.000000 recomputed=0.000050
+    signals pct252 reaches 100 on 100 obs (含当日则不可能为 100)
+[OK ] HAR forecast(t) 截断到 t 与全样本之差 (max over 3 t): reported=0.000000 recomputed=0.000000
+[OK ] iv60 v2 source_date−date 最大天数 (须 ≤4 = 周末/假日戳偏移): reported=3.000000 recomputed=3.000000
+[OK ] iv60 v2 source_date<date 行数: reported=0.000000 recomputed=0.000000
+
+--- 6. 季度块 vs 年度块 95% CI（bid，完整 horizon 样本）---
+NVDA  uncond             x=10% 30d R0: n= 965 mean= -23.46%  script[-40.2,-9.3]  quarter(27)[-40.5,-9.6]  year(7)[-46.8,-8.3]  pass q/y=0/0
+INTC  ivrv63>=1.2        x=10% 30d R0: n= 123 mean=  +2.82%  script[+1.5,+4.4]  quarter(19)[+1.5,+4.3]  year(7)[+1.2,+4.9]  pass q/y=1/1
+INTC  pct252>=80         x=10% 30d R0: n= 282 mean=  +2.92%  script[+2.0,+3.7]  quarter(19)[+2.0,+3.7]  year(6)[+1.7,+4.3]  pass q/y=1/1
+INTC  pct252>=90         x=8% 60d R0: n= 123 mean=  +6.11%  script[+4.4,+7.8]  quarter(14)[+4.5,+7.9]  year(5)[+3.9,+9.0]  pass q/y=1/1
+INTC  pct252>=80         x=10% 60d R0: n= 205 mean=  +5.46%  script[+3.5,+7.3]  quarter(19)[+3.7,+7.4]  year(6)[+3.2,+8.3]  pass q/y=1/1
+NVDA  skew>=0.0&noearn   x=12% 30d R0: n= 102 mean=  +1.70%  script[+1.2,+2.2]  quarter(14)[+1.2,+2.2]  year(5)[+1.2,+2.0]  pass q/y=1/1
+GOOGL vrp>=0.1           x=20% 30d R0: n= 108 mean=  +0.32%  script[+0.2,+0.6]  quarter(17)[+0.2,+0.6]  year(6)[+0.2,+0.5]  pass q/y=1/1
+INTC  ivrv21>=1.2        x=20% 30d R1: n= 226 mean=  +0.42%  script[+0.1,+0.8]  quarter(22)[+0.1,+0.8]  year(7)[+0.0,+0.8]  pass q/y=1/1
+
+18/18 checks match -> /Users/mac/projects/InvestmentAround/OptionsTradingStrategies/research/phaseB/V_verify_phaseB1.csv
+[V_status] passed: verify_phaseB1 18/18 checks -> research/phaseB/V_status_verify_phaseB1.json

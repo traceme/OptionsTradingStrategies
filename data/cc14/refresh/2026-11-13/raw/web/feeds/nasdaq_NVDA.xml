@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>NVDA Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic NVDA</description>
+  <language>en</language>
+  <item>
+   <title>Stocks Pressured by Rising Bond Yields</title>
+   <link>https://www.nasdaq.com/articles/stocks-pressured-rising-bond-yields-2</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.22% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.07%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.77%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.24%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 23:24:05 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-pressured-rising-bond-yields-2?time=1794612245</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,BLSH,ANET,CSCO,SNDK,STE,GLXY,NU,LITE,BMNR,CRWV,WDC,AMD,SPY,DIA,KLAC,MARA,NVDA,MOD,NXPI,MU,ORCL,QQQ,IREN,LOW,INTC,APLD,NBIS,RIOT,ARM,HOOD,FND,MRVL,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stock Market Today, Nov. 13: Nvidia Slides After HSBC Downgrades Stock to Hold on CEO Uncertainty</title>
+   <link>https://www.nasdaq.com/articles/stock-market-today-nov-13-nvidia-slides-after-hsbc-downgrades-stock-hold-ceo-uncertainty</link>
+   <description>
+        Nvidia (NASDAQ:NVDA), an AI accelerator, graphics processor, and data-center networking solutions provider, closed at $162.85, down 2.01%. HSBC downgraded the stock to hold, and investors are watching the earnings call on Nov. 17.Trading volume reached 360.7M shares, coming in ab
+    </description>
+   <pubDate>Fri, 13 Nov 2026 22:20:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-market-today-nov-13-nvidia-slides-after-hsbc-downgrades-stock-hold-ceo-uncertainty?time=1794608402</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Jensen Huang Steps Down as CEO. Is Nvidia Still a Buy?</title>
+   <link>https://www.nasdaq.com/articles/jensen-huang-steps-down-ceo-nvidia-still-buy</link>
+   <description>
+        Key PointsJensen Huang has been instrumental in catapulting Nvidia into the company it is today.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 21:55:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/jensen-huang-steps-down-ceo-nvidia-still-buy?time=1794606902</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA,AAPL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Chartstopper: November 13, 2026</title>
+   <link>https://www.nasdaq.com/economic-institute/chartstopper-111326</link>
+   <description>
+        It was a busy week for markets, with jobs and inflation data, more Iran developments, and major updates in the artificial intelligence (AI) trade.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 21:52:59 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/economic-institute/chartstopper-111326?time=1794606779</guid>
+   <dc:creator>Michael Normyle</dc:creator>
+   <category>Economy,Oil,Artificial Intelligence,Earnings,Central Banks</category>
+   <nasdaq:tickers>CRWV,NVDA,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Jensen Huang Is Out: How Bad Is This for Nvidia Stock?</title>
+   <link>https://www.nasdaq.com/articles/jensen-huang-out-how-bad-nvidia-stock</link>
+   <description>
+        Should you buy stock in Nvidia right now?
+Before you buy stock in Nvidia, consider this:Missed AI&amp;rsquo;s "Act 1"? Act 2 Could Be 15x Bigger. Most investors think they missed the AI boat because they didn't buy Nvidia in 2005. But according to our analysts, we&amp;rsquo;re only at the end of "Ac
+    </description>
+   <pubDate>Fri, 13 Nov 2026 21:51:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/jensen-huang-out-how-bad-nvidia-stock?time=1794606662</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Better Chip Stock: Nvidia vs. AMD</title>
+   <link>https://www.nasdaq.com/articles/better-chip-stock-nvidia-vs-amd</link>
+   <description>
+        Key PointsAMD's data center business is getting stronger.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 21:43:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/better-chip-stock-nvidia-vs-amd?time=1794606182</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA,AMD</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Why Arm Holdings Stock Was Pulling Back Today</title>
+   <link>https://www.nasdaq.com/articles/why-arm-holdings-stock-was-pulling-back-today</link>
+   <description>
+        Key PointsChip stocks fell broadly today as the fallout from Jensen Huang's resignation continues.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 21:17:51 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/why-arm-holdings-stock-was-pulling-back-today?time=1794604671</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>ARM,ARM,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>1 Wall Street Analyst Says Nvidia Will Double From Here. Are They Right?</title>
+   <link>https://www.nasdaq.com/articles/1-wall-street-analyst-says-nvidia-will-double-here-are-they-right</link>
+   <description>
+        Key PointsTwo Wall Street analysts just gave price targets of $300 on Nvidia, implying the stock could nearly double in the next year.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 20:35:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/1-wall-street-analyst-says-nvidia-will-double-here-are-they-right?time=1794602102</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>SpaceX Expects to Spend $35 Billion to $40 Billion This Quarter. Here's Who Sells the Power and Cooling.</title>
+   <link>https://www.nasdaq.com/articles/spacex-expects-spend-35-billion-40-billion-quarter-heres-who-sells-power-and-cooling</link>
+   <description>
+        Key PointsGE Vernova and its peers are providing the turbines for SpaceX&amp;rsquo;s Starbase.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 20:05:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/spacex-expects-spend-35-billion-40-billion-quarter-heres-who-sells-power-and-cooling?time=1794600300</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CAT,NVDA,NRG,TT,VRT,VST,GEV</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Wall Street Is Writing Off Nvidia Stock. Here's Why That's a Mistake.</title>
+   <link>https://www.nasdaq.com/articles/wall-street-writing-nvidia-stock-heres-why-thats-mistake</link>
+   <description>
+        Key PointsAnalysts still largely rate Nvidia stock a "buy."
+    </description>
+   <pubDate>Fri, 13 Nov 2026 19:37:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/wall-street-writing-nvidia-stock-heres-why-thats-mistake?time=1794598620</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA,GOOGL,META,AMD,GOOG</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Buy Home Depot or Lowe's Stock Ahead of Much-Anticipated Q3 Results?</title>
+   <link>https://www.nasdaq.com/articles/buy-home-depot-or-lowes-stock-ahead-much-anticipated-q3-results</link>
+   <description>
+        With Home Depot and Lowe's set to report Q3 results next week, here's how the home improvement giants stack up on growth expectations, valuation, and dividends.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 19:27:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/buy-home-depot-or-lowes-stock-ahead-much-anticipated-q3-results?time=1794598020</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Investing,How to Invest,Stocks</category>
+   <nasdaq:tickers>LOW,HD,NVDA,DIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Boardroom Drama Ahead of NVIDIA's Q3 Earnings: Buy or Sell the Stock?</title>
+   <link>https://www.nasdaq.com/articles/boardroom-drama-ahead-nvidias-q3-earnings-buy-or-sell-stock</link>
+   <description>
+        NVDA heads into Nov. 17 earnings with $108 billion revenue guidance and strong AI demand, while leadership uncertainty creates a potential buying opportunity.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 19:05:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/boardroom-drama-ahead-nvidias-q3-earnings-buy-or-sell-stock?time=1794596700</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Friday's ETF with Unusual Volume: TTEQ  </title>
+   <link>https://www.nasdaq.com/articles/fridays-etf-unusual-volume-tteq</link>
+   <description>
+        The T Rowe Price Technology ETF is seeing unusually high volume in afternoon trading Friday, with over 718,000 shares traded versus three month average volume of about 131,000.  Shares of TTEQ were off about 2.4% on the day.
+
+Components of that ETF with the highest volume on Fri
+    </description>
+   <pubDate>Fri, 13 Nov 2026 18:29:49 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/fridays-etf-unusual-volume-tteq?time=1794594589</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,ETFs</category>
+   <nasdaq:tickers>TTEQ,TTEQ,NVDA,NU,CBRS,AMD</nasdaq:tickers>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/cheaper-stocks-than-insiders/">10 Bargains You Can Buy Cheaper Than Insiders Did</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-stocks-below-book/">10 Stocks Crossing Below Book Value</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-oversold-stocks/">10 Oversold Stocks You Need To Know About</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Jensen Quits. Fools Tackle Your Toughest Questions</title>
+   <link>https://www.nasdaq.com/articles/jensen-quits-fools-tackle-your-toughest-questions</link>
+   <description>
+        Jensen Huang has quit as Nvidia's (NASDAQ:NVDA) CEO, effective immediately.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 17:40:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/jensen-quits-fools-tackle-your-toughest-questions?time=1794591602</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stock Market Midday, Nov. 13: Nasdaq Plunges as Nvidia Turmoil Deepens and Treasury Yields Hit 5%</title>
+   <link>https://www.nasdaq.com/articles/stock-market-midday-nov-13-nasdaq-plunges-nvidia-turmoil-deepens-and-treasury-yields-hit-5</link>
+   <description>
+        Wall Street extended its losses on Friday, November 13, as mounting uncertainty surrounding Nvidia (NASDAQ:NVDA) and rising Treasury yields fueled a sharp sell-off in technology stocks. As of 11:31 a.m. ET, the Nasdaq Composite (NASDAQINDEX:^IXIC) led major indexes lower, falling
+    </description>
+   <pubDate>Fri, 13 Nov 2026 17:35:01 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-market-midday-nov-13-nasdaq-plunges-nvidia-turmoil-deepens-and-treasury-yields-hit-5?time=1794591301</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

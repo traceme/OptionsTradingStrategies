@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>LITE Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic LITE</description>
+  <language>en</language>
+  <item>
+   <title>Stocks Sharply Lower on Inflation Woes and Slumping Chipmakers</title>
+   <link>https://www.nasdaq.com/articles/stocks-sharply-lower-inflation-woes-and-slumping-chipmakers</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down by -1.11% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down by -0.09%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -2.02%.  December E-mini S&amp;P futures (ESZ26 ) fell -1.16%, and December E-mini...
+    </description>
+   <pubDate>Thu, 15 Oct 2026 03:47:41 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-sharply-lower-inflation-woes-and-slumping-chipmakers?time=1792036061</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,GOOGL,AAPL,SNDK,GLXY,LITE,AMGN,COIN,PFE,STT,TSLA,STX,WDC,AMD,SPY,META,UHS,HCA,CAH,QQQ,IREN,FTNT,ZS,CNC,MCHP,PGR,HPE,HOOD,MRVL,AMAT,CVS,MRK,UNH,MSFT,BMNR,NTAP,S,LRCX,LLY,DIA,DELL,PANW,MARA,NVDA,HUM,LQDA,CRWD,BAC,CI,VRTX,OKTA,INTC,SOXX,RIOT,GILD,NET,REGN,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks and Bonds Fall on a Strong CPI Report</title>
+   <link>https://www.nasdaq.com/articles/stocks-and-bonds-fall-strong-cpi-report</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -0.75% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down by -0.14%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.11%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.80%, and December E-mini...
+    </description>
+   <pubDate>Wed, 14 Oct 2026 23:04:21 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-and-bonds-fall-strong-cpi-report?time=1792019061</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,SNDK,GLXY,LITE,AMGN,COIN,PFE,STT,JAZZ,WDC,AMD,SPY,QQQ,TOL,IREN,GEN,FTNT,ZS,MCHP,PGR,HPE,HOOD,MRVL,BLK,AMAT,DHI,BLDR,MRK,IONS,KBH,BMNR,NTAP,S,PHM,LRCX,LLY,DIA,DELL,PANW,MARA,NVDA,LQDA,CRWD,BAC,NXPI,VRTX,OKTA,ACN,LEN,INTC,ALB,RIOT,GILD,NET,REGN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Retreat on Sticky US Price Pressures</title>
+   <link>https://www.nasdaq.com/articles/stocks-retreat-sticky-us-price-pressures</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -0.42% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down by -0.07%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.70%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.61%, and December E-mini...
+    </description>
+   <pubDate>Wed, 14 Oct 2026 21:49:54 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-retreat-sticky-us-price-pressures?time=1792014594</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>BLK,AMAT,SNDK,DHI,BLDR,TXN,LITE,SHC,KBH,NTAP,PHM,AMD,LRCX,SPY,DIA,DELL,LQDA,BAC,NXPI,ACN,QQQ,TOL,LEN,ALB,PGR,HPE,MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Can Coherent's AI Data Center Expansion Fuel Long-Term Growth?</title>
+   <link>https://www.nasdaq.com/articles/can-coherents-ai-data-center-expansion-fuel-long-term-growth</link>
+   <description>
+        COHR is expanding AI data center capacity and advancing optical technologies as demand grows for faster, more energy-efficient connectivity.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 16:35:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/can-coherents-ai-data-center-expansion-fuel-long-term-growth?time=1791995700</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>COHR,AAOI,LITE</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Zacks Investment Ideas feature highlights: Sandisk, Lumentum and Jabil</title>
+   <link>https://www.nasdaq.com/articles/zacks-investment-ideas-feature-highlights-sandisk-lumentum-and-jabil</link>
+   <description>
+        Sandisk, Lumentum and Jabil offer distinct AI infrastructure opportunities, with surging earnings, strong demand and key technical levels to watch.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 11:14:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/zacks-investment-ideas-feature-highlights-sandisk-lumentum-and-jabil?time=1791976440</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>SNDK,JBL,LITE</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Decline as Chipmakers Retreat</title>
+   <link>https://www.nasdaq.com/articles/stocks-decline-chipmakers-retreat</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -0.13% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down by -0.12%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.59%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.19%, and December E-mini...
+    </description>
+   <pubDate>Tue, 13 Oct 2026 23:03:33 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-decline-chipmakers-retreat?time=1791932613</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AMAT,SNDK,INTU,JNJ,SNDX,LITE,ASML,MSFT,S,IBM,STX,WDC,LRCX,SPY,DIA,KLAC,META,MU,YETI,ORCL,ASTS,QQQ,NOW,SOXX,TEAM,ARM,MRVL,CRM,OLLI</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Mixed on Lower Crude Prices and Weakness in Chipmakers</title>
+   <link>https://www.nasdaq.com/articles/stocks-mixed-lower-crude-prices-and-weakness-chipmakers</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up by +0.04% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up by +0.39%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.37%.  December E-mini S&amp;P futures (ESZ26 ) are up +0.04%, and December E-mini...
+    </description>
+   <pubDate>Tue, 13 Oct 2026 23:03:33 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-mixed-lower-crude-prices-and-weakness-chipmakers?time=1791932613</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AMAT,SNDK,INTU,DDOG,JNJ,SNDX,TRI,LITE,MSFT,VFC,S,IBM,STX,WDC,AMD,LRCX,SPY,DIA,KLAC,META,MU,ORCL,GS,ASTS,QQQ,NOW,ADBE,SOXX,TEAM,ARM,MRVL,CRM,OLLI</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Settle Lower as Crude Prices Jump and Chipmakers Fall</title>
+   <link>https://www.nasdaq.com/articles/stocks-settle-lower-crude-prices-jump-and-chipmakers-fall</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down by -0.06% on Monday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up by +0.38%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.71%.  December E-mini S&amp;P futures (ESZ26 ) fell -0.04%, and December E-mini...
+    </description>
+   <pubDate>Tue, 13 Oct 2026 18:37:57 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-settle-lower-crude-prices-jump-and-chipmakers-fall?time=1791916677</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ALK,UAL,SNDK,CVX,IONQ,LITE,OXY,TRAX,FANG,STX,WDC,AMD,LRCX,CMG,SPY,DIA,KLAC,META,VYLR,JBLU,COP,MU,LUV,AAL,DAL,QQQ,APA,PSX,INTC,XOM,ADBE,MCHP,ARM,DVN,MRVL,BIIB</nasdaq:tickers>
+  </item>
+  <item>
+   <title>3 Best AI Stocks to Buy on This Pullback (SNDK, LITE, JBL)</title>
+   <link>https://www.nasdaq.com/articles/3-best-ai-stocks-buy-pullback-sndk-lite-jbl</link>
+   <description>
+        Sandisk Corporation, Lumentum and Jabil represent three of the most compelling AI stocks in the market today.
+    </description>
+   <pubDate>Tue, 13 Oct 2026 16:20:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/3-best-ai-stocks-buy-pullback-sndk-lite-jbl?time=1791908400</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Investing,How to Invest,Stocks</category>
+   <nasdaq:tickers>SNDK,JBL,LITE</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Lumentum (LITE) is a Top-Ranked Momentum Stock: Should You Buy?</title>
+   <link>https://www.nasdaq.com/articles/lumentum-lite-top-ranked-momentum-stock-should-you-buy</link>
+   <description>
+        Whether you're a value, growth, or momentum investor, finding strong stocks becomes easier with the Zacks Style Scores, a top feature of the Zacks Premium research service.
+    </description>
+   <pubDate>Tue, 13 Oct 2026 12:50:03 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/lumentum-lite-top-ranked-momentum-stock-should-you-buy?time=1791895803</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>LITE</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Mixed Ahead of Q3 Earnings Season</title>
+   <link>https://www.nasdaq.com/articles/stocks-mixed-ahead-q3-earnings-season</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up by +0.09% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up by +0.32%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.35%.  December E-mini S&amp;P futures (ESZ26 ) are up +0.07%, and December E-mini...
+    </description>
+   <pubDate>Mon, 12 Oct 2026 23:21:21 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-mixed-ahead-q3-earnings-season?time=1791847281</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MPC,SNDK,ADI,SLB,TRI,LITE,OXY,TRAX,FANG,WDC,AMD,SPY,MU,ASTS,QQQ,PSX,NOW,XOM,ADBE,MCHP,ARM,MRVL,CRM,BIIB,AMAT,INTU,CVX,TXN,IONQ,MSFT,QCOM,LRCX,VLO,DIA,KLAC,COP,NXPI,WDAY,APA,HAL,INTC,TEAM,DVN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Pressured by Rising Crude Prices and Chipmaker Weakness</title>
+   <link>https://www.nasdaq.com/articles/stocks-pressured-rising-crude-prices-and-chipmaker-weakness</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -0.07% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up by +0.42%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.69%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.05%, and December E-mini...
+    </description>
+   <pubDate>Mon, 12 Oct 2026 23:15:35 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-pressured-rising-crude-prices-and-chipmaker-weakness?time=1791846935</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AMAT,AVGO,SNDK,INTU,CVX,IONQ,LITE,MSFT,OXY,TRAX,FANG,QCOM,STX,WDC,AMD,LRCX,CMG,SPY,DIA,KLAC,COP,MU,WDAY,ASTS,QQQ,APA,INTC,NOW,XOM,ADBE,MCHP,ARM,DVN,MRVL,CRM,BIIB</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Noteworthy Monday Option Activity: LITE, BMBL, SPCX</title>
+   <link>https://www.nasdaq.com/articles/noteworthy-monday-option-activity-lite-bmbl-spcx</link>
+   <description>
+        Looking at options trading activity among components of the Russell 3000 index, there is noteworthy activity today in Lumentum Holdings Inc (Symbol: LITE), where a total volume of 49,332 contracts has been traded thus far today, a contract volume which is representative of appro
+    </description>
+   <pubDate>Mon, 12 Oct 2026 20:22:47 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/noteworthy-monday-option-activity-lite-bmbl-spcx?time=1791836567</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,Options</category>
+   <nasdaq:tickers>LITE,LITE,BMBL</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.holdingschannel.com/funds/holding-lite/">Funds Holding LITE</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.marketnewsvideo.com/symbol/lite/">LITE Videos</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.holdingschannel.com/top/dividend-stocks/">Blue Chip Dividend Stocks Hedge Funds Are Buying</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Why Lumentum Sank Today</title>
+   <link>https://www.nasdaq.com/articles/why-lumentum-sank-today</link>
+   <description>
+        Key PointsLumentum pulled back hard after a big surge last week, after its CEO said Lumentum was nearly sold out through 2029.
+    </description>
+   <pubDate>Mon, 12 Oct 2026 20:20:58 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/why-lumentum-sank-today?time=1791836458</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>LITE,LITE,AVGO</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Settle Higher on Earnings Optimism</title>
+   <link>https://www.nasdaq.com/articles/stocks-settle-higher-earnings-optimism</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed up by +0.59% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up by +0.83%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.51%.  December E-mini S&amp;P futures (ESZ26 ) rose +0.59%, and December E-mini...
+    </description>
+   <pubDate>Mon, 12 Oct 2026 18:39:51 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-settle-higher-earnings-optimism?time=1791830391</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AAPL,VZ,LITE,S,T,SBAC,SPY,DIA,PANW,HUM,CRWD,AAOI,CCI,AMT,COHR,CBOE,SWKS,OKTA,QQQ,TMUS,GEN,CMCSA,FTNT,ZS,FSLY,NET,CHTR,MRNA</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

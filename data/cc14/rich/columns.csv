@@ -1,0 +1,109 @@
+file,column,meaning,unit
+chainday,ticker,代码,
+chainday,stamp,DoltHub 文件名日期,
+chainday,t,决策日 = ≤ 文件日的最后一个交易日,
+chainday,week,ISO 年×100 + 周（按 t）,
+chainday,week_rank,同周可用文件日序号（0 = 周首）,
+chainday,path,链文件相对路径,
+chainday,S,t 日 close_raw,美元
+chainday,r,common.rate(t)，连续复利,年化
+chainday,S_parity,平价现价（backtest.panel.parity_spot）,美元
+chainday,n_parity_exp,平价所用到期数,
+chainday,parity_dev,S_parity/S − 1,
+chainday,qc,ok / parity_na / parity_fail / no_price,
+chainday,qualifying,"合格链文件日（qc ∈ ok, parity_na）",
+chainday,decision,周首决策日（每 ISO 周第一个合格文件日）,
+chainday,n_calls…n_cand,"§2 漏斗：call → DTE 7–52 → K/S−1 ∈ [0,40%] → bid ≥ 0.05 → ask > bid → 价差 ≤ 50% → 去重 → σ_K 有效 → vega_S ≥ 0.0001；n_no_iv、n_vega_drop 为该步剔除数",张
+chainday,n_span_split,"(t, e] 含拆股/分拆而剔除的候选数",张
+chainday,n_unexpired,e 晚于 2026-09-25 的候选数（保留，realised = False）,张
+chainday,n_path_missing,路径缺价的候选数（保留，realised = False）,张
+chainday,n_rows,写入 alldays 的候选数,张
+chainday,G1,平值 IV30（含事件）,年化
+chainday,G1_ex,剔除下一次财报事件方差的平值 IV30,年化
+chainday,sigma_E,期限结构分离的财报事件波动（总量，非年化）,
+chainday,iv_case,vol.iv30_ex_event 的情形,
+chainday,iv_note,同上的说明,
+chainday,n_term,期限结构到期数（3–150 天）,
+chainday,sigma_P21,σ_P（F5，h 21，date ≤ t）,年化
+chainday,G3,G1_ex ÷ σ_P,比值
+chainday,G3_inc,G1 ÷ σ_P（含事件版本）,比值
+chainday,G5,最近到期（DTE ≥ 7）平值 IV − 最远到期平值 IV,年化波动差
+chainday,G5_dte_near/G5_dte_far,G5 所用两端到期的 DTE,日
+chainday,jump_s,跳空尺度 s（jumps.jump_params，截至 t）,
+chainday,G7_evratio,σ_E ÷ s（期限结构能分离事件方差时）,比值
+chainday,earn_next_d,下一次财报反应首日 d（d1 > t）,
+chainday,earn_next_estimated,下一次财报是估计日（status ≠ reported 且未确认）,
+chainday,earn_days_to,"(t, d] 内交易日数（t = d 时 0）",交易日
+chainday,earn_prev_d,上一次财报 d（d1 ≤ t）,
+chainday,earn_days_since,"(d, t] 内交易日数",交易日
+chainday,earn_next_d_asof,时点一致版的下一次财报 d：t 时仍属估计日的取去年同季 + 364 天的点估计,
+chainday,earn_next_est_asof,下一次财报在 t 时属估计日（公布日距 t 超过 L 日历日，或文件中为估计）,
+chainday,earn_days_to_asof,"(t, earn_next_d_asof] 内交易日数",交易日
+chainday,listing_rows,first_valid 起至 t 的价格行数,
+chainday,G8_ret5/G8_ret21,过去 5、21 个交易日 adj_close 收益,
+chainday,G8_dd252,adj_close ÷ 最近 252 日最高 − 1,
+chainday,G9,RV5 ÷ RV63（剔除财报窗的扩散收益）,比值
+chainday,G10,SPY 30 天 IV（VIX）,年化
+chainday,<G>_pct,"名字内时点一致分位（参照 (t−730, t) 合格链文件日，≥ 120 日、跨度 ≥ 365 天，否则空）","[0,1]"
+chainday,<G>_nobs,分位参照的不同日子数,
+chainday,period,P1 起点–2022 / P2 2023–24 / P3 2025–26（按 t）,
+chainday,group/role,持仓组 / 对照组；持仓 / 只列出 / 对照,
+alldays,ticker/stamp/t/week/S/r/period/group/role,同 chainday,
+alldays,year,t 所在年,
+alldays,"expiry,strike,bid,ask,mid",合约与报价,美元
+alldays,spread,(a − b)/m,
+alldays,dte,(e − t) 日历日,日
+alldays,T,dte/365,年
+alldays,div_pv,"(t, e] 实际股息按 r 的现值",美元
+alldays,iv_chain,链上 IV,年化
+alldays,iv_mid,由 mid 反解的 BS IV（扣股息现值）,年化
+alldays,sigma_K,iv_chain（0.01–5 内）否则 iv_mid,年化
+alldays,sigma_src,chain / mid,
+alldays,vega_S,BS vega × 0.01 / S_t（每 1 波动率点、每 1 元股价）,比值
+alldays,delta_bs,BS delta（σ_K，扣股息现值）,
+alldays,moneyness,K/S_t − 1,
+alldays,prem_S_mid/prem_S_bid,(p − f)/S_t,
+alldays,T4,b/S_t × 365/DTE,年化
+alldays,monthly,标准月度（第三个周五；周五休市时周四）,
+alldays,otm_bin/dte_bin,"虚值档 [0,5%) [5,10%) [10,15%) [15,25%) [25,40%]；期限档 7–20、21–35、36–52",
+alldays,G4,(m·e^{rT} − C(r))/(vega_S·S_t)，模型 A 无风险漂移,波动率点
+alldays,C_modelA_r,模型 A 的 E[(S_T − K)^+]（μ = r）,美元
+alldays,sigma_P_G4,G4 所用 σ_P（h 21/42）,年化
+alldays,cross_J,t < d1 ≤ e（jumps.cross_info）,
+alldays,n_ex,"(t, e] 内财报窗日数",
+alldays,N_sess,"(t, e] 交易日数",
+alldays,G7_state,跨 / 不跨 / 不确定,
+alldays,G7_cross_eff,按跨处理（跨或不确定）,
+alldays,G7_estimated,涉及估计日,
+alldays,G7_state_asof,时点一致三态：公布日距 t 超过 L 的事件按估计日处理（去年同季 + 364 天 ± W），规则同 G7_state,
+alldays,G7_cross_eff_asof,G7_state_asof 按跨处理（跨或不确定）,
+alldays,G7_estimated_asof,时点一致版涉及估计日,
+alldays,G7_late_asof,估计区间已过而事件尚未发生、点估计挪到 t + L + 1 天的情形,
+alldays,G7_state_asof_rc,敏感性：估计日区间改以实际公布日 ± W 为中心,
+alldays,G6,K/S = 1.10 的 call IV ÷ 平值 IV（同一到期）,比值
+alldays,iv110/atm_iv_e,G6 的分子、分母,年化
+alldays,e_session,≤ 到期日的最后一个交易日,
+alldays,realised,度量已实现（e ≤ 2026-09-25 且路径完整）,
+alldays,S_e,e_session 的 close_raw,美元
+alldays,T_e,(e_session − t)/365,年
+alldays,hedge_H,对冲腿终值（计到 e）,美元
+alldays,payoff,(S_e − K)^+,美元
+alldays,T1_mid/T1_bid,§1 T1(m)、T1(b),美元/股
+alldays,T1_mid_S/T1_bid_S,T1/S_t,
+alldays,T1_mid_vol/T1_bid_vol,逐张 T1/(vega_S·S_t)（仅作 A3 目标，汇总用比值之和）,波动率点
+alldays,vega_usd,vega_S·S_t,美元/波动率点
+alldays,rv_te,"(t, e] 实现波动（含财报日）",年化
+alldays,T2,σ_K ÷ rv_te,比值
+alldays,T3,(CC − LMT)/S_t，到期时点,
+alldays,W_CC/W_LMT,两种执行到 e 的财富/S_t,
+alldays,cc_assigned,S_e ≥ K,
+alldays,lmt_filled,t+1…e 有 high ≥ K,
+alldays,lmt_fill_date/lmt_fill_px,"LMT 成交日与价格 max(K, 开盘)",
+alldays,trim_state,a 一路上涨 / b 触及后回落 / c 都未成交,
+alldays,ret_te,"(t, e] adj_close 收益",
+alldays,div_sum_te,"(t, e] 实际股息合计",美元
+alldays,decision,t 为周首决策日,
+alldays,own_history,"（名字, t 所在年）有本股期权历史",
+alldays,G4_pct/G6_pct,合约层、到期层名字内分位（参照日内全部合约/到期）,"[0,1]"
+alldays,日层信号与分位,"由 chainday 按 (ticker, stamp) 并入，列名同 chainday",
+panel,（全部列）,alldays 中 decision = True 的行,

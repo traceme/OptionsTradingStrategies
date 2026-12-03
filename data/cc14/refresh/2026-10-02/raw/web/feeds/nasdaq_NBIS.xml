@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>NBIS Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic NBIS</description>
+  <language>en</language>
+  <item>
+   <title>October FOMC: Why the Fed Will Pause</title>
+   <link>https://www.nasdaq.com/articles/october-fomc-why-fed-will-pause</link>
+   <description>
+        Monitoring the Fed's next policy shift remains crucial as market liquidity dictates equity momentum.
+    </description>
+   <pubDate>Fri, 02 Oct 2026 15:35:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/october-fomc-why-fed-will-pause?time=1790955300</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Investing,How to Invest,Stocks</category>
+   <nasdaq:tickers>AMD,ARM,MRVL,AAOI,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>CRWV's Vera Rubin Push: Can AI Infrastructure Fuel Its Growth Engine?</title>
+   <link>https://www.nasdaq.com/articles/crwvs-vera-rubin-push-can-ai-infrastructure-fuel-its-growth-engine</link>
+   <description>
+        CoreWeave expands beyond GPUs with NVIDIA Vera and Vera Rubin, targeting agentic AI and inference workloads while deepening its infrastructure strategy.
+    </description>
+   <pubDate>Fri, 02 Oct 2026 12:20:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/crwvs-vera-rubin-push-can-ai-infrastructure-fuel-its-growth-engine?time=1790943600</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>CRWV,MSFT,NVDA,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Nebius vs. CoreWeave: Which Is the Better AI Stock to Own for the Next 5 Years?</title>
+   <link>https://www.nasdaq.com/articles/nebius-vs-coreweave-which-better-ai-stock-own-next-5-years</link>
+   <description>
+        Key PointsNebius and CoreWeave are growing rapidly, but both are spending billions to build capacity.
+    </description>
+   <pubDate>Fri, 02 Oct 2026 09:30:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nebius-vs-coreweave-which-better-ai-stock-own-next-5-years?time=1790933400</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NBIS,NBIS,CRWV</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Everyone in AI Is Quietly Copying Palantir's Playbook</title>
+   <link>https://www.nasdaq.com/articles/everyone-ai-quietly-copying-palantirs-playbook</link>
+   <description>
+        For years, Palantir Technologies (NASDAQ: PLTR) was the AI stock investors had to explain away. Its founders held outsized voting control. Its CEO sounded more like a philosopher than a salesman. And it refused to build its own frontier model. The market treated these as quirks
+    </description>
+   <pubDate>Thu, 01 Oct 2026 18:25:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/everyone-ai-quietly-copying-palantirs-playbook?time=1790879100</guid>
+   <dc:creator>MarketBeat</dc:creator>
+   <category>IPOs,Stocks</category>
+   <nasdaq:tickers>PLTR,PLTR,GOOGL,META,NBIS</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.marketbeat.com/">Stock Market News from MarketBeat</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.earlybirdpublishing.com/">MarketBeat's Pre-Market Newsletter</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.dividendstocks.com/">Dividend Investing Tools</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Noteworthy ETF Outflows: EFG, CCEP, NBIS, CHKP</title>
+   <link>https://www.nasdaq.com/articles/noteworthy-etf-outflows-efg-ccep-nbis-chkp</link>
+   <description>
+        Looking today at week-over-week shares outstanding changes among the universe of ETFs covered at ETF Channel, one standout is the iShares MSCI EAFE Growth ETF (Symbol: EFG) where we have detected an approximate $1.2 billion dollar outflow -- that's a 7.4% decrease week over wee
+    </description>
+   <pubDate>Thu, 01 Oct 2026 14:47:55 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/noteworthy-etf-outflows-efg-ccep-nbis-chkp?time=1790866075</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,ETFs</category>
+   <nasdaq:tickers>EFG,EFG,CCEP,NBIS,CHKP</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.averageannualreturn.com/efg/">EFG Average Annual Return</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.marketnewsvideo.com/symbol/efg/">EFG Videos</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.holdingschannel.com/chase-coleman-stock-picks/">Chase Coleman Stock Picks</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Nebius Acquires Inferize For Terms Undisclosed </title>
+   <link>https://www.nasdaq.com/articles/nebius-acquires-inferize-terms-undisclosed</link>
+   <description>
+        (RTTNews) - Nebius Group N.V. (NBIS), an AI technology company, on Thursday announced that it has acquired Inferize, an inference optimization company.
+    </description>
+   <pubDate>Thu, 01 Oct 2026 11:56:13 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nebius-acquires-inferize-terms-undisclosed?time=1790855773</guid>
+   <dc:creator>RTTNews</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Can CoreWeave's Partner Network and AI Deals Expand Its Reach?</title>
+   <link>https://www.nasdaq.com/articles/can-coreweaves-partner-network-and-ai-deals-expand-its-reach</link>
+   <description>
+        CRWV expands its AI cloud ecosystem with a new Partner Network and Ennoble Care deployment for clinical AI inference workloads.
+    </description>
+   <pubDate>Thu, 01 Oct 2026 11:39:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/can-coreweaves-partner-network-and-ai-deals-expand-its-reach?time=1790854740</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>CRWV,MSFT,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>The 3 Best Stocks to Buy in October</title>
+   <link>https://www.nasdaq.com/articles/3-best-stocks-buy-october</link>
+   <description>
+        Key PointsNvidia expects to grow at a strong pace again in 2027.
+    </description>
+   <pubDate>Thu, 01 Oct 2026 09:18:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/3-best-stocks-buy-october?time=1790846280</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA,AMZN,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Nebius Chief Revenue Officer Liquidates Entire Directly-Held Shares for $1.5 Million</title>
+   <link>https://www.nasdaq.com/articles/nebius-chief-revenue-officer-liquidates-entire-directly-held-shares-15-million</link>
+   <description>
+        Key PointsCRO Marc Boroditsky sold 7,000 shares on September 14, 2026, for a total value of ~$1.5 million.
+    </description>
+   <pubDate>Wed, 30 Sep 2026 23:38:10 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nebius-chief-revenue-officer-liquidates-entire-directly-held-shares-15-million?time=1790811490</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NBIS,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>I've Changed My Mind on Nebius Stock. The AI Supercycle Has Room for More Than Just Hyperscalers.</title>
+   <link>https://www.nasdaq.com/articles/ive-changed-my-mind-nebius-stock-ai-supercycle-has-room-more-just-hyperscalers</link>
+   <description>
+        Key PointsNebius signed four AI cloud contracts worth over $1 billion each last quarter, with new customer contract values up more than ninefold.
+    </description>
+   <pubDate>Wed, 30 Sep 2026 14:36:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/ive-changed-my-mind-nebius-stock-ai-supercycle-has-room-more-just-hyperscalers?time=1790778960</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NBIS,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Nebius Signs 50 MW Deal With AIB Data Centers </title>
+   <link>https://www.nasdaq.com/articles/nebius-signs-50-mw-deal-aib-data-centers</link>
+   <description>
+        (RTTNews) - AI cloud company Nebius Group N.V. (NBIS), announced on Wednesday that it has signed a binding agreement with AIB Data Centers Inc. (AIB) for 50 megawatts of IT capacity at AIB's facility in the southeastern United States.
+    </description>
+   <pubDate>Wed, 30 Sep 2026 13:40:50 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nebius-signs-50-mw-deal-aib-data-centers?time=1790775650</guid>
+   <dc:creator>RTTNews</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stock-Split Watch: Is Nebius Next?</title>
+   <link>https://www.nasdaq.com/articles/stock-split-watch-nebius-next</link>
+   <description>
+        Key PointsShares of Nebius have soared in 2026, and further upside cannot be ruled out given its robust backlog.
+    </description>
+   <pubDate>Wed, 30 Sep 2026 10:41:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-split-watch-nebius-next?time=1790764860</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NBIS,NBIS,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>These 3 AI Stocks Are Poised to Be Big Winners from Amazon's Choice to Block Meta's Muse</title>
+   <link>https://www.nasdaq.com/articles/these-3-ai-stocks-are-poised-be-big-winners-amazons-choice-block-metas-muse</link>
+   <description>
+        Key PointsMuse could be a major catalyst for Shopify, giving new merchants another reason to choose the platform.
+    </description>
+   <pubDate>Wed, 30 Sep 2026 07:50:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/these-3-ai-stocks-are-poised-be-big-winners-amazons-choice-block-metas-muse?time=1790754600</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>SHOP,SHOP,META,MSFT,AMZN,NBIS,PYPL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Zacks Investment Ideas feature highlights: Advanced Micro Devices, Micron, Nebius, Alphabet, Meta Platform and Apple</title>
+   <link>https://www.nasdaq.com/articles/zacks-investment-ideas-feature-highlights-advanced-micro-devices-micron-nebius-alphabet</link>
+   <description>
+        META's Muse is reshaping the agentic AI race with massive distribution, user data and a free offering.
+    </description>
+   <pubDate>Wed, 30 Sep 2026 06:17:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/zacks-investment-ideas-feature-highlights-advanced-micro-devices-micron-nebius-alphabet?time=1790749020</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>AAPL,AMD,MU,GOOGL,META,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Innodata vs. Nebius Group N.V.: Which AI Stock Is a Better Buy in 2026?</title>
+   <link>https://www.nasdaq.com/articles/innodata-vs-nebius-group-nv-which-ai-stock-better-buy-2026</link>
+   <description>
+        Key PointsInnodata provides essential data engineering and human-in-the-loop expertise for the world's largest artificial intelligence developers.
+    </description>
+   <pubDate>Tue, 29 Sep 2026 21:37:01 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/innodata-vs-nebius-group-nv-which-ai-stock-better-buy-2026?time=1790717821</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>INOD,INOD,NBIS</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

@@ -1,0 +1,3 @@
+ticker,asof,price,fair_mid,fair_low,fair_high,over,verdict,source,method,source_report,conditional
+NBIS,2026-11-13,115.88,160.72659037913002,160.72659037913002,160.72659037913002,-0.27902408850547766,偏便宜,NBIS专项,资本存量与融资压力专项现金流折现,research/valuation/neocloud_2026-11-12/REPORT.md,True
+CRWV,2026-11-13,53.13,58.88101628117599,44.289317776871314,73.47271478548066,-0.0976718243739716,合理,CRWV专项,营业利润倍数＋未来融资桥,research/valuation/crwv_alt_2026-11-13/REPORT.md,True

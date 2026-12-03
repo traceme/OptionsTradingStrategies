@@ -1,0 +1,63 @@
+URL: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm (frame of https://pages.stern.nyu.edu/~adamodar/) | retrieved 2026-09-28T05:43:51Z; spreadsheets retrieved 2026-09-28T05:45:05Z; industry pages retrieved 2026-09-28T05:46:35Z / 2026-09-28T05:47:17Z
+Source: Aswath Damodaran, Damodaran Online (NYU Stern). All values copied from fetched files; nothing computed.
+
+### [A] Home page, Equity Risk Premiums section (HTML text; the '4.' and '14%' are split across <span> tags in the raw HTML, rendering as 4.14%)
+Implied ERP on September 1, 2026 = 4.14% (Trailing 12 month, with adjusted payout); 4.09% (Trailing 12 month cash yield); 6.05% (Average CF yield last 10 years); 3.80% (Net cash yield); 3.56% (Normalized Earnings & Payout) (with the US treasury rate of 4.75% used as the riskfree rate in US dollars; increase each of the premiums by the default spread (0.22%)for the US, if you are netting that out of the treasury to get to an adjusted dollar riskfree rate of 4.53%)
+Day-to-day ERP in March 2026
+Implied ERP in previous month = 4.28% (Trailing 12 month, with adjusted payout); 4.23% (Trailing 12 month cash yield); 6.25% (Average CF yield last 10 years); 3.94% (Net cash yield); 3.68% (Normalized Earnings & Payout) (with the US treasury rate of 4.74% used as the riskfree rate in US dollars; increase each of the premiums by the default spread (0.22%)for the US, if you are netting that out of the treasury to get to an adjusted dollar riskfree rate of 4.52%)
+Data note on home page: The latest overall data update was on January 9, 2026; my next one update will be on January 2027.
+
+### [B] https://pages.stern.nyu.edu/~adamodar/pc/implprem/ERPbymonth.xlsx  sheet 'Historical ERP' (linked on home page as 'Implied ERP by month for previous months (September 2008- Current)')
+Start of month | S&P 500 | T.Bond Rate | $ Riskfree Rate | Ten-year average CF | CF (Trailing 12 month) | Normalized CF | Expected growth rate | ERP (T12 m with sustainable payout) | ERP (T12m) | ERP (T12m) with adj riskfree rate | ERP (Smoothed) | ERP (Normalized) | ERP (Net Cash Yield) | ERP (Covid Adjusted) | Expected Return | Notes
+2025-12-01 | 6849 | 0.0402 | 0.0375 | 286.05 | 195.03 | 175.51 | 0.0908 | 0.0379 | 0.0399 | 0.0426 | 0.0583 | 0.0359 | 0.0372 |  | 0.0801 | Updated growth rates
+2026-01-01 | 6846 | 0.0418 | 0.03949999999999999 | 292.88 | 198.99 | 169.71 | 0.1048 | 0.0418 | 0.0423 | 0.0446 | 0.0618 | 0.0362 | 0.0396 |  | 0.0841 | Updated cash flows, growth rates
+2026-02-01 | 6939 | 0.0426 | 0.0403 | 292.88 | 198.99 | 169.71 | 0.108 | 0.0417 | 0.0425 | 0.0448 | 0.062 | 0.0363 | 0.0398 |  | 0.08510000000000001 | Updated growth rates
+2026-03-01 | 6879 | 0.0395 | 0.0372 | 292.88 | 198.99 | 169.71 | 0.0083 | 0.0438 | 0.0437 | 0.046 | 0.0638 | 0.0374 | 0.0415 |  | 0.0832 | Updated growth rates
+2026-04-01 | 6528 | 0.0432 | 0.0406 | 292.88 | 198.99 | 169.71 | 0.1213 | 0.0467 | 0.0477 | 0.0503 | 0.0696 | 0.0409 | 0.0451 |  | 0.09090000000000001 | Updated growth rates
+2026-05-01 | 7209 | 0.044 | 0.0414 | 292.88 | 198.99 | 169.71 | 0.1224 | 0.0424 | 0.0436 | 0.0462 | 6,36% | 0.0373 | 0.0415 |  | 0.0876 | Updated growth rates
+2026-06-01 | 7580 | 0.0444 | 0.0418 | 292.88 | 198.99 | 169.71 | 0.1309 | 0.0418 | 0.0431 | 0.0457 | 0.0628 | 0.0369 | 0.0408 |  | 0.0875 | Updated growth rates
+2026-07-01 | 7499 | 0.0445 | 0.0423 | 301.16 | 201.83 | 175.27 | 0.1369 | 0.043 | 0.042 | 0.0442 | 0.0616 | 0.0363 | 0.0395 |  | 0.0865 | Updated cash flows, growth rates
+2026-08-01 | 7490 | 0.0474 | 0.0452 | 301.16 | 201.83 | 175.27 | 0.1426 | 0.0428 | 0.0423 | 0.0445 | 0.0625 | 0.0368 | 0.0394 |  | 0.0897 | 
+2026-09-01 | 7686.14 | 0.0475 | 0.0453 | 301.16 | 201.83 | 175.27 | 0.1399 | 0.0414 | 0.0409 | 0.0431 | 0.0605 | 0.0356 | 0.038 |  | 0.0884 | Updated growth rates
+
+### [C] https://pages.stern.nyu.edu/~adamodar/pc/datasets/histimpl.xls  sheet 'Historical Impl Premiums' (annual; row 'Year 2025' = end of 2025 / start of 2026)
+Year=2024 ; Earnings Yield=0.04136948430962165 ; Dividend Yield=0.012479533734695994 ; S&P 500=5881.63 ; Earnings*=243.32 ; Dividends*=73.4 ; Dividends + Buybacks=182.8 ; Change in Earnings=0.09920491507047324 ; Change in Dividends=0.04752390466676193 ; T.Bill Rate=0.0507 ; T.Bond Rate=0.0458 ; Bond-Bill=-0.004900000000000002 ; Smoothed Growth=0.046088051518018244 ; Implied Premium (DDM)=0.0176 ; Analyst Growth Estimate=0.0957 ; Implied ERP (FCFE)=0.0433 ; Implied Premium (FCFE with sustainable Payout)=0.04 ; ERP/Riskfree Rate=0.945414847161572
+Year=2025 ; Earnings Yield=0.03966401285516032 ; Dividend Yield=0.01146884814841867 ; S&P 500=6845.5 ; Earnings*=271.52 ; Dividends*=78.51 ; Dividends + Buybacks=198.98000000000002 ; Change in Earnings=0.11589676146638173 ; Change in Dividends=0.06961852861035411 ; T.Bill Rate=0.0365 ; T.Bond Rate=0.0418 ; Bond-Bill=0.005299999999999999 ; Smoothed Growth=0.04614592727109676 ; Implied Premium (DDM)=0.0169 ; Analyst Growth Estimate=0.105 ; Implied ERP (FCFE)=0.0423 ; Implied ERP with risk adjusted riskfree rate=0.0446 ; Implied Premium (FCFE with sustainable Payout)=0.0418 ; ERP/Riskfree Rate=1.0119617224880384
+Period | ERP | ERP + Riskfree Rate
+1960-2025 | 0.042476923076923086 | 0.09926769230769233
+2006-2025 | 0.05158 | 0.08038000000000001
+2016-2025 | 0.04999 | 0.07841000000000001
+End of 2024 | 0.0433 | 0.0881
+End of 2024 | 0.0423 | 0.0841
+(Note: the last summary row is labelled 'End of 2024' in the sheet but its values 0.0423/0.0841 match the Year-2025 row.)
+
+### [D] https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html  (Cost of Capital by Sector, US)
+: Data used is as of January 2026
+Last Updated in January 2026
+Industry Name | Number of Firms | Beta | Cost of Equity | E/(D+E) | Std Dev in Stock | Cost of Debt | Tax Rate | After-tax Cost of Debt | D/(D+E) | Cost of Capital
+Semiconductor | 66 | 1.52 | 10.72% | 97.47% | 55.83% | 5.29% | 5.11% | 3.97% | 2.53% | 10.55%
+Semiconductor Equip | 31 | 1.40 | 10.18% | 95.36% | 50.08% | 5.29% | 9.96% | 3.97% | 4.64% | 9.89%
+Total Market | 5994 | 0.91 | 8.02% | 73.98% | 48.07% | 5.29% | 8.30% | 3.97% | 26.02% | 6.96%
+Total Market (without financials) | 4822 | 0.99 | 8.37% | 85.26% | 52.76% | 5.29% | 7.10% | 3.97% | 14.74% | 7.72%
+
+### [E] https://pages.stern.nyu.edu/~adamodar/pc/datasets/wacc.xls  sheet 'Industry Averages' (inputs + Semiconductor row, unrounded)
+Date updated: 2026-01-05 00:00:00
+Long Term Treasury bond rate = 0.0395
+Risk Premium to Use for Equity = 0.0446
+Global Default Spread to add to cost of debt = 0.0023
+Industry Name=Semiconductor ; Number of Firms=66 ; Beta=1.5181994029054893 ; Cost of Equity=0.10721169336958483 ; E/(D+E)=0.9747433781954636 ; Std Dev in Stock=0.5582720818010325 ; Cost of Debt=0.052913 ; Tax Rate=0.05106370873021537 ; After-tax Cost of Debt=0.039684750000000005 ; D/(D+E)=0.02525662180453636 ; Cost of Capital=0.10550619089928288 ; Cost of Capital (Local Currency)=0.10550619089928293
+
+### [F] https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html  (Betas by Sector, US)
+: Data used is as of January 2026
+Last Updated in January 2026
+Industry Name | Number of firms | Beta | D/E Ratio | Effective Tax rate | Unlevered beta | Cash/Firm value | Unlevered beta corrected for cash | HiLo Risk | Standard deviation of equity | Standard deviation in operating income (last 10 years)
+Semiconductor | 66 | 1.52 | 2.59% | 5.11% | 1.49 | 1.02% | 1.50 | 0.5440 | 55.83% | 41.94%
+Semiconductor Equip | 31 | 1.40 | 4.86% | 9.96% | 1.35 | 3.13% | 1.39 | 0.4760 | 50.08% | 49.58%
+Total Market | 5994 | 0.91 | 35.17% | 8.30% | 0.72 | 4.50% | 0.76 | 0.4807 | 48.07% | 27.75%
+Total Market (without financials) | 4822 | 0.99 | 17.29% | 7.10% | 0.88 | 2.60% | 0.90 | 0.5345 | 52.76% | 28.15%
+
+### [G] https://pages.stern.nyu.edu/~adamodar/pc/datasets/betas.xls  sheet 'Industry Averages' (Semiconductor row, unrounded; tax-rate choice for unlevering)
+Date updated: 2026-01-05 00:00:00
+Do you want to use marginal or effective tax rates in unlevering betas? Marginal
+If marginal tax rate, enter the marginal tax rate to use 0.25
+Industry Name=Semiconductor ; Number of firms=66 ; Beta =1.5181994029054893 ; D/E Ratio=0.02591104732744511 ; Effective Tax rate=0.05106370873021537 ; Unlevered beta=1.48925822268736 ; Cash/Firm value=0.010228996908406993 ; Unlevered beta corrected for cash=1.5046492754744247 ; HiLo Risk=0.5440400597664541 ; Standard deviation of equity=0.5582720818010325 ; Standard deviation in operating income (last 10 years)=0.41935472146080105 ; 2022=1.135821074309048 ; 2023.0=1.534267220206094 ; 2024=1.46 ; 2025.0=1.46 ; Average (2022-2026)=1.4189475139979133

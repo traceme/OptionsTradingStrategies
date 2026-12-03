@@ -1,0 +1,63 @@
+ticker,tier,field,label,prev,cur,kind,delta
+BE,C,ex_A_base_bp_ann,年化 E[X|μ_base] bp,-0.263848,-0.282994,number,-0.019145551138795347
+BE,C,mu_star_A,μ*（A）,-0.431442,-0.475666,number,-0.04422348317920766
+BE,C,sigma_P,σ_P,0.894327,0.909098,number,0.014771040683693393
+BE,C,p_assign_A,P(被行权),0.459883,0.458894,number,-0.0009885372917661783
+TEM,B,ex_A_base_bp_ann,年化 E[X|μ_base] bp,-0.352445,-0.394652,number,-0.04220712361747553
+TEM,B,mu_star_A,μ*（A）,-0.111531,-0.142798,number,-0.03126746048015672
+TEM,B,sigma_P,σ_P,0.809798,0.825689,number,0.015890750533340214
+TEM,B,p_assign_A,P(被行权),0.392215,0.391786,number,-0.00042892815728751144
+AXTI,C,split_status,§11.7 拆分,ok_same_n,single_strike,decision,
+AXTI,C,split_legs,拆分各腿,2026-11-20 K80×8；2026-11-20 K85×6,2026-11-20 K80×14,decision,
+AXTI,C,n_eligible,更划算且过滤通过,9,8,decision,
+AXTI,C,n_robust_eligible,其中稳健,9,8,decision,
+AXTI,C,ex_A_base_bp_ann,年化 E[X|μ_base] bp,0.0149874,0.00350062,number,-0.011486783915876372
+AXTI,C,mu_star_A,μ*（A）,0.177891,0.150015,number,-0.027876436395289778
+AXTI,C,sigma_P,σ_P,0.955083,0.973825,number,0.018741687349501435
+AXTI,C,p_assign_A,P(被行权),0.425887,0.424484,number,-0.001402897702487249
+WDC,B,split_status,§11.7 拆分,infeasible,single_strike,decision,
+WDC,B,split_legs,拆分各腿,,2026-11-20 K700×2,decision,
+WDC,B,ex_A_base_bp_ann,年化 E[X|μ_base] bp,0.0282793,0.0263941,number,-0.00188519518407523
+WDC,B,mu_star_A,μ*（A）,0.698128,0.652108,number,-0.046019703768867326
+WDC,B,sigma_P,σ_P,0.582792,0.594228,number,0.01143617803054997
+WDC,B,p_assign_A,P(被行权),0.0358959,0.0380328,number,0.0021368780826000466
+MRVL,B,split_status,§11.7 拆分,ok_same_n,single_strike,decision,
+MRVL,B,split_legs,拆分各腿,2026-10-23 K330×6；2026-10-23 K325×4,2026-10-23 K330×10,decision,
+MRVL,B,n_eligible,更划算且过滤通过,8,6,decision,
+MRVL,B,n_robust_eligible,其中稳健,8,6,decision,
+MRVL,B,ex_A_base_bp_ann,年化 E[X|μ_base] bp,0.0402841,0.0284795,number,-0.011804607347388411
+MRVL,B,mu_star_A,μ*（A）,0.339733,0.28008,number,-0.05965324345118611
+MRVL,B,sigma_P,σ_P,0.608456,0.618506,number,0.010049492173788699
+MRVL,B,p_assign_A,P(被行权),0.0851551,0.0882298,number,0.0030747155431837536
+MXL,none,split_status,§11.7 拆分,infeasible,single_strike,decision,
+MXL,none,split_legs,拆分各腿,,2026-11-20 K95×1,decision,
+MXL,none,ex_A_base_bp_ann,年化 E[X|μ_base] bp,0.00402281,0.00320475,number,-0.0008180609720094697
+MXL,none,mu_star_A,μ*（A）,0.256205,0.233214,number,-0.022991282348423625
+MXL,none,sigma_P,σ_P,0.810129,0.826026,number,0.015897234600275367
+MXL,none,p_assign_A,P(被行权),0.439498,0.438266,number,-0.00123161188021792
+MU,A,split_status,§11.7 拆分,ok_same_n,single_strike,decision,
+MU,A,split_legs,拆分各腿,2026-10-23 K1490×5；2026-10-23 K1480×2；2026-10-23 K1430×2,2026-10-23 K1400×9,decision,
+MU,A,ex_A_base_bp_ann,年化 E[X|μ_base] bp,0.189208,0.168183,number,-0.021024677246519435
+MU,A,mu_star_A,μ*（A）,0.50837,0.463731,number,-0.04463894142956493
+MU,A,sigma_P,σ_P,0.512598,0.521064,number,0.008466262269939184
+MU,A,p_assign_A,P(被行权),0.0517988,0.053699,number,0.0019002102142931451
+INTC,A,ex_A_base_bp_ann,年化 E[X|μ_base] bp,1.59238,1.54744,number,-0.04494127402857928
+INTC,A,mu_star_A,μ*（A）,1.16141,1.11729,number,-0.044116505072005374
+INTC,A,sigma_P,σ_P,0.546214,0.555236,number,0.009021478290612506
+INTC,A,p_assign_A,P(被行权),0.0295296,0.0307979,number,0.001268296446420649
+NBIS,A,ex_A_base_bp_ann,年化 E[X|μ_base] bp,-9.98451,-10.8387,number,-0.8541511435046285
+NBIS,A,mu_star_A,μ*（A）,-0.357848,-0.394027,number,-0.03617902140920981
+NBIS,A,sigma_P,σ_P,0.945474,0.964027,number,0.01855313219319077
+NBIS,A,p_assign_A,P(被行权),0.37762,0.37705,number,-0.000569667564959575
+NBIS,A,stress_loss_usd,压力损失 美元,1.24742e+07,1.24168e+07,number,-57422.06150992401
+LITE,A,split_status,§11.7 拆分,ok_same_n,single_strike,decision,
+LITE,A,split_legs,拆分各腿,2026-11-20 K1280×1；2026-11-20 K1200×1,2026-11-20 K1280×2,decision,
+LITE,A,ex_A_base_bp_ann,年化 E[X|μ_base] bp,0.0686698,0.0605653,number,-0.008104456358624328
+LITE,A,mu_star_A,μ*（A）,0.368532,0.328681,number,-0.03985052487585905
+LITE,A,sigma_P,σ_P,0.625181,0.637449,number,0.012267981791798888
+LITE,A,p_assign_A,P(被行权),0.101729,0.10472,number,0.0029908633402642576
+CBRS,B,ex_A_base_bp_ann,年化 E[X|μ_base] bp,-0.494855,-0.566546,number,-0.0716913494807348
+CBRS,B,mu_star_A,μ*（A）,-0.227027,-0.266921,number,-0.03989452513899752
+CBRS,B,sigma_P,σ_P,0.799613,0.815304,number,0.0156908869987189
+CBRS,B,p_assign_A,P(被行权),0.242255,0.243955,number,0.0017001249662929874
+CBRS,B,stress_loss_usd,压力损失 美元,966282,961888,number,-4394.11371371313

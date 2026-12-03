@@ -1,0 +1,86 @@
+URL: https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/ | retrieved 2026-09-28T05:39:56Z (page HTML) ; portfolio metrics block retrieved 2026-09-28T05:42:43Z ; holdings block retrieved 2026-09-28T05:42:53Z
+Source: VanEck official product page, VanEck Semiconductor ETF (SMH). The page renders its Portfolio/Holdings sections client-side from these same-site endpoints (called by the page's own JS):
+  - https://www.vaneck.com/Main/ContentAreaUsBlock/GetContent/?blockid=231096&pageid=233107  (Portfolio > Fundamentals / 3-YR Risk Measures)
+  - https://www.vaneck.com/Main/HoldingsBlock/GetContent/?blockId=144458&pageId=233107&ticker=SMH  (Holdings > Daily Holdings)
+  - https://www.vaneck.com/us/en/etf/equity/smh/holdings/download/xlsx/  (holdings xlsx, sheet 'SMH_asof_20260924', retrieved 2026-09-28T05:40:21Z)
+
+### Page header (server HTML text)
+VanEck Semiconductor ETF
+NAV
+$
+606.67
+as of September 25, 2026
+YTD RETURNS
+68.47
+%
+as of September 25, 2026
+Total Net Assets
+$
+74.62B
+as of September 25, 2026
+Total Expense Ratio
+*
+0.35
+
+### Portfolio > Fundamentals block (markup text)
+Fundamentals
+as of 08/31/2026
+Weighted Average Market Cap
+Weighted Average Market Capitalization is the average of all of the market capitalizations of the fund's holdings, each weighted by the holding's percentage of the fund's NAV. The market capitalization for each holding is calculated by multiplying the market price by its number of shares outstanding.
+1766.2B
+Price/Earnings Ratio
+(Last 12 Months)
+Price/Earnings Ratio is the price of a security divided by the last twelve months earnings per share of the security. A weighted harmonic average is used to calculate this metric.
+37.21
+Price/Book Ratio
+(Last 12 Months)
+Price/Book Ratio is the price of a security divided by the book value per share of the security. A weighted harmonic average is used to calculate this metric.
+11.12
+3-YR Risk Measures
+as of 08/31/2026
+Beta vs. S&P 500 Index
+Beta is a measure of sensitivity to market movements.
+2.01
+Correlation vs. S&P 500 Index
+Correlation measures the extent of linear association between the ETF performance and the index performance.
+0.79
+Volatility (Standard Deviation)
+Volatility is the annualized standard deviation of monthly returns.
+33.02
+Sharpe Ratio
+Sharpe ratio measures risk-adjusted return, and represents the return less the risk free rate divided by the standard deviation.
+1.33
+
+### Holdings block (JSON fields)
+Title: Daily Holdings (%)  | SubTitle: Total Holdings | TotalAmount: 26 | AsOfDate: 09/24/2026
+Ticker | Holding Name | % of Net Assets | Market Value (US$) | AssetClass
+NVDA | Nvidia Corp | 19.28 | 14,247,755,402 | Stock
+TSM | Taiwan Semiconductor Manufacturing Co L | 9.26 | 6,839,103,307 | Stock
+AMD | Advanced Micro Devices Inc | 5.80 | 4,283,871,194 | Stock
+AVGO | Broadcom Inc | 5.25 | 3,878,227,335 | Stock
+INTC | Intel Corp | 5.17 | 3,819,497,936 | Stock
+MU | Micron Technology Inc | 5.05 | 3,729,624,341 | Stock
+SKHYV | Sk Hynix Inc | 4.50 | 3,328,541,363 | Stock
+TXN | Texas Instruments Inc | 4.46 | 3,295,683,939 | Stock
+MRVL | Marvell Technology Inc | 4.44 | 3,277,571,323 | Stock
+KLAC | Kla Corp | 4.41 | 3,258,509,423 | Stock
+AMAT | Applied Materials Inc | 4.36 | 3,222,054,026 | Stock
+ASML | Asml Holding Nv | 4.30 | 3,179,784,953 | Stock
+LRCX | Lam Research Corp | 4.19 | 3,097,825,935 | Stock
+QCOM | Qualcomm Inc | 3.98 | 2,937,327,562 | Stock
+ADI | Analog Devices Inc | 3.96 | 2,922,418,798 | Stock
+CDNS | Cadence Design Systems Inc | 1.89 | 1,397,802,966 | Stock
+SNPS | Synopsys Inc | 1.76 | 1,299,380,729 | Stock
+TER | Teradyne Inc | 1.23 | 908,251,221 | Stock
+ARM | Arm Holdings Plc | 1.21 | 891,355,354 | Stock
+MPWR | Monolithic Power Systems Inc | 1.19 | 881,300,063 | Stock
+ALAB | Astera Labs Inc | 1.15 | 851,965,524 | Stock
+NXPI | Nxp Semiconductors Nv | 0.99 | 735,027,928 | Stock
+STM | Stmicroelectronics Nv | 0.89 | 658,589,327 | Stock
+MCHP | Microchip Technology Inc | 0.76 | 560,371,958 | Stock
+ON | On Semiconductor Corp | 0.46 | 338,056,142 | Stock
+-USD CASH- |  | 0.02 | 17,130,513 | Cash Bal
+ --  | Other/Cash | 0.04 | 29,689,120 | Cash
+These are not recommendations to buy or to sell any security. Securities and holdings may vary.
+
+Note: no forward P/E is shown on the SMH product page (Fundamentals lists only Weighted Average Market Cap, P/E (Last 12 Months), P/B (Last 12 Months)).

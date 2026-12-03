@@ -1,0 +1,26 @@
+# Extra dependencies for src/data_providers/, beyond the project's base
+# pandas/numpy/scipy/yfinance/pyarrow/requests (already available).
+# Install into a project-local venv; do NOT pip install --user/globally.
+
+# Required for ibkr_provider.py only (not installed by default; only needed
+# if you actually run against a local TWS/IB Gateway session):
+ib_insync>=0.9.86
+
+# Nothing else is required: cboe_provider, tradier_provider, fmp_provider,
+# alpha_vantage_provider, finnhub_provider, stooq_provider, and
+# sec_edgar_provider all use only `requests` + `pandas`, already available.
+# alphaquery_provider and optioncharts_provider (added 2026-09-27) also need only requests + pandas.
+# cboe_indices_provider (added 2026-09-27) also needs only requests + pandas (static CSV downloads).
+# marketdata_provider, eodhd_provider, massive_provider, databento_provider (added 2026-09-27):
+# requests + pandas + scipy (brentq, for base.bs_implied_vol) only -- all already available.
+# The vendors' SDKs (databento, polygon-api-client) are deliberately NOT used.
+# iv_proxy.py (added 2026-09-27): pandas + numpy + scipy.optimize.minimize_scalar only -- already available.
+# hf_gauss314_provider.py / sks_options_provider.py (open-dataset channel, added 2026-09-27):
+# pandas + pyarrow (parquet) + requests only -- all already available. dolthub_provider.py: requests + pandas.
+# dolthub_provider (added 2026-09-27): requests + pandas + pyarrow (parquet chain cache) only -- already available. No dolt CLI needed.
+
+# 2026-09-27 historical-IV channel (github_dataset_provider, cboe_volindex_provider,
+# alphaquery_provider, wayback_provider + *_build.py / wayback_yahoo_fetch.py): no new packages --
+# requests + pandas + pyarrow (parquet) only, all already available in the project environment.
+# build_iv_master.py (added 2026-09-27): pandas + numpy only -- no new packages.
+# verify_iv_master.py (added 2026-09-27): pandas + numpy + pyarrow (reads the raw parquet chains) -- no new packages.

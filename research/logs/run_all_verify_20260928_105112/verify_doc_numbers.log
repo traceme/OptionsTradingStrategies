@@ -1,0 +1,47 @@
+[OK  ] S0.6-1         STRATEGY §0.6   4/4
+[OK  ] S0.6-2         STRATEGY §0.6   4/4
+[OK  ] S0.6-4         STRATEGY §0.6   3/3
+[OK  ] S0.6-5         STRATEGY §0.6   3/3
+[OK  ] S0.6-6         STRATEGY §0.6   4/4
+[OK  ] S0.6-7         STRATEGY §0.6   4/4
+[OK  ] S0.8-1         STRATEGY §0.8   1/1
+[OK  ] S0.8-2         STRATEGY §0.8   4/4
+[OK  ] S0.8-3         STRATEGY §0.8   2/2
+[OK  ] S2.3-1         STRATEGY §2.3   3/3
+[OK  ] S2.3-2         STRATEGY §2.3   7/7
+[OK  ] S2.3-3         STRATEGY §2.3   2/2
+[OK  ] S3.2-A         STRATEGY §3.2   36/36
+[OK  ] S3.2-A-note    STRATEGY §3.2   2/2
+[OK  ] S3.2-B1        STRATEGY §3.2   30/30
+[OK  ] S3.2-B1-cens   STRATEGY §3.2   5/5
+[OK  ] S3.2-B2        STRATEGY §3.2   4/4
+[OK  ] S6.3-hdr       STRATEGY §6.3   1/1
+[OK  ] S6.3-touch     STRATEGY §6.3   8/8
+[OK  ] S6.3-states    STRATEGY §6.3   8/8
+[OK  ] S6.3-readme    STRATEGY §6.3   4/4
+[OK  ] S6.3-LOC       STRATEGY §6.3   12/12
+[OK  ] S6.3-yearEW    STRATEGY §6.3   2/2
+[OK  ] S6.3-hold      STRATEGY §6.3   4/4
+[OK  ] S6.3-skill     STRATEGY §6.3   12/12
+[OK  ] S6.3-rules     STRATEGY §6.3   5/5
+[OK  ] S6.5-cap       STRATEGY §6.5   42/42
+[OK  ] S6.5-misc      STRATEGY §6.5   3/3
+[OK  ] S12.1          STRATEGY §12.1  80/80
+[OK  ] RF2-1          RESEARCH_FINDINGS §2     6/6
+[OK  ] RF2-2          RESEARCH_FINDINGS §2     4/4
+[OK  ] RF2-3          RESEARCH_FINDINGS §2     1/1
+[OK  ] RF2-4          RESEARCH_FINDINGS §2     1/1
+[OK  ] RF2-6          RESEARCH_FINDINGS §2     2/2
+[OK  ] RF2-7          RESEARCH_FINDINGS §2     2/2
+[OK  ] RF2-8          RESEARCH_FINDINGS §2     2/2
+[OK  ] RF2-9          RESEARCH_FINDINGS §2     2/2
+[OK  ] RF2-10         RESEARCH_FINDINGS §2     2/2
+[OK  ] RF2-12         RESEARCH_FINDINGS §2     5/5
+[OK  ] RF2-11         RESEARCH_FINDINGS §2     2/2
+[OK  ] xref-STRATEGY          229 处 § 引用，0 处无效；指向其他文档 0 处
+[OK  ] paths-STRATEGY         121 个反引号路径，0 个不存在
+[OK  ] xref-RESEARCH_FINDINGS 55 处 § 引用，0 处无效；指向其他文档 4 处
+[OK  ] paths-RESEARCH_FINDINGS 162 个反引号路径，0 个不存在
+
+锚点 40 条（328 个数字或表格格），结构检查 4 项；失败 0 项 -> /Users/mac/projects/InvestmentAround/OptionsTradingStrategies/research/strategy/V_doc_numbers.csv
+[V_status] passed: verify_doc_numbers 44/44 checks -> research/strategy/V_status_verify_doc_numbers.json

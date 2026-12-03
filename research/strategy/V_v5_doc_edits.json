@@ -1,0 +1,301 @@
+{
+ "status": "passed",
+ "n_checks": 48,
+ "failures": 0,
+ "generated_at": "2026-11-28T08:43:32+08:00",
+ "doc": "research/STRATEGY_OPTION_SELLING.md",
+ "doc_sha256": "6077aec760bd2b7bad9882aa3694ddc1a1e2ef07aeedb4438f48c5b5b9e8bb75",
+ "research_findings_sha256": "380d5b81e72388bb828eb6bff86bdb9e8874e92f39012bbf1e7dddee26a163b0",
+ "inputs_manifest_sha256": "e90be723299b37f8333ddd263e714a67c6087223cc3594a485f3a5831c356575",
+ "caveat": "只核对 v5 编辑写入的措辞与数字和上游 CSV 一致，不证明策略有效；OPT-05 的全文锚点表 verify_doc_numbers.py 尚未建立。",
+ "results": [
+  {
+   "group": "A",
+   "check": "交叉引用全部有效（§x.y、附录 X、F.n）",
+   "passed": true,
+   "detail": "333 处引用，0 处无效；指向其他文档、不在本文检查范围的 0 处：[]"
+  },
+  {
+   "group": "A",
+   "check": "\"继续上涨\"不再是可用 call 的条件",
+   "passed": true,
+   "detail": "共 11 处；违规 0 处 []"
+  },
+  {
+   "group": "A",
+   "check": "全文不再出现\"按原参数重下\"",
+   "passed": true,
+   "detail": "命中 0 处"
+  },
+  {
+   "group": "A",
+   "check": "\"期权不贵\"（全文）与 §12 的\"不贵\"都带口径",
+   "passed": true,
+   "detail": "全文\"期权不贵\" 1 处；无口径 0 处 []"
+  },
+  {
+   "group": "A",
+   "check": "OPT-01 §2.5 新增恒等式结论句",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "OPT-01 §0.2 第 3 行写有两条理由",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "OPT-01 §6.4① 为\"判断会继续上涨时必须用 LOC\"",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "OPT-01 §0.4、附录 A、F.1、§13.2 例 3 同步",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "独立复核：\"判断会回落\"不构成用 call 的理由（§0.4、§2.5、§6.4①、§8、§13.2、附录 A、F.1），§6.3 统一原则与规则 3 不矛盾",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "OPT-02 §6.2 与 F.2 都有\"在途\"定义",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "OPT-02 F.9\"未核实\"行不再有 OCC 门槛；新增已核实行",
+   "passed": true,
+   "detail": "未核实行：['| LOC 截止时间与撤单规则、特别股息调整阈值、TSM 交割 ADR、IB 是否拒绝造成 call 失去覆盖的股票卖单 | 未核实，使用前人工确认 | — |']"
+  },
+  {
+   "group": "A",
+   "check": "OPT-02 F.5 改原单、§9.4 断线、F.7 pin 锁定、F.7⑦ 已核实",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "OPT-03 §11.4 第 7 条改为推断、待合规确认",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "OPT-04 §7.3、§10.4 命令改为 data/forward/<D>/ 并先 verify_inputs",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "OPT-10 §7.4 有新条件与恒等式理由",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "OPT-10 §7.1 外部时间证据与提议登记",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "OPT-10 F.1 字段与 §10.3 指标",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "OPT-10 附录 A 每一行都有性质",
+   "passed": true,
+   "detail": "22 行，缺性质 []"
+  },
+  {
+   "group": "A",
+   "check": "OPT-10 §0.6 七个事实都有证据等级",
+   "passed": true,
+   "detail": "7 条，缺等级 []"
+  },
+  {
+   "group": "A",
+   "check": "OPT-10 篇幅增加 ≤ 40 行（相对 drafts/STRATEGY_v4.md）",
+   "passed": true,
+   "detail": "v4 1239 行 → v5 1271 行，+32"
+  },
+  {
+   "group": "A",
+   "check": "OPT-11 §6.1 第 1、5 条；OPT-08 P/E 口径句",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "OPT-11 F.1 引用模板、§0.2 挂模板",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "版本 v5、状态仍为草案、证据基础含 research/codex_review/",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "附录 E 有 v5 行（学习 Codex 研究后的修改）",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "OPT-09 §3.5 消融矩阵 6 行，双贵 AND 标\"未检验\"",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "OPT-09 附录 C delta 定义",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "OPT-07 §12.4 CBRS 解禁改为约 8.2%",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "check": "RESEARCH_FINDINGS 本轮修订行的 § 引用有效",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "group": "B",
+   "check": "STRATEGY §3.2 含删失列与注（be_R0_cens_nonoverlap / be_R0_cens）",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "group": "B",
+   "check": "STRATEGY §3.2 B-1 删失注（B1_censor_km E_tot_R0_bid_cens，x=10%、30 天）",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "group": "B",
+   "check": "STRATEGY §2.3 R0 行 KM（complete-case）",
+   "passed": true,
+   "detail": "不符 []"
+  },
+  {
+   "group": "B",
+   "check": "STRATEGY §0.6 事实 5 两种口径倍数",
+   "passed": true,
+   "detail": "3.6–5.2 倍（INTC 2.2 倍；3.4–4.5 倍（INTC 2.3 倍"
+  },
+  {
+   "group": "B",
+   "check": "STRATEGY §3.3 删失倍数",
+   "passed": true,
+   "detail": "删失口径 3.4–4.5 倍、INTC 2.3 倍"
+  },
+  {
+   "group": "B",
+   "check": "STRATEGY §3.1/§8 等回落份额删失口径",
+   "passed": true,
+   "detail": "删失口径 70–78% 出现 2 次"
+  },
+  {
+   "group": "B",
+   "check": "STRATEGY §6.3 按年等权",
+   "passed": true,
+   "detail": "不符 []；GOOGL 只有 4/8 年为正、剔除 2025 年即为 −0.26%"
+  },
+  {
+   "group": "B",
+   "check": "STRATEGY §3.5 DoltHub 逐年覆盖率（coverage_raw，五只主名）",
+   "passed": true,
+   "detail": "2020–23 年约 52–57%，2024 年约 66%，2025 年约 96%，2026 年约 94–95%"
+  },
+  {
+   "group": "B",
+   "check": "STRATEGY §12.1 RV20、IV/RV20、IV/RV63、含财报（snapshot_windows）",
+   "passed": true,
+   "detail": "不符 []；IV/RV20>1 共 7/10"
+  },
+  {
+   "group": "B",
+   "check": "STRATEGY \"7/10 偏贵\"与 CSV 计数一致",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "B",
+   "check": "STRATEGY §12.3 含财报名单",
+   "passed": true,
+   "detail": "TSM, INTC, MU, GOOGL"
+  },
+  {
+   "group": "B",
+   "check": "STRATEGY §12.4 CBRS 解禁 ~19.4M ÷ 237,564,041",
+   "passed": true,
+   "detail": "8.17%（分母取 E_fact_checks.csv）"
+  },
+  {
+   "group": "B",
+   "check": "各阶段 SUMMARY 页首的清单 sha256 与清单文件一致",
+   "passed": true,
+   "detail": "e90be723299b37f8"
+  },
+  {
+   "group": "B",
+   "check": "RESEARCH_FINDINGS §8.2 bid、IV/RV20、删失 BE 与覆盖判定",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "group": "B",
+   "check": "RESEARCH_FINDINGS §8.2 标题日期改为 09-25",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "B",
+   "check": "RESEARCH_FINDINGS §4.2.2 删失口径分级区间",
+   "passed": true,
+   "detail": "不符 []；删失可达（除 CRWV/CBRS）：['GOOGL']"
+  },
+  {
+   "group": "B",
+   "check": "RESEARCH_FINDINGS §4.2.3 删失份额与 R1 BE/BS",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "group": "B",
+   "check": "RESEARCH_FINDINGS §2 INTC T42 7.49%（BS 1.80%，0.36 → 4.16）",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "B",
+   "check": "RESEARCH_FINDINGS §7 INTC KM 区间与风险集",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "B",
+   "check": "RESEARCH_FINDINGS §10 交叉复现（codex_intc_replay_replication / filecount_compare）",
+   "passed": true,
+   "detail": "主变体 -9741.0，-19.116492660334405%"
+  }
+ ]
+}

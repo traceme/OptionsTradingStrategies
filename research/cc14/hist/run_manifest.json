@@ -1,0 +1,982 @@
+{
+ "script": "src/cc14/study/hist_payoff.py",
+ "spec": "research/cc14/MODEL_SPEC.md v0.3 §14",
+ "run_at_utc": "2026-09-28 19:59:33",
+ "asof": "2026-09-25",
+ "inputs_sha256": {
+  "data/cc14/prices_daily.csv": "5e12830acb6658db5f22c1cd8eadcc611473db1ca6a8999518411ce98e10bfc5",
+  "data/cc14/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55",
+  "data/cc14/ticker_meta.csv": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c",
+  "data/cc14/earnings_dates.csv": "7e05bc71fae7cc3f31566b7cee09ed6464862f3bfd8c0273ba796f4c81fe0ae3",
+  "data/cc14/positions.csv": "a93a92b34b877d2ea2bb145a88720382e0f6f7e8586e96ec6fc22d1988114ce1",
+  "data/aux/dtb3_daily.csv": "1f156b45bfe9ff1279542015b82ce016ff3e6cc9bdc8570c17a5410e1e7d210f",
+  "data/cc14/model/vol_forecasts.parquet": "9bec5fa4cfd7ffcc4c2150b7f57a69ffba1c100f13f6b1f5bab2df8118d85fb4",
+  "research/cc14/vol/selection.json": "be7181f678bdaae63aed46d2f80a2ea001962e727c51b45b5efb361d581dca61",
+  "data/cc14/chains/2026-09-25/BE.parquet": "d8b5d34038d501e5be7001510c4c27422ece91c4fed8ee0960cd50202e12f91f",
+  "data/cc14/chains/2026-09-25/TEM.parquet": "ab094ee415146922181b3586dfe668cf2b084408de1ba7c369a2388e506df805",
+  "data/cc14/chains/2026-09-25/AXTI.parquet": "dac709af003ace73a1aa9a86d1f4d1f2bac626f8e066da5f99fccff9bfe03986",
+  "data/cc14/chains/2026-09-25/FORM.parquet": "f89bd57aab439dd4a154611c97ef0a600fc27a795db05a8d09d0efd8c05734bb",
+  "data/cc14/chains/2026-09-25/WDC.parquet": "e03e7efd6f594000943d7d366bb18c7d5b2fb3249d6be288ad97d3f073d14b93",
+  "data/cc14/chains/2026-09-25/ENTG.parquet": "f0aa39e04311c231bc8fad2bad96c52903fe7d543f165e0adad57a775b2c48ea",
+  "data/cc14/chains/2026-09-25/MRVL.parquet": "cf2457bb4cc5a6f967380ab2d250e368602ae6c9c8c8c2bf5afe5e79e53480f7",
+  "data/cc14/chains/2026-09-25/MXL.parquet": "f5968c2a0b1be2f33d90818d023d1d5c04649c6820324e419f4914b27bc7c968",
+  "data/options/chains/MU_2026-09-27.parquet": "08fe9b7c041a4779b3476feb7dac9297e959e1c030d218d755050439f61c80e3",
+  "data/forward/2026-09-25/cboe/chains/HBM.parquet": "e69899c0e7af0dc0b49da40f6476ce03d4e35c7f804ba92a6219260429d09580",
+  "data/options/chains/INTC_2026-09-27.parquet": "27b1e579d051b12abc0f5be7932090bd32a97f68ddeb4ce79b225816c5ed942e",
+  "data/options/chains/NBIS_2026-09-27.parquet": "be638409724a9db20a6c6978fc2012dfb90cab0d3881639282f792134aea0010",
+  "data/options/chains/LITE_2026-09-27.parquet": "57bc5b2c2784f5d7921f21c2cb564062732f48bd6f6db1f443d09c77085204ff",
+  "data/options/chains/CBRS_2026-09-27.parquet": "e2183c0e42e9afa10e8347af30ddb4d62bf33c1938db7a80ac67b8c5e9237f72"
+ },
+ "code_sha256": {
+  "src/cc14/study/hist_payoff.py": "8265ccd7478fbccd7db2e618c5ae7fdb000511ac7b00d66c60efe3cebc8f5ebe",
+  "src/cc14/model/vol.py": "eb3c1489614ac160b46760db66e436757f5107e6088481218adbf841eacc54c5",
+  "src/cc14/model/common.py": "b40dde7d34ff99bd3df9a0c8ccff76ea7706bb47ebcfe9ba99a037cb4ff18067"
+ },
+ "params": {
+  "sigma_method": "F5",
+  "sigma_h_map": "h<=30 -> 21, h>30 -> 42",
+  "h_base": [
+   21,
+   42
+  ],
+  "h_candidates": [
+   20,
+   25,
+   30,
+   40
+  ],
+  "h_all": [
+   20,
+   21,
+   25,
+   30,
+   40,
+   42
+  ],
+  "strata": {
+   "all": "全部",
+   "none": "不含财报（窗内无 d、d+1）",
+   "earn": "含财报任一日（earn2 ∪ earn1，旧口径）",
+   "earn2": "含完整财报窗（d 与 d+1 都在窗内）",
+   "earn1": "只含财报窗一日（d 或 d+1 之一）"
+  },
+  "tier_label": {
+   "A": "A 层",
+   "B": "B 层",
+   "C": "C 层",
+   "none": "不可执行"
+  },
+  "z_grid": [
+   0.25,
+   0.5,
+   1.0,
+   1.5
+  ],
+  "otm_grid": [
+   0.05,
+   0.1,
+   0.15,
+   0.2
+  ],
+  "entry_lag_sessions": 63,
+  "sample_start": "2018-01-01",
+  "n_boot": 2000,
+  "min_blocks": 8,
+  "ci": [
+   2.5,
+   97.5
+  ],
+  "seed": 20260928,
+  "dte_window": [
+   25,
+   70
+  ],
+  "min_bid": 0.05,
+  "fee": 0.01,
+  "erp": 0.05,
+  "beta_clip": [
+   0.8,
+   2.0
+  ],
+  "beta_weeks": 104,
+  "beta_min_weeks": 52,
+  "rate_asof": 0.04147901649369725,
+  "periods": {
+   "P1": [
+    "1900-01-01",
+    "2022-12-31"
+   ],
+   "P2": [
+    "2023-01-01",
+    "2024-12-31"
+   ],
+   "P3": [
+    "2025-01-01",
+    "2026-09-30"
+   ]
+  },
+  "groups": {
+   "POOL29": [
+    "BE",
+    "TEM",
+    "AXTI",
+    "FORM",
+    "WDC",
+    "ENTG",
+    "MRVL",
+    "MXL",
+    "MU",
+    "HBM",
+    "INTC",
+    "NBIS",
+    "LITE",
+    "CBRS",
+    "NVDA",
+    "GOOGL",
+    "TSM",
+    "CRWV",
+    "AMD",
+    "QCOM",
+    "TXN",
+    "AVGO",
+    "AMAT",
+    "LRCX",
+    "KLAC",
+    "ADI",
+    "MCHP",
+    "ON",
+    "NXPI"
+   ],
+   "HOLD14": [
+    "BE",
+    "TEM",
+    "AXTI",
+    "FORM",
+    "WDC",
+    "ENTG",
+    "MRVL",
+    "MXL",
+    "MU",
+    "HBM",
+    "INTC",
+    "NBIS",
+    "LITE",
+    "CBRS"
+   ],
+   "CTRL14": [
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AVGO",
+    "KLAC",
+    "LRCX",
+    "MCHP",
+    "NXPI",
+    "ON",
+    "QCOM",
+    "TXN",
+    "NVDA",
+    "GOOGL",
+    "TSM"
+   ]
+  },
+  "min8_groups": {
+   "HOLD14_8Q": "HOLD14",
+   "CTRL14_8Q": "CTRL14"
+  },
+  "wdc_excluded_spin": "2025-02-24",
+  "sigma_selection_eval_window": [
+   "2020-01-01",
+   "2026-08-31"
+  ],
+  "first_start": "2018-08-31"
+ },
+ "pooled_members": {
+  "20": {
+   "POOL29": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "NBIS",
+     "LITE",
+     "CBRS",
+     "NVDA",
+     "GOOGL",
+     "TSM",
+     "CRWV",
+     "AMD",
+     "QCOM",
+     "TXN",
+     "AVGO",
+     "AMAT",
+     "LRCX",
+     "KLAC",
+     "ADI",
+     "MCHP",
+     "ON",
+     "NXPI"
+    ],
+    "dropped": {}
+   },
+   "HOLD14": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "NBIS",
+     "LITE",
+     "CBRS"
+    ],
+    "dropped": {}
+   },
+   "CTRL14": {
+    "kept": [
+     "ADI",
+     "AMAT",
+     "AMD",
+     "AVGO",
+     "KLAC",
+     "LRCX",
+     "MCHP",
+     "NXPI",
+     "ON",
+     "QCOM",
+     "TXN",
+     "NVDA",
+     "GOOGL",
+     "TSM"
+    ],
+    "dropped": {}
+   },
+   "HOLD14_8Q": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "LITE"
+    ],
+    "dropped": {
+     "NBIS": 7,
+     "CBRS": 1
+    }
+   },
+   "CTRL14_8Q": {
+    "kept": [
+     "ADI",
+     "AMAT",
+     "AMD",
+     "AVGO",
+     "KLAC",
+     "LRCX",
+     "MCHP",
+     "NXPI",
+     "ON",
+     "QCOM",
+     "TXN",
+     "NVDA",
+     "GOOGL",
+     "TSM"
+    ],
+    "dropped": {}
+   }
+  },
+  "21": {
+   "POOL29": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "NBIS",
+     "LITE",
+     "CBRS",
+     "NVDA",
+     "GOOGL",
+     "TSM",
+     "CRWV",
+     "AMD",
+     "QCOM",
+     "TXN",
+     "AVGO",
+     "AMAT",
+     "LRCX",
+     "KLAC",
+     "ADI",
+     "MCHP",
+     "ON",
+     "NXPI"
+    ],
+    "dropped": {}
+   },
+   "HOLD14": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "NBIS",
+     "LITE",
+     "CBRS"
+    ],
+    "dropped": {}
+   },
+   "CTRL14": {
+    "kept": [
+     "ADI",
+     "AMAT",
+     "AMD",
+     "AVGO",
+     "KLAC",
+     "LRCX",
+     "MCHP",
+     "NXPI",
+     "ON",
+     "QCOM",
+     "TXN",
+     "NVDA",
+     "GOOGL",
+     "TSM"
+    ],
+    "dropped": {}
+   },
+   "HOLD14_8Q": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "LITE"
+    ],
+    "dropped": {
+     "NBIS": 7,
+     "CBRS": 1
+    }
+   },
+   "CTRL14_8Q": {
+    "kept": [
+     "ADI",
+     "AMAT",
+     "AMD",
+     "AVGO",
+     "KLAC",
+     "LRCX",
+     "MCHP",
+     "NXPI",
+     "ON",
+     "QCOM",
+     "TXN",
+     "NVDA",
+     "GOOGL",
+     "TSM"
+    ],
+    "dropped": {}
+   }
+  },
+  "25": {
+   "POOL29": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "NBIS",
+     "LITE",
+     "CBRS",
+     "NVDA",
+     "GOOGL",
+     "TSM",
+     "CRWV",
+     "AMD",
+     "QCOM",
+     "TXN",
+     "AVGO",
+     "AMAT",
+     "LRCX",
+     "KLAC",
+     "ADI",
+     "MCHP",
+     "ON",
+     "NXPI"
+    ],
+    "dropped": {}
+   },
+   "HOLD14": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "NBIS",
+     "LITE",
+     "CBRS"
+    ],
+    "dropped": {}
+   },
+   "CTRL14": {
+    "kept": [
+     "ADI",
+     "AMAT",
+     "AMD",
+     "AVGO",
+     "KLAC",
+     "LRCX",
+     "MCHP",
+     "NXPI",
+     "ON",
+     "QCOM",
+     "TXN",
+     "NVDA",
+     "GOOGL",
+     "TSM"
+    ],
+    "dropped": {}
+   },
+   "HOLD14_8Q": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "LITE"
+    ],
+    "dropped": {
+     "NBIS": 7,
+     "CBRS": 1
+    }
+   },
+   "CTRL14_8Q": {
+    "kept": [
+     "ADI",
+     "AMAT",
+     "AMD",
+     "AVGO",
+     "KLAC",
+     "LRCX",
+     "MCHP",
+     "NXPI",
+     "ON",
+     "QCOM",
+     "TXN",
+     "NVDA",
+     "GOOGL",
+     "TSM"
+    ],
+    "dropped": {}
+   }
+  },
+  "30": {
+   "POOL29": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "NBIS",
+     "LITE",
+     "CBRS",
+     "NVDA",
+     "GOOGL",
+     "TSM",
+     "CRWV",
+     "AMD",
+     "QCOM",
+     "TXN",
+     "AVGO",
+     "AMAT",
+     "LRCX",
+     "KLAC",
+     "ADI",
+     "MCHP",
+     "ON",
+     "NXPI"
+    ],
+    "dropped": {}
+   },
+   "HOLD14": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "NBIS",
+     "LITE",
+     "CBRS"
+    ],
+    "dropped": {}
+   },
+   "CTRL14": {
+    "kept": [
+     "ADI",
+     "AMAT",
+     "AMD",
+     "AVGO",
+     "KLAC",
+     "LRCX",
+     "MCHP",
+     "NXPI",
+     "ON",
+     "QCOM",
+     "TXN",
+     "NVDA",
+     "GOOGL",
+     "TSM"
+    ],
+    "dropped": {}
+   },
+   "HOLD14_8Q": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "LITE"
+    ],
+    "dropped": {
+     "NBIS": 7,
+     "CBRS": 0
+    }
+   },
+   "CTRL14_8Q": {
+    "kept": [
+     "ADI",
+     "AMAT",
+     "AMD",
+     "AVGO",
+     "KLAC",
+     "LRCX",
+     "MCHP",
+     "NXPI",
+     "ON",
+     "QCOM",
+     "TXN",
+     "NVDA",
+     "GOOGL",
+     "TSM"
+    ],
+    "dropped": {}
+   }
+  },
+  "40": {
+   "POOL29": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "NBIS",
+     "LITE",
+     "CBRS",
+     "NVDA",
+     "GOOGL",
+     "TSM",
+     "CRWV",
+     "AMD",
+     "QCOM",
+     "TXN",
+     "AVGO",
+     "AMAT",
+     "LRCX",
+     "KLAC",
+     "ADI",
+     "MCHP",
+     "ON",
+     "NXPI"
+    ],
+    "dropped": {}
+   },
+   "HOLD14": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "NBIS",
+     "LITE",
+     "CBRS"
+    ],
+    "dropped": {}
+   },
+   "CTRL14": {
+    "kept": [
+     "ADI",
+     "AMAT",
+     "AMD",
+     "AVGO",
+     "KLAC",
+     "LRCX",
+     "MCHP",
+     "NXPI",
+     "ON",
+     "QCOM",
+     "TXN",
+     "NVDA",
+     "GOOGL",
+     "TSM"
+    ],
+    "dropped": {}
+   },
+   "HOLD14_8Q": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "LITE"
+    ],
+    "dropped": {
+     "NBIS": 7,
+     "CBRS": 0
+    }
+   },
+   "CTRL14_8Q": {
+    "kept": [
+     "ADI",
+     "AMAT",
+     "AMD",
+     "AVGO",
+     "KLAC",
+     "LRCX",
+     "MCHP",
+     "NXPI",
+     "ON",
+     "QCOM",
+     "TXN",
+     "NVDA",
+     "GOOGL",
+     "TSM"
+    ],
+    "dropped": {}
+   }
+  },
+  "42": {
+   "POOL29": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "NBIS",
+     "LITE",
+     "CBRS",
+     "NVDA",
+     "GOOGL",
+     "TSM",
+     "CRWV",
+     "AMD",
+     "QCOM",
+     "TXN",
+     "AVGO",
+     "AMAT",
+     "LRCX",
+     "KLAC",
+     "ADI",
+     "MCHP",
+     "ON",
+     "NXPI"
+    ],
+    "dropped": {}
+   },
+   "HOLD14": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "NBIS",
+     "LITE",
+     "CBRS"
+    ],
+    "dropped": {}
+   },
+   "CTRL14": {
+    "kept": [
+     "ADI",
+     "AMAT",
+     "AMD",
+     "AVGO",
+     "KLAC",
+     "LRCX",
+     "MCHP",
+     "NXPI",
+     "ON",
+     "QCOM",
+     "TXN",
+     "NVDA",
+     "GOOGL",
+     "TSM"
+    ],
+    "dropped": {}
+   },
+   "HOLD14_8Q": {
+    "kept": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "LITE"
+    ],
+    "dropped": {
+     "NBIS": 7,
+     "CBRS": 0
+    }
+   },
+   "CTRL14_8Q": {
+    "kept": [
+     "ADI",
+     "AMAT",
+     "AMD",
+     "AVGO",
+     "KLAC",
+     "LRCX",
+     "MCHP",
+     "NXPI",
+     "ON",
+     "QCOM",
+     "TXN",
+     "NVDA",
+     "GOOGL",
+     "TSM"
+    ],
+    "dropped": {}
+   }
+  }
+ },
+ "jump_split": {
+  "n": 897,
+  "share_d": 0.21346696968112336,
+  "share_d1": 0.7481582199040281
+ },
+ "deviations": [
+  "与市场对照时，历史量在候选合约的 z 上逐起点直接计算（K_t = S_t·exp(z·σ̂_t·√(N/252))），而不是在 z 网格 {0.25, 0.5, 1, 1.5} 上插值。1409 张候选合约中，z > 1.5 的 420 张、z < 0.25 的 205 张，网格外共 625 张（44.4%），网格内 784 张；网格外的合约插值只能外推。直接计算对网格内外同样适用，也没有插值误差。网格插值值另列（interp_raw、interp_dn）作核对：z ∈ [0.25, 1.5] 且同名、同 h、同层的 4 个网格节点都有值时给出，共 758 张。这 758 张中与直接计算的原始赔付可比的 758 张，两者最大相差 0.0085（占现价比例）。",
+  "财报分层比 §14 第 3 条更细：把“含财报”拆成“含完整财报窗”（某次 d 与 d+1 都在窗内，earn2）与“只含一日”（earn1：起点恰为 d 或终点恰为 d），当前合约按同一规则分层、只与同层比较；旧的混合层 earn 保留作参考。理由在定义上：§5 的 J = ln(C_{d+1}/C_{d−1}) 是 d 与 d+1 两日对数收益之和，只含一日的窗口含其中一日的收益，与含完整财报窗的窗口不是同一种暴露。29 只 897 次已公布财报（d ≥ 2018-01-01、d+1 ≤ 2026-09-25，close）中，d 日对数收益平方和占 J 平方和的 21.3%，d+1 日占 74.8%（两者之和与 100% 的差是交叉项 2·r_d·r_{d+1}）。混合层与同层孰高由数据给出。z 网格、全期、单名中两层都有值的 672 格里，含完整财报窗层的中性赔付低于混合层 109 格、高于 551 格、相等 12 格（其中两层都为 0 的 12 格）。十四只合并（z = 1.0、全期、名字等权）含完整财报窗层对混合层：全样本块数 ≥ 8 的名字 h = 21 为 3.44%（12 只）对 3.33%（12 只）；h = 42 为 3.42%（12 只）对 3.36%（12 只）；含全部有样本的名字 h = 21 为 3.26%（13 只）对 3.15%（13 只）；h = 42 为 3.23%（13 只）对 3.18%（13 只）。928 张跨财报的当前合约中，同层本名中性历史高于混合层 681 张、低于 158 张、相等 89 张（其中两层都为 0 的 89 张）（低于的：MU 69、WDC 55、INTC 19、TEM 14、HBM 1）。",
+  "要点中的十四只合并与对照组合并只用全样本（全期、全部层）季度块数 ≥ 8 的名字（逐 h 判定，同一 h 的各分段、各层用同一批名字；payoff_grid.csv 的 HOLD14_8Q、CTRL14_8Q 行），并列含全部有样本名字的值（HOLD14、CTRL14 行）。剔除的名字与全样本块数：十四只：h = 20, 21, 25 NBIS 7 块，CBRS 1 块；h = 30, 40, 42 NBIS 7 块，CBRS 该 h 无样本。对照组：h = 20, 21, 25, 30, 40, 42 无剔除。理由：合并按名字等权，块数少的名字与块数多的名字同权，其均值由少数几个季度决定；§14 第 2 条对单格规定块数 < 8 不报 CI，未对合并组成员作规定。POOL29 作为 §14 第 2 条的参考仍含全部 29 只。",
+  "漂移中性平移按“每日所属分段的 ĝ”逐日累加（跨段窗口分别用两段的 ĝ），μ1_t 按 h/252 年计；§13.0 用日历年 T = 日历日/365。两种年化下 μ1_t 项的对数平移之差 |μ1_t·(h/252 − 日历日/365)|，全部 304126 个（起点, h）的中位数 0.026%、最大 0.245%。ĝ 用 adj_close（总回报），使平移后总回报漂移 = μ1_t，价格赔付仍按 close 计。",
+  "层级 tier 取 data/cc14/positions.csv 的 tier_prelim（按持仓 bp 初分），映射为 §0.1 用语（A 层 / B 层 / C 层 / 不可执行）；§0.1 另有“20% 覆盖年化毛权利金 < 1 bp 降为 C 层”的规则，终层以 research/cc14/screen/ 的输出为准，本文件不重算。",
+  "β_t 取 t 之前（含）最近一个周末交易日的 common.weekly_beta（每周算一次），而不是逐日重算；仍只用 t 及以前的数据。",
+  "除 §14 要求的 POOL29 参考外，另报 HOLD14（十四只合并）与 CTRL14（§13.0 对照组）两个名字等权合并组及其全样本块数 ≥ 8 的子组（HOLD14_8Q、CTRL14_8Q），只作选择偏差的旁证。",
+  "块数不足时附的 POOL29 参考只对 z 网格行给出；固定价外不合并（§14 第 1 条），故无参考值。",
+  "起点另限 2018-01-01 之后（财报日文件起点，否则无法分层）；F5 最早在 2018-08-31 有值（h = 21 的最早起点），实际起点从该日开始。",
+  "WDC 剔除跨 2025-02-24（SanDisk 分拆）的窗口，沿用 §13.1；close 在该日把分拆当作 1.323 拆股处理（close_raw / close 在分拆前后之比），期权实际按调整后交割物结算。",
+  "“含完整财报窗”层按“至少一次 d 与 d+1 都在窗内”判定，不要求窗内没有另一次财报的单日；同时含另一次单日的窗口占该层起点：h = 20 0 / 15565；h = 21 0 / 16380；h = 25 0 / 19633；h = 30 0 / 23695；h = 40 2 / 30924；h = 42 2 / 32474（全部 29 只合计）。"
+ ],
+ "period_blocks": {
+  "P1": {
+   "n_blocks": 18,
+   "first_q": "2018Q3",
+   "last_q": "2022Q4"
+  },
+  "P2": {
+   "n_blocks": 8,
+   "first_q": "2023Q1",
+   "last_q": "2024Q4"
+  },
+  "P3": {
+   "n_blocks": 7,
+   "first_q": "2025Q1",
+   "last_q": "2026Q3"
+  }
+ },
+ "counts": {
+  "candidates": 1409,
+  "grid_rows": 30240,
+  "starts_h21_total": 51282,
+  "vs_basis_own": 1240,
+  "vs_basis_pool": 169,
+  "vs_sign_flip_ex2526": 51,
+  "vs_sign_flip_ex2526_own": 43,
+  "vs_sign_flip_ex2526_pool": 8,
+  "vs_sign_flip_ex2526_pool_by_ticker": {
+   "CBRS": 6,
+   "NBIS": 2
+  },
+  "vs_own_ex2526_insufficient": 42,
+  "vs_pool_ex2526_insufficient": 0,
+  "vs_by_stratum": {
+   "earn2": 947,
+   "none": 462
+  },
+  "no_sample_name_h": [
+   [
+    "CBRS",
+    30
+   ],
+   [
+    "CBRS",
+    40
+   ],
+   [
+    "CBRS",
+    42
+   ]
+  ],
+  "no_sample_sub_cells": 198,
+  "earn2_with_extra_single_day": {
+   "20": 0,
+   "21": 0,
+   "25": 0,
+   "30": 0,
+   "40": 2,
+   "42": 2
+  },
+  "earn2_starts": {
+   "20": 15565,
+   "21": 16380,
+   "25": 19633,
+   "30": 23695,
+   "40": 30924,
+   "42": 32474
+  }
+ },
+ "outputs": {
+  "research/cc14/hist/payoff_grid.csv": {
+   "rows": 30240,
+   "sha256": "487d8a038be0b76f6c1d54e5214146e0fd09f88e9a1854cba9b82c642f3945d5"
+  },
+  "research/cc14/hist/payoff_vs_market.csv": {
+   "rows": 1409,
+   "sha256": "d978176b353428353cdee8b14c2b350c3a9156446dc544fbac59c1c27a26cedc"
+  },
+  "research/cc14/hist/drift_by_period.csv": {
+   "rows": 116,
+   "sha256": "a02c0408b7770fd734310f70345084c569c6d989cdd2723ad529107fc6c8071f"
+  },
+  "research/cc14/hist/no_sample.csv": {
+   "rows": 201,
+   "sha256": "6b39751ad2e534a1894bd22d01454983bdb5ea6087176839340cad2b03ebb071"
+  },
+  "research/cc14/hist/HIST_PAYOFF.md": {
+   "sha256": "1cf19a23b819ac98f478e58c2f646ed314ec93cc36961de63aa40e2cde3ad93d"
+  }
+ },
+ "runtime_s": 77.9
+}

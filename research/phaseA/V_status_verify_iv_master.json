@@ -1,0 +1,14 @@
+{
+ "status": "passed",
+ "script": "verify_iv_master",
+ "n_checks": 23,
+ "n_failures": 0,
+ "failures": [],
+ "caveat": "只证明所列核查项与当前输入、输出文件一致（算术、口径、独立复算）；不证明策略有效，也不预测未来收益。范围：iv30_daily_master.csv 的单位、日期、来源优先级、原始文件抽查、最新值对快照、覆盖矩阵与合规扫描；proxy 为模型值，只核对优先级与标注，不能独立重算。",
+ "inputs_manifest": "research/manifests/inputs_2026-09-28_snapshot-first.json",
+ "inputs_manifest_sha256": "8ef275120f35322450777df2d4f696b32927ddd50f5374887ea783175eaf309b",
+ "generated_at": "2026-11-28T08:43:16+08:00",
+ "outputs": [
+  "research/phaseA/F_verify_report.json"
+ ]
+}

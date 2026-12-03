@@ -1,0 +1,150 @@
+{
+  "checked_at_utc": "2026-11-22T07:47:16.038096+00:00",
+  "baseline_asof": "2026-11-20",
+  "companies": [
+    {
+      "ticker": "BE",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "bc66773d16c2e2c8ca111afe623b2acbba0c4f3a6c814d62f69f1dca6ab9dfa4",
+      "new_facts_sha256": "bc66773d16c2e2c8ca111afe623b2acbba0c4f3a6c814d62f69f1dca6ab9dfa4"
+    },
+    {
+      "ticker": "TEM",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "22772a12d400b1d461d7370e8c5ba9406c713768796ad9c9975864bf090482b3",
+      "new_facts_sha256": "22772a12d400b1d461d7370e8c5ba9406c713768796ad9c9975864bf090482b3"
+    },
+    {
+      "ticker": "AXTI",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "bcadfddf862951b93459bf204bb7ec1656de4e4efc26f1c53fea95a9229c5926",
+      "new_facts_sha256": "bcadfddf862951b93459bf204bb7ec1656de4e4efc26f1c53fea95a9229c5926"
+    },
+    {
+      "ticker": "FORM",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "5a6ea9b206aba61309444636ca28508cb75aa54930d600b440fece7b608381c8",
+      "new_facts_sha256": "5a6ea9b206aba61309444636ca28508cb75aa54930d600b440fece7b608381c8"
+    },
+    {
+      "ticker": "WDC",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "c48d4ef05c81f540a9f7d5efaf2ec105b71cd68745ee59fb260d5d1a38e41c46",
+      "new_facts_sha256": "c48d4ef05c81f540a9f7d5efaf2ec105b71cd68745ee59fb260d5d1a38e41c46"
+    },
+    {
+      "ticker": "ENTG",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "f9e47d9fcabf05617940b430e492d6c19c40fcedafe67ee41a66b1c331b31c6b",
+      "new_facts_sha256": "f9e47d9fcabf05617940b430e492d6c19c40fcedafe67ee41a66b1c331b31c6b"
+    },
+    {
+      "ticker": "MRVL",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "36fa2233321676a13aa41e3aec016451cc863d227186f85e17c63f69e340ba3d",
+      "new_facts_sha256": "36fa2233321676a13aa41e3aec016451cc863d227186f85e17c63f69e340ba3d"
+    },
+    {
+      "ticker": "MXL",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "bfa913aae05aaff572c5cc1e4ca799fdb8437e886abee73f444fd97bb2f95a16",
+      "new_facts_sha256": "bfa913aae05aaff572c5cc1e4ca799fdb8437e886abee73f444fd97bb2f95a16"
+    },
+    {
+      "ticker": "MU",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "6c9d15bfd70098eb43ec90038d255a0ea4ca73d9aa22f4d0d547bbbda99a5dbc",
+      "new_facts_sha256": "6c9d15bfd70098eb43ec90038d255a0ea4ca73d9aa22f4d0d547bbbda99a5dbc"
+    },
+    {
+      "ticker": "HBM",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "77365fdde319e6da4b8e389ea102f7d376f3cbe2054f090da62a46ea6eb3a564",
+      "new_facts_sha256": "77365fdde319e6da4b8e389ea102f7d376f3cbe2054f090da62a46ea6eb3a564"
+    },
+    {
+      "ticker": "INTC",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "b6eef7e9d37c3e9baa0be08c3788b97394f3f748fa74cfbd60de2270322aa63b",
+      "new_facts_sha256": "b6eef7e9d37c3e9baa0be08c3788b97394f3f748fa74cfbd60de2270322aa63b"
+    },
+    {
+      "ticker": "NBIS",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "0b412821d8d7ec34a349e9746d760833146c9eb14c4d55ef4851dd6658ef5f52",
+      "new_facts_sha256": "0b412821d8d7ec34a349e9746d760833146c9eb14c4d55ef4851dd6658ef5f52"
+    },
+    {
+      "ticker": "LITE",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "81b1a7e4e10d8f534f7f3d233b048899c6d8d15247c7fb2e2c8117cd1b535e24",
+      "new_facts_sha256": "81b1a7e4e10d8f534f7f3d233b048899c6d8d15247c7fb2e2c8117cd1b535e24"
+    },
+    {
+      "ticker": "CBRS",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "35fe6d986f4f6f522950c4ad733e16e3033163f3ed97093c9588ff175b567513",
+      "new_facts_sha256": "35fe6d986f4f6f522950c4ad733e16e3033163f3ed97093c9588ff175b567513"
+    },
+    {
+      "ticker": "TSM",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "6b582eaf23c4c223f249f34f77ca26d808a33b36922f916e5ec0d5ad0be81f53",
+      "new_facts_sha256": "6b582eaf23c4c223f249f34f77ca26d808a33b36922f916e5ec0d5ad0be81f53"
+    },
+    {
+      "ticker": "NVDA",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "71b254bfda40c3583d31a33088f5d2305948f6b207b636d94cdd87371e262461",
+      "new_facts_sha256": "71b254bfda40c3583d31a33088f5d2305948f6b207b636d94cdd87371e262461"
+    },
+    {
+      "ticker": "GOOGL",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "954478cefdb75657cc4609c6d414117e1502a888a8fe20cc33d0bb657e641d21",
+      "new_facts_sha256": "954478cefdb75657cc4609c6d414117e1502a888a8fe20cc33d0bb657e641d21"
+    },
+    {
+      "ticker": "CRWV",
+      "comparison_date": "2026-11-20",
+      "new_filings": [],
+      "facts_unchanged": true,
+      "old_facts_sha256": "9c237308d276f6610d4d5122dc0d4e12993efc8ea062c067ed74c466ace443d4",
+      "new_facts_sha256": "9c237308d276f6610d4d5122dc0d4e12993efc8ea062c067ed74c466ace443d4"
+    }
+  ]
+}

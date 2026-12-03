@@ -1,0 +1,408 @@
+{
+  "asof": "2026-11-20",
+  "source": "Yahoo Finance via yfinance",
+  "timestamp_limitation": "买卖报价无逐档时间；周末采集、标的常规时段日期独立核验；研究候选不得直接下单",
+  "tickers": {
+    "BE": {
+      "status": "ok",
+      "rows": 992,
+      "expiries": 8,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/BE_discovery.json": "3f256a5943e54483f6e6ee5092eb7a14ee0da669fa8b45a589f40bd8627b1543",
+        "data/cc14/chains/2026-11-20/raw/yahoo/BE_1795737600.json": "2d363f421d3924c534b6938fe4884caf729c970d06904086151ab5e2b0cc2dae",
+        "data/cc14/chains/2026-11-20/raw/yahoo/BE_1796342400.json": "2b8f902756198f1a4bd2e79dec6c69bf2c95cf9e42a4a5007c6c3883e46d8d3f",
+        "data/cc14/chains/2026-11-20/raw/yahoo/BE_1796947200.json": "22761375db36b7e06bd09ef6aea639143eaa5088308089df0f06b2fe112c78b7",
+        "data/cc14/chains/2026-11-20/raw/yahoo/BE_1797552000.json": "345ad3237aa82775202231a2f255d4f97b410c315f0ae8701dbc23102193408f",
+        "data/cc14/chains/2026-11-20/raw/yahoo/BE_1798070400.json": "dffbdaa20c76571072b4d9da13b3015f287d0947860d4c43036208ef9d45dbf3",
+        "data/cc14/chains/2026-11-20/raw/yahoo/BE_1798675200.json": "81fdf5478f3689e0e145068ce0130bda0f13054600b160d38457d7a696454b5f",
+        "data/cc14/chains/2026-11-20/raw/yahoo/BE_1799971200.json": "d7efc4817f5a819314a35a8973ef738451659fc79b71a83336eac75a0608f4f8",
+        "data/cc14/chains/2026-11-20/raw/yahoo/BE_1802995200.json": "fc2e8896772a246a447f2ef1833a0ccc1fcc7e29fffa5cad2a5f2f84966c1d51"
+      },
+      "parquet_sha256": "a79151f2e8df046162a2900a2e3899736627f598cc5e4c0a67ef34805d001f41",
+      "underlying_fields": {
+        "close": 142.39,
+        "last_trade_time": "2026-11-20T16:00:03-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:37:13.206775+00:00",
+      "snapshot_time_max": "2026-11-21T10:37:22.795999+00:00"
+    },
+    "TEM": {
+      "status": "ok",
+      "rows": 500,
+      "expiries": 8,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/TEM_discovery.json": "63da2cc1e387cae1a8b6f52750d55ca7ab238e029ac2543aff63eee990787f92",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TEM_1795737600.json": "322190f72751d2a87287e27c64fe31fdb0ab5f9108eaa7858e16a8a2bd19f465",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TEM_1796342400.json": "f5183773bbc56309a820206cb0f9d23a661fa08d8a2fe7e1e95d0b1a41eb4fae",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TEM_1796947200.json": "447d7a32b00dd26e5a32b896fd1978e126574da728ca8f26b05f318e66f07eb7",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TEM_1797552000.json": "193d7f25d31069c035b3fd1fad2d41659ef8b5d4999eba48807f95bf8545ced5",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TEM_1798070400.json": "76af01c23b9bc22a1f0d25ea4e4596b1c582ce74504f0fc065c4273acf89a1d2",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TEM_1798675200.json": "020ce0493f126fdf61835f3b0e636087a111f315d5a890621449700a92451edf",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TEM_1799971200.json": "3ab04dbab7ca1dc4cac2523dde48d36032e65e200e2ff3a05b8911983b4280dd",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TEM_1802995200.json": "e475c48de75ecf3dd0367e5825df799a4a57b93cd4e05037354621f771ee16b2"
+      },
+      "parquet_sha256": "e1de67eabb0ec97ff077f7efd20e96efc037e57eab62073bf3e59b3c1efac6ba",
+      "underlying_fields": {
+        "close": 54.04,
+        "last_trade_time": "2026-11-20T16:00:01-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:37:25.572957+00:00",
+      "snapshot_time_max": "2026-11-21T10:37:34.987382+00:00"
+    },
+    "AXTI": {
+      "status": "ok",
+      "rows": 735,
+      "expiries": 8,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/AXTI_discovery.json": "5ac6afd784ac47192c945b563f79b2b2c70992b45a3042c91ab9230ff7243b11",
+        "data/cc14/chains/2026-11-20/raw/yahoo/AXTI_1795737600.json": "2b6fd602d2a9e8946cb908068d0080778a4913621198487e01a2928fea894e57",
+        "data/cc14/chains/2026-11-20/raw/yahoo/AXTI_1796342400.json": "98dc87fe03b39e8ed43a3cd0b836927598e5056a43ad9a2ee770fd0eaac756cb",
+        "data/cc14/chains/2026-11-20/raw/yahoo/AXTI_1796947200.json": "16024050ca40acbd39a2b8130155606a5eb7e0855b1740fb5495c671c8abb55c",
+        "data/cc14/chains/2026-11-20/raw/yahoo/AXTI_1797552000.json": "cbae354c10799a80f64ce63a6169c079305c076ef8eab8719e6e0ee2c24251be",
+        "data/cc14/chains/2026-11-20/raw/yahoo/AXTI_1798070400.json": "c9ceed1a91b00d30d98e62d6259227fa7b081461469a73a0ba6b92a028043d7b",
+        "data/cc14/chains/2026-11-20/raw/yahoo/AXTI_1798675200.json": "4ed1eaa2dd47d2c322c8672072d3c7f1568cf428de5ab8756d86bc30427bfeb6",
+        "data/cc14/chains/2026-11-20/raw/yahoo/AXTI_1799971200.json": "68c82668e35c7c5cf5509c00780b3cbbfbcac3129c103a58f726c835bf6e3e6f",
+        "data/cc14/chains/2026-11-20/raw/yahoo/AXTI_1802995200.json": "6dcec0fb9774f5ff1103b2f23c8747e4f42dc9e9ae888f97e5e8e68fd7037e65"
+      },
+      "parquet_sha256": "3714b5cbfea77d8de086ebf06ea822ce4bd8ad72baa85f96c25c1c8299a110e3",
+      "underlying_fields": {
+        "close": 30.57,
+        "last_trade_time": "2026-11-20T16:00:00-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:37:37.732706+00:00",
+      "snapshot_time_max": "2026-11-21T10:37:47.266854+00:00"
+    },
+    "FORM": {
+      "status": "ok",
+      "rows": 108,
+      "expiries": 2,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/FORM_discovery.json": "8fa21756a9a9f868a7ada3296242f51a6f06c4384fdfaa0f33f87d16ce693476",
+        "data/cc14/chains/2026-11-20/raw/yahoo/FORM_1797552000.json": "8c5b09411ac8084254a8d27dc074514f165d799a540a1f2ef3b27e6e07ddb348",
+        "data/cc14/chains/2026-11-20/raw/yahoo/FORM_1799971200.json": "6c3473f476c3528b2be04f34701649eda996056d98d67f1416bbb78be7c2e4e3"
+      },
+      "parquet_sha256": "724a185f80e93ed852e96809239519bdeae933424b92cd6c3a7cc74160a5d1e7",
+      "underlying_fields": {
+        "close": 73.02,
+        "last_trade_time": "2026-11-20T16:00:01-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:37:49.938626+00:00",
+      "snapshot_time_max": "2026-11-21T10:37:51.295022+00:00"
+    },
+    "WDC": {
+      "status": "ok",
+      "rows": 1215,
+      "expiries": 7,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/WDC_discovery.json": "2fc26621daf9c1fe345ceb254ee9b744cfbb420add1b2b42e1b1713f289d1744",
+        "data/cc14/chains/2026-11-20/raw/yahoo/WDC_1795737600.json": "dd2d08265ad07f57784e2daf6a26a4b5d50b2b9f976df4435e8b7ed0715d2313",
+        "data/cc14/chains/2026-11-20/raw/yahoo/WDC_1796342400.json": "10bd56a60eda84d7ddd004ad13160adf4ecab7d41a924e4965d49a4004f59b63",
+        "data/cc14/chains/2026-11-20/raw/yahoo/WDC_1796947200.json": "423cf127c0ec0aa7bdac967b655061c6071a27cfda9823072cec2f6f0deb2619",
+        "data/cc14/chains/2026-11-20/raw/yahoo/WDC_1797552000.json": "20de24c37b76cd8da2c88e5a12ce7b9ae414352961c66075aa84a39b44517b15",
+        "data/cc14/chains/2026-11-20/raw/yahoo/WDC_1798070400.json": "ab55b9157496566c769fc1bf3163742181631396c2489a3e1432e52c54d62896",
+        "data/cc14/chains/2026-11-20/raw/yahoo/WDC_1798675200.json": "12273deab3a2305e76bc8c31c50e39c2f84e010fb4c5ef72a86b5ad51de7582f",
+        "data/cc14/chains/2026-11-20/raw/yahoo/WDC_1799971200.json": "a19e8b9e3e30d669a82c5eea5d0f12c10d6369e401b887d570eacb4cfe1b74be"
+      },
+      "parquet_sha256": "ee94f43cc87e6c90948595de45f22c69540fa19d47e2f846013c744a8bd571b7",
+      "underlying_fields": {
+        "close": 261.11,
+        "last_trade_time": "2026-11-20T16:00:00-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:37:54.035321+00:00",
+      "snapshot_time_max": "2026-11-21T10:38:02.779844+00:00"
+    },
+    "ENTG": {
+      "status": "ok",
+      "rows": 197,
+      "expiries": 3,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/ENTG_discovery.json": "4aea290c4293d87e0d56d212a619e169efb06ed4691d0fb5d02e637db74d3ab4",
+        "data/cc14/chains/2026-11-20/raw/yahoo/ENTG_1797552000.json": "ceae30820e70425116bef732686ce017c2ae0da24178b9bee1f9f250a4955883",
+        "data/cc14/chains/2026-11-20/raw/yahoo/ENTG_1799971200.json": "109915dcf5ef6ee81e58ccea0409aeae302ab65f4ff6ecaea30a26b9b17be88a",
+        "data/cc14/chains/2026-11-20/raw/yahoo/ENTG_1802995200.json": "b3d0e19ec53fba8f644ba488f3c5ef83a6f5fb7d808200e7473154f12972032e"
+      },
+      "parquet_sha256": "6bad08fa5cd47a8405b5d7277d003505adabae64c1a04f2e0cd7dc86f0642b9a",
+      "underlying_fields": {
+        "close": 124.53,
+        "last_trade_time": "2026-11-20T16:00:02-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:38:05.464371+00:00",
+      "snapshot_time_max": "2026-11-21T10:38:08.178011+00:00"
+    },
+    "MRVL": {
+      "status": "ok",
+      "rows": 1050,
+      "expiries": 8,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/MRVL_discovery.json": "c2abac5c434ef3dacaaa8c7e0cb3d1f127a78601acffc29e2096bc001ded44b4",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MRVL_1795737600.json": "14af6fcc16367b88daa22069db77a5926c220ecc3a02ea522211441701672a8a",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MRVL_1796342400.json": "b6adf51cf2b901e144fb68accba6beb14d3f1808979fc4fcfb5b614de541c293",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MRVL_1796947200.json": "a808ad730365252f65a2c68dcac794dd91dd9a3d0f56e66a4c42636e9997af01",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MRVL_1797552000.json": "0110799312e7df6691b199759645b9d309d323cdb4515777ea99fb5beaf68967",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MRVL_1798070400.json": "70a6fc56eba80352c1315f761dbeec5c1f9e86367a30d9cd9753023eb6d0f1ad",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MRVL_1798675200.json": "8aadc4af5df105893fdf0cf25aab23de4aef77c54ea4565f5cb7f0443dfb9f8e",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MRVL_1799971200.json": "7580dac3c3d8270e0f4cf73ae16dc904cf3588d1447e151779156235533a3917",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MRVL_1802995200.json": "21cedb97bba48232d8c63ed21c5854c92548aa4845270a83d3f84ee16e05ac64"
+      },
+      "parquet_sha256": "d7e535145646a99c9ecad969d7c44260d12d4efd733db7caa0561fdbf520f7ff",
+      "underlying_fields": {
+        "close": 122.28,
+        "last_trade_time": "2026-11-20T16:00:02-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:38:10.967169+00:00",
+      "snapshot_time_max": "2026-11-21T10:38:20.551868+00:00"
+    },
+    "MXL": {
+      "status": "ok",
+      "rows": 185,
+      "expiries": 2,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/MXL_discovery.json": "c143faede18070635a2743950d0e3df6b5d6505103c44fa418416e4f00c3a84a",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MXL_1797552000.json": "e5d904cb9435df0675d21bcbed7da723f67f50ec58c9fd4079f7025133b534c9",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MXL_1799971200.json": "618e1cac2e0070a54a7955400772497ef6ef97d2abdb8946e6bcd6a2ce5cf803"
+      },
+      "parquet_sha256": "872fc4b313383b9502b3303950c8a34b190c2d43e6e4470b246c3427ebfa27eb",
+      "underlying_fields": {
+        "close": 41.45,
+        "last_trade_time": "2026-11-20T16:00:00-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:38:23.284217+00:00",
+      "snapshot_time_max": "2026-11-21T10:38:24.645921+00:00"
+    },
+    "MU": {
+      "status": "ok",
+      "rows": 4352,
+      "expiries": 12,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/MU_discovery.json": "5b772f8477f5b7dbfe168014525f6111a1413c7922dd4321240b6cd5f6066e82",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MU_1795392000.json": "09f15dfc67c331ffb9380a85e3f8f3693c7db7cec1c6147e2af3d70bf7cd9c34",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MU_1795564800.json": "5b74f1886df37f1eea829dad44d12c85eafa99cb470bf2c3ce839ea5b1c11c71",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MU_1795737600.json": "e6e89ce85609d78054129998d2efa2653c2b9d9397dfc35e3ff0fe7daa17133e",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MU_1795996800.json": "c5feb6c195433a40f43eea66e701ea246b04bf1d6be5ab21887182b6ffd4cb66",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MU_1796169600.json": "c6992782b614f020fa975adc2dc1cb43c27f53dc7fb32de5f60d6a3f9f32d6bf",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MU_1796342400.json": "5d79c9d67bd28773500a99e2a9c9b75b01eb9a7ddbc01dcd3b2b982799cc8245",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MU_1796947200.json": "1d515daa50221e2aadfc9b646cfe6e652ca8424e96be347e5f4b7b455e8f282a",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MU_1797552000.json": "457b26a70549c0fd8ef82af8f05d04746f694527d5ff41e17f6c4106f3607738",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MU_1798070400.json": "1289785c284510ed1adfba6ed44b36b1eccf1614c65154ff486c109271cd4681",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MU_1798675200.json": "27091e33550afb9ef0c5a37ce28407aa23fec10244307e9ac0adb477ffbafbbc",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MU_1799971200.json": "148d8cb4042b4cf22af2f69684b22994d51942a7bb737f8c3d15a68bb3fe0259",
+        "data/cc14/chains/2026-11-20/raw/yahoo/MU_1802995200.json": "2d5bba43b0c38972ca61c0794ebb76b99bc4cee3eb9e90d3beed68c723baf8bd"
+      },
+      "parquet_sha256": "3f1bce0886aa4be3076cf47bef457eeb0dc839684ecb59781530599f02467494",
+      "underlying_fields": {
+        "close": 594.51,
+        "last_trade_time": "2026-11-20T16:00:01-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:38:27.970099+00:00",
+      "snapshot_time_max": "2026-11-21T10:38:46.328918+00:00"
+    },
+    "HBM": {
+      "status": "ok",
+      "rows": 33,
+      "expiries": 2,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/HBM_discovery.json": "b1baf2ecf8ae1d1e36931091c1eab529da7d5a3f355b1b644384395cf8ea80b2",
+        "data/cc14/chains/2026-11-20/raw/yahoo/HBM_1797552000.json": "8c0e13ffa0560bfa102ba9caaf22a333a634d7e9b43617410a3050e5883467ba",
+        "data/cc14/chains/2026-11-20/raw/yahoo/HBM_1799971200.json": "47d6485808d9ffe602a488b5a79e325b0e8214ab9c2ccdfd6c9e1736781a9504"
+      },
+      "parquet_sha256": "16f235e97e3452ea2c6bbf86490a80995d958c4651202ab7bd6dda46a9054139",
+      "underlying_fields": {
+        "close": 16.19,
+        "last_trade_time": "2026-11-20T16:00:03-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:38:49.003644+00:00",
+      "snapshot_time_max": "2026-11-21T10:38:50.330955+00:00"
+    },
+    "INTC": {
+      "status": "ok",
+      "rows": 1021,
+      "expiries": 8,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/INTC_discovery.json": "7604e36ca94435b0b48e90082f2cfea3556c4e965baec5dc0f38c816380b7342",
+        "data/cc14/chains/2026-11-20/raw/yahoo/INTC_1795737600.json": "d3ee7a9e78f2fcd546218475e5326bdf42d0a3328d4943b1ddd2be9a58016830",
+        "data/cc14/chains/2026-11-20/raw/yahoo/INTC_1796342400.json": "75539352ccb57258f4d91d238d3b1c1168452ad60a7a4bb380e9a969bcb7fdf6",
+        "data/cc14/chains/2026-11-20/raw/yahoo/INTC_1796947200.json": "250ce1f825aca9ca8488fdb8b8c4d0728b6806e85a91c09b3d6c1d8d673ddb8c",
+        "data/cc14/chains/2026-11-20/raw/yahoo/INTC_1797552000.json": "233cfe6638ffc8012034168feb93852b5b07c2a498b9d8c6ec7e8ddb78ea549d",
+        "data/cc14/chains/2026-11-20/raw/yahoo/INTC_1798070400.json": "a9a32955dfca894a5efacff0f82619d27caa4a5fb46c28ed2c3b2c3577c8521a",
+        "data/cc14/chains/2026-11-20/raw/yahoo/INTC_1798675200.json": "edd6a846387afd9b56566af290af52c636506045410cd108e4e7235a8cd63c6f",
+        "data/cc14/chains/2026-11-20/raw/yahoo/INTC_1799971200.json": "984436df42a7820e1b5f73b23f00a9f45eb4135f9cb0193fe3e302db11c6ed9e",
+        "data/cc14/chains/2026-11-20/raw/yahoo/INTC_1802995200.json": "bfc3198c29604ad3c4bbde2516839eec2cec666b7a2e507451355efa7212cc54"
+      },
+      "parquet_sha256": "07218092891d52a87ba0489a10285f80e87879e3ed26593f0c79e02dba66c293",
+      "underlying_fields": {
+        "close": 51.28,
+        "last_trade_time": "2026-11-20T16:00:01-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:38:53.116425+00:00",
+      "snapshot_time_max": "2026-11-21T10:39:02.681680+00:00"
+    },
+    "NBIS": {
+      "status": "ok",
+      "rows": 1048,
+      "expiries": 8,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/NBIS_discovery.json": "939385b976207c913f6c98148fd914e5b0afd0fc16ba23587326821a249032b7",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NBIS_1795737600.json": "26cd5cf4f6e33bffb86a24bc5aa1d9c65e9b176dc236cb7228df0424e1ed553c",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NBIS_1796342400.json": "be521af3adfee6108280ecd62ecd66ef4babd9f18ea26a1e31ef178a0811821c",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NBIS_1796947200.json": "0fe3ee0275db5f560d529d4fc9a071eb0102dc82d2bc55f28e8db378c16d2420",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NBIS_1797552000.json": "481209ac155ab73d1a4ccc89cdba74418b8be0bad82387a697e57a04993fabe9",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NBIS_1798070400.json": "1ef3986e4326055a6f245770f033d08bdb5c44c0e223b5bd46d765ec23e3f3e8",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NBIS_1798675200.json": "ec54bb6cbd689f7b32855a5db96a6ea4138381ebda2028eb96240c609fabaace",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NBIS_1799971200.json": "5e45bbd32ccd238cb0b4b6fdd69ad1ac3c6b97aa65c5f2e159e473ab77cb635c",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NBIS_1802995200.json": "952671354b591069c4a84d5e037fc712d3301a3e608f2cbdad7e6273bc19fe8f"
+      },
+      "parquet_sha256": "eda41abfa5a7d719e2b661847fd1844c1d1b07690a7ec251949d3e2869e1824c",
+      "underlying_fields": {
+        "close": 81.31,
+        "last_trade_time": "2026-11-20T16:00:00-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:39:05.988321+00:00",
+      "snapshot_time_max": "2026-11-21T10:39:15.546860+00:00"
+    },
+    "LITE": {
+      "status": "ok",
+      "rows": 2106,
+      "expiries": 8,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/LITE_discovery.json": "047832f6eb0d4f968f6841912a70b89fc1860197e3674bb1d1291634334d1922",
+        "data/cc14/chains/2026-11-20/raw/yahoo/LITE_1795737600.json": "1c43935b6ad726ae5b27cfa32d5872f74737fbf81325341d2d2f8f596a6edcb6",
+        "data/cc14/chains/2026-11-20/raw/yahoo/LITE_1796342400.json": "76bdc9459c221b0028d21592ed41a014345c9989afd635668b2dc12d230a1239",
+        "data/cc14/chains/2026-11-20/raw/yahoo/LITE_1796947200.json": "3fbc01adf642571a6230cb2759decb51104789d038b46d127ced36b44d9014be",
+        "data/cc14/chains/2026-11-20/raw/yahoo/LITE_1797552000.json": "8ec748996a1e31312669aa8d0006d2dceb774b0a9ccd259c20ea111b78a1e1de",
+        "data/cc14/chains/2026-11-20/raw/yahoo/LITE_1798070400.json": "d444edab67e09e7de06ecfb77dbb6bfd3b5279f8fc8b08b37b2198cffb6c876a",
+        "data/cc14/chains/2026-11-20/raw/yahoo/LITE_1798675200.json": "47760dddf33abd1e51ca9d82b5c80597369d5206052eeda5b7342cfef55e9868",
+        "data/cc14/chains/2026-11-20/raw/yahoo/LITE_1799971200.json": "cbe7b117205c7752c765c72dbb785a823d628036993418434982c082fdea7486",
+        "data/cc14/chains/2026-11-20/raw/yahoo/LITE_1802995200.json": "69d77222b63af68a893ccb051471ec5f9c9f4493c5649889bc5a36f9b64969c6"
+      },
+      "parquet_sha256": "6b267c1c7bce3f20e4104bd13c87a72099b14cdfc250c54a88569856143bbef0",
+      "underlying_fields": {
+        "close": 460.54,
+        "last_trade_time": "2026-11-20T16:00:00-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:39:18.888067+00:00",
+      "snapshot_time_max": "2026-11-21T10:39:29.099318+00:00"
+    },
+    "CBRS": {
+      "status": "ok",
+      "rows": 574,
+      "expiries": 7,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/CBRS_discovery.json": "689c9affbfb7a481f57bcd5b16d07790975e48dc37c7cc3f8539251d0e950d34",
+        "data/cc14/chains/2026-11-20/raw/yahoo/CBRS_1795737600.json": "d65e095f6cd8d3829f7b56f4375af3d207331d06dfdc76d865d144cb63627399",
+        "data/cc14/chains/2026-11-20/raw/yahoo/CBRS_1796342400.json": "4e1d6631769ef9b7bad5c1d10eedb885f26196c80375911e7970b4d2ecbce1f8",
+        "data/cc14/chains/2026-11-20/raw/yahoo/CBRS_1796947200.json": "da9f3eb6bbb60c29e6de2326f1f99be2d5d8d6045467954736802653b0355ddd",
+        "data/cc14/chains/2026-11-20/raw/yahoo/CBRS_1797552000.json": "468ef317569aeb7351cfb6ca36b2bd7233c920db55ce738208a93ae268b2676d",
+        "data/cc14/chains/2026-11-20/raw/yahoo/CBRS_1798070400.json": "573fdfc1c1d6245df418bb06a5b97baad6741d851a329ecc165cc41d9ac3b9d4",
+        "data/cc14/chains/2026-11-20/raw/yahoo/CBRS_1798675200.json": "8ca0382a1799ded6968cf58b5de16c7ab7abde8e8d436fbc4079df4dbfab3a3e",
+        "data/cc14/chains/2026-11-20/raw/yahoo/CBRS_1799971200.json": "3e1c6cb36b47fb05b277f3d31e8286924bda8dc074e5e37978eff18cb9853cc1"
+      },
+      "parquet_sha256": "0a8ab730d378367e79f0fe4f9b434d43e6a16e68b8e5084b6cd600920c745c90",
+      "underlying_fields": {
+        "close": 82.67,
+        "last_trade_time": "2026-11-20T16:00:00-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:39:31.860607+00:00",
+      "snapshot_time_max": "2026-11-21T10:39:39.952646+00:00"
+    },
+    "TSM": {
+      "status": "ok",
+      "rows": 1078,
+      "expiries": 8,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/TSM_discovery.json": "fda033a94e7a254574403e60e9a4ba5cb386f4e83d9d877ff3c12892605d49f3",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TSM_1795737600.json": "d2e1b7e28c62ad8f975c6c99eab25dfcab6c059e9236ef88cba2c9886d8eeeea",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TSM_1796342400.json": "aa1e0d30a3d1759a12374baf8f7991b7189ad393a66b56dcc93e5f52f038f543",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TSM_1796947200.json": "0350a2c6468c7bf56e4b455578cc85caae119f54de33fec629983c2a1f413909",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TSM_1797552000.json": "53e83ad9f0f596b44afc2610a27d1b6c80fd81f80584e07f0f2e5a4ce0c6a8d1",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TSM_1798070400.json": "d789c1fbf843d31c2753e8dbd69bb516b27aee6d3c172224e085c98939f8564d",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TSM_1798675200.json": "e424e0891be89b70f1191708332d9fb53dd3b6b056812eb80efac6cd774ea6be",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TSM_1799971200.json": "e868addca0008587d7ab5815b116f1d39d284b4e92e7480b45c8f141b3e182c8",
+        "data/cc14/chains/2026-11-20/raw/yahoo/TSM_1802995200.json": "d3ccaa2a84215c70ca5e85b9ae82b4eff490f5ce3a8261b8ab56713afe5830e7"
+      },
+      "parquet_sha256": "07f58b7dc4b2faca6f13e767cbfab9a8f3aab6c15c4ace7820142728a1959467",
+      "underlying_fields": {
+        "close": 318.71,
+        "last_trade_time": "2026-11-20T16:00:03-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:39:42.738394+00:00",
+      "snapshot_time_max": "2026-11-21T10:39:52.302920+00:00"
+    },
+    "NVDA": {
+      "status": "ok",
+      "rows": 2349,
+      "expiries": 12,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/NVDA_discovery.json": "fed7b46d3937388c9aa15c41802d95ea32ea72782b7f4c2b170b994bbba90557",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NVDA_1795392000.json": "332a3203dd83e17bfc324ad2cb6159197478647e69923cf6f4234fd8a199cecd",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NVDA_1795564800.json": "7a3b2f36f5dc909fd0c55bd460ab5541fd0ec7e4124eb13703a6ed6a0d3b1ba1",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NVDA_1795737600.json": "f9983a519bb7c8f334cdce8c4f756f1912dd823b8251f02b75f0500047205836",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NVDA_1795996800.json": "b3045760700b2bfad0e7f3c4e3881b2353c328f23e75c15df8059f09c8d81664",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NVDA_1796169600.json": "432c2498d32e614cb9cdd93a4e93ae66cdc3e5583fc1df53810677fa414fa5b6",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NVDA_1796342400.json": "2adb9ec1929ac9d244c4511757bf6cae5e3b6fdd67be2bf0dcae1acfd4013bd6",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NVDA_1796947200.json": "8931cea4a44b86c39f9645853e12e7c52fede6a1f93b518b48b4a9274d6d32df",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NVDA_1797552000.json": "532950d4e9a4ca58b55bf311f4bfeb2345ed0c8ebfd6dcaae5a6e553915050d2",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NVDA_1798070400.json": "279fcd473cc0ec2dcf9e66d1894527f259337894abf5ade32b8a0c090bf5e85c",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NVDA_1798675200.json": "710d5207bf55f941cab4ce7a6df1ff28a2dec3cc484b2a31a520185239074c04",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NVDA_1799971200.json": "b49564ef0afd93b8461c9b7e1677d48776bd7c6892df0fbbb599a9720c211892",
+        "data/cc14/chains/2026-11-20/raw/yahoo/NVDA_1802995200.json": "3441f99c9edf3a436c2549082f8617b94765f7ed69d8ad48572ae6405576e795"
+      },
+      "parquet_sha256": "afc019fd9635b2872f541f3b3113cbfcd080bda806b170d632e1de27ae8e3500",
+      "underlying_fields": {
+        "close": 125.53,
+        "last_trade_time": "2026-11-20T16:00:01-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:39:55.044934+00:00",
+      "snapshot_time_max": "2026-11-21T10:40:10.693889+00:00"
+    },
+    "GOOGL": {
+      "status": "ok",
+      "rows": 1582,
+      "expiries": 12,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/GOOGL_discovery.json": "f9f161019b91e224373fd0c0ed5d0afd9f37f9c0a9f3c0abd6932cff9d9796ec",
+        "data/cc14/chains/2026-11-20/raw/yahoo/GOOGL_1795392000.json": "3389dac805bd42f3bcee436ae7e3e59a533bb30ecd6f9d0b93b40229f3cf3f08",
+        "data/cc14/chains/2026-11-20/raw/yahoo/GOOGL_1795564800.json": "4f77931582625fb734f984f711110f417cca1caad7c7e3a1d7a06686b1be962a",
+        "data/cc14/chains/2026-11-20/raw/yahoo/GOOGL_1795737600.json": "200f214fa73c47d2651b3792c86fa00926c23a8d7a386d38912bb8b668b86f1b",
+        "data/cc14/chains/2026-11-20/raw/yahoo/GOOGL_1795996800.json": "9fdf3cc3db8604582bc16924eeaeb8be768ec382bef5b2d039ebdac13a39b7fd",
+        "data/cc14/chains/2026-11-20/raw/yahoo/GOOGL_1796169600.json": "85a6e98ee81578b7e62c724b0d3ce29c6b18f3fe2fd49d4c9905899fb796c8b7",
+        "data/cc14/chains/2026-11-20/raw/yahoo/GOOGL_1796342400.json": "3947b0e9d642debc4623a31fb498847aefc9e8b677488946264d8bb7bc159c5d",
+        "data/cc14/chains/2026-11-20/raw/yahoo/GOOGL_1796947200.json": "f82d909ed44093383d91d7e96ecef89fed88d40dba9a7f6da7c7ee9b2e55defc",
+        "data/cc14/chains/2026-11-20/raw/yahoo/GOOGL_1797552000.json": "efff58ffd20c74458ae3a132dc39429a966c84f1b1c7b883687e43ca75758ebc",
+        "data/cc14/chains/2026-11-20/raw/yahoo/GOOGL_1798070400.json": "71699f600d54a06c38affe9a095d104e7c72a8115995bc64553d7e2449d5529d",
+        "data/cc14/chains/2026-11-20/raw/yahoo/GOOGL_1798675200.json": "07ae2ef4d1c1e7c1b936e6c92544db309b82dd8441778118352bb9c455132ac5",
+        "data/cc14/chains/2026-11-20/raw/yahoo/GOOGL_1799971200.json": "50c7cf0ba97909f939a7b8b21fc4f7e03c6a9f295bdb5f7956bf17d7b73ab5c9",
+        "data/cc14/chains/2026-11-20/raw/yahoo/GOOGL_1802995200.json": "d44b06ee852cb1281923b4a8aceb5310bfcd0ab3d4576707e8a9e3d76685a278"
+      },
+      "parquet_sha256": "107b1cd0d3fb9996fdcfe55dace34aaf398c3784eb19492b6a28e49da4a24dae",
+      "underlying_fields": {
+        "close": 265.29,
+        "last_trade_time": "2026-11-20T16:00:01-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:40:13.433229+00:00",
+      "snapshot_time_max": "2026-11-21T10:40:28.850107+00:00"
+    },
+    "CRWV": {
+      "status": "ok",
+      "rows": 1044,
+      "expiries": 8,
+      "inputs": {
+        "data/cc14/chains/2026-11-20/raw/yahoo/CRWV_discovery.json": "3ad7f13b8f2a999dc4b73469bc4dceb24e9bcce4cc8a8f6e4a8c5a5deb2dbb17",
+        "data/cc14/chains/2026-11-20/raw/yahoo/CRWV_1795737600.json": "92e630a5f6945c8d4789fd142df71370abd82ece2e1ba9af565f3e8c06bd3ab8",
+        "data/cc14/chains/2026-11-20/raw/yahoo/CRWV_1796342400.json": "3b1b7b7974a26f88975a088559e6b1b7d70d463cf2b5a9dd9c226a435cb5b190",
+        "data/cc14/chains/2026-11-20/raw/yahoo/CRWV_1796947200.json": "bf2421cbdca2d84a51dff5777973fff7d2f8a902119ee67e2f70abdf968c182c",
+        "data/cc14/chains/2026-11-20/raw/yahoo/CRWV_1797552000.json": "5f0379a863738d856d51a469b3a5f382637668a6a3e3a7248503500372798482",
+        "data/cc14/chains/2026-11-20/raw/yahoo/CRWV_1798070400.json": "65f8eeb8dd43c09beea55d691e924b11d2b5d1b7c8ac9d3ef1becd02727b17b4",
+        "data/cc14/chains/2026-11-20/raw/yahoo/CRWV_1798675200.json": "a3801c91f0ca68ade239c577b3a0185bee01d9c3bd5b88f5aff8974b4f38ba18",
+        "data/cc14/chains/2026-11-20/raw/yahoo/CRWV_1799971200.json": "010bdf0663e8306a3eb89a29ca396797e967eb2f64701c44ef10c2d93c6b91c2",
+        "data/cc14/chains/2026-11-20/raw/yahoo/CRWV_1802995200.json": "9ddebc3283d2dac6b94fc3f25c3289ae9f45505f885a600c49be007ea4d84be0"
+      },
+      "parquet_sha256": "22b3005790ac41cdb5712e8832653cc5441fd0a11538744a475dd3335da59a45",
+      "underlying_fields": {
+        "close": 39.51,
+        "last_trade_time": "2026-11-20T16:00:00-05:00"
+      },
+      "snapshot_time_min": "2026-11-21T10:40:31.635845+00:00",
+      "snapshot_time_max": "2026-11-21T10:40:41.278754+00:00"
+    }
+  }
+}

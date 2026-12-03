@@ -1,0 +1,7 @@
+  mu_fq4_fy26_call_date      codex_archive  supports=True 2b7a070ecc124094 ✓ L38
+  cbrs_10q_2026q2            codex_archive  supports=True 7508cd04b1c3b9a6 ✓ L96; ✓ L2527; ✓ L2527
+  cbrs_424b4_prospectus      not_archived   supports=None  
+  tsmc_financial_calendar    not_archived   supports=None  
+  fomc_calendars             archived       supports=True 49039bb2fd5275e4 ✓ LNone
+  nvda_q2fy27_release        archived       supports=False 282f517583f249b3 ✗ LNone
+[V_status] passed: verify_sources 6/6 checks -> data/sources/2026-09-28/V_status_verify_sources.json

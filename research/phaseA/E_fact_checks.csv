@@ -1,0 +1,120 @@
+item,value,unit,source,locator,note
+INTC 收盘 2026-09-24,127.39,USD,data/aux/prices_unadj.csv,"ticker=INTC, close_raw",
+INTC 收盘 2026-09-25,123.0,USD,data/aux/prices_unadj.csv,"ticker=INTC, close_raw",
+INTC 收盘 2026-02-02,48.81,USD,data/aux/prices_unadj.csv,"ticker=INTC, close_raw",2 月首个交易日
+INTC 2026 年内最低收盘,39.37,USD,data/aux/prices_unadj.csv,日期 2026-01-05,
+INTC 涨幅 2026-02-02→09-25,1.52,ratio,data/aux/prices_unadj.csv,,
+INTC 涨幅 2026-01-05 低点→09-25,2.1242,ratio,data/aux/prices_unadj.csv,,
+INTC 2026-02-01 至 09-25 最高收盘,140.94,USD,data/aux/prices_unadj.csv,日期 2026-06-22,
+INTC 2026-02-01 至 09-25 最低收盘,41.19,USD,data/aux/prices_unadj.csv,日期 2026-03-30,"E 报告原文区间""2026-02 至 09""内的低点"
+INTC 涨幅 2026-03-30 低点→09-25,1.9862,ratio,data/aux/prices_unadj.csv,,
+INTC 10-Q 封面流通股（2026-07-17）,5044.0,百万股,CX/work/raw/2026-09-27-intc-followup/intc-q2-10q.txt,文件第 62 行,
+INTC 2026-08 发行 + 超额配售,242105262,股,CX/work/raw/2026-09-27-intc-followup/intc-offering-close.txt,文件第 812、79 行,8-K 2026-08-12 确认超额配售全额行使
+INTC 时点基本股数（封面 + 8 月发行）,5286105262,股,intc-q2-10q.txt + intc-offering-close.txt,,"market_caps.csv 股数列 5,286,105,262；差 0"
+INTC 托管股合计 / 非条件 / 条件（2026-06-27）,143 / 71 / 71,百万股,CX/work/raw/2026-09-27-intc-followup/intc-q2-10q.txt,文件第 705 行,非条件部分已计入基本 EPS 分母；条件部分随 DOC 拨款释放
+INTC Q2 基本加权股数,5104.0,百万股,CX/work/raw/2026-09-27-intc-followup/intc-q2-10q.txt,文件第 683 行,"= 流通股均值 + 7,100 万非条件托管股；不是时点股数"
+INTC 资产负债表流通股（2026-06-27）,5043.0,百万股,CX/work/raw/2026-09-27-intc-followup/intc-q2-10q.txt,文件第 325 行,不含尚未释放的托管股
+INTC 政府权证（股数 / 行权价）,241 / 20.00,百万股 / USD,CX/work/raw/2026-09-27-intc-followup/intc-q2-10q.txt,文件第 707 行,仅在 Intel 对代工业务直接或间接持股 <51% 时可行使；不计入基本与稀释 EPS
+INTC 政府权证占时点基本股数,0.0456,ratio,CX/work/raw/2026-09-27-intc-followup/intc-q2-10q.txt,文件第 707 行,
+INTC 托管衍生负债（2026-06-27）,15.6,十亿美元,CX/work/raw/2026-09-27-intc-followup/intc-q2-10q.txt,文件第 703 行,若托管股按股计入，不再从负债端重复扣
+INTC 对 NVDA 发行 50 亿美元普通股已完成,yes,,CX/work/raw/2026-09-27-intc-followup/intc-fy2025.txt,文件第 76 行,已在流通股内，不另加
+CRWV 债务（有追索 + 无追索，流动 + 非流动）,35068.0,百万美元,CX/work/raw/fundamentals_1.txt,文件第 154 行（页内标号 L152） 至 文件第 165 行（页内标号 L163）,6235+1278+25170+2385
+CRWV 经营租赁负债,16319.0,百万美元,CX/work/raw/fundamentals_1.txt,文件第 154 行（页内标号 L152） 至 文件第 165 行（页内标号 L163）,584+15735
+CRWV 融资租赁负债,221.0,百万美元,CX/work/raw/fundamentals_1.txt,文件第 154 行（页内标号 L152） 至 文件第 165 行（页内标号 L163）,7+214
+CRWV 债务 + 全部租赁,51608.0,百万美元,CX/work/raw/fundamentals_1.txt,文件第 154 行（页内标号 L152） 至 文件第 165 行（页内标号 L163）,"原 E 报告""约 516 亿（含融资租赁）""即此合计"
+CRWV 现金及等价物 + 有价证券（不含受限现金）,5539.0,百万美元,CX/work/raw/fundamentals_1.txt,文件第 137 行（页内标号 L135）；文件第 139 行（页内标号 L137）,
+CRWV 受限现金（流动 + 非流动）,1380.0,百万美元,CX/work/raw/fundamentals_1.txt,文件第 138 行（页内标号 L136）；文件第 143 行（页内标号 L141）,敏感性用
+CRWV 市值（yfinance，9/25 收盘 87.59）,48309.1,百万美元,data/market_caps.csv,market_cap_usd,隐含 551.5M 股，与 Q2 加权 551M 一致
+CRWV 股价弹性 市值/EV（含全部租赁）,0.512,ratio,CX/work/raw/fundamentals_1.txt,,"EV = 94,378 百万美元（市值 + 负债 − 现金及有价证券）"
+CRWV EV/市值（含全部租赁）,1.954,ratio,CX/work/raw/fundamentals_1.txt,,= 1 / 弹性
+CRWV 股价弹性 市值/EV（含全部租赁，另扣受限现金）,0.519,ratio,CX/work/raw/fundamentals_1.txt,,敏感性
+CRWV 股价弹性 市值/EV（只算债务）,0.621,ratio,CX/work/raw/fundamentals_1.txt,,"EV = 77,838 百万美元（市值 + 负债 − 现金及有价证券）"
+CRWV EV/市值（只算债务）,1.611,ratio,CX/work/raw/fundamentals_1.txt,,= 1 / 弹性
+CRWV 股价弹性 市值/EV（只算债务，另扣受限现金）,0.632,ratio,CX/work/raw/fundamentals_1.txt,,敏感性
+CRWV 股价弹性 市值/EV（债务 + 融资租赁）,0.619,ratio,CX/work/raw/fundamentals_1.txt,,"EV = 78,059 百万美元（市值 + 负债 − 现金及有价证券）"
+CRWV EV/市值（债务 + 融资租赁）,1.616,ratio,CX/work/raw/fundamentals_1.txt,,= 1 / 弹性
+CRWV 股价弹性 市值/EV（债务 + 融资租赁，另扣受限现金）,0.63,ratio,CX/work/raw/fundamentals_1.txt,,敏感性
+CBRS 10-Q 封面 A / B / N（2026-08-05）,"112,247,109 / 111,601,424 / 13,715,508",股,CX/work/raw/2026-09-27-intc-followup/CBRS-10q.txt,文件第 96 行,
+CBRS 总股本（A+B+N）,237564041,股,CX/work/raw/2026-09-27-intc-followup/CBRS-10q.txt,文件第 96 行,
+CBRS 6/30 被排除的潜在普通股合计,76011000.0,股,CX/work/raw/2026-09-27-intc-followup/CBRS-10q.txt,文件第 923–924 行,"含 2,610.8 万或有权证、期权 2,379.7 万、RSU 1,653.2 万、PRSU 900 万、提前行权 57.4 万"
+CBRS 2026Q2 基本加权股数,150968000.0,股,CX/work/raw/2026-09-27-intc-followup/CBRS-10q.txt,文件第 462 行,期间加权，不是时点股数；财经卡片市值用的就是它
+CBRS 基本市值（总股本 × 206.75）,49.12,十亿美元,CX/work/raw/2026-09-27-intc-followup/CBRS-10q.txt,,yfinance market_cap_usd 49.12B 与此一致
+CBRS 上限：总股本 + 全部潜在股 × 206.75,64.8,十亿美元,CX/work/raw/2026-09-27-intc-followup/CBRS-10q.txt,,把 6/30 全部潜在股加到 8/5 股本上，是高估的上限（部分已在 7 月行权）
+CBRS 860 亿所需股价（按总股本 + 全部潜在股）,274.3,USD,CX/work/raw/2026-09-27-intc-followup/CBRS-10q.txt,,
+CBRS 860 亿所需股数（按 206.75）,416.0,百万股,CX/work/raw/2026-09-27-intc-followup/CBRS-10q.txt,,
+GOOGL 其他收益 2026Q2,97983.0,百万美元,CX/work/raw/fundamentals_0.txt,文件第 210 行（页内标号 L207）,"列序：Q2-25, Q2-26, H1-25, H1-26"
+GOOGL 其他收益 2026H1,135699.0,百万美元,CX/work/raw/fundamentals_0.txt,文件第 210 行（页内标号 L207）,
+GOOGL 其他收益性质,primarily net unrealized gains on equity securities,,CX/work/raw/fundamentals_0.txt,文件第 17 行（页内标号 L14）,
+GOOGL 经营利润 2026H1,80466.0,百万美元,CX/work/raw/fundamentals_0.txt,文件第 209 行（页内标号 L206）,
+GOOGL 其他收益占 2026H1 税前利润,0.6278,ratio,CX/work/raw/fundamentals_0.txt,文件第 211 行（页内标号 L208）,
+GOOGL 2026H1 稀释 EPS,14.24,USD,CX/work/raw/fundamentals_0.txt,文件第 218 行（页内标号 L215）,
+GOOGL 6.25% 强制可转换优先股（股数 / 清算价 / 账面）,"19 / 1,000 / 18,023",百万股 / USD / 百万美元,CX/work/raw/fundamentals_0.txt,文件第 183 行（页内标号 L180）,2026-06 发行；清算价合计约 190 亿美元
+GOOGL 2026-06 股权融资净额,49.6,十亿美元,CX/work/raw/fundamentals_0.txt,文件第 92 行（页内标号 L89）,另有 400 亿美元 ATM
+INTC 2026Q2 托管股重估损失,12529.0,百万美元,CX/work/raw/2026-09-27-intc-followup/intc-q2-10q.txt,文件第 751 行,非经营项；剔除它理解经营，但托管股的稀释不因此消失
+CBRS OpenAI 权证 7 月已行权股数,10033508,股,CX/work/raw/2026-09-27-intc-followup/CBRS-10q.txt,文件第 1451 行,已含在 8/5 封面 N 类股数内，不重复计
+CBRS OpenAI 权证总额,33445026,股,CX/work/raw/2026-09-27-intc-followup/CBRS-10q.txt,文件第 1297 行,
+CBRS 6/30 或有权证（未归属）,26108000.0,股,CX/work/raw/2026-09-27-intc-followup/CBRS-10q.txt,文件第 912–913 行,条件性，单列情景
+LITE 可转债假设转股（Q4 FY2026 非 GAAP 稀释调整）,14.0 − 0.6 = 13.4,百万股,CX/work/raw/2026-09-27-intc-followup/LITE-release.txt,文件第 327 行,期间加权口径，时点当量待核
+LITE FY2026 Q4 可转债权益化的债务终止损失,7.8,十亿美元,CX/work/raw/2026-09-27-intc-followup/LITE-release.txt,文件第 23 行,非现金、非经营；转股带来的股权让渡要保留
+LITE Series A 可转换优先股（2026-03-02 发行给 NVIDIA）,2876415,股,CX/work/raw/2026-09-27-intc-followup/web-latest-primary-details.json,JSON 内 8-K 文本 Item 3.02,1:1 转换为普通股（同一 8-K 的 Certificate of Designation）
+13F weight：NVDA+GOOGL+TSM+MU,0.703433,ratio,data/portfolio_weights.csv,列 weight,
+13F weight_marked_now：NVDA+GOOGL+TSM+MU,0.722045,ratio,data/portfolio_weights.csv,列 weight_marked_now,
+13F pct_of_fund：NVDA+GOOGL+TSM+MU,0.440247,ratio,data/portfolio_weights.csv,列 pct_of_fund,
+旧市值代理 weight：NVDA+GOOGL+TSM+MU,0.918669,ratio,data/portfolio_weights_mcap.csv,列 weight,只用于核对原文数字的来历
+13F weight：CRWV+NBIS+LITE+CBRS,0.107295,ratio,data/portfolio_weights.csv,列 weight,
+13F weight_marked_now：CRWV+NBIS+LITE+CBRS,0.101875,ratio,data/portfolio_weights.csv,列 weight_marked_now,
+13F pct_of_fund：CRWV+NBIS+LITE+CBRS,0.067151,ratio,data/portfolio_weights.csv,列 pct_of_fund,
+旧市值代理 weight：CRWV+NBIS+LITE+CBRS,0.022061,ratio,data/portfolio_weights_mcap.csv,列 weight,只用于核对原文数字的来历
+13F weight：CBRS+CRWV+NBIS,0.092664,ratio,data/portfolio_weights.csv,列 weight,
+13F weight_marked_now：CBRS+CRWV+NBIS,0.084995,ratio,data/portfolio_weights.csv,列 weight_marked_now,
+13F pct_of_fund：CBRS+CRWV+NBIS,0.057994,ratio,data/portfolio_weights.csv,列 pct_of_fund,
+旧市值代理 weight：CBRS+CRWV+NBIS,0.014499,ratio,data/portfolio_weights_mcap.csv,列 weight,只用于核对原文数字的来历
+13F weight：INTC,0.186238,ratio,data/portfolio_weights.csv,列 weight,
+13F weight_marked_now：INTC,0.172481,ratio,data/portfolio_weights.csv,列 weight_marked_now,
+13F pct_of_fund：INTC,0.116558,ratio,data/portfolio_weights.csv,列 pct_of_fund,
+旧市值代理 weight：INTC,0.058211,ratio,data/portfolio_weights_mcap.csv,列 weight,只用于核对原文数字的来历
+13F weight：TSM,0.519255,ratio,data/portfolio_weights.csv,列 weight,
+13F weight_marked_now：TSM,0.515099,ratio,data/portfolio_weights.csv,列 weight_marked_now,
+13F pct_of_fund：TSM,0.324979,ratio,data/portfolio_weights.csv,列 pct_of_fund,
+旧市值代理 weight：TSM,0.209236,ratio,data/portfolio_weights_mcap.csv,列 weight,只用于核对原文数字的来历
+13F weight：INTC+CRWV+NBIS+CBRS,0.278902,ratio,data/portfolio_weights.csv,列 weight,
+13F weight_marked_now：INTC+CRWV+NBIS+CBRS,0.257476,ratio,data/portfolio_weights.csv,列 weight_marked_now,
+13F pct_of_fund：INTC+CRWV+NBIS+CBRS,0.174552,ratio,data/portfolio_weights.csv,列 pct_of_fund,
+旧市值代理 weight：INTC+CRWV+NBIS+CBRS,0.07271,ratio,data/portfolio_weights_mcap.csv,列 weight,只用于核对原文数字的来历
+13F weight：TSM+INTC,0.705493,ratio,data/portfolio_weights.csv,列 weight,
+13F weight_marked_now：TSM+INTC,0.68758,ratio,data/portfolio_weights.csv,列 weight_marked_now,
+13F pct_of_fund：TSM+INTC,0.441537,ratio,data/portfolio_weights.csv,列 pct_of_fund,
+旧市值代理 weight：TSM+INTC,0.267447,ratio,data/portfolio_weights_mcap.csv,列 weight,只用于核对原文数字的来历
+13F weight：LITE+CBRS,0.019222,ratio,data/portfolio_weights.csv,列 weight,
+13F weight_marked_now：LITE+CBRS,0.021395,ratio,data/portfolio_weights.csv,列 weight_marked_now,
+13F pct_of_fund：LITE+CBRS,0.01203,ratio,data/portfolio_weights.csv,列 pct_of_fund,
+旧市值代理 weight：LITE+CBRS,0.011959,ratio,data/portfolio_weights_mcap.csv,列 weight,只用于核对原文数字的来历
+13F weight：GOOGL,0.007868,ratio,data/portfolio_weights.csv,列 weight,
+13F weight_marked_now：GOOGL,0.007961,ratio,data/portfolio_weights.csv,列 weight_marked_now,
+13F pct_of_fund：GOOGL,0.004924,ratio,data/portfolio_weights.csv,列 pct_of_fund,
+旧市值代理 weight：GOOGL,0.3,ratio,data/portfolio_weights_mcap.csv,列 weight,只用于核对原文数字的来历
+"Codex INTC stalled 每股值（WACC 10%, g 3%）",7.32,USD,CX/work/data/2026-09-27-intc-followup/valuation.json,results.stalled,终值占经营价值 100.1%
+"Codex INTC repair 每股值（WACC 10%, g 3%）",43.57,USD,CX/work/data/2026-09-27-intc-followup/valuation.json,results.repair,终值占经营价值 86.4%
+"Codex INTC strong 每股值（WACC 10%, g 3%）",86.79,USD,CX/work/data/2026-09-27-intc-followup/valuation.json,results.strong,终值占经营价值 86.9%
+"Codex INTC breakthrough 每股值（WACC 10%, g 3%）",148.4,USD,CX/work/data/2026-09-27-intc-followup/valuation.json,results.breakthrough,终值占经营价值 87.7%
+Codex INTC 终值占经营价值（非停滞情景，g=3%，WACC 8/10/12%）,82.9%–91.0%,ratio,CX/work/data/2026-09-27-intc-followup/valuation_sensitivity.json,9 个格点,"Codex 个案卡 L90 写""约 83%—90%"""
+Codex INTC 终值占经营价值（非停滞情景，全部敏感性格点）,82.1%–92.2%,ratio,CX/work/data/2026-09-27-intc-followup/valuation_sensitivity.json,27 个格点,停滞情景经营价值很小（约 51 亿美元），终值占比约 100%，不具可比性，单列
+Codex INTC 每股值区间（全部敏感性格点）,4.27–254.99,USD,CX/work/data/2026-09-27-intc-followup/valuation_sensitivity.json,36 个格点,不是置信区间
+Codex INTC repair 每股值 WACC 8/10/12%（g 3%）,65.02 / 43.57 / 31.81,USD,CX/work/data/2026-09-27-intc-followup/valuation_sensitivity.json,,
+Codex INTC strong 每股值 WACC 8/10/12%（g 3%）,128.70 / 86.79 / 63.82,USD,CX/work/data/2026-09-27-intc-followup/valuation_sensitivity.json,,
+Codex INTC breakthrough 每股值 WACC 8/10/12%（g 3%）,220.10 / 148.40 / 109.13,USD,CX/work/data/2026-09-27-intc-followup/valuation_sensitivity.json,,
+Codex INTC 反向估值：现价 123 所需 2032 FCFF（WACC 8/10/12%）,45.1 / 70.1 / 99.8,十亿美元,CX/work/data/2026-09-27-intc-followup/reverse_valuation.json,,强转型情景自身 2032 FCFF 47.4
+Codex INTC 经济股数（基本 + 全部托管股）,5.4281,十亿股,CX/work/data/2026-09-27-intc-followup/valuation.json,bridge,基本 5.285069511 + 托管 0.143；权证 0.241 单列；托管负债 15.6 不重复扣
+sha256 intc-q2-10q.txt,e6ebdd7da18fd9040b14fb94b9b699817117e32d024d6d86d90baebf1831efa4,sha256,CX/work/raw/2026-09-27-intc-followup/intc-q2-10q.txt,,mtime 2026-09-27 16:45 +08:00
+sha256 intc-offering-close.txt,05adbe7a9ef4d33cf29306003e4c3bc4aa9719587265c5c036ce6bc50b73a2d0,sha256,CX/work/raw/2026-09-27-intc-followup/intc-offering-close.txt,,mtime 2026-09-27 16:46 +08:00
+sha256 intc-fy2025.txt,cdfb69e0b8ecf796b0220ce688c2f6740babe7ac6263574e8302570bdea9b791,sha256,CX/work/raw/2026-09-27-intc-followup/intc-fy2025.txt,,mtime 2026-09-27 16:47 +08:00
+sha256 fundamentals_1.txt,acbda2eeb07997b77a9e274983b6aba1cabbf2f7220fd3566726c742680d71d8,sha256,CX/work/raw/fundamentals_1.txt,,mtime 2026-09-27 14:53 +08:00
+sha256 CBRS-10q.txt,7508cd04b1c3b9a646ac8bbd6947a66325e922d7f34df6c18587c51df2a4bf59,sha256,CX/work/raw/2026-09-27-intc-followup/CBRS-10q.txt,,mtime 2026-09-27 16:52 +08:00
+sha256 fundamentals_0.txt,74f26b7c813a7f8188819aff1d23efd84ec0a132c01ee893c1e0c3f146702916,sha256,CX/work/raw/fundamentals_0.txt,,mtime 2026-09-27 14:53 +08:00
+sha256 LITE-release.txt,8b236e1a47433dc2447eed4c77c318bc38f87a1fa317060616467106bfc1b81d,sha256,CX/work/raw/2026-09-27-intc-followup/LITE-release.txt,,mtime 2026-09-27 16:52 +08:00
+sha256 web-latest-primary-details.json,e64255358c39fa24df3b10aacc208b54a0b9cc0f70ac9afb39f182dd60e7e2fd,sha256,CX/work/raw/2026-09-27-intc-followup/web-latest-primary-details.json,,mtime 2026-09-27 17:00 +08:00
+sha256 valuation.json,e6885f3a87666a71c4630e9040d11949c8a17cfc0e608619ce35c2fdb738440b,sha256,CX/work/data/2026-09-27-intc-followup/valuation.json,,mtime 2026-09-27 17:04 +08:00
+sha256 valuation_sensitivity.json,f80b92e8c91f549773fa5848d7d13062afbf50b465d8f4944223f9bd17989d54,sha256,CX/work/data/2026-09-27-intc-followup/valuation_sensitivity.json,,mtime 2026-09-27 17:04 +08:00
+sha256 reverse_valuation.json,0da106a7df3adf0816918678d03a531221755bbda36cf3402fc99d7c5121f1f8,sha256,CX/work/data/2026-09-27-intc-followup/reverse_valuation.json,,mtime 2026-09-27 17:04 +08:00
+sha256 intc_case_20260927.py,5769c09e0c38aee2fd918947954224a62d71606286f863dc5948865c72b3fdee,sha256,CX/work/scripts/intc_case_20260927.py,,mtime 2026-09-27 17:02 +08:00
+sha256 INTC完整个案-估值与备兑补偿审计-2026-09-27.md,0589b1a3a8872b8cf2ba229fbeb349cc85ed7c279e37b6814c5ccfa6f7e335de,sha256,CX/outputs/INTC完整个案-估值与备兑补偿审计-2026-09-27.md,,mtime 2026-09-27 17:02 +08:00

@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>WDC Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic WDC</description>
+  <language>en</language>
+  <item>
+   <title>Stocks Settle Higher as Fed Rate Hike Concerns Ease</title>
+   <link>https://www.nasdaq.com/articles/stocks-settle-higher-fed-rate-hike-concerns-ease</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed up by +0.73% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up by +0.49%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.00%.  December E-mini S&amp;P futures (ESZ26 ) rose +0.73%, and December E-mini...
+    </description>
+   <pubDate>Sat, 03 Oct 2026 00:19:38 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-settle-higher-fed-rate-hike-concerns-ease?time=1790986778</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,AMAT,AAPL,AVGO,ADI,TXN,ASML,MSFT,NTAP,TSLA,IBM,STX,WDC,AMD,LRCX,GLOB,CTSH,SPY,DIA,ON,KLAC,NVDA,META,NKE,ACN,QQQ,EPAM,SOXX,MCHP,ARM,HPE,AMZN,SYNA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Rally as a Weak US Payroll Report Reduces Fed Rate Hike Chances</title>
+   <link>https://www.nasdaq.com/articles/stocks-rally-weak-us-payroll-report-reduces-fed-rate-hike-chances</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up by +1.05% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up by +0.814%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +1.35%.  December E-mini S&amp;P futures (ESZ26 ) are up +0.99%, and December E-mini...
+    </description>
+   <pubDate>Fri, 02 Oct 2026 23:05:36 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-rally-weak-us-payroll-report-reduces-fed-rate-hike-chances?time=1790982336</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,GOOGL,AMAT,AAPL,AVGO,ADI,GLXY,TXN,ABNB,COIN,ASML,MSFT,BMNR,TSLA,STX,WDC,AMD,LRCX,SPY,DIA,ON,KLAC,MARA,NVDA,META,NXPI,NKE,QQQ,IREN,INTC,SOXX,MCHP,RIOT,ARM,HOOD,AMZN,SYNA,MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Western Digital (WDC) Stock Sinks As Market Gains: Here's Why</title>
+   <link>https://www.nasdaq.com/articles/western-digital-wdc-stock-sinks-market-gains-heres-why</link>
+   <description>
+        Western Digital (WDC) concluded the recent trading session at $415.29, signifying a -10.22% move from its prior day's close.
+    </description>
+   <pubDate>Fri, 02 Oct 2026 20:50:04 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/western-digital-wdc-stock-sinks-market-gains-heres-why?time=1790974204</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>WDC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Climb as Weak US Economic News Eases Fed Rate Hike Concerns</title>
+   <link>https://www.nasdaq.com/articles/stocks-climb-weak-us-economic-news-eases-fed-rate-hike-concerns</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up by +0.90% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up by +0.54%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +1.23%.  December E-mini S&amp;P futures (ESZ26 ) are up +0.85%, and December E-mini...
+    </description>
+   <pubDate>Fri, 02 Oct 2026 20:18:14 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-climb-weak-us-economic-news-eases-fed-rate-hike-concerns?time=1790972294</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,GOOGL,AMAT,AAPL,AVGO,ADI,GLXY,TXN,ABNB,COIN,ASML,MSFT,BMNR,TSLA,QCOM,STX,WDC,AMD,LRCX,SPY,DIA,ON,KLAC,MARA,NVDA,META,NXPI,NKE,QQQ,IREN,INTC,SOXX,MCHP,RIOT,ARM,HPE,HOOD,AMZN,SYNA,MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Rebound as Bond Yields Fall from Multi-Decade Highs</title>
+   <link>https://www.nasdaq.com/articles/stocks-rebound-bond-yields-fall-multi-decade-highs</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed up by +0.19% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up by +0.04%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.31%.  December E-mini S&amp;P futures (ESZ26 ) rose +0.20%, and December E-mini...
+    </description>
+   <pubDate>Fri, 02 Oct 2026 18:58:09 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-rebound-bond-yields-fall-multi-decade-highs?time=1790967489</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AMAT,MPC,CTVA,SNDK,CVX,ADI,VICR,OXY,IBM,STX,WDC,LRCX,VLO,GLOB,CTSH,SPY,DIA,KLAC,NVDA,MKC,COP,MU,BKR,ACN,DIS,QQQ,APA,PSX,EPAM,SNPS,DVN,MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Nasdaq 100 Movers: STX, HONIV  </title>
+   <link>https://www.nasdaq.com/articles/nasdaq-100-movers-stx-honiv-0</link>
+   <description>
+        In early trading on Friday, shares of Honeywell International topped the list of the day's best performing components of the Nasdaq 100 index, trading up 7.5%.  Year to date, Honeywell International registers a 42.2% gain.
+
+And the worst performing Nasdaq 100 component thus far
+    </description>
+   <pubDate>Fri, 02 Oct 2026 17:59:43 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nasdaq-100-movers-stx-honiv-0?time=1790963983</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks</category>
+   <nasdaq:tickers>STX,STX,WDC,MSTR</nasdaq:tickers>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/cheaper-stocks-than-insiders/">10 Bargains You Can Buy Cheaper Than Insiders Did</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-stocks-below-book/">10 Stocks Crossing Below Book Value</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-oversold-stocks/">10 Oversold Stocks You Need To Know About</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>S&amp;P 500 Movers: STX, HONIV  </title>
+   <link>https://www.nasdaq.com/articles/sp-500-movers-stx-honiv-0</link>
+   <description>
+        In early trading on Friday, shares of Honeywell International topped the list of the day's best performing components of the S&amp;amp;P 500 index, trading up 7.5%.  Year to date, Honeywell International registers a 42.2% gain.
+
+And the worst performing S&amp;amp;P 500 component thus fa
+    </description>
+   <pubDate>Fri, 02 Oct 2026 17:56:56 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/sp-500-movers-stx-honiv-0?time=1790963816</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks</category>
+   <nasdaq:tickers>STX,STX,WDC,BE</nasdaq:tickers>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/cheaper-stocks-than-insiders/">10 Bargains You Can Buy Cheaper Than Insiders Did</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-stocks-below-book/">10 Stocks Crossing Below Book Value</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-oversold-stocks/">10 Oversold Stocks You Need To Know About</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Why Western Digital Stock Just Crashed</title>
+   <link>https://www.nasdaq.com/articles/why-western-digital-stock-just-crashed</link>
+   <description>
+        Key PointsToshiba has 17% market share in hard disk drives. Western Digital has 40%-plus.
+    </description>
+   <pubDate>Fri, 02 Oct 2026 17:45:56 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/why-western-digital-stock-just-crashed?time=1790963156</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>WDC,WDC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Western Digital (WDC) Exceeds Market Returns: Some Facts to Consider</title>
+   <link>https://www.nasdaq.com/articles/western-digital-wdc-exceeds-market-returns-some-facts-consider</link>
+   <description>
+        In the most recent trading session, Western Digital (WDC) closed at $462.56, indicating a +1.78% shift from the previous trading day.
+    </description>
+   <pubDate>Thu, 01 Oct 2026 21:00:07 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/western-digital-wdc-exceeds-market-returns-some-facts-consider?time=1790888407</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>WDC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>3 Stocks With Accelerating Earnings Poised to Soar in October </title>
+   <link>https://www.nasdaq.com/articles/3-stocks-accelerating-earnings-poised-soar-october</link>
+   <description>
+        Western Digital, PACCAR and Sprout Social show accelerating earnings growth, a trend that can precede stock price gains and signal stronger momentum. 
+    </description>
+   <pubDate>Thu, 01 Oct 2026 18:00:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/3-stocks-accelerating-earnings-poised-soar-october?time=1790877600</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>WDC,PCAR,SPT</nasdaq:tickers>
+  </item>
+  <item>
+   <title>SMCI or WDC: Which Is the Better Value Stock Right Now?</title>
+   <link>https://www.nasdaq.com/articles/smci-or-wdc-which-better-value-stock-right-now</link>
+   <description>
+        SMCI vs. WDC: Which Stock Is the Better Value Option?
+    </description>
+   <pubDate>Thu, 01 Oct 2026 14:40:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/smci-or-wdc-which-better-value-stock-right-now?time=1790865602</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>SMCI,WDC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Why Western Digital (WDC) is a Top Growth Stock for the Long-Term</title>
+   <link>https://www.nasdaq.com/articles/why-western-digital-wdc-top-growth-stock-long-term</link>
+   <description>
+        The Zacks Style Scores offers investors a way to easily find top-rated stocks based on their investing style. Here's why you should take advantage.
+    </description>
+   <pubDate>Thu, 01 Oct 2026 12:45:04 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/why-western-digital-wdc-top-growth-stock-long-term?time=1790858704</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>WDC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>SMCI vs. WDC: Which Stock Is the Better Value Option?</title>
+   <link>https://www.nasdaq.com/articles/smci-vs-wdc-which-stock-better-value-option</link>
+   <description>
+        SMCI vs. WDC: Which Stock Is the Better Value Option?
+    </description>
+   <pubDate>Wed, 30 Sep 2026 14:40:03 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/smci-vs-wdc-which-stock-better-value-option?time=1790779203</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>SMCI,WDC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Western Digital Corporation (WDC) is Attracting Investor Attention: Here is What You Should Know  </title>
+   <link>https://www.nasdaq.com/articles/western-digital-corporation-wdc-attracting-investor-attention-here-what-you-should-know</link>
+   <description>
+        Zacks.com users have recently been watching Western Digital (WDC) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.
+    </description>
+   <pubDate>Wed, 30 Sep 2026 12:00:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/western-digital-corporation-wdc-attracting-investor-attention-here-what-you-should-know?time=1790769602</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>WDC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Capital Group Global Growth Equity ETF Experiences Big Outflow</title>
+   <link>https://www.nasdaq.com/articles/capital-group-global-growth-equity-etf-experiences-big-outflow</link>
+   <description>
+        Looking today at week-over-week shares outstanding changes among the universe of ETFs covered at ETF Channel, one standout is the Capital Group Global Growth Equity ETF (Symbol: CGGO) where we have detected an approximate $522.4 million dollar outflow -- that's a 4.2% decrease
+    </description>
+   <pubDate>Tue, 29 Sep 2026 15:57:22 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/capital-group-global-growth-equity-etf-experiences-big-outflow?time=1790697442</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,ETFs</category>
+   <nasdaq:tickers>CGGO,CGGO,WDC,VRTX,SWKS</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.marketnewsvideo.com/symbol/cggo/">CGGO Videos</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.holdingschannel.com/funds/holding-cggo/">Funds Holding CGGO</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.dividendchannel.com/dividend-calculator/">Dividend Calculator</nasdaq:partnerlink>
+  </item>
+ </channel>
+</rss>

@@ -1,0 +1,64 @@
+ticker,key,value,source
+ENTG,price,135.99,snapshot.csv（11-27 期权链 underlying_price）
+ENTG,shares_ifc,153600000.0,snapshot.csv（稀释、转股口径）
+ENTG,mktcap_ifc,20888064000.0,snapshot.csv
+ENTG,ev_ifc,23792164000.0,snapshot.csv
+ENTG,net_claims,2904100000.0,ev_ifc − mktcap_ifc（2026-09-26 净债务等）
+ENTG,debt,3260600000.0,snapshot.csv
+ENTG,rf_10y,0.0493599987030029,research/cc14/sell/valuation/reverse_dcf.csv r_10y（^TNX 2026-11-27）
+ENTG,fy2025_rev,3196600000.0,fundamentals_long.csv 四个季度之和
+ENTG,ytd_revenue,2700800000.0,fundamentals_long.csv 2026-01-01 至 2026-09-26 实际累计营收
+ENTG,remaining_fy_fraction,0.26301369863013696,实际最新季末至财年末 ÷ 本财年天数
+ENTG,first_cashflow_mid_years,0.13141683778234087,剩余期间中点相对最新季末的年数
+ENTG,fy26_rev_consensus,3742927920.0,一致预期 0y；data/cc14/valuation/raw/yf/20261127T234622Z/ENTG_revenue_estimate.csv（12 家；实际值为0）
+ENTG,fy27_rev_consensus_low,3969000000.0,同上 +1y low
+ENTG,fy27_rev_consensus_avg,4304798860.0,同上 +1y avg（13 家）
+ENTG,fy27_rev_consensus_high,4533000000.0,同上 +1y high
+ENTG,eps_fy26_consensus,4.37801,data/cc14/valuation/raw/yf/20261127T234622Z/ENTG_earnings_estimate.csv 0y avg（非 GAAP）
+ENTG,eps_fy27_consensus,5.67732,同上 +1y avg
+ENTG,m_run_latest_q,0.30834244804613703,2026-09-26 单季（营业利润 + 折旧 + 无形资产摊销）÷ 营收；股权激励视为费用
+ENTG,m_ttm,0.2786336425795103,TTM 同口径
+ENTG,m_median_2017_2025,0.2645310642557718,2017 至 2025 财年中位数
+ENTG,m_peak_2017_2025,0.3001161863557808,2017 至 2025 财年最高（2021）
+ENTG,m_stated,0.314,2022 年并购 CMC 备考调整后 EBITDA 率（含 7500 万美元年化成本协同；公司口径不加回股权激励）
+ENTG,m_guide,0.3095,2026-10-29 发布的下一季调整后 EBITDA 率指引中值（公司口径，不含重组费用）
+ENTG,dep_m,0.044871412182886906,折旧 ÷ 营收，2017 至 2025 中位数
+ENTG,capex_m,0.09162061914147375,资本开支 ÷ 营收，2017 至 2025 中位数
+ENTG,capex_T,0.052018264820849966,折旧率 × (1 + g_T)^(10/2)，此处为 g_T = 3% 的值；终值增长取其他值时随之重算
+ENTG,tax,0.15,有效税率 2023 -4.9%、2024 8.8%、2025 7.1% 的中位数，低于 15% 取 15%
+ENTG,kd_pre_tax,0.05577033606627531,"利息费用 2026-01-01 至 2026-09-26 142.9 百万美元年化，除以 2025-12-31 与 2026-09-26 长期债务均值 3,479 百万美元"
+ENTG,nwc_ratio,0.2813463259421299,(应收 625 + 存货 769 − 应付 262) 百万美元 ÷ (最近单季营收 × 4)，SEC companyfacts 2026-09-26
+ENTG,drawdown_2028_bear,-0.0379346335146733,本股 2010 年以来营收下滑年份的中位跌幅：2012 -4.5%、2013 -3.1%、2024 -8.0%、2025 -1.4%
+ENTG,tau_years,0.1697467488021903,2026-09-26 至 2026-11-27 的年数（EV 按 WACC 滚动）
+ENTG,entg_latest_ebitda_company_minus_mine,-6378600.0,2026-09-26 公司口径调整后 EBITDA（30.2% × 当季营收）减本口径；对照 2026-01-01 至 2026-09-26 股权激励季均 18.3 百万美元
+FORM,price,74.39,snapshot.csv（11-27 期权链 underlying_price）
+FORM,shares_ifc,79563115.0,snapshot.csv（稀释、转股口径）
+FORM,mktcap_ifc,5918700124.85,snapshot.csv
+FORM,ev_ifc,5534646124.85,snapshot.csv
+FORM,net_claims,-384054000.0,ev_ifc − mktcap_ifc（2026-09-26 净债务等）
+FORM,debt,11358000.0,snapshot.csv
+FORM,rf_10y,0.0493599987030029,research/cc14/sell/valuation/reverse_dcf.csv r_10y（^TNX 2026-11-27）
+FORM,fy2025_rev,784993000.0,fundamentals_long.csv 四个季度之和
+FORM,ytd_revenue,764933000.0,fundamentals_long.csv 2025-12-28 至 2026-09-26 实际累计营收
+FORM,remaining_fy_fraction,0.25,实际最新季末至财年末 ÷ 本财年天数
+FORM,first_cashflow_mid_years,0.12457221081451061,剩余期间中点相对最新季末的年数
+FORM,fy26_rev_consensus,1050644350.0,一致预期 0y；data/cc14/valuation/raw/yf/20261127T234622Z/FORM_revenue_estimate.csv（11 家；实际值为0）
+FORM,fy27_rev_consensus_low,1206000000.0,同上 +1y low
+FORM,fy27_rev_consensus_avg,1309767110.0,同上 +1y avg（11 家）
+FORM,fy27_rev_consensus_high,1390000000.0,同上 +1y high
+FORM,eps_fy26_consensus,3.38631,data/cc14/valuation/raw/yf/20261127T234622Z/FORM_earnings_estimate.csv 0y avg（非 GAAP）
+FORM,eps_fy27_consensus,4.29449,同上 +1y avg
+FORM,m_run_latest_q,0.3239671071157417,2026-09-26 单季（营业利润 + 折旧 + 无形资产摊销）÷ 营收；股权激励视为费用
+FORM,m_ttm,0.22291591844064254,TTM 同口径
+FORM,m_median_2017_2025,0.16034736642101977,2017 至 2025 财年中位数
+FORM,m_peak_2017_2025,0.19161305500511233,2017 至 2025 财年最高（2023）
+FORM,m_stated,,2026-05-11 分析师日更新的目标模型数字无法取得（未向 SEC 申报；IR 网站不可达）；2022 年旧模型已被 2026 Q1 超过
+FORM,m_guide,0.303451898245614,2026-10-28 下一季指引隐含：营收 285 百万美元 × GAAP 毛利率 52.3%，营业费用与折旧摊销持平于 2026-09-26 季度
+FORM,dep_m,0.033484306342685344,折旧 ÷ 营收，2017 至 2025 中位数
+FORM,capex_m,0.08054168300615902,资本开支 ÷ 营收，2017 至 2025 中位数
+FORM,capex_T,0.038817488238994176,折旧率 × (1 + g_T)^(10/2)，此处为 g_T = 3% 的值；终值增长取其他值时随之重算
+FORM,tax,0.15,有效税率 2023 7.7%、2024 12.3%、2025 18.7% 的中位数，低于 15% 取 15%
+FORM,kd_pre_tax,0.042676933158584535,2025-12-27 完整财年利息费用除以同年末长期债务（最新季缺利息标签）
+FORM,nwc_ratio,0.18436304790284694,(应收 153 + 存货 130 − 应付 75) 百万美元 ÷ (最近单季营收 × 4)，SEC companyfacts 2026-09-26
+FORM,drawdown_2028_bear,-0.06812538553352238,本股 2010 年以来营收下滑年份的中位跌幅：2011 -10.2%、2018 -3.4%、2022 -2.8%、2023 -11.3%
+FORM,tau_years,0.1697467488021903,2026-09-26 至 2026-11-27 的年数（EV 按 WACC 滚动）

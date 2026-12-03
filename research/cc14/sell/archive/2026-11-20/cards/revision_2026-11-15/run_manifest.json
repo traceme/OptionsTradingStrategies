@@ -1,0 +1,36 @@
+{
+  "asof": "2026-11-13",
+  "revision": "2026-11-15",
+  "inputs": {
+    "research/valuation/six_review_2026-11-14/summary.csv": "ffca553cb440ebacbc6b310e33783874bf1521b753054788524ea35b6cdc226a",
+    "research/valuation/six_review_2026-11-14/manifest.json": "0ed04af46c0c41bcd630aa7cd409588e37c6c9aa0e1de2b8a36ed178d699fb46",
+    "research/cc14/sell/user_band/user_band.csv": "f46e529e6cd15786869def5dc9754b4e25e118f03b97698db7e938ab1f474bf6",
+    "research/cc14/sell/plan/management.csv": "ca9cb156e1946c9a3c863a9cd3b94bed55510f2f979521560af02d5596606fd0",
+    "data/cc14/refresh/2026-11-13/positions.csv": "de5d5ede47fa5be8ccc073633227b3a2039951271066beed5daa424e089610ed",
+    "data/cc14/refresh/2026-11-13/event_calendar.csv": "ddb2e286715329ca8634dd80e5b6df2bc12ae3f24c63ca734ebe7e189a508109",
+    "research/cc14/sell/options/run_manifest.json": "589a1cc945284d1b8eb49e98097e577e0d29bd6395b1b02a01f8f2b4d41eda21",
+    "research/cc14/sell/options/surface_INTC.csv": "462d5854a44bd0f76a93e97946d2acdb977056222f39c52e5b95377a8fd56a20",
+    "research/cc14/sell/options/surface_BE.csv": "49db6927537770123e60236fb489319151d0582cc64532402acd0b608a806811",
+    "research/cc14/sell/options/surface_TEM.csv": "2b63bfa595839137da60385405c7f35271e7e97f3071b7a90929e74a651d980c",
+    "data/cc14/chains/2026-11-13/INTC.parquet": "7dee631385ae10b0f3133874e821bcff5dae6e10fa37b5bbf6c305a500004498",
+    "data/cc14/chains/2026-11-13/BE.parquet": "495187fc15427c276226a31fad0f0b336eaa2afe26003d84fce0f93713263f96",
+    "data/cc14/chains/2026-11-13/TEM.parquet": "b35e6a6cb05b9a0b1ab64fde9c9a9db60c15874ae53fe9e7acd6d55c52b4bdf4"
+  },
+  "code": {
+    "src/cc14/sell/revision_card.py": "b3cc4d891c55e0a845e8ad1fcae221b61b63a57be56ee81103ecd4275afe3468",
+    "src/cc14/sell/verify_revision_card.py": "2d6cb9afa115d9f9cd259c9dceeaefcc018ae3ebe8014f5d642f016e8f85efed",
+    "src/cc14/sell/plan.py": "8f986c65a1cb82670b3dce79eaaa0a52cc7ed7ce7d1f277fd88006043c151beb",
+    "src/cc14/sell/cards.py": "18cee180ce106636589f34603984df9c1d985f15d3d395234807d7a9508e9e21"
+  },
+  "outputs": {
+    "research/cc14/sell/cards/revision_2026-11-15/summary.csv": "8a4d2c301f1068fab5b819957e8d53dafba01268c58e0a0373c91627b00ebf30",
+    "research/cc14/sell/cards/revision_2026-11-15/contracts.csv": "62f55bac33ac4c6934ff20adfafc7ce996e7fd8c74238c6881e11b623cfdcf2e",
+    "research/cc14/sell/cards/revision_2026-11-15/layout_check.json": "8e8fc3e9f5b7ee1e49a6160f49cab8bc9f0b3d9b21304ab523ccabbfd50520c9",
+    "research/cc14/sell/cards/revision_2026-11-15/other_valuations.csv": "4ca25f7a74b0154819c5bef0596b5ff7e60fbc10bb9adba6b57fe748fa64468b",
+    "research/cc14/sell/cards/revision_2026-11-15/README.md": "b0f65626274452ff46ba1ec7b37311da490313d063252617162bd8938d5791c8",
+    "research/cc14/sell/cards/revision_2026-11-15/display_rows.csv": "3637fe354ef329bccdacc743cf2426dd0151f0cbd710876354d97d8495259ae7",
+    "research/cc14/sell/cards/revision_2026-11-15/candidate_checks.csv": "05131653d4a21a03a8a2f65aa7cda5474bf11112185488facf6cd1307b4fb91c",
+    "research/cc14/sell/cards/cards_2026-11-13-r2.html": "50798c9ec8870989cb5714a5aac343431b848d2541e33ef1d9cd7e24314955d0",
+    "research/cc14/sell/cards/cards_2026-11-13-r2.png": "cfff9b8e8208e0f1d3f0b04fe972e9cd0030bef88eb24214c4994fe0adaa4bb7"
+  }
+}

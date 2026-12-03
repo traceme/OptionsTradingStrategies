@@ -1,0 +1,12 @@
+{
+ "schema": "cc14-sell-valuation-tnx/1",
+ "source": "Yahoo Finance 非官方接口，经 yfinance 库，代码 ^TNX（CBOE 10 年期美债收益率指数，单位为百分比）",
+ "yfinance_version": "1.2.0",
+ "http_client_note": "yfinance 库默认会话：yfinance 1.x 用 curl_cffi 以 Chrome 浏览器指纹（impersonate='chrome'）访问 Yahoo 非官方接口，本项目没有另设 User-Agent，与 src/cc14/data/fetch_prices.py、src/cc14/sell/refresh.py 的既有用法相同；是否符合数据源规定待法务确认",
+ "retrieved_at_utc": "2026-11-14T00:10:40+00:00",
+ "finished_at_utc": "2026-11-14T00:10:42+00:00",
+ "files": {
+  "TNX.csv": "b17240462ca2f8727032433d0dc1ab3cd1e81ab1e800d8bd635834eca8405334"
+ },
+ "complete": true
+}

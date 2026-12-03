@@ -1,0 +1,1261 @@
+{
+ "mode": 1,
+ "title": "MU 2026-10-23 K1400 call（决策日 2026-09-25）",
+ "ticker": "MU",
+ "contract": "2026-10-23 K1400",
+ "S": 1082.280029,
+ "K": 1400.0,
+ "dte": 28,
+ "T": 0.07671232876712329,
+ "r": 0.04147901649369725,
+ "bid": 7.85,
+ "ask": 9.05,
+ "mu_base": 0.14147901649369726,
+ "base_key": "mu1",
+ "delta": 0.0,
+ "delta_status": "已校准",
+ "delta_B": 0.0,
+ "tier": "A",
+ "coverage": 0.2,
+ "coverage_used": 0.2,
+ "shares": 42749,
+ "n_contracts": 85,
+ "tick_class": "penny",
+ "sigma": 0.5210643249984034,
+ "sigma_method": "P",
+ "cross": true,
+ "user_valuation": "合理",
+ "params": [
+  {
+   "sym": "t",
+   "meaning": "决策日（收盘）",
+   "value": "2026-09-25",
+   "source": "common.ASOF；期权链与 σ_P 都是这一天的",
+   "effect": "—"
+  },
+  {
+   "sym": "S",
+   "meaning": "标的现价（未复权收盘）",
+   "value": "1,082.2800",
+   "source": "data/cc14/prices_daily.csv 的 close_raw（§1 v0.3）；链文件 underlying_price 1085.02 只作核对",
+   "effect": "S 越高，call 越接近价内，要赔的越多；S × 1.01（卖价不变） → E[X] -0.8564 美元/股（不利于卖出）"
+  },
+  {
+   "sym": "K",
+   "meaning": "行权价",
+   "value": "1400",
+   "source": "命令行 --strike，须在链上存在",
+   "effect": "K 越高越价外：赔付少，但同一卖价下权利金也少；K + 1%（卖价不变） → E[X] +0.7071 美元/股（有利于卖出）"
+  },
+  {
+   "sym": "e / DTE",
+   "meaning": "到期日 / 日历天数",
+   "value": "2026-10-23 / 28 天",
+   "source": "命令行 --expiry",
+   "effect": "期限越长，权利金越多，但波动与漂移成本也越大"
+  },
+  {
+   "sym": "T",
+   "meaning": "日历年期 (e − t)/365，用于贴现与漂移",
+   "value": "0.076712",
+   "source": "core.year_frac",
+   "effect": "—"
+  },
+  {
+   "sym": "N",
+   "meaning": "(t, e] 内交易时段数",
+   "value": "20",
+   "source": "data/cc14/trading_calendar.csv（NYSE 日历）",
+   "effect": "N +1 个交易日 → E[X] -0.5148 美元/股（不利于卖出）"
+  },
+  {
+   "sym": "n_ex",
+   "meaning": "被剔除的财报日个数（由 J 承担）",
+   "value": "2",
+   "source": "§5：{d, d+1} ∩ (t, e]",
+   "effect": "—"
+  },
+  {
+   "sym": "b / a / m",
+   "meaning": "bid / ask / mid",
+   "value": "7.85 / 9.05 / 8.450",
+   "source": "data/options/chains/MU_2026-09-27.parquet（cboe，2026-09-27 04:41:58）",
+   "effect": "卖价按 bid 计（§7）；ask 只影响价差过滤与摩擦项的拆分，不影响 E[X]；卖价 +0.01 美元 → E[X] +0.0100 美元/股（有利于卖出）"
+  },
+  {
+   "sym": "IV_mkt",
+   "meaning": "链上隐含波动（只作对照）",
+   "value": "66.33%",
+   "source": "期权链 implied_volatility 列",
+   "effect": "不进入模型；与 σ_M、σ_P 对照判断期权贵贱"
+  },
+  {
+   "sym": "y_b",
+   "meaning": "年化 bid 收益率 b/S·365/DTE",
+   "value": "9.46%",
+   "source": "由 b、S、DTE 算出（§7 其他）：7.85 / 1,082.28 × 365 / 28",
+   "effect": "不进入 E[X]，也不决定\"更划算\"；§9.2 用户规则在更划算的合约里按它取最高者（0.01 个百分点内并列取 P(被行权) 低者）"
+  },
+  {
+   "sym": "Δ_chain",
+   "meaning": "链上 delta（报价方模型值）",
+   "value": "0.0994",
+   "source": "data/options/chains/MU_2026-09-27.parquet 的 delta 列",
+   "effect": "不进入模型，只作对照：可与本模型的 P(被行权) 和底价表的 Δ_M 对照"
+  },
+  {
+   "sym": "OI / vol",
+   "meaning": "未平仓量 / 前一交易日成交量（张）",
+   "value": "294 / 73",
+   "source": "data/options/chains/MU_2026-09-27.parquet 的 open_interest、volume 列",
+   "effect": "只进入过滤与容量（OI > 0；容量 = min(OI/5, 3×成交量, 5 日分批)），不改变每股 E[X]"
+  },
+  {
+   "sym": "f",
+   "meaning": "期权费用（美元/股）",
+   "value": "0.010",
+   "source": "约定 §1",
+   "effect": "f +0.01 美元 → E[X] -0.0100 美元/股（不利于卖出）"
+  },
+  {
+   "sym": "c_R1",
+   "meaning": "被行权后买回股票的成本（美元/股）",
+   "value": "0.1132",
+   "source": "0.005 + 0.0001·S（§1、§7）",
+   "effect": "c_R1 +0.01 美元 → E[X] -0.0005 美元/股（不利于卖出）"
+  },
+  {
+   "sym": "r",
+   "meaning": "无风险利率（连续复利）",
+   "value": "4.148%",
+   "source": "^IRX 2026-09-25 贴现率 4.070% → 连续复利（data/aux/dtb3_daily.csv）",
+   "effect": "μ0 = r、μ1 = r + clip(β)·5%、μ2 随 μ1 平移：r 升高时权利金多计利息，同时预期漂移（μ_base）同幅上升；r +25 bp（μ_base 随之 +25 bp） → E[X] -0.0140 美元/股（不利于卖出）；μ 固定时 r +25 bp（次要） → E[X] +0.0015 美元/股（有利于卖出）"
+  },
+  {
+   "sym": "β",
+   "meaning": "周 β（截到 [0.8, 2.0] 后进入 μ1）",
+   "value": "2.519（截断后 2.00）",
+   "source": "本股 104 周（W-FRI）对数收益对 SPY 的 OLS 斜率（最近 104 周）",
+   "effect": "β 越大，μ1 越高，卖 call 越吃亏；β +0.1（截断后 μ_base 变 0.00%） → E[X] +0.0000 美元/股（几乎不变）"
+  },
+  {
+   "sym": "μ0",
+   "meaning": "μ0 = r（无超额收益观点）",
+   "value": "4.15%",
+   "source": "= r",
+   "effect": "μ 越高 E[X] 越低（见 μ_base 行）"
+  },
+  {
+   "sym": "μ1",
+   "meaning": "μ1 = r + β·5%（CAPM）",
+   "value": "14.15%",
+   "source": "r + clip(β)·5%（§6）",
+   "effect": "决策基准（用 μ1）；μ 越高 E[X] 越低（见 μ_base 行）"
+  },
+  {
+   "sym": "μ2",
+   "meaning": "μ2（估值回归，g 15%，H 1 年）",
+   "value": "14.15%",
+   "source": "= μ1（用户判定合理）",
+   "effect": "μ 越高 E[X] 越低（见 μ_base 行）"
+  },
+  {
+   "sym": "μ3",
+   "meaning": "μ3（估值回归，g 15%，H 2 个月）",
+   "value": "14.15%",
+   "source": "= μ1（用户判定合理）",
+   "effect": "μ 越高 E[X] 越低（见 μ_base 行）"
+  },
+  {
+   "sym": "μ4",
+   "meaning": "μ4（过去 252 日动量，算术化）",
+   "value": "223.22%",
+   "source": "过去 252 日年化对数收益 190.26% + ½σ̂²（σ̂ 81.19%），复权收盘",
+   "effect": "μ 越高 E[X] 越低（见 μ_base 行）"
+  },
+  {
+   "sym": "μ_base",
+   "meaning": "决策所用漂移",
+   "value": "14.15%（μ1）",
+   "source": "§6.3：INTC NBIS LITE CBRS 用 μ2，其余用 μ1",
+   "effect": "μ_base +1 个百分点 → E[X] -0.0623 美元/股（不利于卖出）"
+  },
+  {
+   "sym": "σ",
+   "meaning": "模型 A 扩散波动（P，21 日预测）",
+   "value": "52.11%",
+   "source": "research/cc14/vol/sigma_current.csv 的 sigma_P_h21（N − n_ex = 18 → ξ 网格 h = 20，h ≤ 30 用 21 日，否则 42 日；§8 选定方法 F5）",
+   "effect": "σ 越高，call 期望赔付越大；σ +1 个百分点 → E[X] -0.3576 美元/股（不利于卖出）"
+  },
+  {
+   "sym": "σ_B",
+   "meaning": "模型 B 与 R_pool 所用 σ（一律用最佳纯价格方法）",
+   "value": "52.11%",
+   "source": "research/cc14/vol/sigma_current.csv 的 sigma_P_pure_h21（§4、§8；最佳纯价格方法 F5）",
+   "effect": "只影响模型 B（稳健判断）与压力涨幅 R_pool"
+  },
+  {
+   "sym": "V",
+   "meaning": "扩散方差 σ²(N − n_ex)/252",
+   "value": "0.019393",
+   "source": "§3",
+   "effect": "—"
+  },
+  {
+   "sym": "J",
+   "meaning": "财报跳空（共同形状 × 名字尺度）",
+   "value": "跨财报：尺度 s = 0.0829，节点 872 个，归一后 sd 0.0817，c_J = 0.00334",
+   "source": "src/cc14/model/jumps.py（与 research/cc14/jumps/jump_nodes_current.csv 同源）；本股事件 34 次，s_own 0.0831、s_pool 0.0824（全池 sd 中位数（28 只，事件 ≥ 4）），k = 8 收缩；下一次财报 2026-09-30（AMC，已确认），两日窗 d = 2026-09-30、d+1 = 2026-10-01",
+   "effect": "跳空尺度 s × 1.1 → E[X] -0.6916 美元/股（不利于卖出）；不计财报跳空（J = 0，n_ex 不变） → E[X] +2.8860 美元/股（有利于卖出）"
+  },
+  {
+   "sym": "ξ",
+   "meaning": "模型 B 的标准化经验收益样本",
+   "value": "h = 20，51,332 个观测，加权均值 -0.020、方差 0.931",
+   "source": "data/cc14/model/xi_pool.parquet（名字等权权重 w）",
+   "effect": "ξ 尾部越厚，模型 B 的赔付越大"
+  },
+  {
+   "sym": "D, t_ex",
+   "meaning": "(t, e] 内的股息",
+   "value": "2026-10-12 除息 0.15 USD（estimated）",
+   "source": "data/cc14/dividends.csv（estimated 为估计值）",
+   "effect": "股息降低远期，赔付减少；但价内时有提前行权风险（§11.6）；窗口内股息 +0.01 美元/次 → E[X] +0.0007 美元/股（有利于卖出）"
+  },
+  {
+   "sym": "κ",
+   "meaning": "次日开盘回补的开盘跳空修正 ln E[e^ε]",
+   "value": "0.001524",
+   "source": "2018 起 ln(O_t/C_{t−1})",
+   "effect": "只影响 R1-open 口径的 E[X]"
+  },
+  {
+   "sym": "tick",
+   "meaning": "最小变动价位类别",
+   "value": "penny（bid 处 0.05）",
+   "source": "research/cc14/facts/tick_classes.csv（Cboe penny 清单）",
+   "effect": "决定底价、限价的取整"
+  },
+  {
+   "sym": "n_sh",
+   "meaning": "持股数",
+   "value": "42,749",
+   "source": "13F（2026-06-30），data/cc14/positions.csv",
+   "effect": "决定张数与压力损失的规模"
+  },
+  {
+   "sym": "覆盖 / 张数",
+   "meaning": "覆盖比例与张数 floor(n_sh × 覆盖 / 100)",
+   "value": "20% / 85 张",
+   "source": "命令行 --coverage（§10：30% 须四条同时满足，否则 20%）",
+   "effect": "张数越多，E[X] 与压力损失同比放大"
+  },
+  {
+   "sym": "δ",
+   "meaning": "赢家诅咒修正（§9.1 更划算门槛，占 S；模型 A 用 σ 口径 P 的 δ）",
+   "value": "0.00000（已校准）",
+   "source": "research/cc14/backtest/calibration/delta.json 的 delta_for_decisions（σ 口径 F5；§13.4(e)：μ = ĝ 校准下预测 E[X] > 0 组的平均高估量；原始值 -0.00168（95% CI [-0.01186, 0.01241]），下限 0 后 δ = 0.00000（95% CI [0.00000, 0.01241]））",
+   "effect": "δ 越大越难判定\"更划算\""
+  },
+  {
+   "sym": "δ_B",
+   "meaning": "模型 B 的更划算门槛（模型 B 一律用 σ_P，故用决策 δ）",
+   "value": "0.00000（已校准）",
+   "source": "research/cc14/backtest/calibration/delta.json 的 delta_for_decisions（σ 口径 F5；§13.4(e)：μ = ĝ 校准下预测 E[X] > 0 组的平均高估量；原始值 -0.00168（95% CI [-0.01186, 0.01241]），下限 0 后 δ = 0.00000（95% CI [0.00000, 0.01241]））",
+   "effect": "只影响\"稳健\"（模型 B）判断"
+  },
+  {
+   "sym": "D11 / 预算",
+   "meaning": "组合压力限额与分配到本名的预算",
+   "value": "25 bp → 636,736 美元",
+   "source": "§12：预算 = D11 × 13F 总市值 × 本名市值 ÷ A、B 层市值合计（296,161,399 美元，research/cc14/screen/inputs.csv 的 tier（持仓 283.8 bp））",
+   "effect": "预算越大，越容易通过压力检验"
+  },
+  {
+   "sym": "R_stress",
+   "meaning": "压力涨幅 max(R_own, R_pool)",
+   "value": "0.6470（R_own 0.6470、R_pool 0.4110）",
+   "source": "R_own：本股 2018 年起最大 20 日对数涨幅；R_pool：模型 B 在 μ = 0 下 ln(S_T/S) 的 99.5% 分位（§12）",
+   "effect": "越大，压力损失越大"
+  },
+  {
+   "sym": "过去涨幅",
+   "meaning": "过去 21 / 42 / 252 日实际涨幅（年化对数）",
+   "value": "15.33%（171.18%）/ 31.90%（166.12%）/ 569.27%（190.10%）",
+   "source": "拆股调整收盘",
+   "effect": "与 μ* 对照"
+  }
+ ],
+ "scenarios": [
+  {
+   "key": "mu0",
+   "label": "μ0 = r（无超额收益观点）",
+   "mu": 0.04147901649369725,
+   "A_ex": 2.927519465735794,
+   "A_ex_pct": 0.270495563744325,
+   "A_ex_ann": 3.5261028845242364,
+   "B_ex": 3.140418711776289,
+   "B_ex_pct": 0.29016692793250176,
+   "B_ex_ann": 3.7825331676915406,
+   "is_base": false
+  },
+  {
+   "key": "mu1",
+   "label": "μ1 = r + β·5%（CAPM）",
+   "mu": 0.14147901649369726,
+   "A_ex": 2.3371538523168556,
+   "A_ex_pct": 0.21594724005730087,
+   "A_ex_ann": 2.815026522175529,
+   "B_ex": 2.663773787847657,
+   "B_ex_pct": 0.24612611491213765,
+   "B_ex_ann": 3.2084297122475087,
+   "is_base": true
+  },
+  {
+   "key": "mu2",
+   "label": "μ2（估值回归，g 15%，H 1 年）",
+   "mu": 0.14147901649369726,
+   "A_ex": 2.3371538523168556,
+   "A_ex_pct": 0.21594724005730087,
+   "A_ex_ann": 2.815026522175529,
+   "B_ex": 2.663773787847657,
+   "B_ex_pct": 0.24612611491213765,
+   "B_ex_ann": 3.2084297122475087,
+   "is_base": false
+  },
+  {
+   "key": "mu3",
+   "label": "μ3（估值回归，g 15%，H 2 个月）",
+   "mu": 0.14147901649369726,
+   "A_ex": 2.3371538523168556,
+   "A_ex_pct": 0.21594724005730087,
+   "A_ex_ann": 2.815026522175529,
+   "B_ex": 2.663773787847657,
+   "B_ex_pct": 0.24612611491213765,
+   "B_ex_ann": 3.2084297122475087,
+   "is_base": false
+  },
+  {
+   "key": "mu4",
+   "label": "μ4（过去 252 日动量，算术化）",
+   "mu": 2.232232293659533,
+   "A_ex": -32.5995351287205,
+   "A_ex_pct": -3.0121164814287167,
+   "A_ex_ann": -39.265089847195775,
+   "B_ex": -28.138439660403943,
+   "B_ex_pct": -2.5999222850303507,
+   "B_ex_ann": -33.89184407271707,
+   "is_base": false
+  }
+ ],
+ "flat": {
+  "contract": "2026-10-23 K1400",
+  "ticker": "MU",
+  "expiry": "2026-10-23",
+  "strike": 1400.0,
+  "bid": 7.85,
+  "ask": 9.05,
+  "volume": 73.0,
+  "open_interest": 294.0,
+  "implied_volatility": 0.6633,
+  "delta": 0.0994,
+  "dte": 28,
+  "T": 0.07671232876712329,
+  "N": 20,
+  "n_ex": 2,
+  "cross": true,
+  "n_events": 1,
+  "event_unconfirmed": false,
+  "h_xi": 20,
+  "sigma_used": 0.5210643249984034,
+  "sigma_method": "P",
+  "jump_scale": 0.08293960281306112,
+  "mu_base": 0.14147901649369726,
+  "mu0": 0.04147901649369725,
+  "mu1": 0.14147901649369726,
+  "mu2": 0.14147901649369726,
+  "mu3": 0.14147901649369726,
+  "mu4": 2.232232293659533,
+  "p": 7.85,
+  "mid": 8.45,
+  "A_ex_mu0": 2.927519465735794,
+  "A_ex_pct_mu0": 0.270495563744325,
+  "A_ex_ann_mu0": 3.5261028845242364,
+  "A_ex_mu1": 2.3371538523168556,
+  "A_ex_pct_mu1": 0.21594724005730087,
+  "A_ex_ann_mu1": 2.815026522175529,
+  "A_ex_mu2": 2.3371538523168556,
+  "A_ex_pct_mu2": 0.21594724005730087,
+  "A_ex_ann_mu2": 2.815026522175529,
+  "A_ex_mu3": 2.3371538523168556,
+  "A_ex_pct_mu3": 0.21594724005730087,
+  "A_ex_ann_mu3": 2.815026522175529,
+  "A_ex_mu4": -32.5995351287205,
+  "A_ex_pct_mu4": -3.0121164814287167,
+  "A_ex_ann_mu4": -39.265089847195775,
+  "A_ex_base": 2.3371538523168556,
+  "A_ex_pct_base": 0.21594724005730087,
+  "A_ex_ann_base": 2.815026522175529,
+  "A_mu_star": 0.463730576639513,
+  "A_p_assign": 0.05369899344625195,
+  "A_p_loss": 0.05008518239565397,
+  "A_cvar5": -102.39324997600387,
+  "A_p_min": 5.520271039851748,
+  "A_sigma_star": 0.5808166037256354,
+  "A_friction": -0.6179924416254767,
+  "A_vol_premium": 3.5449494948806954,
+  "A_drift_cost": 0.5898032009383627,
+  "A_decomp_residual": 4.440892098500626e-16,
+  "A_sigma_M": 0.5840168634064831,
+  "A_ann_bid_yield": 0.09455072107115184,
+  "A_spread": 0.14201183431952677,
+  "A_ex_base_nojump": 5.223195234806676,
+  "A_J_contrib": -2.8860413824898203,
+  "A_ex_base_open": 2.2140351688247892,
+  "A_q95": 1407.9403805293937,
+  "A_g_star_1y": -0.3795936395750393,
+  "A_g_star_2m": -0.08652710762752043,
+  "A_p_min_delta": 0.07441403183047865,
+  "A_pmin_S094": 2.1214581006700106,
+  "A_pmin_S096": 2.9728563707162214,
+  "A_pmin_S098": 4.087649689894974,
+  "A_pmin_S100": 5.520271039851748,
+  "A_pmin_S102": 7.329143909275414,
+  "A_pmin_S104": 9.575416516659901,
+  "A_pmin_S106": 12.32147362493052,
+  "B_ex_mu0": 3.140418711776289,
+  "B_ex_pct_mu0": 0.29016692793250176,
+  "B_ex_ann_mu0": 3.7825331676915406,
+  "B_ex_mu1": 2.663773787847657,
+  "B_ex_pct_mu1": 0.24612611491213765,
+  "B_ex_ann_mu1": 3.2084297122475087,
+  "B_ex_mu2": 2.663773787847657,
+  "B_ex_pct_mu2": 0.24612611491213765,
+  "B_ex_ann_mu2": 3.2084297122475087,
+  "B_ex_mu3": 2.663773787847657,
+  "B_ex_pct_mu3": 0.24612611491213765,
+  "B_ex_ann_mu3": 3.2084297122475087,
+  "B_ex_mu4": -28.138439660403943,
+  "B_ex_pct_mu4": -2.5999222850303507,
+  "B_ex_ann_mu4": -33.89184407271707,
+  "B_ex_base": 2.663773787847657,
+  "B_ex_pct_base": 0.24612611491213765,
+  "B_ex_ann_base": 3.2084297122475087,
+  "B_mu_star": 0.570050489821678,
+  "B_p_assign": 0.04285726557875395,
+  "B_p_loss": 0.039894335781079315,
+  "B_cvar5": -96.15986823622823,
+  "B_p_min": 5.194688741530421,
+  "B_g_star_1y": -0.47000195946206036,
+  "B_g_star_2m": -0.11339933882880515,
+  "B_R_pool": 0.41098266822051543,
+  "B_q95": 1383.2842694975325,
+  "spread": 0.14201183431952677,
+  "pass_bid": true,
+  "pass_spread": true,
+  "pass_oi": true,
+  "pass_capacity": false,
+  "pass_all": false,
+  "cap_oi": 58,
+  "cap_vol": 219,
+  "cap_batch": 180,
+  "cap": 58,
+  "binding": "OI",
+  "n_capacity_test": 85,
+  "pass_capacity_30": false,
+  "ann_bid_yield": 0.09455072107115184,
+  "tick_class": "penny",
+  "tick": 0.05,
+  "delta_wc": 0.0,
+  "delta_wc_B": 0.0,
+  "favorable_A": true,
+  "favorable_B": true,
+  "robust": true,
+  "eligible": false,
+  "R_own": 0.6469862599876395,
+  "R_pool": 0.41098266822051543,
+  "hist_short": false,
+  "R_stress": 0.6469862599876395,
+  "stress_loss_per_contract": 65904.80313729972,
+  "stress_loss_n20_usd": 5601908.266670477,
+  "stress_loss_n20_bp": 34.36004632167361,
+  "budget_usd": 636736.0105557832,
+  "stress_pass_n20": false
+ },
+ "breakeven": {
+  "A_mu_star": 0.463730576639513,
+  "B_mu_star": 0.570050489821678,
+  "A_sigma_star": 0.5808166037256354,
+  "A_g_star_1y": -0.3795936395750393,
+  "A_g_star_2m": -0.08652710762752043,
+  "B_g_star_1y": -0.47000195946206036,
+  "B_g_star_2m": -0.11339933882880515,
+  "mu1": 0.14147901649369726,
+  "g_ref_label": "μ1",
+  "A_g_applicable": false,
+  "B_g_applicable": false,
+  "mu4": 2.232232293659533,
+  "past": {
+   "21": [
+    0.1533248095910109,
+    1.7117869181542549
+   ],
+   "42": [
+    0.3190011221393092,
+    1.6612483469091635
+   ],
+   "252": [
+    5.692721428179767,
+    1.9010205818836832
+   ]
+  }
+ },
+ "decomp": {
+  "friction": -0.6179924416254767,
+  "vol_premium": 3.5449494948806954,
+  "drift_cost": 0.5898032009383627,
+  "ex": 2.3371538523168556,
+  "residual": 4.440892098500626e-16,
+  "C_r": 4.931980821863405,
+  "C_base": 5.521784022801768,
+  "P_base": 0.05369899344625195,
+  "sigma_M": 0.5840168634064831,
+  "text": [
+   "E[X] = 摩擦 -0.6180 + 波动溢价 +3.5449 − 漂移成本 +0.5898 = +2.3372 美元/股（三项之和与直接计算之差 4.4e-16）。",
+   "摩擦 -0.6180：按 bid 而不是 mid 成交少收的半个价差（计息到到期）、期权费用 f、以及被行权后买回股票的成本 c_R1 × P(被行权)。它只会让卖方吃亏，唯一的办法是成交价更靠近 mid。",
+   "波动溢价 +3.5449：市场 mid 计息到到期，减去模型在\"没有超额收益观点\"（μ = r）下预计要赔出的金额 C(r)。为正：按模型的波动与跳空预测，这张 call 卖贵了，卖方收到的是保险费。对照：模型波动 σ_M(K) = 58.40%（把 C(r) 反推成 Black 隐含波动），市场隐含波动 66.33%，扩散 σ_P = 52.11%。",
+   "漂移成本 +0.5898：股价预期涨得比无风险利率快（μ_base − r = 10.00%/年，期限 28 天），上涨时 call 要把超过 K 的部分赔出去，所以期望赔付从 C(r) 变成 C(μ_base)。看涨越多，这一项越大。",
+   "一句话：波动溢价足以覆盖摩擦与漂移成本，所以 E[X] > 0。"
+  ]
+ },
+ "risk": {
+  "A_p_assign": 0.05369899344625195,
+  "B_p_assign": 0.04285726557875395,
+  "A_p_loss": 0.05008518239565397,
+  "B_p_loss": 0.039894335781079315,
+  "A_cvar5": -102.39324997600387,
+  "B_cvar5": -96.15986823622823,
+  "A_q95": 1407.9403805293937,
+  "B_q95": 1383.2842694975325,
+  "A_J_contrib": -2.8860413824898203,
+  "A_ex_base_open": 2.2140351688247892,
+  "A_ex_base": 2.3371538523168556
+ },
+ "filters": {
+  "spread": 0.14201183431952677,
+  "pass_bid": true,
+  "pass_spread": true,
+  "pass_oi": true,
+  "pass_capacity": false,
+  "pass_all": false,
+  "cap_oi": 58,
+  "cap_vol": 219,
+  "cap_batch": 180,
+  "cap": 58,
+  "binding": "OI",
+  "pass_capacity_30": false
+ },
+ "pmin": [
+  {
+   "S_mult": 0.94,
+   "S_prime": 1017.3432272599999,
+   "p_min": 2.1214581006700106,
+   "p_min_tick_up": 2.13,
+   "delta_M": 0.034031862753836364
+  },
+  {
+   "S_mult": 0.96,
+   "S_prime": 1038.9888278399999,
+   "p_min": 2.9728563707162214,
+   "p_min_tick_up": 2.98,
+   "delta_M": 0.0450165623194298
+  },
+  {
+   "S_mult": 0.98,
+   "S_prime": 1060.63442842,
+   "p_min": 4.087649689894974,
+   "p_min_tick_up": 4.1,
+   "delta_M": 0.058407470398209316
+  },
+  {
+   "S_mult": 1.0,
+   "S_prime": 1082.280029,
+   "p_min": 5.520271039851748,
+   "p_min_tick_up": 5.55,
+   "delta_M": 0.07441403183047865
+  },
+  {
+   "S_mult": 1.02,
+   "S_prime": 1103.92562958,
+   "p_min": 7.329143909275414,
+   "p_min_tick_up": 7.35,
+   "delta_M": 0.09319333403905565
+  },
+  {
+   "S_mult": 1.04,
+   "S_prime": 1125.5712301600001,
+   "p_min": 9.575416516659901,
+   "p_min_tick_up": 9.6,
+   "delta_M": 0.11483832158487156
+  },
+  {
+   "S_mult": 1.06,
+   "S_prime": 1147.21683074,
+   "p_min": 12.32147362493052,
+   "p_min_tick_up": 12.35,
+   "delta_M": 0.1393691692880428
+  }
+ ],
+ "p_min_delta": 0.07441403183047865,
+ "bmax": {
+  "rows": [
+   0.8,
+   0.85,
+   0.9,
+   0.95,
+   1.0,
+   1.05,
+   1.1,
+   1.15,
+   1.2,
+   1.25,
+   1.3,
+   1.35,
+   1.4
+  ],
+  "cols_remaining_sessions": [
+   20,
+   15,
+   10,
+   5
+  ],
+  "col_dates": [
+   "2026-09-25",
+   "2026-10-02",
+   "2026-10-09",
+   "2026-10-16"
+  ],
+  "col_tau_days": [
+   28,
+   21,
+   14,
+   7
+  ],
+  "col_n_ex": [
+   2,
+   0,
+   0,
+   0
+  ],
+  "col_cross": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "h_hysteresis": 0.30000000000000027,
+  "table": [
+   [
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    0.03,
+    null,
+    null,
+    null
+   ],
+   [
+    0.69,
+    null,
+    null,
+    null
+   ],
+   [
+    2.19,
+    0.15,
+    null,
+    null
+   ],
+   [
+    5.15,
+    1.16,
+    null,
+    null
+   ],
+   [
+    10.55,
+    3.6,
+    0.93,
+    null
+   ],
+   [
+    19.2,
+    8.65,
+    3.5,
+    0.19
+   ],
+   [
+    32.1,
+    17.7,
+    9.4,
+    2.12
+   ],
+   [
+    49.9,
+    32.15,
+    20.65,
+    8.15
+   ],
+   [
+    73.05,
+    52.95,
+    38.95,
+    21.95
+   ],
+   [
+    101.55,
+    80.4,
+    65.35,
+    46.4
+   ],
+   [
+    135.15,
+    114.35,
+    99.55,
+    81.85
+   ],
+   [
+    173.35,
+    153.9,
+    140.5,
+    126.0
+   ]
+  ]
+ },
+ "stress": {
+  "R_own": 0.6469862599876395,
+  "R_pool": 0.41098266822051543,
+  "R_stress": 0.6469862599876395,
+  "R_source": "R_own",
+  "hist_short": false,
+  "n_hist_days": 2195,
+  "loss_per_contract": 65904.80313729972,
+  "n_contracts": 85,
+  "loss_usd": 5601908.266670477,
+  "loss_bp": 34.36004632167361,
+  "budget_usd": 636736.0105557832,
+  "budget_bp": 3.9055046558943087,
+  "share_of_budget": 8.797850559419091,
+  "d11_bp": 25.0,
+  "mv_usd": 46266388.959721,
+  "mv_ab_total": 296161399.333466,
+  "tier": "A",
+  "tier_source": "research/cc14/screen/inputs.csv 的 tier（持仓 283.8 bp）",
+  "stress_price": 2066.9130494779015,
+  "n_max_in_budget": 9,
+  "d11_required_n": 219.94626398547726,
+  "d11_required_20": 219.94626398547726
+ },
+ "gates": [
+  {
+   "gate": "G1",
+   "desc": "执行账户实时股数 ≥ 100 × 张数（13F 股数只用于研究）",
+   "status": "pending",
+   "blocks_execution": true,
+   "confirm_by": "交易台（IB 账户实时持仓）；用户确认 13F 主体与执行账户的关系"
+  },
+  {
+   "gate": "G2",
+   "desc": "CBRS：合规书面确认基金股份不受 424B4 锁定协议约束",
+   "status": "not_applicable",
+   "blocks_execution": false,
+   "confirm_by": ""
+  },
+  {
+   "gate": "G3",
+   "desc": "HBM：股份记在 NYSE 线（美元），且 IB 把卖出的 call 识别为备兑",
+   "status": "not_applicable",
+   "blocks_execution": false,
+   "confirm_by": ""
+  },
+  {
+   "gate": "G4",
+   "desc": "MXL：13F 无持仓，除非用户告知执行账户持有",
+   "status": "not_applicable",
+   "blocks_execution": false,
+   "confirm_by": ""
+  },
+  {
+   "gate": "G5",
+   "desc": "下单所用报价来自 IB 界面，不用未经法务确认的抓取数据",
+   "status": "pending",
+   "blocks_execution": true,
+   "confirm_by": "交易台（每张订单记录所用报价来源）"
+  }
+ ],
+ "gate_blocked": true,
+ "cov30": {
+  "coverage": 0.2,
+  "conditions": {
+   "model_B_pass": true,
+   "has_mu4": true,
+   "mu_star_gt_mu4": false,
+   "stress_ok_30": false,
+   "capacity_ok_30": false
+  }
+ },
+ "verdict": {
+  "model": "限额下达不到 20% 覆盖（交用户决定）",
+  "final": "不可执行（闸门 G1、G5 未过）；模型结论：限额下达不到 20% 覆盖（交用户决定）",
+  "favorable_A": true,
+  "favorable_B": true,
+  "lines": [
+   "更划算（模型 A）：E[X|μ_base]/S = 0.216% > δ = 0.000%（已校准）→ 是。",
+   "稳健（模型 B）：E[X|μ_base]/S = 0.246% > δ_B = 0.000%（已校准）→ 是。",
+   "过滤（§9.1）：bid、价差、OI 通过；容量 58 张（约束项 OI） < 85 张。",
+   "张数：85 张的压力损失 5,601,908 美元，预算 636,736 美元；压力与容量共同允许 9 张（约束：压力）。",
+   "容量 58 张 < 20% 覆盖的 85 张：提高 D11 也做不到 20%；选项为 (b) 降低覆盖到 9 张（需用户改变 20–30% 的决定）或 (c) 不做。"
+  ],
+  "n_allowed": 9,
+  "binding": "压力"
+ },
+ "sigma_alts": [
+  {
+   "method": "P",
+   "sigma": 0.5210643249984034,
+   "ex_base_A": 2.3371538523168556,
+   "ex_pct_A": 0.21594724005730087,
+   "delta": 0.0,
+   "delta_status": "已校准",
+   "delta_calibrated": true,
+   "delta_label": "已校准（决策 δ，F5 口径）",
+   "delta_method": "P",
+   "favorable_A": true,
+   "used": true
+  },
+  {
+   "method": "F1",
+   "sigma": 0.6395368975435403,
+   "ex_base_A": -2.7549914640933024,
+   "ex_pct_A": -0.2545544027675394,
+   "delta": 0.007088598203619131,
+   "delta_status": "本口径已校准",
+   "delta_calibrated": true,
+   "delta_label": "已校准（本口径）",
+   "delta_method": "F1",
+   "favorable_A": false,
+   "used": false
+  },
+  {
+   "method": "F2",
+   "sigma": 0.5026020628492599,
+   "ex_base_A": 2.961760811082796,
+   "ex_pct_A": 0.27365937943245516,
+   "delta": 0.0,
+   "delta_status": "未校准，沿用决策 δ",
+   "delta_calibrated": false,
+   "delta_label": "未校准，沿用决策 δ",
+   "delta_method": "F2",
+   "favorable_A": true,
+   "used": false
+  },
+  {
+   "method": "F3",
+   "sigma": 0.7764717322378206,
+   "ex_base_A": -10.788809837974954,
+   "ex_pct_A": -0.9968593662347763,
+   "delta": 0.0,
+   "delta_status": "未校准，沿用决策 δ",
+   "delta_calibrated": false,
+   "delta_label": "未校准，沿用决策 δ",
+   "delta_method": "F3",
+   "favorable_A": false,
+   "used": false
+  },
+  {
+   "method": "F4",
+   "sigma": 0.6051707215989088,
+   "ex_base_A": -1.0887334643073978,
+   "ex_pct_A": -0.10059628147378462,
+   "delta": 0.0,
+   "delta_status": "未校准，沿用决策 δ",
+   "delta_calibrated": false,
+   "delta_label": "未校准，沿用决策 δ",
+   "delta_method": "F4",
+   "favorable_A": false,
+   "used": false
+  },
+  {
+   "method": "F5",
+   "sigma": 0.5210643249984034,
+   "ex_base_A": 2.3371538523168556,
+   "ex_pct_A": 0.21594724005730087,
+   "delta": 0.0,
+   "delta_status": "已校准",
+   "delta_calibrated": true,
+   "delta_label": "已校准（决策 δ，F5 口径）",
+   "delta_method": "F5",
+   "favorable_A": true,
+   "used": false
+  },
+  {
+   "method": "F6",
+   "sigma": 0.538800992823054,
+   "ex_base_A": 1.6935583894585147,
+   "ex_pct_A": 0.15648060983101764,
+   "delta": 0.0,
+   "delta_status": "未校准，沿用决策 δ",
+   "delta_calibrated": false,
+   "delta_label": "未校准，沿用决策 δ",
+   "delta_method": "F6",
+   "favorable_A": true,
+   "used": false
+  },
+  {
+   "method": "F7",
+   "sigma": 0.5959507772888637,
+   "ex_base_A": -0.6674512288558606,
+   "ex_pct_A": -0.061670844048796594,
+   "delta": 0.0,
+   "delta_status": "未校准，沿用决策 δ",
+   "delta_calibrated": false,
+   "delta_label": "未校准，沿用决策 δ",
+   "delta_method": "F7",
+   "favorable_A": false,
+   "used": false
+  },
+  {
+   "method": "IV30ex",
+   "sigma": 0.534547228282532,
+   "ex_base_A": 1.851794125369364,
+   "ex_pct_A": 0.17110120077521673,
+   "delta": 0.0,
+   "delta_status": "未校准，沿用决策 δ",
+   "delta_calibrated": false,
+   "delta_label": "未校准，沿用决策 δ",
+   "delta_method": "IV30ex",
+   "favorable_A": true,
+   "used": false
+  },
+  {
+   "method": "F5_fe_poolmed",
+   "sigma": 0.5210643249984034,
+   "ex_base_A": 2.3371538523168556,
+   "ex_pct_A": 0.21594724005730087,
+   "delta": 0.0,
+   "delta_status": "未校准，沿用决策 δ",
+   "delta_calibrated": false,
+   "delta_label": "未校准，沿用决策 δ",
+   "delta_method": "F5_fe_poolmed",
+   "favorable_A": true,
+   "used": false
+  },
+  {
+   "method": "F5_lognorm",
+   "sigma": 0.5125980627284642,
+   "ex_base_A": 2.6293229284041986,
+   "ex_pct_A": 0.24294294063927502,
+   "delta": 0.0,
+   "delta_status": "未校准，沿用决策 δ",
+   "delta_calibrated": false,
+   "delta_label": "未校准，沿用决策 δ",
+   "delta_method": "F5_lognorm",
+   "favorable_A": true,
+   "used": false
+  },
+  {
+   "method": "F7_lognorm",
+   "sigma": 0.5819847986787514,
+   "ex_base_A": -0.050447709143962204,
+   "ex_pct_A": -0.004661243651569053,
+   "delta": 0.0,
+   "delta_status": "未校准，沿用决策 δ",
+   "delta_calibrated": false,
+   "delta_label": "未校准，沿用决策 δ",
+   "delta_method": "F7_lognorm",
+   "favorable_A": false,
+   "used": false
+  },
+  {
+   "method": "P_lognorm",
+   "sigma": 0.5125980627284642,
+   "ex_base_A": 2.6293229284041986,
+   "ex_pct_A": 0.24294294063927502,
+   "delta": 0.0,
+   "delta_status": "未校准，沿用决策 δ",
+   "delta_calibrated": false,
+   "delta_label": "未校准，沿用决策 δ",
+   "delta_method": "P_lognorm",
+   "favorable_A": true,
+   "used": false
+  },
+  {
+   "method": "P_adjP3",
+   "sigma": 0.6114785084048197,
+   "ex_base_A": -1.383288166101481,
+   "ex_pct_A": -0.12781240797537446,
+   "delta": 0.0,
+   "delta_status": "未校准，沿用决策 δ",
+   "delta_calibrated": false,
+   "delta_label": "未校准，沿用决策 δ",
+   "delta_method": "P_adjP3",
+   "favorable_A": false,
+   "used": false
+  },
+  {
+   "method": "P_adjALL",
+   "sigma": 0.5470739681892307,
+   "ex_base_A": 1.378813175546938,
+   "ex_pct_A": 0.12739892990734822,
+   "delta": 0.0,
+   "delta_status": "未校准，沿用决策 δ",
+   "delta_calibrated": false,
+   "delta_label": "未校准，沿用决策 δ",
+   "delta_method": "P_adjALL",
+   "favorable_A": true,
+   "used": false
+  },
+  {
+   "method": "sens_hi",
+   "sigma": 0.6395368975435403,
+   "ex_base_A": -2.7549914640933024,
+   "ex_pct_A": -0.2545544027675394,
+   "delta": 0.007088598203619131,
+   "delta_status": "本口径已校准（sens_hi 取自 F1）",
+   "delta_calibrated": true,
+   "delta_label": "已校准（本口径）；sens_hi 取自 F1",
+   "delta_method": "F1",
+   "favorable_A": false,
+   "used": false
+  },
+  {
+   "method": "sens_lo",
+   "sigma": 0.5210643249984034,
+   "ex_base_A": 2.3371538523168556,
+   "ex_pct_A": 0.21594724005730087,
+   "delta": 0.0,
+   "delta_status": "已校准（sens_lo 取自 P）",
+   "delta_calibrated": true,
+   "delta_label": "已校准（决策 δ，F5 口径）；sens_lo 取自 P",
+   "delta_method": "P",
+   "favorable_A": true,
+   "used": false
+  }
+ ],
+ "sensitivities": {
+  "S": {
+   "bump": "S × 1.01（卖价不变）",
+   "d_ex": -0.8563511052884607
+  },
+  "K": {
+   "bump": "K + 1%（卖价不变）",
+   "d_ex": 0.7070987555057044
+  },
+  "b": {
+   "bump": "卖价 +0.01 美元",
+   "d_ex": 0.010031870197330761
+  },
+  "sigma": {
+   "bump": "σ +1 个百分点",
+   "d_ex": -0.35762213472514537
+  },
+  "mu": {
+   "bump": "μ_base +1 个百分点",
+   "d_ex": -0.0622727263224192
+  },
+  "r": {
+   "bump": "r +25 bp（μ_base 随之 +25 bp）",
+   "d_ex": -0.014001103602840015
+  },
+  "N": {
+   "bump": "N +1 个交易日",
+   "d_ex": -0.5147645752655983
+  },
+  "J": {
+   "bump": "跳空尺度 s × 1.1",
+   "d_ex": -0.6916390177241971
+  },
+  "cross": {
+   "bump": "不计财报跳空（J = 0，n_ex 不变）",
+   "d_ex": 2.8860413824898203
+  },
+  "D": {
+   "bump": "窗口内股息 +0.01 美元/次",
+   "d_ex": 0.0007415159212738054
+  },
+  "f": {
+   "bump": "f +0.01 美元",
+   "d_ex": -0.01
+  },
+  "cR1": {
+   "bump": "c_R1 +0.01 美元",
+   "d_ex": -0.0005369899344625195
+  },
+  "beta": {
+   "bump": "β +0.1（截断后 μ_base 变 0.00%）",
+   "d_ex": 0.0
+  },
+  "r_mu_fixed": {
+   "bump": "μ 固定时 r +25 bp（次要）",
+   "d_ex": 0.0015104222751602947
+  }
+ },
+ "order": {
+  "p_floor": 5.520271039851748,
+  "p_floor_tick_up": 5.55,
+  "one_shot": 8.15,
+  "ladder": [
+   [
+    "10:00",
+    8.45
+   ],
+   [
+    "10:30",
+    7.85
+   ]
+  ],
+  "batch_n": 9,
+  "batch_plan": [
+   9
+  ],
+  "batch_limit": 36,
+  "split_required": false,
+  "split_legs": [],
+  "split_source": null,
+  "plan_text": "9 张 ≤ 本行权价一日上限 36 张（max(10, 50% × 前一日成交量)），只用这一个行权价、一日下完",
+  "fill_prices": {
+   "bid": 7.85,
+   "mid": 8.45,
+   "bid_minus_tick": 7.8
+  },
+  "expiry_buyback": [
+   false,
+   0.61
+  ]
+ },
+ "screen": {
+  "contract": "2026-10-23 K1400",
+  "kind": "终选",
+  "model_conclusion": "限额下达不到 20% 覆盖（交用户决定）",
+  "conclusion": "不可执行（闸门 G1、G5 未过：pending）；模型结论：限额下达不到 20% 覆盖（交用户决定）",
+  "n_contracts": 9.0,
+  "tier": "A",
+  "same_contract": true,
+  "backtest_evidence": "有且 CI 不含 0"
+ },
+ "checks": [
+  {
+   "check": "跳空尺度与 jump_nodes_current.csv 一致",
+   "calc": 0.08293960281306112,
+   "file": 0.0829396,
+   "ok": true
+  },
+  {
+   "check": "下一次财报 d+1 与 next_event.csv 一致",
+   "calc": "2026-10-01",
+   "file": "2026-10-01",
+   "ok": true
+  },
+  {
+   "check": "S 与 screen/inputs.csv 一致",
+   "calc": 1082.280029,
+   "file": 1082.280029,
+   "ok": true
+  },
+  {
+   "check": "r 与 screen/inputs.csv 一致",
+   "calc": 0.04147901649369725,
+   "file": 0.0414790164936972,
+   "ok": true
+  },
+  {
+   "check": "beta_raw 与 screen/inputs.csv 一致",
+   "calc": 2.518521415625422,
+   "file": 2.518521415625422,
+   "ok": true
+  },
+  {
+   "check": "mu4 与 screen/inputs.csv 一致",
+   "calc": 2.232232293659533,
+   "file": 2.232232293659533,
+   "ok": true
+  },
+  {
+   "check": "kappa_open 与 screen/inputs.csv 一致",
+   "calc": 0.0015244645707393155,
+   "file": 0.0015244645707393,
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "delta_info": {
+  "delta": 0.0,
+  "status": "已校准",
+  "sigma_method": "F5",
+  "by_method": {
+   "F5": {
+    "delta": 0.0,
+    "lo": 0.0,
+    "hi": 0.012412396698275003,
+    "raw": -0.0016809325037024003,
+    "raw_lo": -0.011855275244004284,
+    "raw_hi": 0.012412396698275003
+   },
+   "F1": {
+    "delta": 0.007088598203619131,
+    "lo": 0.0,
+    "hi": 0.016003879246139358,
+    "raw": 0.007088598203619131,
+    "raw_lo": -0.0005032442832444168,
+    "raw_hi": 0.016003879246139358
+   }
+  },
+  "source_status": "已校准（§13.4，回测样本 DoltHub 2019–2026）",
+  "source": "research/cc14/backtest/calibration/delta.json 的 delta_for_decisions（σ 口径 F5；§13.4(e)：μ = ĝ 校准下预测 E[X] > 0 组的平均高估量；原始值 -0.00168（95% CI [-0.01186, 0.01241]），下限 0 后 δ = 0.00000（95% CI [0.00000, 0.01241]））"
+ },
+ "manifest": {
+  "script": "src/cc14/calc.py",
+  "spec": "research/cc14/MODEL_SPEC.md v0.3",
+  "argv": [
+   "--ticker",
+   "MU",
+   "--expiry",
+   "2026-10-23",
+   "--strike",
+   "1400"
+  ],
+  "timestamp_utc": "2026-09-28T23:19:24+00:00",
+  "python": "3.12.0",
+  "numpy": "2.4.2",
+  "pandas": "2.3.3",
+  "inputs_sha256": {
+   "data/options/chains/MU_2026-09-27.parquet": "08fe9b7c041a4779b3476feb7dac9297e959e1c030d218d755050439f61c80e3",
+   "data/cc14/prices_daily.csv": "5e12830acb6658db5f22c1cd8eadcc611473db1ca6a8999518411ce98e10bfc5",
+   "data/cc14/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55",
+   "data/cc14/ticker_meta.csv": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c",
+   "data/cc14/earnings_dates.csv": "7e05bc71fae7cc3f31566b7cee09ed6464862f3bfd8c0273ba796f4c81fe0ae3",
+   "data/cc14/dividends.csv": "851d66fc029d295128ea3121f8277ee251324b94f470e8a09a227e6121808089",
+   "data/cc14/positions.csv": "a93a92b34b877d2ea2bb145a88720382e0f6f7e8586e96ec6fc22d1988114ce1",
+   "data/cc14/event_calendar.csv": "f57d40ea341f9c36f32743139e97e43b8b2c2cebfacb113e0dcceb114749f6e8",
+   "data/aux/dtb3_daily.csv": "1f156b45bfe9ff1279542015b82ce016ff3e6cc9bdc8570c17a5410e1e7d210f",
+   "research/cc14/vol/sigma_current.csv": "262a160061bc72736b155edb8aa3e3a32b8139e1e29ab1de85d854db42cd73ac",
+   "research/cc14/vol/selection.json": "be7181f678bdaae63aed46d2f80a2ea001962e727c51b45b5efb361d581dca61",
+   "data/cc14/model/xi_pool.parquet": "8b3f1d03a4941eca96d86ac4db7d72b065070f58adf5be2c2c1acaf8311d6c6c",
+   "research/cc14/backtest/calibration/delta.json": "1ab60d6017fe70007b016c0602f7ce7b7a8970b2c41438766c20a4b3c66af07a",
+   "research/cc14/facts/gates.csv": "7d135cd48b2a41b969915b66129cf445f15e265c9a7334f966e88ebf8e221f1d",
+   "research/cc14/facts/tick_classes.csv": "ac5d2ba66d26c3027620c68bfb28573bc86b7fbf99a2fd0bda348b7679d781a7",
+   "research/cc14/screen/inputs.csv": "30e8ff42461c7fb000910e773f702677554b858483936002c1ee78b3471074e5",
+   "research/cc14/screen/decisions.csv": "b1ba82f45be57d20e8fc4ce48e805a3ce8bb4cb6f58c4a93c625a3352488b260",
+   "research/cc14/screen/split_plan.csv": "7a26d5302e0a9d60308b893354d297652965679808c699a0282dea689cf9b6b4",
+   "research/cc14/jumps/jump_nodes_current.csv": "59932c2f0cf8c0d9eed07889360194be185b3c09bb0033749e967ee6506dc370",
+   "research/cc14/jumps/next_event.csv": "f03ba46994921fdaf7c53749e50eb78da105663a90834f31fdb45d00ce16d356",
+   "src/cc14/model/core.py": "035e7837461eff4c2ee23294bd55c6d4a9c9e47c18a2e1f568f2f4961cbec751",
+   "src/cc14/model/common.py": "b40dde7d34ff99bd3df9a0c8ccff76ea7706bb47ebcfe9ba99a037cb4ff18067",
+   "src/cc14/model/jumps.py": "0afcbc55ff4c56677d67d6753df2c1dd0888c2dc86de4ed7acefad68eb6c4937",
+   "src/cc14/calc.py": "d6d5350b132a645da8ee4b397c9bbc32cc7aaa8e95e3c2120d486999ee50fbe9"
+  }
+ }
+}

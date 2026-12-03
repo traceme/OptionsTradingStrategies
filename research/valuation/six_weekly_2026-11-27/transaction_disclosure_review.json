@@ -1,0 +1,211 @@
+{
+  "asof": "2026-11-27",
+  "ticker": "PSNL",
+  "baseline_asof": "2026-11-13",
+  "new_filings": [
+    {
+      "accessionNumber": "0001193125-26-478699",
+      "filingDate": "2026-11-25",
+      "reportDate": "",
+      "acceptanceDateTime": "2026-11-25T22:27:30.000Z",
+      "act": "34",
+      "form": "425",
+      "fileNumber": "001-38943",
+      "filmNumber": "261602196",
+      "items": "",
+      "core_type": "425",
+      "size": 32975,
+      "isXBRL": 0,
+      "isInlineXBRL": 0,
+      "isXBRLNumeric": 0,
+      "primaryDocument": "d166557d425.htm",
+      "primaryDocDescription": "425"
+    },
+    {
+      "accessionNumber": "0001193125-26-478697",
+      "filingDate": "2026-11-25",
+      "reportDate": "2026-11-24",
+      "acceptanceDateTime": "2026-11-25T22:26:14.000Z",
+      "act": "34",
+      "form": "8-K",
+      "fileNumber": "001-38943",
+      "filmNumber": "261602187",
+      "items": "8.01",
+      "core_type": "XBRL",
+      "size": 154905,
+      "isXBRL": 1,
+      "isInlineXBRL": 1,
+      "isXBRLNumeric": 0,
+      "primaryDocument": "d166557d8k.htm",
+      "primaryDocDescription": "8-K"
+    },
+    {
+      "accessionNumber": "0001193125-26-475641",
+      "filingDate": "2026-11-24",
+      "reportDate": "",
+      "acceptanceDateTime": "2026-11-24T21:05:15.000Z",
+      "act": "34",
+      "form": "425",
+      "fileNumber": "001-38943",
+      "filmNumber": "261591489",
+      "items": "",
+      "core_type": "425",
+      "size": 32535,
+      "isXBRL": 0,
+      "isInlineXBRL": 0,
+      "isXBRLNumeric": 0,
+      "primaryDocument": "d352007d425.htm",
+      "primaryDocDescription": "425"
+    },
+    {
+      "accessionNumber": "0001193125-26-471000",
+      "filingDate": "2026-11-23",
+      "reportDate": "",
+      "acceptanceDateTime": "2026-11-23T13:31:59.000Z",
+      "act": "34",
+      "form": "425",
+      "fileNumber": "001-38943",
+      "filmNumber": "261581067",
+      "items": "",
+      "core_type": "425",
+      "size": 7040709,
+      "isXBRL": 0,
+      "isInlineXBRL": 0,
+      "isXBRLNumeric": 0,
+      "primaryDocument": "d126024d425.htm",
+      "primaryDocDescription": "425"
+    },
+    {
+      "accessionNumber": "0001193125-26-470996",
+      "filingDate": "2026-11-23",
+      "reportDate": "2026-11-23",
+      "acceptanceDateTime": "2026-11-23T13:30:16.000Z",
+      "act": "34",
+      "form": "8-K",
+      "fileNumber": "001-38943",
+      "filmNumber": "261580963",
+      "items": "8.01,9.01",
+      "core_type": "XBRL",
+      "size": 7188175,
+      "isXBRL": 1,
+      "isInlineXBRL": 1,
+      "isXBRLNumeric": 0,
+      "primaryDocument": "d126024d8k.htm",
+      "primaryDocDescription": "8-K"
+    },
+    {
+      "accessionNumber": "0001193125-26-463441",
+      "filingDate": "2026-11-16",
+      "reportDate": "",
+      "acceptanceDateTime": "2026-11-16T21:05:02.000Z",
+      "act": "34",
+      "form": "425",
+      "fileNumber": "001-38943",
+      "filmNumber": "261560437",
+      "items": "",
+      "core_type": "425",
+      "size": 21933,
+      "isXBRL": 0,
+      "isInlineXBRL": 0,
+      "isXBRLNumeric": 0,
+      "primaryDocument": "d171473d425.htm",
+      "primaryDocDescription": "425"
+    },
+    {
+      "accessionNumber": "0001193125-26-462584",
+      "filingDate": "2026-11-16",
+      "reportDate": "",
+      "acceptanceDateTime": "2026-11-16T15:38:02.000Z",
+      "act": "34",
+      "form": "SCHEDULE 13G/A",
+      "fileNumber": "005-91398",
+      "filmNumber": "261556881",
+      "items": "",
+      "core_type": "SCHEDULE 13G/A",
+      "size": 8600,
+      "isXBRL": 0,
+      "isInlineXBRL": 0,
+      "isXBRLNumeric": 0,
+      "primaryDocument": "xslSCHEDULE_13G_X02/primary_doc.xml",
+      "primaryDocDescription": ""
+    }
+  ],
+  "submissions_path": "data/valuation/six_weekly_2026-11-27/PSNL/submissions.json",
+  "filings": {
+    "0001193125-26-478699": {
+      "form": "425",
+      "reason": "现金选择公告的425版本，与同日8-K去重。",
+      "path": "data/valuation/six_weekly_2026-11-27/PSNL/0001193125-26-478699/d166557d425.htm",
+      "sha256": "8c608657c2bd217a27d1c052cdde64226c026ac263604ef30648a6d6f4a42443"
+    },
+    "0001193125-26-478697": {
+      "form": "8-K",
+      "reason": "现金选择不可撤回；现金比例可因税务阈值下调，最新预计合资格股数替代旧普通股示例。",
+      "path": "data/valuation/six_weekly_2026-11-27/PSNL/0001193125-26-478697/d166557d8k.htm",
+      "sha256": "215da71c792a76db4688122e0fd130dfafa9141e3d75c9c2d4f9b44f6e3a8623"
+    },
+    "0001193125-26-475641": {
+      "form": "425",
+      "reason": "员工股权FAQ：预计12月1至3日交割，但仍有条件；奖励承担/净额转换与普通股现金选择不同，不能混用。",
+      "path": "data/valuation/six_weekly_2026-11-27/PSNL/0001193125-26-475641/d352007d425.htm",
+      "sha256": "e2eebc9d2ed04d602b06f89d4ebcd9a94303ffa8dad496d25caff2248eea65e5"
+    },
+    "0001193125-26-471000": {
+      "form": "425",
+      "reason": "同日8-K及完整投资者演示稿；Moderna成功已含于原管理层预测，不再加一次；独立经营仍有融资/竞争风险。",
+      "path": "data/valuation/six_weekly_2026-11-27/PSNL/0001193125-26-471000/d126024d425.htm",
+      "sha256": "cf931e1af408ad745d242a845f141f94705056bdf7a52ae88ccb0bdeb7a94cd7"
+    },
+    "0001193125-26-470996": {
+      "form": "8-K",
+      "reason": "代理顾问支持交易，11月30日表决；不是股东已批准或已交割。",
+      "path": "data/valuation/six_weekly_2026-11-27/PSNL/0001193125-26-470996/d126024d8k.htm",
+      "sha256": "33f59438a9cea3c09ef0e322a6a488b05cce3f0a23e2f5ace7d104e8210197ee"
+    },
+    "0001193125-26-463441": {
+      "form": "425",
+      "reason": "11月16日催票通知，股东会为11月30日。",
+      "path": "data/valuation/six_weekly_2026-11-27/PSNL/0001193125-26-463441/d171473d425.htm",
+      "sha256": "6900b23afe122eb4d22646e4d8d185e940cb38cc528360ef58e71476aea739f1"
+    },
+    "0001193125-26-462584": {
+      "form": "SCHEDULE 13G/A",
+      "reason": "持有人季度持仓申报，不是公司增发。",
+      "path": "data/valuation/six_weekly_2026-11-27/PSNL/0001193125-26-462584/primary_doc.xml",
+      "sha256": "b2344781f7d6689e509ad3dcf7391885cf197cfad182255417c170c5c684307a"
+    }
+  },
+  "cash_election": {
+    "cash_share_number": 36923077.0,
+    "eligible_common_shares_estimated": 95701564.0,
+    "total_common_shares_assumed": 108740631.0,
+    "cash_fraction_reported": 0.385815,
+    "cash_consideration_usd_m": 600.0,
+    "irrevocable": true,
+    "subject_to_reorg_threshold": true,
+    "capital_already_paid": false,
+    "limitation": "公布的是交割前普通股估计；奖励另按各自条款承担/转换，不把普通股现金比例套到全部奖励。最终VWAP、税务阈值和交割股册未定。"
+  },
+  "conclusion": "最新现金选择已确认且不可撤回，约6亿美元现金、其余股票，仍受税务阈值及最终股册约束；11月30日待表决，员工FAQ预计12月1至3日有条件交割，不声称已批准/已完成。",
+  "model_action": "独立经营基准不把未提款额度当现金/债务；增加公布普通股现金选择条件值，旧零/半现金混合仅保留作历史压力，不再冒充本期选择。长期目标经营预测不因股价或宣传稿而上调。",
+  "execution_gate": {
+    "ticker": "TEM",
+    "block_new_calls": true,
+    "vote_date": "2026-11-30",
+    "expected_close_start": "2026-12-01",
+    "expected_close_end": "2026-12-03",
+    "reason": "现金/股票对价、融资利息和奖励转换的交割桥尚未完整计价；跨表决/交割的合约须拦截，不能仅加一句提示后继续卖。"
+  },
+  "limits": "本次检查11月13日后至本期的全部目标端申报原文及425内嵌演示稿；目标演示稿引用历史预测，不是新季度报表。未验证最终股册、实际提款/费用或交割完成。",
+  "sources": {
+    "data/valuation/six_weekly_2026-11-27/PSNL/submissions.json": "e621158b319cef1519dcd30c91c6fa3b9034aadfeccbe6709551f93c9dcc85b9",
+    "data/valuation/six_weekly_2026-11-27/PSNL/manifest.json": "80fc20203c6315f5cb593612e2de53da6e74f0898ab037ef21cd4b0c81e668a6",
+    "data/valuation/six_weekly_2026-11-27/PSNL/0001193125-26-475641/d352007d425.htm": "e2eebc9d2ed04d602b06f89d4ebcd9a94303ffa8dad496d25caff2248eea65e5",
+    "data/valuation/six_weekly_2026-11-27/PSNL/0001193125-26-463441/d171473d425.htm": "6900b23afe122eb4d22646e4d8d185e940cb38cc528360ef58e71476aea739f1",
+    "data/valuation/six_weekly_2026-11-27/PSNL/0001193125-26-462584/primary_doc.xml": "b2344781f7d6689e509ad3dcf7391885cf197cfad182255417c170c5c684307a",
+    "data/valuation/six_weekly_2026-11-27/PSNL/0001193125-26-470996/d126024d8k.htm": "33f59438a9cea3c09ef0e322a6a488b05cce3f0a23e2f5ace7d104e8210197ee",
+    "data/valuation/six_weekly_2026-11-27/PSNL/0001193125-26-471000/d126024d425.htm": "cf931e1af408ad745d242a845f141f94705056bdf7a52ae88ccb0bdeb7a94cd7",
+    "data/valuation/six_weekly_2026-11-27/PSNL/0001193125-26-478699/d166557d425.htm": "8c608657c2bd217a27d1c052cdde64226c026ac263604ef30648a6d6f4a42443",
+    "data/valuation/six_weekly_2026-11-27/PSNL/0001193125-26-478697/d166557d8k.htm": "215da71c792a76db4688122e0fd130dfafa9141e3d75c9c2d4f9b44f6e3a8623"
+  }
+}

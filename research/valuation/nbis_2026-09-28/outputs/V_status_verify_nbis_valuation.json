@@ -1,0 +1,305 @@
+{
+ "script": "src/valuation/nbis/verify_report.py",
+ "ran_at": "2026-09-28T15:40:12",
+ "passed": true,
+ "n_checks": 59,
+ "n_failed": 0,
+ "checks": [
+  {
+   "check": "报告与脚本渲染结果逐字一致",
+   "ok": true,
+   "detail": "34539 字符"
+  },
+  {
+   "check": "报告中没有未替换的占位符",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "web_facts 原文片段逐字核对",
+   "ok": true,
+   "detail": "web_facts: 119 条，失败 0"
+  },
+  {
+   "check": "悲观：折旧 = δ × 上年末资本存量",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "悲观：资本开支 = ΔK + 折旧",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "悲观：K = κ × 次年收入",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "悲观：FCFF = EBITDA − 税 − 资本开支 + Δ递延收入（2026 年只计下半年）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "悲观：EV = 显式期现值 + 终值现值",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "悲观：股权价值 = EV + 非经营净资产",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "悲观：每股 × 股数 = 股权价值",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "悲观：有限责任下限",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "悲观：由参数重算每股价值一致",
+   "ok": true,
+   "detail": "-35.8211"
+  },
+  {
+   "check": "基础：折旧 = δ × 上年末资本存量",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "基础：资本开支 = ΔK + 折旧",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "基础：K = κ × 次年收入",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "基础：FCFF = EBITDA − 税 − 资本开支 + Δ递延收入（2026 年只计下半年）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "基础：EV = 显式期现值 + 终值现值",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "基础：股权价值 = EV + 非经营净资产",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "基础：每股 × 股数 = 股权价值",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "基础：可转债稀释迭代到不动点",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "基础：有限责任下限",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "基础：由参数重算每股价值一致",
+   "ok": true,
+   "detail": "145.1055"
+  },
+  {
+   "check": "乐观：折旧 = δ × 上年末资本存量",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "乐观：资本开支 = ΔK + 折旧",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "乐观：K = κ × 次年收入",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "乐观：FCFF = EBITDA − 税 − 资本开支 + Δ递延收入（2026 年只计下半年）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "乐观：EV = 显式期现值 + 终值现值",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "乐观：股权价值 = EV + 非经营净资产",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "乐观：每股 × 股数 = 股权价值",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "乐观：可转债稀释迭代到不动点",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "乐观：有限责任下限",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "乐观：由参数重算每股价值一致",
+   "ok": true,
+   "detail": "425.7535"
+  },
+  {
+   "check": "基础情景 2026–2027 年收入 = S&P Global（Yahoo）一致预期",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "基础情景 2028 年收入 = MarketScreener 一致预期",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "基础情景 2026–2028 调整后 EBITDA 与一致预期差 < 0.1%",
+   "ok": true,
+   "detail": "1.388, 6.790, 14.161"
+  },
+  {
+   "check": "2026 年模型资本开支 = 指引中值（κ 保留 4 位小数，容差 100 万美元）",
+   "ok": true,
+   "detail": "22.5006"
+  },
+  {
+   "check": "δ = 20-F PP&E 构成 × 1/年限（独立重算）",
+   "ok": true,
+   "detail": "0.1818"
+  },
+  {
+   "check": "资本存量起点 = 20-F PP&E 原值",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "概率加权 = Σ 概率 × 每股（下限 0）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "情景概率之和 = 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "综合中值 = Σ 权重 × 各法中值",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "区间 = 各法中值的最小–最大",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "打分 = 规则(综合中值相对现价)",
+   "ok": true,
+   "detail": "score=3"
+  },
+  {
+   "check": "稳健性各行分数符合同一规则",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "反向 DCF：隐含折现率下价值 = 现价",
+   "ok": true,
+   "detail": "237.33"
+  },
+  {
+   "check": "反向 DCF：隐含 κ 下价值 = 现价",
+   "ok": true,
+   "detail": "237.33"
+  },
+  {
+   "check": "反向 DCF：隐含增速下价值 = 现价",
+   "ok": true,
+   "detail": "237.33"
+  },
+  {
+   "check": "相对估值：倍数 × FY2027 收入 → 同一股权桥",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "目标价现值 = 目标价 /(1 + 股权成本)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Q2 2026 收入 582.3 = 新闻稿",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "6/30 现金 8,042.1 = 新闻稿资产负债表",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "6/30 递延收入合计 = capital.DEFERRED_REV_0630",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "6/30 债务账面值 = capital.DEBT_CARRYING_0630",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "FY2025 收入 529.8 = 20-F",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "PP&E 原值 6,190.3 = 20-F 附注 7",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "FY2028 收入一致预期 23,022 = MarketScreener 原文",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "估值用价格 = 2026-09-25 收盘",
+   "ok": true,
+   "detail": "237.33"
+  },
+  {
+   "check": "无风险利率 = 财政部 2026-09-25 10 年期",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "FY2025 收入：XBRL = 20-F 表格",
+   "ok": true,
+   "detail": "1 条 XBRL 记录"
+  }
+ ],
+ "caveat": "只证明报告与脚本输出、一手原文一致，不证明假设或结论正确。"
+}

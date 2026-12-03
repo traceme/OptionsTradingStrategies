@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "asof": "2026-11-20",
+  "total": 3384,
+  "failed": [],
+  "method": "独立逐年现金流/税损复算；资本索偿分段线性解；原假设不变、全部来源及历史文件哈希核查"
+}
+historical 2026-11-20 six_weekly: rc=0
+weekly_card passed 1066/1066
+historical 2026-11-20 weekly_card: rc=0
+{
+  "status": "passed",
+  "checks": 893,
+  "failed": []
+}
+historical 2026-11-20 reassessment: rc=0
+{"status": "passed", "checks": 540, "passed": 540, "failures": []}
+historical 2026-11-20 reassessed_card: rc=0
+archive 2026-11-20 passed: 3224 hashes, 4 historical checks

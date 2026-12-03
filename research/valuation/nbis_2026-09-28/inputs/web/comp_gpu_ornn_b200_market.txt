@@ -1,0 +1,49 @@
+https://data.ornn.com/markets/b200 | published live page, settled 2026-09-27 | retrieved 2026-09-28T06:52:38Z
+New Ornn Research: The Economics of Open-Weight Inference↗
+Compute Price IndexSettled $/hr index across tracked GPU typesForward CurvesPublished forward marks by tenorMemory IndexDRAM, flash, and module spot pricesToken Price IndexSettled $/token by labCoding Activity IndexPR, commit, and merge share by coding toolDatacenter SitesNeocloud GPU datacenter locations and capacity
+HomeHomeAnalyticsAnalyticsMapMapNewsNews
+DocumentationDocumentationGet Full Access
+Get Access
+Compute Price IndexSettled $/hr index across tracked GPU typesForward CurvesPublished forward marks by tenorMemory IndexDRAM, flash, and module spot pricesToken Price IndexSettled $/token by labCoding Activity IndexPR, commit, and merge share by coding toolDatacenter SitesNeocloud GPU datacenter locations and capacity
+HomeAnalyticsMapNews
+Get Full Access
+Markets
+/
+B200
+B200 Price Index (OCPI-B200)
+The settled, transaction-based benchmark for NVIDIA B200 rental compute (Blackwell, 180 GB HBM3e).
+Settled index value
+$8.08per GPU-hour
+As of September 27, 2026 · settled daily at 4:00 PM ET · OCPI methodology
+1 day+0.5%
+7 days+4.8%
+30 days+34.4%
+The OCPI-B200 settled index for the NVIDIA B200 is $8.08 per GPU-hour as of September 27, 2026, built exclusively from transacted rental prices across the neocloud market. Unlike scraped listings or survey-based estimates, every input is a real trade between a buyer and a seller, following the published OCPI methodology. Ornn’s indices are listed on Bloomberg and used for pricing, hedging, and settlement across the compute market.
+Rent B200 capacity
+Ornn Compute reserves dedicated NVIDIA B200 capacity across verified neocloud providers, priced against this same settled index, with access in minutes. Reservations you no longer need can be resold on the secondary market rather than written off.
+Reserve B200 capacity on Ornn Compute
+What is the price of B200 per hour?
+NVIDIA B200 rental compute settles at $8.08 per GPU-hour on the Ornn Compute Price Index (OCPI-B200), as of September 27, 2026. That is $193.92 per GPU-day and roughly $5817.60 per GPU-month at current levels. The value settles once per trading day at 4:00 PM ET; regional and term pricing varies around it.
+Is B200 getting cheaper or more expensive?
+The OCPI-B200 has moved +4.8% over the last seven days and +34.4% over thirty days (from $6.01 per GPU-hour). The three-month public window spans $4.38 (low) to $8.08 (high). Daily settled values and 1/7/30-day deltas are published on this page.
+Where can I rent B200 GPUs?
+Ornn Compute (compute.ornn.com) reserves dedicated NVIDIA B200 capacity across verified neocloud providers, priced against the same settled OCPI-B200 index published on this page, with access in minutes. Reservations can be resold on a secondary market if requirements change, so unused capacity is recoverable rather than sunk. Ornn both prices compute and rents it.
+How is the OCPI-B200 calculated?
+The OCPI-B200 is a volume-weighted, winsorized average of transacted B200 rental prices across the neocloud market — real trades between buyers and sellers, not scraped listings, surveys, or provider rate cards. It is the settled benchmark used for pricing, hedging, and settlement in the compute market, and it is listed on Bloomberg. The universe, calculation, governance, and revision policy are published in full in the OCPI methodology.
+Where can I see B200 price history?
+The trailing three months of daily settled values are published in the table on this page and via the free tier of the Ornn Data API. Full history back to inception, hourly grain, and CSV exports require a Premium or Full subscription.
+OCPI-B200 recent settled values
+Daily settled index values in USD per GPU-hour, most recent first. The public window covers the trailing three months.
+NVIDIA B200 price index, last 14 settled daily values in USD per GPU-hour | Date | Index value ($/GPU-hr) | Day change | Sep 27 | $8.08 | +0.5% | Sep 26 | $8.04 | 0.0% | Sep 25 | $8.04 | +0.4% | Sep 24 | $8.01 | +0.8% | Sep 23 | $7.95 | +2.3% | Sep 22 | $7.77 | +0.8% | Sep 21 | $7.71 | 0.0% | Sep 20 | $7.71 | +3.8% | Sep 19 | $7.43 | +2.3% | Sep 18 | $7.26 | +2.3% | Sep 17 | $7.10 | +1.0% | Sep 16 | $7.03 | -2.5% | Sep 15 | $7.21 | +0.3% | Sep 14 | $7.19 | —
+Cite the OCPI-B200
+Ornn Data. OCPI-B200 — NVIDIA B200 Price Index.
+https://data.ornn.com/markets/b200
+Settled September 27, 2026.
+OCPI methodology
+Free JSON (OCPI-B200 daily history)
+Citation identifies the source. Redistribution and commercial use remain subject to Ornn's terms and any applicable data license.
+Compare cloud GPU prices
+Every free-tier GPU index, settled on the same transaction-based methodology, so the cross-GPU comparison is apples to apples:
+Latest settled Ornn Compute Price Index values across tracked GPUs, USD per GPU-hour | GPU | Index ($/GPU-hr) | Market page | H100 SXM | $2.49 | OCPI-H100 | H200 | $4.62 | OCPI-H200 | B200 | $8.08 | You are here | A100 SXM4 | $0.91 | OCPI-A100
+Memory spot prices, token prices per million, forward curves, utilization, and the neocloud datacenter map are on the analytics hub.
+MarketsMethodologyGlossaryPlansFAQRegulatoryPrivacy PolicyTerms of UsePremium Data Use AddendumRisk Disclosure StatementAbout Ornn

@@ -1,0 +1,4 @@
+[write_guard] failed: 21390 files watched; 39 verify records rewritten; 3 unexpected change(s)
+  UNEXPECTED: research/cc14/backtest/BACKTEST.md
+  UNEXPECTED: research/cc14/backtest/parity_desync_by_date.csv
+  UNEXPECTED: research/cc14/backtest/run_manifest_report.json

@@ -1,0 +1,16 @@
+{
+ "script": "src/cc14/rich/doc/tests/test_build_doc.py",
+ "run_at": "2026-09-29T15:03:08+00:00",
+ "tests_run": 49,
+ "failures": 0,
+ "errors": 0,
+ "skipped": 0,
+ "ok": true,
+ "inputs_sha256": {
+  "src/cc14/rich/doc/build_doc.py": "6a05bbad4f3436ace209133cc7d8c64e39d0fa691977d3d2cae1045258abb237",
+  "src/cc14/rich/doc/template.md": "0ad120fb2aba00e11802f83b195035152a713b5a611a5cb3ea4234d9fae4dfee",
+  "src/cc14/rich/doc/refit_share.py": "45ba72a7a0492ba1639793fad484e63034f7666b2a997100c54322403326836d",
+  "src/cc14/rich/verify_rich_doc.py": "aa9dbb8cce251a673e58af0def089ebe0d375c08aa393f0ca876e76d31338ab0",
+  "src/cc14/rich/doc/tests/test_build_doc.py": "00a48ef3ccddd908c458e956ccb0887960e93705521f144defa2d613f5f1008a"
+ }
+}

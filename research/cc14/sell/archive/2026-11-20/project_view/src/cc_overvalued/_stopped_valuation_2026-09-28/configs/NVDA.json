@@ -1,0 +1,73 @@
+{
+  "ticker": "NVDA",
+  "name": "NVIDIA",
+  "config_version": "2026-09-28 初始配置（基础设施搭建者按 E 报告 §2 生成；情景参数为占位〔假设〕，待个股分析师复核）",
+  "valuation_date": "2026-09-25",
+  "price_source": "data/prices_close.csv",
+  "adr_ratio": 1,
+  "shares": {
+    "basic": "yf_implied",
+    "items": []
+  },
+  "bridge": {
+    "auto_from_yf": true,
+    "exclude_auto": [],
+    "items": []
+  },
+  "lens_a": {
+    "metric": "pe",
+    "window_days": 252,
+    "min_denominator": 0.0,
+    "history_start": null,
+    "notes": "E 报告主指标 P/NTM EPS（BEst BF12），W = 252（research/phaseA/E_valuation_methods.md §2）；yfinance 无点时点 NTM 历史，退到 P/TTM 调整后 EPS"
+  },
+  "lens_b": {
+    "metric": "pe_fwd",
+    "period": "ntm",
+    "growth_source": "eps",
+    "growth": "fy2_over_fy1",
+    "method": "peg",
+    "peers": [
+      "AVGO",
+      "AMD",
+      "TSM",
+      "MRVL",
+      "ARM"
+    ],
+    "peers_reference": [],
+    "notes": "E 报告：同业 AVGO/AMD/TSM/MRVL/ARM，比 PEG 而非 P/E（纯 P/E 对 AVGO 恒便宜），MU 不入组（research/phaseA/E_valuation_methods.md §2）"
+  },
+  "lens_c": {
+    "reverse_driver": "revenue",
+    "fcf_margin_start": "ttm",
+    "margin_ramp_years": 5,
+    "tax_rate": 0.21,
+    "fy3_growth": null,
+    "industry_max_growth": null,
+    "scenarios": {
+      "bear": {
+        "growth_scale": 0.5,
+        "fcf_margin_target": 0.35
+      },
+      "base": {
+        "growth_scale": 1.0,
+        "fcf_margin_target": 0.45
+      },
+      "bull": {
+        "growth_scale": 1.3,
+        "fcf_margin_target": 0.5
+      }
+    },
+    "notes": "情景参数为占位〔假设〕"
+  },
+  "vetoes": {
+    "events": [],
+    "revision_basis": "ntm",
+    "revision_basis_reason": null,
+    "revision_manual": null
+  },
+  "key_assumptions": [],
+  "adjustment_notes": [],
+  "sources": [],
+  "analyst_notes": ""
+}

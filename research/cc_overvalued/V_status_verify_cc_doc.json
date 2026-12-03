@@ -1,0 +1,46 @@
+{
+ "status": "passed",
+ "script": "verify_cc_doc",
+ "doc": "research/STRATEGY_CC_OVERVALUED.md",
+ "doc_sha256": "8fca8bc9980ba42d9ee2bbd71eb5e968a36a8af590221e10812b860dcf47cff1",
+ "registry": "research/cc_overvalued/doc_numbers.md",
+ "registry_sha256": "4b0ce58fc40b700bbafbf4cdf74d5401df0c8565df5a221c834899f9bd0a758c",
+ "n_registry_rows": 1754,
+ "n_checks": 3717,
+ "checks": [
+  {
+   "name": "来源复核：csv 重算",
+   "n": 1600,
+   "failed": 0
+  },
+  {
+   "name": "来源复核：text 原文",
+   "n": 127,
+   "failed": 0
+  },
+  {
+   "name": "逐字查找：章节",
+   "n": 595,
+   "failed": 0
+  },
+  {
+   "name": "逐字查找：表格",
+   "n": 1346,
+   "failed": 0
+  },
+  {
+   "name": "结构",
+   "n": 4,
+   "failed": 0
+  },
+  {
+   "name": "反引号路径",
+   "n": 45,
+   "failed": 0
+  }
+ ],
+ "n_failures": 0,
+ "failures": [],
+ "caveat": "只证明文档中的数字与登记来源（CSV 现场值、原文、设计值）一致、路径存在；不证明数据或结论正确，也不预测未来收益。",
+ "generated_at": "2026-11-28T08:43:36+08:00"
+}

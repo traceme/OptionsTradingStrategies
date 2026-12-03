@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>CRWV Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic CRWV</description>
+  <language>en</language>
+  <item>
+   <title>Stocks Meltdown as AI Trade Unravels</title>
+   <link>https://www.nasdaq.com/articles/stocks-meltdown-ai-trade-unravels</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -3.70% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -1.93%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -5.61%.  December E-mini S&amp;P futures (ESZ26 ) fell -3.34%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Sat, 21 Nov 2026 10:00:21 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-meltdown-ai-trade-unravels?time=1795255221</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,AAPL,ANET,HRL,SNDK,HL,GPN,CDE,ADI,KHC,LITE,ELV,CRWV,TSLA,STX,WDC,AMD,SCCO,SPY,META,UHS,HCA,MU,ORCL,CAH,TSN,HSY,QQQ,GIS,AU,GAP,ZS,FCX,ARM,MRVL,AMAT,CVS,MDLZ,B,AVGO,INTU,ANT,TXN,UNH,MSFT,S,QCOM,SJM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,MKC,CI,OKTA,INTC,NEM,ROST,APLD,SOXX,NBIS,NET,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Sink as Tech Rout Deepens</title>
+   <link>https://www.nasdaq.com/articles/stocks-sink-tech-rout-deepens</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -1.52% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.19%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -2.85%.  December E-mini S&amp;P futures (ESZ26 ) are down -1.47%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Sat, 21 Nov 2026 00:10:36 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-sink-tech-rout-deepens?time=1795219836</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ANET,HRL,SNDK,HL,CDE,KHC,ADM,LITE,ELV,CRWV,STX,WDC,AMD,SCCO,SPY,UHS,HCA,MU,ORCL,CAH,TSN,HSY,QQQ,GIS,TOL,AU,GAP,ZS,FCX,ARM,MRVL,AMAT,CVS,MDLZ,B,AVGO,DHI,INTU,BLDR,ANT,UNH,KBH,S,PHM,SJM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,MKC,CI,OKTA,LEN,NEM,ROST,APLD,NBIS,NET,HD</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Global Stocks Retreat on Unwind of the AI Trade</title>
+   <link>https://www.nasdaq.com/articles/global-stocks-retreat-unwind-ai-trade</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.24% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.56%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.22%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.31%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 20 Nov 2026 21:54:41 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/global-stocks-retreat-unwind-ai-trade?time=1795211681</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ANET,HRL,SNDK,HL,CDE,KHC,LITE,ELV,CRWV,STX,AMD,SCCO,SPY,UHS,HCA,MU,ORCL,CAH,HSY,QQQ,GIS,AU,GAP,ZS,CNC,FCX,ARM,MRVL,AMAT,CVS,MDLZ,B,INTU,ANT,UNH,S,SJM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,MKC,CI,MOH,OKTA,NEM,ROST,APLD,NBIS,NET</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Top Research Reports for Coca-Cola, Medtronic &amp; Palo Alto Networks</title>
+   <link>https://www.nasdaq.com/articles/top-research-reports-coca-cola-medtronic-palo-alto-networks</link>
+   <description>
+        Coca-Cola, UnitedHealth and Palo Alto Networks headline today's top research reports, highlighting growth drivers, strategic opportunities and key business risks.
+    </description>
+   <pubDate>Fri, 20 Nov 2026 20:42:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/top-research-reports-coca-cola-medtronic-palo-alto-networks?time=1795207320</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>UNH,KO,NRP,PANW,BOTJ,ARCC,ON,CRWV</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Noteworthy Friday Option Activity: CRWV, MARA, RKLB</title>
+   <link>https://www.nasdaq.com/articles/noteworthy-friday-option-activity-crwv-mara-rklb</link>
+   <description>
+        Among the underlying components of the Russell 3000 index, we saw noteworthy options trading volume today in Coreweave Inc (Symbol: CRWV), where a total of 451,234 contracts have traded so far, representing approximately 45.1 million underlying shares.  That amounts to about 66%
+    </description>
+   <pubDate>Fri, 20 Nov 2026 20:23:21 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/noteworthy-friday-option-activity-crwv-mara-rklb?time=1795206201</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,Options</category>
+   <nasdaq:tickers>CRWV,CRWV,MARA,RKLB</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.holdingschannel.com/hedge-funds/holding-crwv/">Top Ten Hedge Funds Holding CRWV</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.topdividends.com/crwv-stock-predictions/">CRWV Stock Predictions</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.cheapstockschannel.com/cheap-stocks-with-potential/">Cheap Stocks With Potential</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Stock Indices Plunge Amid Broad Market Weakness</title>
+   <link>https://www.nasdaq.com/articles/stock-indices-plunge-amid-broad-market-weakness</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -2.02% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -2.19%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -2.21%.  December E-mini S&amp;P futures (ESZ26 ) fell -2.03%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 20 Nov 2026 19:21:29 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-indices-plunge-amid-broad-market-weakness?time=1795202489</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,AAPL,ANET,SNDK,UTI,LITE,ELV,CRWV,TSLA,AMD,SPY,META,UHS,HCA,ORCL,CAH,DKS,QQQ,CNC,ZS,ARM,MRVL,AMAT,CVS,AVGO,EXPD,UNH,ASML,MSFT,P,PDD,S,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,CI,MOH,OKTA,WSM,APLD,NBIS,NET,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Is CRWV Worth Buying as AI Growth Collides With Heavy Debt and Losses?</title>
+   <link>https://www.nasdaq.com/articles/crwv-worth-buying-ai-growth-collides-heavy-debt-and-losses</link>
+   <description>
+        CoreWeave trades at a steep discount despite strong AI demand and a $132.5B backlog, but high debt costs, massive capex and customer concentration cloud its appeal.
+    </description>
+   <pubDate>Fri, 20 Nov 2026 14:42:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/crwv-worth-buying-ai-growth-collides-heavy-debt-and-losses?time=1795185720</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>CRWV,MSFT,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Can CRWV Turn Its $132.5B Backlog Into Durable, Profitable AI Growth?</title>
+   <link>https://www.nasdaq.com/articles/can-crwv-turn-its-1325b-backlog-durable-profitable-ai-growth</link>
+   <description>
+        CoreWeave's $132.5B backlog signals massive AI demand, but rising interest costs and infrastructure execution challenges could delay its profitability payoff.
+    </description>
+   <pubDate>Fri, 20 Nov 2026 14:41:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/can-crwv-turn-its-1325b-backlog-durable-profitable-ai-growth?time=1795185660</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>CRWV,MSFT,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>CRWV Rises 14.5% in a Week as AI Demand Tests the Rebound's Durability</title>
+   <link>https://www.nasdaq.com/articles/crwv-rises-145-week-ai-demand-tests-rebounds-durability</link>
+   <description>
+        CoreWeave shares surged 14.5% in a week despite steep longer-term losses. Can soaring AI demand and a $132.5B backlog offset heavy debt costs and sustain the rebound?
+    </description>
+   <pubDate>Fri, 20 Nov 2026 14:40:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/crwv-rises-145-week-ai-demand-tests-rebounds-durability?time=1795185600</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>CRWV,MSFT,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>The Zacks Analyst Blog Highlights Nebius, CoreWeave, Microsoft and Amazon </title>
+   <link>https://www.nasdaq.com/articles/zacks-analyst-blog-highlights-nebius-coreweave-microsoft-and-amazon</link>
+   <description>
+        Nebius, CoreWeave, Microsoft and Amazon are included in this Analyst Blog.
+    </description>
+   <pubDate>Fri, 20 Nov 2026 13:45:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/zacks-analyst-blog-highlights-nebius-coreweave-microsoft-and-amazon?time=1795182300</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>AMZN,MSFT,NBIS,CRWV</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Humana and Sprouts Farmers Market have been highlighted as Zacks Bull and Bear of the Day</title>
+   <link>https://www.nasdaq.com/articles/humana-and-sprouts-farmers-market-have-been-highlighted-zacks-bull-and-bear-day</link>
+   <description>
+        Humana and Sprouts Farmers Market have been highlighted as Zacks Bull and Bear of the Day
+    </description>
+   <pubDate>Fri, 20 Nov 2026 13:03:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/humana-and-sprouts-farmers-market-have-been-highlighted-zacks-bull-and-bear-day?time=1795179780</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>HUM,FTNT,PANW,SFM,CRWV</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Michael Burry Says He Tried to Warn You About Nvidia, CoreWeave and Nebius. Here's What the 'Big Short' Investor Saw</title>
+   <link>https://www.nasdaq.com/articles/michael-burry-says-he-tried-warn-you-about-nvidia-coreweave-and-nebius-heres-what-big</link>
+   <description>
+        Key PointsMichael Burry posted on X on Thursday that he "tried to warn" investors about CoreWeave, Nebius, Nvidia, and chip stocks.
+    </description>
+   <pubDate>Fri, 20 Nov 2026 01:03:36 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/michael-burry-says-he-tried-warn-you-about-nvidia-coreweave-and-nebius-heres-what-big?time=1795136616</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA,CRWV,NBIS,SMH</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Climb on AI Optimism After Strong Debut for Anthropic</title>
+   <link>https://www.nasdaq.com/articles/stocks-climb-ai-optimism-after-strong-debut-anthropic</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up +1.13% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.30%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +2.00%.  December E-mini S&amp;P futures (ESZ26 ) are up +0.85%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 20 Nov 2026 00:14:30 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-climb-ai-optimism-after-strong-debut-anthropic?time=1795133670</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,AAPL,ANET,SNDK,UTI,LITE,ELV,CRWV,TSLA,STX,AMD,SPY,META,UHS,HCA,MU,ORCL,DKS,ASTS,QQQ,FTNT,ZS,CNC,MCHP,MRVL,AMAT,AVGO,BE,ANT,UNH,ASML,MSFT,P,S,QCOM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,CI,MOH,OKTA,WSM,INTC,APLD,NBIS,NET,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stock Market Today, Nov. 19: CoreWeave Falls as Profit-Taking Follows Anthropic IPO Pricing Above Range</title>
+   <link>https://www.nasdaq.com/articles/stock-market-today-nov-19-coreweave-falls-profit-taking-follows-anthropic-ipo-pricing</link>
+   <description>
+        CoreWeave (NASDAQ:CRWV), a specialized cloud infrastructure provider, closed at $44.91, down 6.10%. The stock moved after Anthropic priced its IPO above range, which initially lifted AI infrastructure sentiment, resulting in profit taking before concerns over AI costs and rising
+    </description>
+   <pubDate>Thu, 19 Nov 2026 22:53:05 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-market-today-nov-19-coreweave-falls-profit-taking-follows-anthropic-ipo-pricing?time=1795128785</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CRWV,CRWV</nasdaq:tickers>
+  </item>
+  <item>
+   <title>CoreWeave vs. Nebius: Which Artificial Intelligence (AI) Stock Will Deliver Bigger Gains by 2028?</title>
+   <link>https://www.nasdaq.com/articles/coreweave-vs-nebius-which-artificial-intelligence-ai-stock-will-deliver-bigger-gains-2028</link>
+   <description>
+        Key PointsNebius and CoreWeave are capitalizing on the strong demand for AI computing capacity.
+    </description>
+   <pubDate>Thu, 19 Nov 2026 19:50:03 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/coreweave-vs-nebius-which-artificial-intelligence-ai-stock-will-deliver-bigger-gains-2028?time=1795117803</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CRWV,CRWV,NBIS</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

@@ -1,0 +1,26 @@
+[PASS] 1.units.range(0.01,3]: out-of-range values: none; master iv30 min/max = 0.0921/1.6376
+[PASS] 1.units.per_source_median: median iv30 by source: cboe_indices=0.241, dolthub=0.427, dolthub_chain=0.426, github_sks=0.200, hf_gauss314=0.353, proxy=0.369, wayback_cboe=0.753, wayback_yahoo=0.414
+[PASS] 1.units.raw_percent_to_decimal: hf raw/std ratio min..max 100.000000..100.000000 (n=9356); VXN raw/std 100.000000..100.000000 (n=4287)
+[PASS] 2.dates.format_dups_weekend_future: format_ok=True dup(master)=0 dup(long)=0 weekend=0 >today=0 >2026-09-25=0; range 2009-09-14..2026-09-25
+[PASS] 2.dates.on_trading_calendar: rows off prices_close.csv calendar (>= 2015-01-02): master 0, long 0; pre-calendar rows (cboe_indices only, kept as-is): 2337
+[PASS] 2.dates.dolthub_stamp_mapping: raw rows 6563 -> 6330 trading days (stamp-shift days: {0: 6018, 1: 367, 2: 10, 3: 168}); collapsed groups with differing iv_current=0; unmatched vs dolthub_iv_daily.csv=0; max|iv30-iv_current|=0.0e+00, max|hv30-hv_current|=0.0e+00
+[PASS] 2.dates.alphaquery_timestamps: 756 points, 0 not midnight-UTC/on-calendar
+[PASS] 2.dates.github_2020_dates_match: 2020 parquet 252 quote dates, all in standardized file: True, all on calendar: True
+[PASS] 3.priority.SOURCES_matches_documentation: code order: dolthub(1) > alphaquery(2) > wayback_cboe(3) > github_sks(3) > dolthub_chain(3) > cboe_snapshot(3) > wayback_yahoo(4) > cboe_indices(5) > hf_gauss314(6) > proxy(7)
+[PASS] 3.priority.first_nonnull_by_field: rows where chosen source != highest-priority non-null source: {'iv30': 0, 'iv60': 0, 'iv_call_25d': 0, 'iv_put_25d': 0, 'hv30': 0}
+[PASS] 3.priority.rank_category_columns: rank mismatches=0, category mismatches=0
+[PASS] 3.priority.level_adjust: real-source rows with factor!=1: 0; max|iv30*f - iv30_adj|=1.1e-16; factors with <20-day overlap: 0; QQQ refs: cboe_indices->github_sks(n=1996,f=0.912), hf_gauss314->github_sks(n=933,f=0.952), proxy->github_sks(n=1996,f=1.0331)
+[PASS] 3.priority.wayback_yahoo_not_counted_as_real: 31 wayback_yahoo rows in master, category=['chain_anchor']
+[PASS] 4.spot_checks: 10/10 (ticker,date) recomputed from raw match master iv30 within 1e-6; NVDA 2019-02-08 dolthub Δ=0.0; GOOGL 2015-06-10 cboe_indices Δ=0.0; QQQ 2020-03-16 github_sks Δ=0.0; TSM 2022-05-10 hf_gauss314 Δ=0.0; MU 2026-09-25 dolthub Δ=0.0; LITE 2025-07-03 dolthub_chain Δ=0.0; QQQ 2018-10-09 github_sks Δ=0.0; LITE 2020-07-06 dolthub Δ=0.0; GOOGL 2020-01-07 cboe_indices Δ=0.0; MU 2022-01-06 hf_gauss314 Δ=0.0
+[PASS] 5.latest_vs_snapshot.nonproxy_within_5pt: 14 (ticker,src) current on 2026-09-25; worst non-proxy SMH/cboe_indices +3.96 pt; sources ≥5 pt: [('LITE', 'proxy', 7.17), ('INTC', 'proxy', -5.96), ('SOXX', 'proxy', 5.3)]
+[PASS] 5.latest_vs_snapshot.file_matches: F_latest_vs_snapshot.csv agrees on 26 rows
+[PASS] 6.coverage.F_coverage_matrix_matches_master: 103 (ticker,year) cells; mismatches {'n_days': 0, 'n_days_real30': 0, 'n_days_nonproxy': 0, 'n_days_proxy_only': 0, 'primary_source': 0}
+[PASS] 6.coverage.F_master_summary_matches_master: master_rows 24376 vs 24376; per-ticker and by-source counts match
+[PASS] 6.coverage.report_table0_matches_master: 12 tickers checked (2018+); mismatches: none
+[PASS] 6.coverage.report_table2_matches_master: 86 cells checked; mismatches: none
+[PASS] 7.compliance.no_cookie_ua_referer_secret_in_iv_providers: IV-pipeline files with cookie/UA-imitation/Referer/XHR/secret patterns: none; other files: [('stooq_provider.py', {'browser_ua_imitation': 1})]
+[PASS] 7.compliance.provider_headers_source_terms_date: 17 files checked; incomplete headers: none
+[PASS] 7.compliance.alphaquery_tos_gate: Provider() without acknowledge_terms raises PermissionError: True; honest UA / no Referer: True. NOTE: the 756 cached rows were fetched 2026-09-27 by an earlier research line despite ToS clause (d) — kept in master, flagged; `build_iv_master.py --exclude alphaquery` removes them
+
+23/23 checks passed -> /Users/mac/projects/InvestmentAround/OptionsTradingStrategies/research/phaseA/F_verify_report.json
+[V_status] passed: verify_iv_master 23/23 checks -> research/phaseA/V_status_verify_iv_master.json

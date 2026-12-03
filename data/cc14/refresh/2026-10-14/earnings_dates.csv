@@ -1,0 +1,928 @@
+ticker,date,timing,source,confirmed,status
+ADI,2018-02-28,BMO,yfinance,True,reported
+ADI,2018-05-30,BMO,yfinance,True,reported
+ADI,2018-08-22,BMO,yfinance,True,reported
+ADI,2018-11-20,BMO,yfinance,True,reported
+ADI,2019-02-20,BMO,yfinance,True,reported
+ADI,2019-05-22,BMO,yfinance,True,reported
+ADI,2019-08-21,BMO,yfinance,True,reported
+ADI,2019-11-26,BMO,yfinance,True,reported
+ADI,2020-02-19,BMO,yfinance,True,reported
+ADI,2020-05-20,BMO,yfinance,True,reported
+ADI,2020-08-19,BMO,yfinance,True,reported
+ADI,2020-11-24,BMO,yfinance,True,reported
+ADI,2021-02-17,BMO,yfinance,True,reported
+ADI,2021-05-19,BMO,yfinance,True,reported
+ADI,2021-08-18,BMO,yfinance,True,reported
+ADI,2021-11-23,BMO,yfinance,True,reported
+ADI,2022-02-16,BMO,yfinance,True,reported
+ADI,2022-05-18,BMO,yfinance,True,reported
+ADI,2022-08-17,BMO,yfinance,True,reported
+ADI,2022-11-22,BMO,yfinance,True,reported
+ADI,2023-02-15,BMO,yfinance,True,reported
+ADI,2023-05-24,BMO,yfinance,True,reported
+ADI,2023-08-23,BMO,yfinance,True,reported
+ADI,2023-11-21,BMO,yfinance,True,reported
+ADI,2024-02-21,BMO,yfinance,True,reported
+ADI,2024-05-22,BMO,yfinance,True,reported
+ADI,2024-08-21,BMO,yfinance,True,reported
+ADI,2024-11-26,BMO,yfinance,True,reported
+ADI,2025-02-19,BMO,yfinance,True,reported
+ADI,2025-05-22,BMO,yfinance,True,reported
+ADI,2025-08-20,BMO,yfinance,True,reported
+ADI,2025-11-25,BMO,yfinance,True,reported
+ADI,2026-02-18,BMO,yfinance,True,reported
+ADI,2026-05-20,BMO,yfinance,True,reported
+ADI,2026-08-19,BMO,yfinance,True,reported
+ADI,2026-11-24,BMO,yfinance,False,estimated
+AMAT,2018-02-14,AMC,yfinance,True,reported
+AMAT,2018-05-17,AMC,yfinance,True,reported
+AMAT,2018-08-16,AMC,yfinance,True,reported
+AMAT,2018-11-15,AMC,yfinance,True,reported
+AMAT,2019-02-14,AMC,yfinance,True,reported
+AMAT,2019-05-16,AMC,yfinance,True,reported
+AMAT,2019-08-15,AMC,yfinance,True,reported
+AMAT,2019-11-14,AMC,yfinance,True,reported
+AMAT,2020-02-12,AMC,yfinance,True,reported
+AMAT,2020-05-14,AMC,yfinance,True,reported
+AMAT,2020-08-13,AMC,yfinance,True,reported
+AMAT,2020-11-12,AMC,yfinance,True,reported
+AMAT,2021-02-18,AMC,yfinance,True,reported
+AMAT,2021-05-20,AMC,yfinance,True,reported
+AMAT,2021-08-19,AMC,yfinance,True,reported
+AMAT,2021-11-18,AMC,yfinance,True,reported
+AMAT,2022-02-16,AMC,yfinance,True,reported
+AMAT,2022-05-19,AMC,yfinance,True,reported
+AMAT,2022-08-18,AMC,yfinance,True,reported
+AMAT,2022-11-17,AMC,yfinance,True,reported
+AMAT,2023-02-16,AMC,yfinance,True,reported
+AMAT,2023-05-18,AMC,yfinance,True,reported
+AMAT,2023-08-17,AMC,yfinance,True,reported
+AMAT,2023-11-16,AMC,yfinance,True,reported
+AMAT,2024-02-15,AMC,yfinance,True,reported
+AMAT,2024-05-16,AMC,yfinance,True,reported
+AMAT,2024-08-15,AMC,yfinance,True,reported
+AMAT,2024-11-14,AMC,yfinance,True,reported
+AMAT,2025-02-13,AMC,yfinance,True,reported
+AMAT,2025-05-15,AMC,yfinance,True,reported
+AMAT,2025-08-14,AMC,yfinance,True,reported
+AMAT,2025-11-13,AMC,yfinance,True,reported
+AMAT,2026-02-12,AMC,yfinance,True,reported
+AMAT,2026-05-14,AMC,yfinance,True,reported
+AMAT,2026-08-13,AMC,yfinance,True,reported
+AMAT,2026-11-12,AMC,yfinance,False,estimated
+AMD,2018-01-30,AMC,yfinance,True,reported
+AMD,2018-04-25,AMC,yfinance,True,reported
+AMD,2018-07-25,AMC,yfinance,True,reported
+AMD,2018-10-24,AMC,yfinance,True,reported
+AMD,2019-01-29,AMC,yfinance,True,reported
+AMD,2019-04-30,AMC,yfinance,True,reported
+AMD,2019-07-30,AMC,yfinance,True,reported
+AMD,2019-10-29,AMC,yfinance,True,reported
+AMD,2020-01-28,AMC,yfinance,True,reported
+AMD,2020-04-28,AMC,yfinance,True,reported
+AMD,2020-07-28,AMC,yfinance,True,reported
+AMD,2020-10-27,BMO,yfinance,True,reported
+AMD,2021-01-26,AMC,yfinance,True,reported
+AMD,2021-04-27,AMC,yfinance,True,reported
+AMD,2021-07-27,AMC,yfinance,True,reported
+AMD,2021-10-26,AMC,yfinance,True,reported
+AMD,2022-02-01,AMC,yfinance,True,reported
+AMD,2022-05-03,AMC,yfinance,True,reported
+AMD,2022-08-02,AMC,yfinance,True,reported
+AMD,2022-11-01,AMC,yfinance,True,reported
+AMD,2023-01-31,AMC,yfinance,True,reported
+AMD,2023-05-02,AMC,yfinance,True,reported
+AMD,2023-08-01,AMC,yfinance,True,reported
+AMD,2023-10-31,AMC,yfinance,True,reported
+AMD,2024-01-30,AMC,yfinance,True,reported
+AMD,2024-04-30,AMC,yfinance,True,reported
+AMD,2024-07-30,AMC,yfinance,True,reported
+AMD,2024-10-29,AMC,yfinance,True,reported
+AMD,2025-02-04,AMC,yfinance,True,reported
+AMD,2025-05-06,AMC,yfinance,True,reported
+AMD,2025-08-05,AMC,yfinance,True,reported
+AMD,2025-11-04,AMC,yfinance,True,reported
+AMD,2026-02-03,AMC,yfinance,True,reported
+AMD,2026-05-05,AMC,yfinance,True,reported
+AMD,2026-08-04,AMC,yfinance,True,reported
+AMD,2026-11-03,AMC,yfinance,False,estimated
+AVGO,2018-03-15,AMC,yfinance,True,reported
+AVGO,2018-06-07,AMC,yfinance,True,reported
+AVGO,2018-09-06,AMC,yfinance,True,reported
+AVGO,2018-12-06,AMC,yfinance,True,reported
+AVGO,2019-03-14,AMC,yfinance,True,reported
+AVGO,2019-06-13,AMC,yfinance,True,reported
+AVGO,2019-09-12,AMC,yfinance,True,reported
+AVGO,2019-12-12,AMC,yfinance,True,reported
+AVGO,2020-03-12,AMC,yfinance,True,reported
+AVGO,2020-06-04,AMC,yfinance,True,reported
+AVGO,2020-09-03,AMC,yfinance,True,reported
+AVGO,2020-12-10,AMC,yfinance,True,reported
+AVGO,2021-03-04,AMC,yfinance,True,reported
+AVGO,2021-06-03,AMC,yfinance,True,reported
+AVGO,2021-09-02,AMC,yfinance,True,reported
+AVGO,2021-12-09,AMC,yfinance,True,reported
+AVGO,2022-03-03,AMC,yfinance,True,reported
+AVGO,2022-05-26,BMO,yfinance,True,reported
+AVGO,2022-09-01,AMC,yfinance,True,reported
+AVGO,2022-12-08,AMC,yfinance,True,reported
+AVGO,2023-03-02,AMC,yfinance,True,reported
+AVGO,2023-06-01,AMC,yfinance,True,reported
+AVGO,2023-08-31,AMC,yfinance,True,reported
+AVGO,2023-12-07,AMC,yfinance,True,reported
+AVGO,2024-03-07,AMC,yfinance,True,reported
+AVGO,2024-06-12,AMC,yfinance,True,reported
+AVGO,2024-09-05,AMC,yfinance,True,reported
+AVGO,2024-12-12,AMC,yfinance,True,reported
+AVGO,2025-03-06,AMC,yfinance,True,reported
+AVGO,2025-06-05,AMC,yfinance,True,reported
+AVGO,2025-09-04,AMC,yfinance,True,reported
+AVGO,2025-12-11,AMC,yfinance,True,reported
+AVGO,2026-03-04,AMC,yfinance,True,reported
+AVGO,2026-06-03,AMC,yfinance,True,reported
+AVGO,2026-09-02,AMC,yfinance,True,reported
+AVGO,2026-12-09,AMC,yfinance,False,estimated
+AXTI,2018-02-21,AMC,SEC 8-K 2.02 0001558370-18-000851（accepted 2018-02-21 16:10 ET）；yfinance 同日,True,reported
+AXTI,2018-04-25,AMC,SEC 8-K 2.02 0001558370-18-003253（accepted 2018-04-25 16:12 ET）；yfinance 同日,True,reported
+AXTI,2018-07-25,AMC,SEC 8-K 2.02 0001558370-18-005718（accepted 2018-07-25 16:10 ET）；yfinance 同日,True,reported
+AXTI,2018-10-31,AMC,SEC 8-K 2.02 0001558370-18-008156（accepted 2018-10-31 16:10 ET）；yfinance 同日,True,reported
+AXTI,2019-02-20,AMC,SEC 8-K 2.02 0001558370-19-000783（accepted 2019-02-20 16:10 ET）；yfinance 同日,True,reported
+AXTI,2019-04-24,AMC,SEC 8-K 2.02 0001558370-19-003226（accepted 2019-04-24 16:05 ET）；yfinance 同日,True,reported
+AXTI,2019-07-24,AMC,SEC 8-K 2.02 0001558370-19-006264（accepted 2019-07-24 16:05 ET）；yfinance 同日,True,reported
+AXTI,2019-10-30,AMC,SEC 8-K 2.02 0001558370-19-009437（accepted 2019-10-30 16:10 ET）；yfinance 同日,True,reported
+AXTI,2020-02-19,AMC,SEC 8-K 2.02 0001558370-20-000984（accepted 2020-02-19 16:10 ET）；yfinance 同日,True,reported
+AXTI,2020-04-22,AMC,SEC 8-K 2.02 0001558370-20-004150（accepted 2020-04-22 16:16 ET）；yfinance 同日,True,reported
+AXTI,2020-07-22,AMC,SEC 8-K 2.02 0001558370-20-008299（accepted 2020-07-22 16:14 ET）；yfinance 同日,True,reported
+AXTI,2020-10-28,AMC,SEC 8-K 2.02 0001558370-20-011877（accepted 2020-10-28 16:10 ET）；yfinance 同日,True,reported
+AXTI,2021-02-18,AMC,SEC 8-K 2.02 0001558370-21-001214（accepted 2021-02-18 16:10 ET）；yfinance 同日,True,reported
+AXTI,2021-04-28,AMC,SEC 8-K 2.02 0001558370-21-005076（accepted 2021-04-28 16:15 ET）；yfinance 同日,True,reported
+AXTI,2021-07-27,AMC,SEC 8-K 2.02 0001558370-21-009353（accepted 2021-07-27 16:40 ET）；yfinance 同日,True,reported
+AXTI,2021-10-27,AMC,SEC 8-K 2.02 0001558370-21-013617（accepted 2021-10-27 16:15 ET）；yfinance 同日,True,reported
+AXTI,2022-02-16,AMC,SEC 8-K 2.02 0001558370-22-001270（accepted 2022-02-16 16:10 ET）；yfinance 同日,True,reported
+AXTI,2022-04-28,AMC,SEC 8-K 2.02 0001558370-22-006282（accepted 2022-04-28 16:11 ET）；yfinance 同日,True,reported
+AXTI,2022-07-28,AMC,SEC 8-K 2.02 0001558370-22-011264（accepted 2022-07-28 16:11 ET）；yfinance 同日,True,reported
+AXTI,2022-10-27,AMC,SEC 8-K 2.02 0001558370-22-015506（accepted 2022-10-27 16:15 ET）；yfinance 同日,True,reported
+AXTI,2023-02-16,AMC,SEC 8-K 2.02 0001558370-23-001447（accepted 2023-02-16 16:06 ET）；yfinance 同日,True,reported
+AXTI,2023-04-27,AMC,SEC 8-K 2.02 0001558370-23-007061（accepted 2023-04-27 16:10 ET）；yfinance 同日,True,reported
+AXTI,2023-08-03,AMC,SEC 8-K 2.02 0001558370-23-013229（accepted 2023-08-03 16:12 ET）；yfinance 同日,True,reported
+AXTI,2023-11-02,AMC,SEC 8-K 2.02 0001558370-23-017419（accepted 2023-11-02 16:10 ET）；yfinance 同日,True,reported
+AXTI,2024-02-22,AMC,SEC 8-K 2.02 0001558370-24-001530（accepted 2024-02-22 16:10 ET）；yfinance 同日,True,reported
+AXTI,2024-05-02,AMC,SEC 8-K 2.02 0001558370-24-006544（accepted 2024-05-02 16:10 ET）；yfinance 同日,True,reported
+AXTI,2024-08-01,AMC,SEC 8-K 2.02 0001558370-24-010602（accepted 2024-08-01 16:13 ET）；yfinance 同日,True,reported
+AXTI,2024-10-31,AMC,SEC 8-K 2.02 0001558370-24-014054（accepted 2024-10-31 16:10 ET）；yfinance 同日,True,reported
+AXTI,2025-02-20,AMC,SEC 8-K 2.02 0001558370-25-001218（accepted 2025-02-20 16:11 ET）；yfinance 同日,True,reported
+AXTI,2025-05-01,AMC,SEC 8-K 2.02 0001558370-25-006107（accepted 2025-05-01 16:15 ET）；yfinance 同日,True,reported
+AXTI,2025-07-31,AMC,SEC 8-K 2.02 0001437749-25-024204（accepted 2025-07-31 16:16 ET）；yfinance 同日,True,reported
+AXTI,2025-10-30,AMC,SEC 8-K 2.02 0001437749-25-032429（accepted 2025-10-30 16:17 ET）；yfinance 同日,True,reported
+AXTI,2026-02-19,AMC,SEC 8-K 2.02 0001437749-26-004731（accepted 2026-02-19 16:16 ET）；yfinance 同日,True,reported
+AXTI,2026-04-30,AMC,SEC 8-K 2.02 0001437749-26-014204（accepted 2026-04-30 16:12 ET）；yfinance 同日,True,reported
+AXTI,2026-07-30,AMC,SEC 8-K 2.02 0001437749-26-025061（accepted 2026-07-30 16:15 ET）；yfinance 同日,True,reported
+AXTI,2026-10-29,AMC,"公司公告（BUSINESS WIRE 新闻稿，电头 2026-10-01，发布 2026-10-01 16:05 ET；公司 IR 正文存档 data/cc14/refresh/2026-10-14/raw/web/ir/release_AXTI_investors-axt-com-Investors-news-news-details-2026-AXT-Inc-Schedules-Third-Quarter-2026-Earnings-Release-for-October-29.html）：""will announce its financial results for the third quarter 2026 in a press release immediately following the close of market on October 29, 2026. The company will also host a conference call to discuss these results on October 29, 2026 at 1:30 p.m. PT. The conference call can be accessed at (833) 461""；yfinance 对照 2026-10-30",True,scheduled
+BE,2018-08-09,AMC,SEC 8-K 2.02 0001157523-18-001784（accepted 2018-08-09 16:00 ET）；yfinance 无对应日期,True,reported
+BE,2018-11-06,UNK,SEC 8-K 2.02 0001628280-18-013745（accepted 2018-11-06 14:45 ET）；yfinance 同日,True,reported
+BE,2019-02-06,AMC,SEC 8-K 2.02 0001664703-19-000003（accepted 2019-02-06 16:37 ET）；yfinance 记 2019-02-05（不同，取 SEC）,True,reported
+BE,2019-05-09,AMC,SEC 8-K 2.02 0001664703-19-000010（accepted 2019-05-09 16:28 ET）；yfinance 记 2019-05-06（不同，取 SEC）,True,reported
+BE,2019-08-12,AMC,yfinance get_earnings_dates（SEC 8-K 2.02 缺该季）,True,reported
+BE,2019-11-07,AMC,SEC 8-K 2.02 0001664703-19-000035（accepted 2019-11-07 19:01 ET）；yfinance 记 2019-11-08（不同，取 SEC）,True,reported
+BE,2020-03-16,AMC,SEC 8-K 2.02 0001664703-20-000009（accepted 2020-03-16 16:33 ET）；yfinance 同日,True,reported
+BE,2020-05-11,AMC,SEC 8-K 2.02 0001664703-20-000036（accepted 2020-05-11 16:23 ET）；yfinance 同日,True,reported
+BE,2020-07-28,AMC,SEC 8-K 2.02 0001664703-20-000053（accepted 2020-07-28 16:36 ET）；yfinance 同日,True,reported
+BE,2020-10-29,AMC,SEC 8-K 2.02 0001664703-20-000074（accepted 2020-10-29 16:14 ET）；yfinance 同日,True,reported
+BE,2021-02-10,AMC,SEC 8-K 2.02 0001664703-21-000010（accepted 2021-02-10 16:07 ET）；yfinance 同日,True,reported
+BE,2021-05-05,AMC,SEC 8-K 2.02 0001664703-21-000041（accepted 2021-05-05 16:10 ET）；yfinance 同日,True,reported
+BE,2021-08-04,AMC,SEC 8-K 2.02 0001664703-21-000130（accepted 2021-08-04 16:12 ET）；yfinance 同日,True,reported
+BE,2021-11-04,AMC,SEC 8-K 2.02 0001664703-21-000167（accepted 2021-11-04 16:10 ET）；yfinance 同日,True,reported
+BE,2022-02-10,AMC,SEC 8-K 2.02 0001664703-22-000015（accepted 2022-02-10 16:16 ET）；yfinance 同日,True,reported
+BE,2022-05-05,AMC,SEC 8-K 2.02 0001664703-22-000056（accepted 2022-05-05 16:00 ET）；yfinance 同日,True,reported
+BE,2022-08-09,AMC,SEC 8-K 2.02 0001664703-22-000067（accepted 2022-08-09 16:01 ET）；yfinance 同日,True,reported
+BE,2022-11-03,AMC,SEC 8-K 2.02 0001628280-22-028185（accepted 2022-11-03 16:09 ET）；yfinance 同日,True,reported
+BE,2023-02-09,AMC,SEC 8-K 2.02 0001628280-23-002960（accepted 2023-02-09 16:11 ET）；yfinance 同日,True,reported
+BE,2023-05-09,AMC,SEC 8-K 2.02 0001628280-23-016807（accepted 2023-05-09 16:05 ET）；yfinance 同日,True,reported
+BE,2023-08-03,AMC,SEC 8-K 2.02 0001628280-23-027206（accepted 2023-08-03 16:07 ET）；yfinance 同日,True,reported
+BE,2023-11-08,AMC,SEC 8-K 2.02 0001628280-23-037826（accepted 2023-11-08 16:05 ET）；yfinance 同日,True,reported
+BE,2024-02-15,AMC,SEC 8-K 2.02 0001628280-24-005031（accepted 2024-02-15 16:02 ET）；yfinance 同日,True,reported
+BE,2024-05-09,AMC,SEC 8-K 2.02 0001628280-24-022195（accepted 2024-05-09 16:03 ET）；yfinance 记 2024-05-08（不同，取 SEC）,True,reported
+BE,2024-08-08,AMC,SEC 8-K 2.02 0001628280-24-036108（accepted 2024-08-08 16:04 ET）；yfinance 同日,True,reported
+BE,2024-11-07,AMC,SEC 8-K 2.02 0001628280-24-046303（accepted 2024-11-07 16:20 ET）；yfinance 同日,True,reported
+BE,2025-02-27,AMC,SEC 8-K 2.02 0001628280-25-008626（accepted 2025-02-27 16:05 ET）；yfinance 同日,True,reported
+BE,2025-04-30,AMC,SEC 8-K 2.02 0001628280-25-021092（accepted 2025-04-30 16:14 ET）；yfinance 同日,True,reported
+BE,2025-07-31,AMC,SEC 8-K 2.02 0001628280-25-036998（accepted 2025-07-31 16:07 ET）；yfinance 同日,True,reported
+BE,2025-10-28,AMC,SEC 8-K 2.02 0001628280-25-046745（accepted 2025-10-28 16:06 ET）；yfinance 同日,True,reported
+BE,2026-02-05,AMC,SEC 8-K 2.02 0001628280-26-005798（accepted 2026-02-05 16:21 ET）；yfinance 同日,True,reported
+BE,2026-04-28,AMC,SEC 8-K 2.02 0001628280-26-027913（accepted 2026-04-28 16:07 ET）；yfinance 同日,True,reported
+BE,2026-07-28,AMC,SEC 8-K 2.02 0001628280-26-050150（accepted 2026-07-28 16:07 ET）；yfinance 同日,True,reported
+BE,2026-10-22,AMC,"公司公告（BUSINESS WIRE 新闻稿，电头 2026-10-12，发布 2026-10-12 06:00 ET；公司 IR 正文存档 data/cc14/refresh/2026-10-14/raw/web/ir/release_BE_investor-bloomenergy-com-press-releases-press-release-details-2026-Bloom-Energy-to-Announce-Third-Quarter-2026-Financial.html）：""will release its third quarter 2026 financial results on October 22, 2026, after market close. Bloom Energy’s management will host a conference call at 2:00 p.m. Pacific Time (PT) / 5:00 p.m. Eastern Time (ET) on the same day to disc""；yfinance 对照 2026-10-23",True,scheduled
+CBRS,2026-06-23,AMC,yfinance,True,reported
+CBRS,2026-08-12,AMC,yfinance,True,reported
+CBRS,2026-11-11,AMC,cc14 估计：最近一次 2026-08-12 + 91 天（不足一年历史）；yfinance 对照 2026-11-10｜截至 2026-10-14 未见公司公告（核对：无可用的公司 IR 存档；Yahoo/Nasdaq 新闻索引 raw/web/feeds/）；yfinance 对照（10-15 取）2026-11-11,False,estimated
+CRWV,2025-05-14,AMC,yfinance,True,reported
+CRWV,2025-08-12,AMC,yfinance,True,reported
+CRWV,2025-11-10,AMC,yfinance,True,reported
+CRWV,2026-02-26,AMC,yfinance,True,reported
+CRWV,2026-05-07,AMC,yfinance,True,reported
+CRWV,2026-08-11,AMC,yfinance,True,reported
+CRWV,2026-11-11,AMC,"yfinance(estimate, unconfirmed)｜截至 2026-10-14 未见公司公告（核对：data/cc14/refresh/2026-10-14/raw/web/ir/ir_CRWV_events_upcoming.json、data/cc14/refresh/2026-10-14/raw/web/ir/ir_CRWV_news.json、data/cc14/refresh/2026-10-14/raw/web/ir/ir_CRWV_p2_news.json；Yahoo/Nasdaq 新闻索引 raw/web/feeds/）；yfinance 对照（10-15 取）2026-11-12",False,estimated
+ENTG,2018-02-06,BMO,SEC 8-K 2.02 0001101302-18-000005（accepted 2018-02-06 06:40 ET）；yfinance 同日,True,reported
+ENTG,2018-04-26,BMO,SEC 8-K 2.02 0001101302-18-000020（accepted 2018-04-26 07:01 ET）；yfinance 同日,True,reported
+ENTG,2018-07-26,BMO,SEC 8-K 2.02 0001101302-18-000043（accepted 2018-07-26 06:08 ET）；yfinance 同日,True,reported
+ENTG,2018-10-25,BMO,SEC 8-K 2.02 0001101302-18-000051（accepted 2018-10-25 06:23 ET）；yfinance 同日,True,reported
+ENTG,2019-02-05,BMO,SEC 8-K 2.02 0001101302-19-000007（accepted 2019-02-05 06:22 ET）；yfinance 同日,True,reported
+ENTG,2019-04-25,BMO,SEC 8-K 2.02 0001101302-19-000015（accepted 2019-04-25 06:36 ET）；yfinance 同日,True,reported
+ENTG,2019-07-25,BMO,SEC 8-K 2.02 0001101302-19-000030（accepted 2019-07-25 06:05 ET）；yfinance 同日,True,reported
+ENTG,2019-10-24,BMO,SEC 8-K 2.02 0001101302-19-000041（accepted 2019-10-24 06:22 ET）；yfinance 同日,True,reported
+ENTG,2020-02-04,BMO,SEC 8-K 2.02 0001101302-20-000009（accepted 2020-02-04 06:17 ET）；yfinance 同日,True,reported
+ENTG,2020-04-21,BMO,SEC 8-K 2.02 0001101302-20-000024（accepted 2020-04-21 06:04 ET）；yfinance 同日,True,reported
+ENTG,2020-07-23,BMO,SEC 8-K 2.02 0001101302-20-000046（accepted 2020-07-23 06:04 ET）；yfinance 同日,True,reported
+ENTG,2020-10-22,BMO,SEC 8-K 2.02 0001101302-20-000055（accepted 2020-10-22 06:15 ET）；yfinance 同日,True,reported
+ENTG,2021-02-02,BMO,SEC 8-K 2.02 0001101302-21-000004（accepted 2021-02-02 06:06 ET）；yfinance 同日,True,reported
+ENTG,2021-04-27,BMO,SEC 8-K 2.02 0001101302-21-000036（accepted 2021-04-27 06:06 ET）；yfinance 同日,True,reported
+ENTG,2021-07-27,BMO,SEC 8-K 2.02 0001101302-21-000064（accepted 2021-07-27 06:04 ET）；yfinance 同日,True,reported
+ENTG,2021-10-26,BMO,SEC 8-K 2.02 0001101302-21-000075（accepted 2021-10-26 06:03 ET）；yfinance 同日,True,reported
+ENTG,2022-02-01,BMO,SEC 8-K 2.02 0001101302-22-000006（accepted 2022-02-01 06:05 ET）；yfinance 同日,True,reported
+ENTG,2022-04-26,BMO,SEC 8-K 2.02 0001101302-22-000021（accepted 2022-04-26 06:04 ET）；yfinance 同日,True,reported
+ENTG,2022-08-02,BMO,SEC 8-K 2.02 0001101302-22-000038（accepted 2022-08-02 06:07 ET）；yfinance 同日,True,reported
+ENTG,2022-11-02,BMO,SEC 8-K 2.02 0001101302-22-000047（accepted 2022-11-02 06:02 ET）；yfinance 同日,True,reported
+ENTG,2023-02-14,BMO,SEC 8-K 2.02 0001101302-23-000016（accepted 2023-02-14 06:09 ET）；yfinance 同日,True,reported
+ENTG,2023-05-11,BMO,SEC 8-K 2.02 0001101302-23-000065（accepted 2023-05-11 06:40 ET）；yfinance 同日,True,reported
+ENTG,2023-08-03,BMO,SEC 8-K 2.02 0001101302-23-000077（accepted 2023-08-03 06:03 ET）；yfinance 同日,True,reported
+ENTG,2023-11-02,BMO,SEC 8-K 2.02 0001101302-23-000086（accepted 2023-11-02 06:02 ET）；yfinance 同日,True,reported
+ENTG,2024-02-13,AMC,SEC 8-K 2.02 0001101302-24-000005（accepted 2024-02-13 16:32 ET）；yfinance 同日,True,reported
+ENTG,2024-05-01,BMO,SEC 8-K 2.02 0001101302-24-000037（accepted 2024-05-01 06:03 ET）；yfinance 同日,True,reported
+ENTG,2024-07-31,BMO,SEC 8-K 2.02 0001101302-24-000049（accepted 2024-07-31 06:01 ET）；yfinance 同日,True,reported
+ENTG,2024-11-04,BMO,SEC 8-K 2.02 0001101302-24-000071（accepted 2024-11-04 06:03 ET）；yfinance 同日,True,reported
+ENTG,2025-02-06,BMO,SEC 8-K 2.02 0001101302-25-000010（accepted 2025-02-06 06:17 ET）；yfinance 同日,True,reported
+ENTG,2025-05-07,BMO,SEC 8-K 2.02 0001101302-25-000056（accepted 2025-05-07 06:02 ET）；yfinance 同日,True,reported
+ENTG,2025-07-30,BMO,SEC 8-K 2.02 0001101302-25-000075（accepted 2025-07-30 06:03 ET）；yfinance 同日,True,reported
+ENTG,2025-10-30,BMO,SEC 8-K 2.02 0001101302-25-000099（accepted 2025-10-30 07:03 ET）；yfinance 同日,True,reported
+ENTG,2026-02-10,BMO,SEC 8-K 2.02 0001101302-26-000009（accepted 2026-02-10 07:02 ET）；yfinance 同日,True,reported
+ENTG,2026-04-30,BMO,SEC 8-K 2.02 0001101302-26-000099（accepted 2026-04-30 07:01 ET）；yfinance 同日,True,reported
+ENTG,2026-08-04,BMO,SEC 8-K 2.02 0001101302-26-000146（accepted 2026-08-04 07:02 ET）；yfinance 同日,True,reported
+ENTG,2026-10-29,BMO,"公司公告（BUSINESS WIRE 新闻稿，电头 2026-10-01，发布 2026-10-01 16:30 ET；公司 IR 正文存档 data/cc14/refresh/2026-10-14/raw/web/ir/release_ENTG_investor-entegris-com-news-news-details-2026-Entegris-to-Report-Results-for-Third-Quarter-of-2026-on-Thursday-October-29.html）：""will release its financial results for the third quarter of 2026, before the opening of the market on Thursday, October 29, 2026. A teleconference with management is scheduled for the same day at 8:00am ET. Participants should dial +1 833-316-1983 or +1 785-838-9310 and reference Confere""；yfinance 对照 2026-10-29",True,scheduled
+FORM,2018-02-07,AMC,SEC 8-K 2.02 0001039399-18-000002（accepted 2018-02-07 16:12 ET）；yfinance 同日,True,reported
+FORM,2018-05-02,AMC,SEC 8-K 2.02 0001039399-18-000023（accepted 2018-05-02 16:11 ET）；yfinance 同日,True,reported
+FORM,2018-08-01,AMC,SEC 8-K 2.02 0001039399-18-000069（accepted 2018-08-01 16:15 ET）；yfinance 同日,True,reported
+FORM,2018-10-31,AMC,yfinance get_earnings_dates（SEC 8-K 2.02 缺该季）,True,reported
+FORM,2019-02-06,AMC,SEC 8-K 2.02 0001039399-19-000005（accepted 2019-02-06 16:16 ET）；yfinance 同日,True,reported
+FORM,2019-05-01,AMC,SEC 8-K 2.02 0001039399-19-000018（accepted 2019-05-01 16:07 ET）；yfinance 同日,True,reported
+FORM,2019-07-31,AMC,SEC 8-K 2.02 0001039399-19-000057（accepted 2019-07-31 16:11 ET）；yfinance 同日,True,reported
+FORM,2019-10-30,AMC,SEC 8-K 2.02 0001039399-19-000079（accepted 2019-10-30 16:11 ET）；yfinance 同日,True,reported
+FORM,2020-02-05,AMC,SEC 8-K 2.02 0001039399-20-000003（accepted 2020-02-05 17:02 ET）；yfinance 同日,True,reported
+FORM,2020-05-06,AMC,SEC 8-K 2.02 0001039399-20-000024（accepted 2020-05-06 16:16 ET）；yfinance 同日,True,reported
+FORM,2020-07-30,AMC,SEC 8-K 2.02 0001039399-20-000069（accepted 2020-07-30 18:42 ET）；yfinance 同日,True,reported
+FORM,2020-10-28,AMC,SEC 8-K 2.02 0001039399-20-000087（accepted 2020-10-28 16:04 ET）；yfinance 同日,True,reported
+FORM,2021-02-03,AMC,SEC 8-K 2.02 0001039399-21-000004（accepted 2021-02-03 16:05 ET）；yfinance 同日,True,reported
+FORM,2021-04-28,AMC,SEC 8-K 2.02 0001039399-21-000019（accepted 2021-04-28 16:10 ET）；yfinance 同日,True,reported
+FORM,2021-07-28,AMC,SEC 8-K 2.02 0001039399-21-000062（accepted 2021-07-28 16:05 ET）；yfinance 同日,True,reported
+FORM,2021-10-27,AMC,SEC 8-K 2.02 0001039399-21-000081（accepted 2021-10-27 16:04 ET）；yfinance 同日,True,reported
+FORM,2022-02-02,AMC,SEC 8-K 2.02 0001039399-22-000004（accepted 2022-02-02 16:05 ET）；yfinance 同日,True,reported
+FORM,2022-04-27,AMC,SEC 8-K 2.02 0001039399-22-000017（accepted 2022-04-27 16:06 ET）；yfinance 同日,True,reported
+FORM,2022-07-27,AMC,SEC 8-K 2.02 0001039399-22-000073（accepted 2022-07-27 16:05 ET）；yfinance 同日,True,reported
+FORM,2022-10-26,AMC,SEC 8-K 2.02 0001039399-22-000096（accepted 2022-10-26 16:10 ET）；yfinance 同日,True,reported
+FORM,2023-02-08,AMC,SEC 8-K 2.02 0001039399-23-000006（accepted 2023-02-08 16:05 ET）；yfinance 同日,True,reported
+FORM,2023-05-03,AMC,SEC 8-K 2.02 0001039399-23-000016（accepted 2023-05-03 16:05 ET）；yfinance 同日,True,reported
+FORM,2023-08-02,AMC,SEC 8-K 2.02 0001039399-23-000030（accepted 2023-08-02 16:06 ET）；yfinance 同日,True,reported
+FORM,2023-11-01,AMC,SEC 8-K 2.02 0001039399-23-000045（accepted 2023-11-01 16:06 ET）；yfinance 同日,True,reported
+FORM,2024-02-07,AMC,SEC 8-K 2.02 0001039399-24-000004（accepted 2024-02-07 16:13 ET）；yfinance 同日,True,reported
+FORM,2024-05-01,AMC,SEC 8-K 2.02 0001039399-24-000013（accepted 2024-05-01 16:06 ET）；yfinance 同日,True,reported
+FORM,2024-07-31,AMC,SEC 8-K 2.02 0001039399-24-000025（accepted 2024-07-31 16:02 ET）；yfinance 同日,True,reported
+FORM,2024-10-30,AMC,SEC 8-K 2.02 0001039399-24-000030（accepted 2024-10-30 16:05 ET）；yfinance 同日,True,reported
+FORM,2025-02-05,AMC,SEC 8-K 2.02 0001039399-25-000008（accepted 2025-02-05 16:03 ET）；yfinance 同日,True,reported
+FORM,2025-04-30,AMC,SEC 8-K 2.02 0001039399-25-000033（accepted 2025-04-30 16:06 ET）；yfinance 同日,True,reported
+FORM,2025-07-30,AMC,SEC 8-K 2.02 0001039399-25-000077（accepted 2025-07-30 16:04 ET）；yfinance 同日,True,reported
+FORM,2025-10-29,AMC,SEC 8-K 2.02 0001039399-25-000110（accepted 2025-10-29 16:02 ET）；yfinance 同日,True,reported
+FORM,2026-02-04,AMC,SEC 8-K 2.02 0001039399-26-000004（accepted 2026-02-04 16:04 ET）；yfinance 同日,True,reported
+FORM,2026-04-29,AMC,SEC 8-K 2.02 0001039399-26-000020（accepted 2026-04-29 16:03 ET）；yfinance 同日,True,reported
+FORM,2026-07-29,AMC,SEC 8-K 2.02 0001039399-26-000030（accepted 2026-07-29 16:02 ET）；yfinance 同日,True,reported
+FORM,2026-10-28,AMC,"公司公告（GLOBE NEWSWIRE 新闻稿，电头 2026-10-07，发布 2026-10-07 16:01 ET；Yahoo Finance 转载原文存档 data/cc14/refresh/2026-10-14/raw/web/articles/FORM_finance-yahoo-com-markets-stocks-articles-formfactor-announce-third-quarter-2026-200100508-html.html）：""will report financial results for its 2026 fiscal third quarter on Wednesday, October 28th, 2026, at 1:25 p.m. Pacific Time. The public is invited to listen to a live webcast of FormFactor's conference call on the Investors section of the company's web sit""；yfinance 对照 2026-10-29",True,scheduled
+GOOGL,2018-02-01,AMC,yfinance,True,reported
+GOOGL,2018-04-23,AMC,yfinance,True,reported
+GOOGL,2018-07-23,AMC,yfinance,True,reported
+GOOGL,2018-10-25,AMC,yfinance,True,reported
+GOOGL,2019-02-04,AMC,yfinance,True,reported
+GOOGL,2019-04-29,AMC,yfinance,True,reported
+GOOGL,2019-07-25,AMC,yfinance,True,reported
+GOOGL,2019-10-28,AMC,yfinance,True,reported
+GOOGL,2020-02-03,AMC,yfinance,True,reported
+GOOGL,2020-04-28,AMC,yfinance,True,reported
+GOOGL,2020-07-30,AMC,yfinance,True,reported
+GOOGL,2020-10-29,AMC,yfinance,True,reported
+GOOGL,2021-02-02,AMC,yfinance,True,reported
+GOOGL,2021-04-27,AMC,yfinance,True,reported
+GOOGL,2021-07-27,AMC,yfinance,True,reported
+GOOGL,2021-10-26,AMC,yfinance,True,reported
+GOOGL,2022-02-01,AMC,yfinance,True,reported
+GOOGL,2022-04-26,AMC,yfinance,True,reported
+GOOGL,2022-07-26,AMC,yfinance,True,reported
+GOOGL,2022-10-25,AMC,yfinance,True,reported
+GOOGL,2023-02-02,AMC,yfinance,True,reported
+GOOGL,2023-04-25,AMC,yfinance,True,reported
+GOOGL,2023-07-25,AMC,yfinance,True,reported
+GOOGL,2023-10-24,AMC,yfinance,True,reported
+GOOGL,2024-01-30,AMC,yfinance,True,reported
+GOOGL,2024-04-25,AMC,yfinance,True,reported
+GOOGL,2024-07-23,AMC,yfinance,True,reported
+GOOGL,2024-10-29,AMC,yfinance,True,reported
+GOOGL,2025-02-04,AMC,yfinance,True,reported
+GOOGL,2025-04-24,AMC,yfinance,True,reported
+GOOGL,2025-07-23,AMC,yfinance,True,reported
+GOOGL,2025-10-29,AMC,yfinance,True,reported
+GOOGL,2026-02-04,AMC,yfinance,True,reported
+GOOGL,2026-04-29,AMC,yfinance,True,reported
+GOOGL,2026-07-22,AMC,yfinance,True,reported
+GOOGL,2026-10-28,AMC,"公司公告（公司 IR 正文 新闻稿，电头 2026-10-06，发布 2026-10-06 13:00 ET；公司 IR 正文存档 data/cc14/refresh/2026-10-14/raw/web/ir/release_GOOGL_abc-xyz-investor-news-news-details-2026-Alphabet-Announces-Date-of-Third-Quarter-2026-Financial-Results-Conference-Call.html）：""will hold its quarterly conference call to discuss third quarter 2026 financial results on Wednesday, October 28, at 1:30pm Pacific Time (4:30pm Eastern Time). The live webcast of the earnings conference call can be accessed here . A replay of the webcast will be availabl""；yfinance 对照 2026-10-29",True,scheduled
+HBM,2018-02-21,AMC,"SEC 6-K 000106299318000969 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2018-02-22_000106299318000969_exhibit99-3.htm）电头 ""Toronto, Ontario, February 21, 2018""；电话会 2018-02-22 10 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2018-05-02,AMC,"SEC 6-K 000106299318001907 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2018-05-03_000106299318001907_exhibit99-5.htm）电头 ""Toronto, Ontario, May 2, 2018""；电话会 2018-05-03 10 a.m → AMC；yfinance 同日、时段记 UNK",True,reported
+HBM,2018-07-31,AMC,"SEC 6-K 000106299318003086 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2018-08-01_000106299318003086_exhibit99-5.htm）电头 ""Toronto, Ontario, July 31, 2018""；电话会 2018-08-01 10 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2018-10-31,AMC,"SEC 6-K 000106299318004304 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2018-11-01_000106299318004304_exhibit99-5.htm）电头 ""Toronto, Ontario, October 31, 2018""；电话会 2018-11-01 10 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2019-02-19,AMC,"SEC 6-K 000106299319001021 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2019-02-21_000106299319001021_exhibit99-3.htm）电头 ""Toronto, Ontario, February 19, 2019""；电话会 2019-02-20 10 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2019-05-06,AMC,"SEC 6-K 000106299319002034 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2019-05-07_000106299319002034_exhibit99-5.htm）电头 ""Toronto, Ontario, May 6, 2019""；电话会 2019-05-07 8:00 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2019-08-08,AMC,"SEC 6-K 000106299319003270 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2019-08-09_000106299319003270_exhibit99-5.htm）电头 ""Toronto, Ontario, August 8, 2019""；电话会 2019-08-09 9:00 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2019-11-11,AMC,"SEC 6-K 000106299319004324 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2019-11-12_000106299319004324_exhibit99-1.htm）电头 ""Toronto, Ontario, November 11, 2019""；电话会 2019-11-12 10:00 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2020-02-20,AMC,"SEC 6-K 000106299320001139 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2020-02-24_000106299320001139_exhibit99-3.htm）电头 ""Toronto, Ontario, February 20, 2020""；电话会 2020-02-21 9:00 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2020-05-14,AMC,"SEC 6-K 000106299320002483 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2020-05-15_000106299320002483_exhibit99-5.htm）电头 ""Toronto, Ontario, May 14, 2020""；电话会 2020-05-15 9:00 a.m → AMC；yfinance 记 2020-05-13 AMC（不同，取新闻稿）",True,reported
+HBM,2020-08-11,AMC,"SEC 6-K 000106299320003854 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2020-08-12_000106299320003854_exhibit99-5.htm）电头 ""Toronto, Ontario, August 11, 2020""；电话会 2020-08-12 8:30 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2020-11-03,AMC,"SEC 6-K 000106299320005376 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2020-11-04_000106299320005376_exhibit99-5.htm）电头 ""Toronto, Ontario, November 3, 2020""；电话会 2020-11-04 8:30 a.m → AMC；yfinance 记 2020-11-02 AMC（不同，取新闻稿）",True,reported
+HBM,2021-02-18,AMC,"SEC 6-K 000106299321001733 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2021-02-19_000106299321001733_exhibit99-3.htm）电头 ""Toronto, Ontario, February 18, 2021""；电话会 2021-02-19 9:00 a.m → AMC；yfinance 记 2021-02-17 AMC（不同，取新闻稿）",True,reported
+HBM,2021-05-11,AMC,"SEC 6-K 000106299321004462 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2021-05-12_000106299321004462_exhibit99-1.htm）电头 ""Toronto, Ontario, May 11, 2021""；电话会 2021-05-12 8:30 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2021-08-09,AMC,"SEC 6-K 000106299321007278 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2021-08-10_000106299321007278_exhibit99-5.htm）电头 ""Toronto, Ontario, August 9, 2021""；电话会 2021-08-10 8:30 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2021-11-03,AMC,"SEC 6-K 000106299321010241 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2021-11-04_000106299321010241_exhibit99-5.htm）电头 ""Toronto, Ontario, November 3, 2021""；电话会 2021-11-04 8:30 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2022-02-23,AMC,"SEC 6-K 000106299322005570 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2022-02-24_000106299322005570_exhibit99-3.htm）电头 ""Toronto, Ontario, February 23, 2022""；电话会 2022-02-24 8:30 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2022-05-09,AMC,"SEC 6-K 000106299322011972 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2022-05-10_000106299322011972_exhibit99-5.htm）电头 ""Toronto, Ontario, May 9, 2022""；电话会 2022-05-10 8:30 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2022-08-08,AMC,"SEC 6-K 000106299322017538 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2022-08-09_000106299322017538_exhibit99-5.htm）电头 ""Toronto, Ontario, August 8, 2022""；电话会 2022-08-09 8:30 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2022-11-02,AMC,"SEC 6-K 000106299322021471 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2022-11-03_000106299322021471_exhibit99-5.htm）电头 ""Toronto, Ontario, November 2, 2022""；电话会 2022-11-03 8:30 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2023-02-23,AMC,"SEC 6-K 000106299323004798 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2023-02-24_000106299323004798_exhibit99-3.htm）电头 ""Toronto, Ontario, February 23, 2023""；电话会 2023-02-24 8:30 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2023-05-08,AMC,"SEC 6-K 000106299323010543 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2023-05-09_000106299323010543_exhibit99-1.htm）电头 ""Toronto, Ontario, May 8, 2023""；电话会 2023-05-09 8:30 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2023-08-08,AMC,"SEC 6-K 000106299323016067 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2023-08-09_000106299323016067_exhibit99-1.htm）电头 ""Toronto, Ontario, August 8, 2023""；电话会 2023-08-09 8:30 a.m → AMC；yfinance 同日同时段",True,reported
+HBM,2023-11-08,AMC,"SEC 6-K 000106299323020406 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2023-11-09_000106299323020406_exhibit99-1.htm）电头 ""Toronto, Ontario, November 8, 2023""；电话会 2023-11-09 9:00 a.m → AMC；yfinance 记 2023-11-09 UNK（不同，取新闻稿）",True,reported
+HBM,2024-02-23,BMO,"SEC 6-K 000106299324004381 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2024-02-26_000106299324004381_exhibit99-3.htm）电头 ""Toronto, Ontario, February 23, 2024""；电话会 2024-02-23 11:00 a.m → BMO；yfinance 同日同时段",True,reported
+HBM,2024-05-14,BMO,"SEC 6-K 000106299324010215 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2024-05-14_000106299324010215_exhibit99-3.htm）电头 ""Toronto, Ontario, May 14, 2024""；电话会 2024-05-14 11:00 a.m → BMO；yfinance 同日同时段",True,reported
+HBM,2024-08-13,BMO,"SEC 6-K 000106299324014989 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2024-08-13_000106299324014989_exhibit99-3.htm）电头 ""Toronto, Ontario, August 13, 2024""；电话会 2024-08-13 11:00 a.m → BMO；yfinance 同日同时段",True,reported
+HBM,2024-11-13,BMO,"SEC 6-K 000106299324019045 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2024-11-14_000106299324019045_exhibit99-3.htm）电头 ""Toronto, Ontario, November 13, 2024""；电话会 2024-11-13 11:00 a.m → BMO；yfinance 同日同时段",True,reported
+HBM,2025-02-19,BMO,"SEC 6-K 000106299325002997 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2025-02-20_000106299325002997_exhibit99-3.htm）电头 ""Toronto, Ontario, February 19, 2025""；电话会 2025-02-19 11:00 a.m → BMO；yfinance 同日同时段",True,reported
+HBM,2025-05-12,BMO,"SEC 6-K 000106299325009187 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2025-05-13_000106299325009187_exhibit99-3.htm）电头 ""Toronto, Ontario, May 12, 2025""；电话会 2025-05-12 11:00 a.m → BMO；yfinance 同日同时段",True,reported
+HBM,2025-08-13,BMO,"SEC 6-K 000106299325014376 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2025-08-14_000106299325014376_exhibit99-3.htm）电头 ""Toronto, Ontario, August 13, 2025""；电话会 2025-08-13 11:00 a.m → BMO；yfinance 同日同时段",True,reported
+HBM,2025-11-12,BMO,"SEC 6-K 000106299325016717 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2025-11-13_000106299325016717_exhibit99-3.htm）电头 ""Toronto, Ontario, November 12, 2025""；电话会 2025-11-12 11:00 a.m → BMO；yfinance 同日同时段",True,reported
+HBM,2026-02-20,BMO,"SEC 6-K 000106299326001113 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2026-02-23_000106299326001113_exhibit99-3.htm）电头 ""Toronto, Ontario, February 20, 2026""；电话会 2026-02-20 11:00 a.m → BMO；yfinance 同日同时段",True,reported
+HBM,2026-05-01,BMO,"SEC 6-K 000106299326002266 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2026-05-01_000106299326002266_exhibit99-3.htm）电头 ""Toronto, Ontario, May 1, 2026""；电话会 2026-05-01 11:00 a.m → BMO；yfinance 同日同时段",True,reported
+HBM,2026-07-29,BMO,"SEC 6-K 000106299326003907 业绩新闻稿（data/cc14/raw/events/sec/filings/HBM_2026-07-29_000106299326003907_exhibit99-3.htm）电头 ""Toronto, Ontario, July 29, 2026""；电话会 2026-07-29 11:00 a.m → BMO；yfinance 同日同时段",True,reported
+HBM,2026-11-11,BMO,cc14 估计：去年同季 2025-11-12 + 364 天；公司 IR 未见公告（data/cc14/raw/events/web/ir_HBM_events_upcoming.json 即将举行的事件为空）；另一估计法 B 为 2026-10-28（差 -14 天，估计不稳）；yfinance 对照 2026-10-29｜截至 2026-10-14 未见公司公告（核对：data/cc14/refresh/2026-10-14/raw/web/ir/ir_HBM_events_upcoming.json、data/cc14/refresh/2026-10-14/raw/web/ir/ir_HBM_news.json；Yahoo/Nasdaq 新闻索引 raw/web/feeds/）；yfinance 对照（10-15 取）2026-10-29,False,estimated
+INTC,2018-01-25,AMC,yfinance,True,reported
+INTC,2018-04-26,AMC,yfinance,True,reported
+INTC,2018-07-26,AMC,yfinance,True,reported
+INTC,2018-10-25,AMC,yfinance,True,reported
+INTC,2019-01-24,AMC,yfinance,True,reported
+INTC,2019-04-25,AMC,yfinance,True,reported
+INTC,2019-07-25,AMC,yfinance,True,reported
+INTC,2019-10-24,AMC,yfinance,True,reported
+INTC,2020-01-23,AMC,yfinance,True,reported
+INTC,2020-04-23,AMC,yfinance,True,reported
+INTC,2020-07-23,AMC,yfinance,True,reported
+INTC,2020-10-22,AMC,yfinance,True,reported
+INTC,2021-01-21,AMC,yfinance,True,reported
+INTC,2021-04-22,AMC,yfinance,True,reported
+INTC,2021-07-22,AMC,yfinance,True,reported
+INTC,2021-10-21,AMC,yfinance,True,reported
+INTC,2022-01-26,AMC,yfinance,True,reported
+INTC,2022-04-28,AMC,yfinance,True,reported
+INTC,2022-07-28,AMC,yfinance,True,reported
+INTC,2022-10-27,AMC,yfinance,True,reported
+INTC,2023-01-26,AMC,yfinance,True,reported
+INTC,2023-04-27,AMC,yfinance,True,reported
+INTC,2023-07-27,AMC,yfinance,True,reported
+INTC,2023-10-26,AMC,yfinance,True,reported
+INTC,2024-01-25,AMC,yfinance,True,reported
+INTC,2024-04-25,AMC,yfinance,True,reported
+INTC,2024-08-01,AMC,intc.com press release 2024-08-01 (after close),True,reported
+INTC,2024-10-31,AMC,yfinance,True,reported
+INTC,2025-01-30,AMC,yfinance,True,reported
+INTC,2025-04-24,AMC,yfinance,True,reported
+INTC,2025-07-24,AMC,yfinance,True,reported
+INTC,2025-10-23,AMC,yfinance,True,reported
+INTC,2026-01-22,AMC,yfinance,True,reported
+INTC,2026-04-23,AMC,yfinance,True,reported
+INTC,2026-07-23,AMC,yfinance,True,reported
+INTC,2026-10-29,AMC,"公司公告（BUSINESS WIRE 新闻稿，电头 2026-10-06，发布 2026-10-06 16:01 ET；公司 IR 正文存档 data/cc14/refresh/2026-10-14/raw/web/ir/release_INTC_www-intc-com-news-events-press-releases-detail-1782-intel-to-report-third-quarter-2026-financial-results.html）：""will report third-quarter financial results on Thursday, October 29, 2026, promptly after close of market. Intel will then hold an earnings conference call at 2 p.m. PDT that day to discuss the results. A live public webcast of the e""；yfinance 对照 2026-10-30",True,scheduled
+KLAC,2018-01-25,AMC,yfinance,True,reported
+KLAC,2018-04-26,AMC,yfinance,True,reported
+KLAC,2018-07-30,AMC,yfinance,True,reported
+KLAC,2018-10-29,AMC,yfinance,True,reported
+KLAC,2019-01-29,AMC,yfinance,True,reported
+KLAC,2019-05-06,AMC,yfinance,True,reported
+KLAC,2019-08-05,AMC,yfinance,True,reported
+KLAC,2019-10-30,AMC,yfinance,True,reported
+KLAC,2020-02-04,AMC,yfinance,True,reported
+KLAC,2020-05-05,AMC,yfinance,True,reported
+KLAC,2020-08-03,AMC,yfinance,True,reported
+KLAC,2020-10-28,AMC,yfinance,True,reported
+KLAC,2021-02-03,AMC,yfinance,True,reported
+KLAC,2021-04-29,AMC,yfinance,True,reported
+KLAC,2021-07-29,AMC,yfinance,True,reported
+KLAC,2021-10-27,AMC,yfinance,True,reported
+KLAC,2022-01-27,AMC,yfinance,True,reported
+KLAC,2022-04-28,AMC,yfinance,True,reported
+KLAC,2022-07-28,AMC,yfinance,True,reported
+KLAC,2022-10-26,AMC,yfinance,True,reported
+KLAC,2023-01-26,AMC,yfinance,True,reported
+KLAC,2023-04-26,AMC,yfinance,True,reported
+KLAC,2023-07-27,AMC,yfinance,True,reported
+KLAC,2023-10-25,AMC,yfinance,True,reported
+KLAC,2024-01-25,AMC,yfinance,True,reported
+KLAC,2024-04-25,AMC,yfinance,True,reported
+KLAC,2024-07-24,AMC,yfinance,True,reported
+KLAC,2024-10-30,AMC,yfinance,True,reported
+KLAC,2025-01-30,AMC,yfinance,True,reported
+KLAC,2025-04-30,AMC,yfinance,True,reported
+KLAC,2025-07-31,AMC,yfinance,True,reported
+KLAC,2025-10-29,AMC,yfinance,True,reported
+KLAC,2026-01-29,AMC,yfinance,True,reported
+KLAC,2026-04-29,AMC,yfinance,True,reported
+KLAC,2026-07-28,AMC,yfinance,True,reported
+KLAC,2026-10-28,AMC,yfinance,False,estimated
+LITE,2018-02-06,BMO,yfinance,True,reported
+LITE,2018-05-02,BMO,yfinance,True,reported
+LITE,2018-08-08,BMO,yfinance,True,reported
+LITE,2018-11-01,BMO,yfinance,True,reported
+LITE,2019-02-05,BMO,yfinance,True,reported
+LITE,2019-05-07,BMO,yfinance,True,reported
+LITE,2019-08-08,BMO,yfinance,True,reported
+LITE,2019-10-31,BMO,yfinance,True,reported
+LITE,2020-02-04,BMO,yfinance,True,reported
+LITE,2020-05-05,BMO,yfinance,True,reported
+LITE,2020-08-11,BMO,yfinance,True,reported
+LITE,2020-11-02,BMO,yfinance,True,reported
+LITE,2021-02-02,BMO,yfinance,True,reported
+LITE,2021-05-12,BMO,yfinance,True,reported
+LITE,2021-08-18,BMO,yfinance,True,reported
+LITE,2021-11-04,BMO,yfinance,True,reported
+LITE,2022-02-03,BMO,yfinance,True,reported
+LITE,2022-05-04,BMO,yfinance,True,reported
+LITE,2022-08-16,BMO,yfinance,True,reported
+LITE,2022-11-08,BMO,yfinance,True,reported
+LITE,2023-02-09,BMO,yfinance,True,reported
+LITE,2023-05-09,BMO,yfinance,True,reported
+LITE,2023-08-17,BMO,yfinance,True,reported
+LITE,2023-11-08,BMO,yfinance,True,reported
+LITE,2024-02-08,BMO,yfinance,True,reported
+LITE,2024-05-06,AMC,yfinance,True,reported
+LITE,2024-08-14,AMC,yfinance,True,reported
+LITE,2024-11-07,AMC,yfinance,True,reported
+LITE,2025-02-06,AMC,yfinance,True,reported
+LITE,2025-05-06,AMC,yfinance,True,reported
+LITE,2025-08-12,AMC,yfinance,True,reported
+LITE,2025-11-04,AMC,yfinance,True,reported
+LITE,2026-02-03,AMC,yfinance,True,reported
+LITE,2026-05-05,AMC,yfinance,True,reported
+LITE,2026-08-11,AMC,yfinance,True,reported
+LITE,2026-11-05,AMC,"公司公告（BUSINESS WIRE 新闻稿，电头 2026-10-05，发布 2026-10-05 08:00 ET；公司 IR 正文存档 data/cc14/refresh/2026-10-14/raw/web/ir/release_LITE_investor-lumentum-com-financial-news-releases-news-details-2026-Lumentum-Announces-Reporting-Date-for-Fiscal-First-Quart.html）：""will release its fiscal first quarter 2027 financial results on Thursday, November 5 th , 2026, after the market closes. Lumentum will hold an audio webcast the same day at 2:00 p.m. PT/5:00 p.m. ET. A live audio webcast of the call and replay will be av""；yfinance 对照 2026-11-06",True,scheduled
+LRCX,2018-01-24,AMC,yfinance,True,reported
+LRCX,2018-04-17,AMC,yfinance,True,reported
+LRCX,2018-07-26,AMC,yfinance,True,reported
+LRCX,2018-10-16,AMC,yfinance,True,reported
+LRCX,2019-01-23,AMC,yfinance,True,reported
+LRCX,2019-04-24,AMC,yfinance,True,reported
+LRCX,2019-07-31,AMC,yfinance,True,reported
+LRCX,2019-10-23,AMC,yfinance,True,reported
+LRCX,2020-01-29,AMC,yfinance,True,reported
+LRCX,2020-04-22,AMC,yfinance,True,reported
+LRCX,2020-07-29,AMC,yfinance,True,reported
+LRCX,2020-10-21,AMC,yfinance,True,reported
+LRCX,2021-01-27,AMC,yfinance,True,reported
+LRCX,2021-04-21,AMC,yfinance,True,reported
+LRCX,2021-07-28,AMC,yfinance,True,reported
+LRCX,2021-10-20,AMC,yfinance,True,reported
+LRCX,2022-01-26,AMC,yfinance,True,reported
+LRCX,2022-04-20,AMC,yfinance,True,reported
+LRCX,2022-07-27,AMC,yfinance,True,reported
+LRCX,2022-10-19,AMC,yfinance,True,reported
+LRCX,2023-01-25,AMC,yfinance,True,reported
+LRCX,2023-04-19,AMC,yfinance,True,reported
+LRCX,2023-07-26,AMC,yfinance,True,reported
+LRCX,2023-10-18,AMC,yfinance,True,reported
+LRCX,2024-01-24,AMC,yfinance,True,reported
+LRCX,2024-04-24,AMC,yfinance,True,reported
+LRCX,2024-07-31,AMC,yfinance,True,reported
+LRCX,2024-10-23,AMC,yfinance,True,reported
+LRCX,2025-01-29,AMC,yfinance,True,reported
+LRCX,2025-04-23,AMC,yfinance,True,reported
+LRCX,2025-07-30,AMC,yfinance,True,reported
+LRCX,2025-10-22,AMC,yfinance,True,reported
+LRCX,2026-01-28,AMC,yfinance,True,reported
+LRCX,2026-04-22,AMC,yfinance,True,reported
+LRCX,2026-07-29,AMC,yfinance,True,reported
+LRCX,2026-10-21,AMC,yfinance,False,estimated
+MCHP,2018-02-06,AMC,yfinance,True,reported
+MCHP,2018-05-08,BMO,yfinance,True,reported
+MCHP,2018-08-09,AMC,yfinance,True,reported
+MCHP,2018-11-07,AMC,yfinance,True,reported
+MCHP,2019-02-05,AMC,yfinance,True,reported
+MCHP,2019-05-07,AMC,yfinance,True,reported
+MCHP,2019-08-06,AMC,yfinance,True,reported
+MCHP,2019-11-05,AMC,yfinance,True,reported
+MCHP,2020-02-04,AMC,yfinance,True,reported
+MCHP,2020-05-07,AMC,yfinance,True,reported
+MCHP,2020-08-04,AMC,yfinance,True,reported
+MCHP,2020-11-05,AMC,yfinance,True,reported
+MCHP,2021-02-04,AMC,yfinance,True,reported
+MCHP,2021-05-06,AMC,yfinance,True,reported
+MCHP,2021-08-03,AMC,yfinance,True,reported
+MCHP,2021-11-04,AMC,yfinance,True,reported
+MCHP,2022-02-03,AMC,yfinance,True,reported
+MCHP,2022-05-09,AMC,yfinance,True,reported
+MCHP,2022-08-02,AMC,yfinance,True,reported
+MCHP,2022-11-03,AMC,yfinance,True,reported
+MCHP,2023-02-02,AMC,yfinance,True,reported
+MCHP,2023-05-04,AMC,yfinance,True,reported
+MCHP,2023-08-03,AMC,yfinance,True,reported
+MCHP,2023-11-02,AMC,yfinance,True,reported
+MCHP,2024-02-01,AMC,yfinance,True,reported
+MCHP,2024-05-06,AMC,yfinance,True,reported
+MCHP,2024-08-01,AMC,yfinance,True,reported
+MCHP,2024-11-05,AMC,yfinance,True,reported
+MCHP,2025-02-06,AMC,yfinance,True,reported
+MCHP,2025-05-08,AMC,yfinance,True,reported
+MCHP,2025-08-07,AMC,yfinance,True,reported
+MCHP,2025-11-06,AMC,yfinance,True,reported
+MCHP,2026-02-05,AMC,yfinance,True,reported
+MCHP,2026-05-07,AMC,yfinance,True,reported
+MCHP,2026-08-06,AMC,yfinance,True,reported
+MCHP,2026-11-05,AMC,yfinance,False,estimated
+MRVL,2018-03-08,AMC,yfinance,True,reported
+MRVL,2018-05-31,AMC,yfinance,True,reported
+MRVL,2018-09-06,AMC,yfinance,True,reported
+MRVL,2018-12-04,AMC,yfinance,True,reported
+MRVL,2019-03-07,AMC,yfinance,True,reported
+MRVL,2019-05-30,AMC,yfinance,True,reported
+MRVL,2019-08-29,AMC,yfinance,True,reported
+MRVL,2019-12-03,AMC,yfinance,True,reported
+MRVL,2020-03-04,AMC,yfinance,True,reported
+MRVL,2020-05-28,AMC,yfinance,True,reported
+MRVL,2020-08-27,AMC,yfinance,True,reported
+MRVL,2020-12-03,AMC,yfinance,True,reported
+MRVL,2021-03-03,AMC,yfinance,True,reported
+MRVL,2021-06-07,AMC,yfinance,True,reported
+MRVL,2021-08-26,AMC,yfinance,True,reported
+MRVL,2021-12-02,AMC,yfinance,True,reported
+MRVL,2022-03-03,AMC,yfinance,True,reported
+MRVL,2022-05-26,AMC,yfinance,True,reported
+MRVL,2022-08-25,AMC,yfinance,True,reported
+MRVL,2022-12-01,AMC,yfinance,True,reported
+MRVL,2023-03-02,AMC,yfinance,True,reported
+MRVL,2023-05-25,AMC,yfinance,True,reported
+MRVL,2023-08-24,AMC,yfinance,True,reported
+MRVL,2023-11-30,AMC,yfinance,True,reported
+MRVL,2024-03-07,AMC,yfinance,True,reported
+MRVL,2024-05-30,AMC,yfinance,True,reported
+MRVL,2024-08-29,AMC,yfinance,True,reported
+MRVL,2024-12-03,AMC,yfinance,True,reported
+MRVL,2025-03-05,AMC,yfinance,True,reported
+MRVL,2025-05-29,AMC,yfinance,True,reported
+MRVL,2025-08-28,AMC,yfinance,True,reported
+MRVL,2025-12-02,AMC,yfinance,True,reported
+MRVL,2026-03-05,AMC,yfinance,True,reported
+MRVL,2026-05-27,AMC,yfinance,True,reported
+MRVL,2026-08-27,AMC,yfinance,True,reported
+MRVL,2026-12-01,AMC,cc14 估计：去年同季 2025-12-02 + 364 天；yfinance 对照 2026-12-01｜截至 2026-10-14 未见公司公告（核对：data/cc14/refresh/2026-10-14/raw/web/ir/ir_MRVL_news.xml；Yahoo/Nasdaq 新闻索引 raw/web/feeds/）；yfinance 对照（10-15 取）2026-12-02,False,estimated
+MU,2018-03-22,AMC,yfinance,True,reported
+MU,2018-06-20,AMC,yfinance,True,reported
+MU,2018-09-20,AMC,yfinance,True,reported
+MU,2018-12-18,AMC,yfinance,True,reported
+MU,2019-03-20,AMC,yfinance,True,reported
+MU,2019-06-25,AMC,yfinance,True,reported
+MU,2019-09-26,AMC,yfinance,True,reported
+MU,2019-12-18,AMC,yfinance,True,reported
+MU,2020-03-25,AMC,yfinance,True,reported
+MU,2020-06-29,AMC,yfinance,True,reported
+MU,2020-09-29,AMC,yfinance,True,reported
+MU,2021-01-07,AMC,yfinance,True,reported
+MU,2021-03-31,AMC,yfinance,True,reported
+MU,2021-06-30,AMC,yfinance,True,reported
+MU,2021-09-28,AMC,yfinance,True,reported
+MU,2021-12-20,AMC,yfinance,True,reported
+MU,2022-03-29,AMC,yfinance,True,reported
+MU,2022-06-30,AMC,yfinance,True,reported
+MU,2022-09-29,AMC,yfinance,True,reported
+MU,2022-12-21,AMC,yfinance,True,reported
+MU,2023-03-28,AMC,yfinance,True,reported
+MU,2023-06-28,AMC,yfinance,True,reported
+MU,2023-09-27,AMC,yfinance,True,reported
+MU,2023-12-20,AMC,yfinance,True,reported
+MU,2024-03-20,AMC,yfinance,True,reported
+MU,2024-06-26,AMC,yfinance,True,reported
+MU,2024-09-25,AMC,yfinance,True,reported
+MU,2024-12-18,AMC,yfinance,True,reported
+MU,2025-03-20,AMC,yfinance,True,reported
+MU,2025-06-25,AMC,yfinance,True,reported
+MU,2025-09-23,AMC,yfinance,True,reported
+MU,2025-12-17,AMC,yfinance,True,reported
+MU,2026-03-18,AMC,yfinance,True,reported
+MU,2026-06-24,AMC,yfinance,True,reported
+MU,2026-09-30,AMC,"SEC 8-K 2.02 0000723125-26-000018（accepted 2026-09-30 16:02 ET）；EX-99.1（data/cc14/refresh/2026-10-02/raw/sec/filings/MU_000072312526000018_a2026q4ex991-pressrelease.htm）：""BOISE, Idaho, September 30, 2026 – Micron Technology, Inc. (Nasdaq: MU) today announced results for its fourth quarter and full year of fiscal 2026, which ended""；""Micron will host a conference call on Wednesday, September 30, 2026 at 2:30 p.m. Mountain Time""；cc14 原记录：investors.micron.com PR 2026-08-26: call 2:30pm MT；cc14 核对：investors.micron.com 事件 JSON（data/cc14/raw/events/web/ir_MU_events_upcoming.json）：""Micron's Fourth Quarter 2026 Financial Call"" 09/30/2026 16:30:00 ET",True,reported
+MU,2026-12-23,AMC,"cc14-sell 估计：FY2027 Q1 季末 2026-12-03（FY2026 财年末 2026-09-03 + 13 周）+ 去年同季季末到公布 20 天（FY2026 Q1 季末 2025-11-27 = FY2025 财年末 2025-08-28 + 13 周，公布 2025-12-17）= 2026-12-23；FY2026 共 53 周（2025-08-28 到 2026-09-03）。季末日期来源：MU 8-K EX-99.1（data/cc14/refresh/2026-10-02/raw/sec/filings/MU_000072312526000018_a2026q4ex991-pressrelease.htm）资产负债表表头""CONSOLIDATED BALANCE SHEETS (In millions) (Unaudited) As of September 3, 2026 May 28, 2026 August 28, 2025""。另一口径：去年同季 2025-12-17 + 364 天 = 2026-12-16（cc14 原估计法，未计入 53 周财年）｜截至 2026-10-14 未见公司公告（核对：data/cc14/refresh/2026-10-14/raw/web/ir/ir_MU_events_upcoming.json、data/cc14/refresh/2026-10-14/raw/web/ir/ir_MU_news.json；Yahoo/Nasdaq 新闻索引 raw/web/feeds/）；yfinance 对照（10-15 取）2026-12-24",False,estimated
+MXL,2018-02-13,AMC,SEC 8-K 2.02 0001288469-18-000003（accepted 2018-02-13 16:08 ET）；yfinance 同日,True,reported
+MXL,2018-05-08,AMC,SEC 8-K 2.02 0001288469-18-000017（accepted 2018-05-08 16:10 ET）；yfinance 同日,True,reported
+MXL,2018-08-07,AMC,SEC 8-K 2.02 0001288469-18-000035（accepted 2018-08-07 16:07 ET）；yfinance 同日,True,reported
+MXL,2018-10-30,AMC,SEC 8-K 2.02 0001288469-18-000042（accepted 2018-10-30 16:06 ET）；yfinance 同日,True,reported
+MXL,2019-02-05,AMC,SEC 8-K 2.02 0001288469-19-000005（accepted 2019-02-05 16:08 ET）；yfinance 同日,True,reported
+MXL,2019-05-01,AMC,SEC 8-K 2.02 0001288469-19-000056（accepted 2019-05-01 16:07 ET）；yfinance 同日,True,reported
+MXL,2019-07-25,AMC,SEC 8-K 2.02 0001288469-19-000114（accepted 2019-07-25 16:07 ET）；yfinance 同日,True,reported
+MXL,2019-10-24,AMC,SEC 8-K 2.02 0001288469-19-000171（accepted 2019-10-24 16:09 ET）；yfinance 同日,True,reported
+MXL,2020-02-05,AMC,SEC 8-K 2.02 0001288469-20-000012（accepted 2020-02-05 16:07 ET）；yfinance 同日,True,reported
+MXL,2020-04-29,AMC,SEC 8-K 2.02 0001288469-20-000083（accepted 2020-04-29 16:06 ET）；yfinance 同日,True,reported
+MXL,2020-07-23,AMC,SEC 8-K 2.02 0001288469-20-000153（accepted 2020-07-23 16:06 ET）；yfinance 同日,True,reported
+MXL,2020-11-05,AMC,SEC 8-K 2.02 0001288469-20-000223（accepted 2020-11-05 16:07 ET）；yfinance 同日,True,reported
+MXL,2021-02-03,AMC,SEC 8-K 2.02 0001288469-21-000007（accepted 2021-02-03 16:07 ET）；yfinance 同日,True,reported
+MXL,2021-04-28,AMC,SEC 8-K 2.02 0001288469-21-000098（accepted 2021-04-28 16:06 ET）；yfinance 同日,True,reported
+MXL,2021-07-28,AMC,SEC 8-K 2.02 0001288469-21-000191（accepted 2021-07-28 16:09 ET）；yfinance 同日,True,reported
+MXL,2021-10-27,AMC,SEC 8-K 2.02 0001288469-21-000249（accepted 2021-10-27 16:09 ET）；yfinance 同日,True,reported
+MXL,2022-02-02,AMC,SEC 8-K 2.02 0001288469-22-000027（accepted 2022-02-02 16:09 ET）；yfinance 同日,True,reported
+MXL,2022-04-27,AMC,SEC 8-K 2.02 0001288469-22-000086（accepted 2022-04-27 16:08 ET）；yfinance 同日,True,reported
+MXL,2022-07-27,AMC,SEC 8-K 2.02 0001288469-22-000152（accepted 2022-07-27 16:08 ET）；yfinance 同日,True,reported
+MXL,2022-10-25,AMC,SEC 8-K 2.02 0001288469-22-000173（accepted 2022-10-25 16:06 ET）；yfinance 同日,True,reported
+MXL,2023-02-01,AMC,SEC 8-K 2.02 0001288469-23-000007（accepted 2023-02-01 16:08 ET）；yfinance 同日,True,reported
+MXL,2023-04-26,AMC,SEC 8-K 2.02 0001288469-23-000092（accepted 2023-04-26 16:08 ET）；yfinance 同日,True,reported
+MXL,2023-07-26,AMC,SEC 8-K 2.02 0001288469-23-000149（accepted 2023-07-26 16:20 ET）；yfinance 同日,True,reported
+MXL,2023-10-25,AMC,SEC 8-K 2.02 0001288469-23-000164（accepted 2023-10-25 16:07 ET）；yfinance 同日,True,reported
+MXL,2024-01-31,AMC,SEC 8-K 2.02 0001288469-24-000014（accepted 2024-01-31 16:05 ET）；yfinance 同日,True,reported
+MXL,2024-04-24,AMC,SEC 8-K 2.02 0001288469-24-000063（accepted 2024-04-24 16:06 ET）；yfinance 同日,True,reported
+MXL,2024-07-24,AMC,SEC 8-K 2.02 0001288469-24-000111（accepted 2024-07-24 16:06 ET）；yfinance 同日,True,reported
+MXL,2024-10-23,AMC,SEC 8-K 2.02 0001288469-24-000127（accepted 2024-10-23 16:06 ET）；yfinance 同日,True,reported
+MXL,2025-01-29,AMC,SEC 8-K 2.02 0001288469-25-000007（accepted 2025-01-29 16:05 ET）；yfinance 同日,True,reported
+MXL,2025-04-23,AMC,SEC 8-K 2.02 0001288469-25-000028（accepted 2025-04-23 16:06 ET）；yfinance 同日,True,reported
+MXL,2025-07-23,AMC,SEC 8-K 2.02 0001288469-25-000078（accepted 2025-07-23 16:09 ET）；yfinance 同日,True,reported
+MXL,2025-10-23,AMC,SEC 8-K 2.02 0001288469-25-000095（accepted 2025-10-23 16:05 ET）；yfinance 同日,True,reported
+MXL,2026-01-29,AMC,SEC 8-K 2.02 0001288469-26-000009（accepted 2026-01-29 16:05 ET）；yfinance 同日,True,reported
+MXL,2026-04-23,AMC,SEC 8-K 2.02 0001288469-26-000027（accepted 2026-04-23 16:07 ET）；yfinance 同日,True,reported
+MXL,2026-07-23,AMC,SEC 8-K 2.02 0001288469-26-000050（accepted 2026-07-23 16:05 ET）；yfinance 同日,True,reported
+MXL,2026-10-22,AMC,"公司公告（BUSINESS WIRE 新闻稿，电头 2026-10-01，发布 2026-10-01 16:35 ET；公司 IR 正文存档 data/cc14/refresh/2026-10-14/raw/web/ir/release_MXL_investors-maxlinear-com-news-detail-626-maxlinear-inc-announces-conference-call-to-review-third-quarter-2026-financial-r.html）：""will release its financial results for the third quarter 2026 after the close of market on Thursday, Oct. 22, 2026. The company will host a corresponding conference call at 1:30 p.m. Pacific Time, 4:30 p.m. Eastern Time. Conference Call Details Date: Oct. 22, 2026 Time: 1:3""；yfinance 对照 2026-10-23",True,scheduled
+NBIS,2024-10-31,BMO,"SEC 6-K 0001104659-24-112875（accepted 2024-10-31 08:29 ET；data/cc14/raw/events/sec/filings/NBIS_2024-10-31_000110465924112875_tm2427209d1_6k.htm：announcing the Company’s results for the third quarter ended September 30, 2024；冻结文件与 yfinance 均缺，cc14 补）",True,reported
+NBIS,2025-02-20,BMO,yfinance,True,reported
+NBIS,2025-05-20,BMO,nebius.com newsroom: call 8:00am ET 2025-05-20,True,reported
+NBIS,2025-08-07,BMO,yfinance,True,reported
+NBIS,2025-11-11,BMO,yfinance,True,reported
+NBIS,2026-02-12,BMO,yfinance,True,reported
+NBIS,2026-05-13,BMO,yfinance,True,reported
+NBIS,2026-08-12,BMO,yfinance,True,reported
+NBIS,2026-11-10,BMO,cc14 估计：去年同季 2025-11-11 + 364 天；公司 IR 未见公告（data/cc14/raw/events/web/ir_NBIS_newsroom.html 最新日期公告为 Q2 2026，尚无 Q3 日期公告）；另一估计法 B 为 2026-11-16（差 +6 天，估计不稳）；yfinance 对照 2026-11-10｜截至 2026-10-14 未见公司公告（核对：data/cc14/refresh/2026-10-14/raw/web/ir/ir_NBIS_newsroom.html；Yahoo/Nasdaq 新闻索引 raw/web/feeds/）；yfinance 对照（10-15 取）2026-11-10,False,estimated
+NVDA,2018-02-08,AMC,yfinance,True,reported
+NVDA,2018-05-10,AMC,yfinance,True,reported
+NVDA,2018-08-16,AMC,yfinance,True,reported
+NVDA,2018-11-15,AMC,yfinance,True,reported
+NVDA,2019-02-14,AMC,yfinance,True,reported
+NVDA,2019-05-16,AMC,yfinance,True,reported
+NVDA,2019-08-15,AMC,yfinance,True,reported
+NVDA,2019-11-14,AMC,yfinance,True,reported
+NVDA,2020-02-13,AMC,yfinance,True,reported
+NVDA,2020-05-21,AMC,yfinance,True,reported
+NVDA,2020-08-19,AMC,yfinance,True,reported
+NVDA,2020-11-18,AMC,yfinance,True,reported
+NVDA,2021-02-24,AMC,yfinance,True,reported
+NVDA,2021-05-26,AMC,yfinance,True,reported
+NVDA,2021-08-18,AMC,yfinance,True,reported
+NVDA,2021-11-17,AMC,yfinance,True,reported
+NVDA,2022-02-16,AMC,yfinance,True,reported
+NVDA,2022-05-25,AMC,yfinance,True,reported
+NVDA,2022-08-24,AMC,yfinance,True,reported
+NVDA,2022-11-16,AMC,yfinance,True,reported
+NVDA,2023-02-22,AMC,yfinance,True,reported
+NVDA,2023-05-24,AMC,yfinance,True,reported
+NVDA,2023-08-23,AMC,yfinance,True,reported
+NVDA,2023-11-21,AMC,yfinance,True,reported
+NVDA,2024-02-21,AMC,yfinance,True,reported
+NVDA,2024-05-22,AMC,yfinance,True,reported
+NVDA,2024-08-28,AMC,yfinance,True,reported
+NVDA,2024-11-20,AMC,yfinance,True,reported
+NVDA,2025-02-26,AMC,yfinance,True,reported
+NVDA,2025-05-28,AMC,yfinance,True,reported
+NVDA,2025-08-27,AMC,yfinance,True,reported
+NVDA,2025-11-19,AMC,yfinance,True,reported
+NVDA,2026-02-25,AMC,yfinance,True,reported
+NVDA,2026-05-20,AMC,yfinance,True,reported
+NVDA,2026-08-26,AMC,yfinance,True,reported
+NVDA,2026-11-17,AMC,"nvidianews.nvidia.com: Q3 FY27 call set for 2026-11-17 (time TBA, hist. AMC)；cc14：无存档公司公告，降为 estimated（data/cc14/raw/events/web/ir_NVDA_events_upcoming.json 即将举行的事件为空）｜截至 2026-10-14 未见公司公告（核对：data/cc14/refresh/2026-10-14/raw/web/ir/ir_NVDA_events_upcoming.json、data/cc14/refresh/2026-10-14/raw/web/ir/ir_NVDA_news.json；Yahoo/Nasdaq 新闻索引 raw/web/feeds/）；yfinance 对照（10-15 取）2026-11-18",False,estimated
+NXPI,2018-02-07,AMC,yfinance,True,reported
+NXPI,2018-05-02,AMC,yfinance,True,reported
+NXPI,2018-07-26,BMO,yfinance,True,reported
+NXPI,2018-10-31,AMC,yfinance,True,reported
+NXPI,2019-02-06,AMC,yfinance,True,reported
+NXPI,2019-04-29,AMC,yfinance,True,reported
+NXPI,2019-07-29,AMC,yfinance,True,reported
+NXPI,2019-10-28,AMC,yfinance,True,reported
+NXPI,2020-02-03,AMC,yfinance,True,reported
+NXPI,2020-04-28,BMO,yfinance,True,reported
+NXPI,2020-07-27,AMC,yfinance,True,reported
+NXPI,2020-10-26,AMC,yfinance,True,reported
+NXPI,2021-02-01,AMC,yfinance,True,reported
+NXPI,2021-04-26,AMC,yfinance,True,reported
+NXPI,2021-08-01,AMC,yfinance,True,reported
+NXPI,2021-11-01,AMC,yfinance,True,reported
+NXPI,2022-01-31,AMC,yfinance,True,reported
+NXPI,2022-05-02,AMC,yfinance,True,reported
+NXPI,2022-07-25,AMC,yfinance,True,reported
+NXPI,2022-10-31,AMC,yfinance,True,reported
+NXPI,2023-01-30,AMC,yfinance,True,reported
+NXPI,2023-05-01,AMC,yfinance,True,reported
+NXPI,2023-07-24,AMC,yfinance,True,reported
+NXPI,2023-11-06,AMC,yfinance,True,reported
+NXPI,2024-02-05,AMC,yfinance,True,reported
+NXPI,2024-04-29,AMC,yfinance,True,reported
+NXPI,2024-07-22,AMC,yfinance,True,reported
+NXPI,2024-11-04,AMC,yfinance,True,reported
+NXPI,2025-02-03,AMC,yfinance,True,reported
+NXPI,2025-04-28,AMC,yfinance,True,reported
+NXPI,2025-07-21,AMC,yfinance,True,reported
+NXPI,2025-10-27,AMC,yfinance,True,reported
+NXPI,2026-02-02,AMC,yfinance,True,reported
+NXPI,2026-04-28,AMC,yfinance,True,reported
+NXPI,2026-07-28,AMC,yfinance,True,reported
+NXPI,2026-10-26,AMC,yfinance,False,estimated
+ON,2018-02-02,AMC,yfinance,True,reported
+ON,2018-04-29,AMC,yfinance,True,reported
+ON,2018-07-29,AMC,yfinance,True,reported
+ON,2018-10-28,AMC,yfinance,True,reported
+ON,2019-02-01,AMC,yfinance,True,reported
+ON,2019-04-27,BMO,yfinance,True,reported
+ON,2019-08-04,AMC,yfinance,True,reported
+ON,2019-10-27,AMC,yfinance,True,reported
+ON,2020-02-03,BMO,yfinance,True,reported
+ON,2020-05-09,BMO,yfinance,True,reported
+ON,2020-08-08,AMC,yfinance,True,reported
+ON,2020-10-31,AMC,yfinance,True,reported
+ON,2021-02-01,BMO,yfinance,True,reported
+ON,2021-05-03,BMO,yfinance,True,reported
+ON,2021-08-02,BMO,yfinance,True,reported
+ON,2021-11-01,BMO,yfinance,True,reported
+ON,2022-02-07,BMO,yfinance,True,reported
+ON,2022-05-02,BMO,yfinance,True,reported
+ON,2022-08-01,BMO,yfinance,True,reported
+ON,2022-10-31,BMO,yfinance,True,reported
+ON,2023-02-06,BMO,yfinance,True,reported
+ON,2023-05-01,BMO,yfinance,True,reported
+ON,2023-07-31,BMO,yfinance,True,reported
+ON,2023-10-30,BMO,yfinance,True,reported
+ON,2024-02-05,BMO,yfinance,True,reported
+ON,2024-04-29,BMO,yfinance,True,reported
+ON,2024-07-29,BMO,yfinance,True,reported
+ON,2024-10-28,BMO,yfinance,True,reported
+ON,2025-02-10,BMO,yfinance,True,reported
+ON,2025-05-05,BMO,yfinance,True,reported
+ON,2025-08-04,BMO,yfinance,True,reported
+ON,2025-11-03,BMO,yfinance,True,reported
+ON,2026-02-09,AMC,yfinance,True,reported
+ON,2026-05-04,AMC,yfinance,True,reported
+ON,2026-08-03,AMC,yfinance,True,reported
+ON,2026-11-02,BMO,yfinance,False,estimated
+QCOM,2018-01-31,AMC,yfinance,True,reported
+QCOM,2018-04-25,AMC,yfinance,True,reported
+QCOM,2018-07-25,AMC,yfinance,True,reported
+QCOM,2018-11-07,AMC,yfinance,True,reported
+QCOM,2019-01-30,AMC,yfinance,True,reported
+QCOM,2019-05-01,AMC,yfinance,True,reported
+QCOM,2019-07-31,AMC,yfinance,True,reported
+QCOM,2019-11-06,AMC,yfinance,True,reported
+QCOM,2020-02-05,AMC,yfinance,True,reported
+QCOM,2020-04-29,AMC,yfinance,True,reported
+QCOM,2020-07-29,AMC,yfinance,True,reported
+QCOM,2020-11-04,AMC,yfinance,True,reported
+QCOM,2021-02-03,AMC,yfinance,True,reported
+QCOM,2021-04-28,BMO,yfinance,True,reported
+QCOM,2021-07-28,AMC,yfinance,True,reported
+QCOM,2021-11-03,AMC,yfinance,True,reported
+QCOM,2022-02-02,AMC,yfinance,True,reported
+QCOM,2022-04-27,AMC,yfinance,True,reported
+QCOM,2022-07-27,AMC,yfinance,True,reported
+QCOM,2022-11-02,AMC,yfinance,True,reported
+QCOM,2023-02-02,AMC,yfinance,True,reported
+QCOM,2023-05-03,AMC,yfinance,True,reported
+QCOM,2023-08-02,AMC,yfinance,True,reported
+QCOM,2023-11-01,AMC,yfinance,True,reported
+QCOM,2024-01-31,AMC,yfinance,True,reported
+QCOM,2024-05-01,AMC,yfinance,True,reported
+QCOM,2024-07-31,AMC,yfinance,True,reported
+QCOM,2024-11-06,AMC,yfinance,True,reported
+QCOM,2025-02-05,AMC,yfinance,True,reported
+QCOM,2025-04-30,AMC,yfinance,True,reported
+QCOM,2025-07-30,AMC,yfinance,True,reported
+QCOM,2025-11-05,AMC,yfinance,True,reported
+QCOM,2026-02-04,AMC,yfinance,True,reported
+QCOM,2026-04-29,AMC,yfinance,True,reported
+QCOM,2026-07-29,AMC,yfinance,True,reported
+QCOM,2026-11-04,AMC,yfinance,False,estimated
+TEM,2024-08-06,AMC,SEC 8-K 2.02 0001193125-24-194863（accepted 2024-08-06 16:02 ET）；yfinance 同日,True,reported
+TEM,2024-11-04,AMC,SEC 8-K 2.02 0000950170-24-120663（accepted 2024-11-04 16:02 ET）；yfinance 同日,True,reported
+TEM,2025-02-24,AMC,SEC 8-K 2.02 0000950170-25-025587（accepted 2025-02-24 16:02 ET）；yfinance 同日,True,reported
+TEM,2025-05-06,AMC,SEC 8-K 2.02 0000950170-25-064419（accepted 2025-05-06 16:02 ET）；yfinance 同日,True,reported
+TEM,2025-08-08,BMO,SEC 8-K 2.02 0000950170-25-105441（accepted 2025-08-08 06:04 ET）；yfinance 同日,True,reported
+TEM,2025-11-04,AMC,SEC 8-K 2.02 0001193125-25-264616（accepted 2025-11-04 16:01 ET）；yfinance 同日,True,reported
+TEM,2026-02-24,AMC,SEC 8-K 2.02 0001193125-26-066931（accepted 2026-02-24 16:01 ET）；yfinance 同日,True,reported
+TEM,2026-05-05,AMC,SEC 8-K 2.02 0001193125-26-206317（accepted 2026-05-05 16:02 ET）；yfinance 同日,True,reported
+TEM,2026-07-30,AMC,SEC 8-K 2.02 0001193125-26-326083（accepted 2026-07-30 16:01 ET）；yfinance 同日,True,reported
+TEM,2026-11-03,AMC,"cc14 估计：去年同季 2025-11-04 + 364 天；公司 IR 未见公告（data/cc14/raw/events/web/ir_TEM_events.xml 最新事件：September 15, 2026 8:30 AM EDT : Morgan Stanley 24th Annual Global Healthcare Conference（尚无下一季））；另一估计法 B 为 2026-10-26（差 -8 天，估计不稳）；yfinance 对照 2026-11-03｜截至 2026-10-14 未见公司公告（核对：无可用的公司 IR 存档；Yahoo/Nasdaq 新闻索引 raw/web/feeds/）；yfinance 对照（10-15 取）2026-11-04",False,estimated
+TSM,2018-01-18,BMO,yfinance,True,reported
+TSM,2018-04-19,BMO,yfinance,True,reported
+TSM,2018-07-19,BMO,yfinance,True,reported
+TSM,2018-10-18,BMO,yfinance,True,reported
+TSM,2019-01-17,BMO,yfinance,True,reported
+TSM,2019-04-18,BMO,yfinance,True,reported
+TSM,2019-07-18,BMO,"yfinance(+1d, TW afternoon = US pre-market)",True,reported
+TSM,2019-10-17,BMO,yfinance,True,reported
+TSM,2020-01-16,BMO,yfinance,True,reported
+TSM,2020-04-16,BMO,yfinance,True,reported
+TSM,2020-07-16,BMO,yfinance,True,reported
+TSM,2020-10-15,BMO,"yfinance(+1d, TW afternoon = US pre-market)",True,reported
+TSM,2021-01-14,BMO,yfinance,True,reported
+TSM,2021-04-15,BMO,yfinance,True,reported
+TSM,2021-07-15,BMO,yfinance,True,reported
+TSM,2021-10-14,BMO,yfinance,True,reported
+TSM,2022-01-13,BMO,yfinance,True,reported
+TSM,2022-04-14,BMO,yfinance,True,reported
+TSM,2022-07-14,BMO,"yfinance(+1d, TW afternoon = US pre-market)",True,reported
+TSM,2022-10-13,BMO,yfinance,True,reported
+TSM,2023-01-12,BMO,yfinance,True,reported
+TSM,2023-04-20,BMO,yfinance,True,reported
+TSM,2023-07-20,BMO,yfinance,True,reported
+TSM,2023-10-19,BMO,"yfinance(+1d, TW afternoon = US pre-market)",True,reported
+TSM,2024-01-18,BMO,yfinance,True,reported
+TSM,2024-04-18,BMO,yfinance,True,reported
+TSM,2024-07-18,BMO,yfinance,True,reported
+TSM,2024-10-17,BMO,yfinance,True,reported
+TSM,2025-01-16,BMO,yfinance,True,reported
+TSM,2025-04-17,BMO,yfinance,True,reported
+TSM,2025-07-17,BMO,yfinance,True,reported
+TSM,2025-10-16,BMO,"yfinance(+1d, TW afternoon = US pre-market)",True,reported
+TSM,2026-01-15,BMO,yfinance,True,reported
+TSM,2026-04-16,BMO,"yfinance(+1d, TW afternoon = US pre-market)",True,reported
+TSM,2026-07-16,BMO,yfinance,True,reported
+TSM,2026-10-15,BMO,"公司 IR 财务日历（https://investor.tsmc.com/english/financial-calendar，2026-10-15T07:44:53+00:00 取，存档 data/cc14/refresh/2026-10-14/raw/web/ir/ir_TSM_financial_calendar.html）：""October 15, 2026 (Thu) 2026-10-15 14:00:00 2026-10-15 15:30:00 TSMC 3Q'26 Results - Earnings Conference and Conference Call Asia/Taipei""；3Q'26 法说会台北时间 2026-10-15 14:00 = 美东 2026-10-15 02:00，早于美股开盘；上一期（10-09） 记录：2026-10-15（scheduled）；yfinance 对照 2026-10-15",True,scheduled
+TXN,2018-01-23,AMC,yfinance,True,reported
+TXN,2018-04-24,AMC,yfinance,True,reported
+TXN,2018-07-24,AMC,yfinance,True,reported
+TXN,2018-10-23,AMC,yfinance,True,reported
+TXN,2019-01-23,AMC,yfinance,True,reported
+TXN,2019-04-23,AMC,yfinance,True,reported
+TXN,2019-07-23,AMC,yfinance,True,reported
+TXN,2019-10-22,AMC,yfinance,True,reported
+TXN,2020-01-22,AMC,yfinance,True,reported
+TXN,2020-04-21,AMC,yfinance,True,reported
+TXN,2020-07-21,AMC,yfinance,True,reported
+TXN,2020-10-20,AMC,yfinance,True,reported
+TXN,2021-01-26,AMC,yfinance,True,reported
+TXN,2021-04-27,AMC,yfinance,True,reported
+TXN,2021-07-21,AMC,yfinance,True,reported
+TXN,2021-10-26,AMC,yfinance,True,reported
+TXN,2022-01-25,AMC,yfinance,True,reported
+TXN,2022-04-26,AMC,yfinance,True,reported
+TXN,2022-07-26,AMC,yfinance,True,reported
+TXN,2022-10-25,AMC,yfinance,True,reported
+TXN,2023-01-24,AMC,yfinance,True,reported
+TXN,2023-04-25,AMC,yfinance,True,reported
+TXN,2023-07-25,AMC,yfinance,True,reported
+TXN,2023-10-24,AMC,yfinance,True,reported
+TXN,2024-01-23,AMC,yfinance,True,reported
+TXN,2024-04-23,AMC,yfinance,True,reported
+TXN,2024-07-23,AMC,yfinance,True,reported
+TXN,2024-10-22,AMC,yfinance,True,reported
+TXN,2025-01-23,AMC,yfinance,True,reported
+TXN,2025-04-23,AMC,yfinance,True,reported
+TXN,2025-07-22,AMC,yfinance,True,reported
+TXN,2025-10-21,AMC,yfinance,True,reported
+TXN,2026-01-27,AMC,yfinance,True,reported
+TXN,2026-04-22,AMC,yfinance,True,reported
+TXN,2026-07-22,AMC,yfinance,True,reported
+TXN,2026-10-27,AMC,yfinance,False,estimated
+WDC,2018-01-25,AMC,SEC 8-K 2.02 0001193125-18-019751（accepted 2018-01-25 16:19 ET）；yfinance 同日,True,reported
+WDC,2018-04-26,AMC,SEC 8-K 2.02 0001193125-18-134881（accepted 2018-04-26 16:25 ET）；yfinance 同日,True,reported
+WDC,2018-07-26,AMC,SEC 8-K 2.02 0001193125-18-227786（accepted 2018-07-26 16:17 ET）；yfinance 同日,True,reported
+WDC,2018-10-25,AMC,SEC 8-K 2.02 0001193125-18-307751（accepted 2018-10-25 16:20 ET）；yfinance 同日,True,reported
+WDC,2019-01-24,AMC,SEC 8-K 2.02 0001193125-19-015948（accepted 2019-01-24 16:20 ET）；yfinance 同日,True,reported
+WDC,2019-04-29,AMC,SEC 8-K 2.02 0000106040-19-000017（accepted 2019-04-29 16:16 ET）；yfinance 同日,True,reported
+WDC,2019-07-31,AMC,SEC 8-K 2.02 0000106040-19-000050（accepted 2019-07-31 16:21 ET）；yfinance 同日,True,reported
+WDC,2019-10-30,AMC,SEC 8-K 2.02 0000106040-19-000067（accepted 2019-10-30 16:05 ET）；yfinance 同日,True,reported
+WDC,2020-01-30,AMC,SEC 8-K 2.02 0000106040-20-000005（accepted 2020-01-30 16:30 ET）；yfinance 同日,True,reported
+WDC,2020-04-30,AMC,SEC 8-K 2.02 0000106040-20-000017（accepted 2020-04-30 16:18 ET）；yfinance 同日,True,reported
+WDC,2020-08-05,AMC,yfinance get_earnings_dates（SEC 8-K 2.02 缺该季）,True,reported
+WDC,2020-10-28,AMC,SEC 8-K 2.02 0000106040-20-000054（accepted 2020-10-28 16:11 ET）；yfinance 同日,True,reported
+WDC,2021-01-28,AMC,SEC 8-K 2.02 0000106040-21-000006（accepted 2021-01-28 16:04 ET）；yfinance 同日,True,reported
+WDC,2021-04-29,AMC,SEC 8-K 2.02 0000106040-21-000016（accepted 2021-04-29 16:04 ET）；yfinance 同日,True,reported
+WDC,2021-08-04,AMC,SEC 8-K 2.02 0000106040-21-000032（accepted 2021-08-04 16:06 ET）；yfinance 同日,True,reported
+WDC,2021-10-28,AMC,SEC 8-K 2.02 0000106040-21-000046（accepted 2021-10-28 16:07 ET）；yfinance 同日,True,reported
+WDC,2022-01-27,AMC,SEC 8-K 2.02 0000106040-22-000010（accepted 2022-01-27 16:07 ET）；yfinance 同日,True,reported
+WDC,2022-04-28,AMC,SEC 8-K 2.02 0000106040-22-000030（accepted 2022-04-28 16:13 ET）；yfinance 同日,True,reported
+WDC,2022-08-05,BMO,SEC 8-K 2.02 0000106040-22-000049（accepted 2022-08-05 08:19 ET）；yfinance 同日,True,reported
+WDC,2022-10-27,BMO,SEC 8-K 2.02 0000106040-22-000061（accepted 2022-10-27 08:08 ET）；yfinance 同日,True,reported
+WDC,2023-01-31,AMC,SEC 8-K 2.02 0000106040-23-000006（accepted 2023-01-31 16:13 ET）；yfinance 同日,True,reported
+WDC,2023-05-08,AMC,SEC 8-K 2.02 0000106040-23-000014（accepted 2023-05-08 16:21 ET）；yfinance 同日,True,reported
+WDC,2023-07-31,AMC,SEC 8-K 2.02 0000106040-23-000020（accepted 2023-07-31 16:13 ET）；yfinance 同日,True,reported
+WDC,2023-10-30,BMO,SEC 8-K 2.02 0000106040-23-000032（accepted 2023-10-30 08:07 ET）；yfinance 同日,True,reported
+WDC,2024-01-25,AMC,SEC 8-K 2.02 0000106040-24-000003（accepted 2024-01-25 16:10 ET）；yfinance 同日,True,reported
+WDC,2024-04-25,AMC,SEC 8-K 2.02 0000106040-24-000020（accepted 2024-04-25 16:30 ET）；yfinance 同日,True,reported
+WDC,2024-07-31,AMC,SEC 8-K 2.02 0000106040-24-000026（accepted 2024-07-31 16:13 ET）；yfinance 同日,True,reported
+WDC,2024-10-24,AMC,SEC 8-K 2.02 0000106040-24-000037（accepted 2024-10-24 16:12 ET）；yfinance 同日,True,reported
+WDC,2025-01-29,AMC,SEC 8-K 2.02 0000106040-25-000005（accepted 2025-01-29 16:15 ET）；yfinance 同日,True,reported
+WDC,2025-04-30,BMO,SEC 8-K 2.02 0000106040-25-000020（accepted 2025-04-30 08:05 ET）；yfinance 同日,True,reported
+WDC,2025-07-30,AMC,SEC 8-K 2.02 0000106040-25-000030（accepted 2025-07-30 16:14 ET）；yfinance 同日,True,reported
+WDC,2025-10-30,AMC,SEC 8-K 2.02 0001628280-25-047539（accepted 2025-10-30 16:11 ET）；yfinance 同日,True,reported
+WDC,2026-01-29,AMC,SEC 8-K 2.02 0001628280-26-004131（accepted 2026-01-29 16:11 ET）；yfinance 同日,True,reported
+WDC,2026-04-30,AMC,SEC 8-K 2.02 0001628280-26-028878（accepted 2026-04-30 16:07 ET）；yfinance 同日,True,reported
+WDC,2026-08-05,AMC,SEC 8-K 2.02 0001628280-26-053305（accepted 2026-08-05 16:04 ET）；yfinance 同日,True,reported
+WDC,2026-10-22,AMC,"公司公告（BUSINESS WIRE 新闻稿，电头 2026-10-08，发布 2026-10-08 09:00 ET；Yahoo Finance 转载原文存档 data/cc14/refresh/2026-10-09/raw/web/articles/WDC_finance-yahoo-com-markets-stocks-articles-wd-announce-first-quarter-fiscal-130000813-html.html）：""Western Digital Corporation (Nasdaq: WDC) plans to announce its first quarter fiscal year 2027 financial results after the market closes on Thursday, October 22, 2026""；yfinance 对照 2026-10-23",True,scheduled

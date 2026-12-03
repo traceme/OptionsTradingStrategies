@@ -1,0 +1,887 @@
+{
+ "schema": "cc14-recheck-data-audit-manifest/1",
+ "script": "src/cc14/sell/recheck/data.py",
+ "script_sha256": "f04211feda8de1bf6861c4224193b86864edf410cdd9745e1026d067f78bd6d2",
+ "asof": "2026-10-14",
+ "tickers": [
+  "ENTG",
+  "FORM"
+ ],
+ "started_at_utc": "2026-10-15T08:16:25+00:00",
+ "finished_at_utc": "2026-10-15T08:16:28+00:00",
+ "python": "3.12.0",
+ "pandas": "2.3.3",
+ "numpy": "2.4.2",
+ "rules_from": "src/cc14/sell/valuation.py（只读 import：v1_metric、v1_combine、verdict_v2、solve_gstar、verdict_v3、verdict_v4、verdict_v5、composite）",
+ "valuation_params": {
+  "v1_years": 5,
+  "v1_pct_hi": 80.0,
+  "v1_over_median": 0.5,
+  "v1_freq": "W-FRI",
+  "v1_min_points": 104,
+  "v1_stale_q_days": 200,
+  "v1_stale_fy_days": 460,
+  "v1_pe_min_pos_share": 0.5,
+  "v2_hi": 0.3,
+  "v2_lo": -0.3,
+  "v3_years": 10,
+  "v3_gT": 0.03,
+  "v3_g_abs": 0.25,
+  "v3_g_mult": 1.5,
+  "v3_g_bounds": [
+   -0.5,
+   5.0
+  ],
+  "v3_grid_wacc_pp": [
+   -0.02,
+   -0.01,
+   0.0,
+   0.01,
+   0.02
+  ],
+  "v3_grid_gT": [
+   0.02,
+   0.03,
+   0.04
+  ],
+  "v3_grid_margin_mult": [
+   0.75,
+   1.0,
+   1.25
+  ],
+  "v3_grid_half_life": [
+   0.5,
+   1.0,
+   2.0
+  ],
+  "v4_cheap": 0.85,
+  "v5_sma": 200,
+  "v5_mult": 1.4,
+  "v5_ret_sessions": 252,
+  "v5_ret": 1.0
+ },
+ "tolerances": {
+  "same_rel": 0.001,
+  "small_rel": 0.01
+ },
+ "sec_filings_used": [
+  {
+   "ticker": "ENTG",
+   "form": "8-K",
+   "filed": "2026-10-14",
+   "report_date": "2026-10-14",
+   "accession": "0001101302-26-000154",
+   "items": "8.01",
+   "files": "entg-20261014.htm"
+  },
+  {
+   "ticker": "ENTG",
+   "form": "10-Q",
+   "filed": "2026-08-04",
+   "report_date": "2026-06-27",
+   "accession": "0001101302-26-000150",
+   "items": NaN,
+   "files": "entg-20260627.htm;entg-20260627_htm.xml"
+  },
+  {
+   "ticker": "ENTG",
+   "form": "8-K",
+   "filed": "2026-08-04",
+   "report_date": "2026-08-04",
+   "accession": "0001101302-26-000146",
+   "items": "2.02,9.01",
+   "files": "entg-20260804.htm;entgq22026ex991.htm;entgq22026ex992.htm"
+  },
+  {
+   "ticker": "ENTG",
+   "form": "8-K",
+   "filed": "2026-07-29",
+   "report_date": "2026-07-28",
+   "accession": "0001101302-26-000141",
+   "items": "5.02",
+   "files": "entg-20260728.htm"
+  },
+  {
+   "ticker": "ENTG",
+   "form": "8-K",
+   "filed": "2026-07-15",
+   "report_date": "2026-07-15",
+   "accession": "0001101302-26-000139",
+   "items": "8.01",
+   "files": "entg-20260715.htm"
+  },
+  {
+   "ticker": "ENTG",
+   "form": "10-Q",
+   "filed": "2026-04-30",
+   "report_date": "2026-03-28",
+   "accession": "0001101302-26-000102",
+   "items": NaN,
+   "files": "entg-20260328.htm;entg-20260328_htm.xml"
+  },
+  {
+   "ticker": "ENTG",
+   "form": "8-K",
+   "filed": "2026-04-30",
+   "report_date": "2026-04-30",
+   "accession": "0001101302-26-000099",
+   "items": "2.02,9.01",
+   "files": "entg-20260430.htm;entgq12026ex991.htm;entgq12026ex992.htm"
+  },
+  {
+   "ticker": "ENTG",
+   "form": "10-K",
+   "filed": "2026-02-11",
+   "report_date": "2025-12-31",
+   "accession": "0001101302-26-000012",
+   "items": NaN,
+   "files": "entg-20251231.htm;entg-20251231_htm.xml"
+  },
+  {
+   "ticker": "ENTG",
+   "form": "8-K",
+   "filed": "2026-02-10",
+   "report_date": "2026-02-10",
+   "accession": "0001101302-26-000009",
+   "items": "2.02,9.01",
+   "files": "entg-20260210.htm;entgq42025ex991.htm;entgq42025ex992.htm"
+  },
+  {
+   "ticker": "ENTG",
+   "form": "10-Q",
+   "filed": "2025-10-30",
+   "report_date": "2025-09-27",
+   "accession": "0001101302-25-000103",
+   "items": NaN,
+   "files": "entg-20250927.htm;entg-20250927_htm.xml"
+  },
+  {
+   "ticker": "ENTG",
+   "form": "8-K",
+   "filed": "2025-10-30",
+   "report_date": "2025-10-30",
+   "accession": "0001101302-25-000099",
+   "items": "2.02,9.01",
+   "files": "entg-20251030.htm;entgq32025ex991.htm;entgq32025ex992.htm"
+  },
+  {
+   "ticker": "ENTG",
+   "form": "10-Q",
+   "filed": "2025-07-30",
+   "report_date": "2025-06-28",
+   "accession": "0001101302-25-000079",
+   "items": NaN,
+   "files": "entg-20250628.htm;entg-20250628_htm.xml"
+  },
+  {
+   "ticker": "ENTG",
+   "form": "8-K",
+   "filed": "2025-07-30",
+   "report_date": "2025-07-30",
+   "accession": "0001101302-25-000075",
+   "items": "2.02,9.01",
+   "files": "entg-20250730.htm;entgq22025ex991.htm;entgq22025ex992.htm"
+  },
+  {
+   "ticker": "FORM",
+   "form": "8-K",
+   "filed": "2026-10-13",
+   "report_date": "2026-10-06",
+   "accession": "0001039399-26-000037",
+   "items": "3.02,7.01,9.01",
+   "files": "form-20261006.htm;ex-991.htm"
+  },
+  {
+   "ticker": "FORM",
+   "form": "10-Q",
+   "filed": "2026-08-04",
+   "report_date": "2026-06-27",
+   "accession": "0001039399-26-000033",
+   "items": NaN,
+   "files": "form-20260627.htm;form-20260627_htm.xml"
+  },
+  {
+   "ticker": "FORM",
+   "form": "8-K",
+   "filed": "2026-07-29",
+   "report_date": "2026-07-29",
+   "accession": "0001039399-26-000030",
+   "items": "2.02,9.01",
+   "files": "form-20260729.htm;ex9901-earningsreleasexq226.htm"
+  },
+  {
+   "ticker": "FORM",
+   "form": "10-Q",
+   "filed": "2026-05-05",
+   "report_date": "2026-03-28",
+   "accession": "0001039399-26-000023",
+   "items": NaN,
+   "files": "form-20260328.htm;form-20260328_htm.xml"
+  },
+  {
+   "ticker": "FORM",
+   "form": "8-K",
+   "filed": "2026-04-29",
+   "report_date": "2026-04-29",
+   "accession": "0001039399-26-000020",
+   "items": "2.02,9.01",
+   "files": "form-20260429.htm;ex9901-earningsreleasexq126.htm"
+  },
+  {
+   "ticker": "FORM",
+   "form": "10-K",
+   "filed": "2026-02-20",
+   "report_date": "2025-12-27",
+   "accession": "0001039399-26-000009",
+   "items": NaN,
+   "files": "form-20251227.htm;form-20251227_htm.xml"
+  },
+  {
+   "ticker": "FORM",
+   "form": "8-K",
+   "filed": "2026-02-04",
+   "report_date": "2026-02-04",
+   "accession": "0001039399-26-000004",
+   "items": "2.02,9.01",
+   "files": "form-20260204.htm;ex9901-earningsreleasexq425.htm"
+  },
+  {
+   "ticker": "FORM",
+   "form": "10-Q",
+   "filed": "2025-11-04",
+   "report_date": "2025-09-27",
+   "accession": "0001039399-25-000113",
+   "items": NaN,
+   "files": "form-20250927.htm;form-20250927_htm.xml"
+  },
+  {
+   "ticker": "FORM",
+   "form": "8-K",
+   "filed": "2025-10-29",
+   "report_date": "2025-10-29",
+   "accession": "0001039399-25-000110",
+   "items": "2.02,9.01",
+   "files": "form-20251029.htm;ex9901-earningsreleasexq325.htm"
+  },
+  {
+   "ticker": "FORM",
+   "form": "10-Q",
+   "filed": "2025-08-05",
+   "report_date": "2025-06-28",
+   "accession": "0001039399-25-000083",
+   "items": NaN,
+   "files": "form-20250628.htm;form-20250628_htm.xml"
+  },
+  {
+   "ticker": "FORM",
+   "form": "8-K",
+   "filed": "2025-07-30",
+   "report_date": "2025-07-29",
+   "accession": "0001039399-25-000077",
+   "items": "1.01,2.02,2.03,5.03,9.01",
+   "files": "form-20250729.htm;ex9901-earningsreleasexq225.htm"
+  }
+ ],
+ "inputs": {
+  "data/cc14/valuation/snapshot.csv": {
+   "sha256": "992dd402885fa2d60ea467c2131e284ce3ff9b35ae087f420f0d2fb9b6213b87",
+   "bytes": 54293
+  },
+  "research/cc14/sell/valuation/lenses.csv": {
+   "sha256": "43573602d7bf8d76eaf9f6c056d5cea5d5d96e3ecb6a59a6c708cc16bdaaa147",
+   "bytes": 12441
+  },
+  "research/cc14/sell/valuation/composite.csv": {
+   "sha256": "5be7ea4882f3f3a7becd5473bc40855ab0325dd92773471b50332f368c4a9a17",
+   "bytes": 11045
+  },
+  "research/cc14/sell/valuation/reverse_dcf.csv": {
+   "sha256": "2e67ddd267ed18aa19ca4f99c8257d07bb2a6c9afb1411f56a0816703bcdc185",
+   "bytes": 14600
+  },
+  "research/cc14/sell/valuation/peer_regression.csv": {
+   "sha256": "9995cd002e3337bfcdedb439654325f9baa198508d5431e1da25fc41b3ea42d0",
+   "bytes": 12966
+  },
+  "research/cc14/sell/valuation/peer_regression_coef.csv": {
+   "sha256": "3e57e6185a687f1a5a0d2218f769447db8b6cd96109fa23fa61ce2e254323260",
+   "bytes": 4158
+  },
+  "research/cc14/sell/valuation/v1_history.csv": {
+   "sha256": "2938a9dc42d10c16023f381320fbe9491f502196d435bf9f100aa902dbd461f2",
+   "bytes": 888909
+  },
+  "data/cc14/refresh/2026-10-14/prices_daily.csv": {
+   "sha256": "9c67f82dc216703bc9471d4fdd525bfbed8afa25561bc7d775f4c7da8d51a56c",
+   "bytes": 6076763
+  },
+  "data/cc14/valuation/recheck/raw/data/_manifest.json": {
+   "sha256": "82c3b057628a7331364c95a6def6efa65248099b99c3f656a5f3be5f9b6ec78c",
+   "bytes": 62294
+  },
+  "data/cc14/chains/2026-10-14/ENTG.parquet": {
+   "sha256": "97f5c5840a8d984ced45f12f152d587755362e883c6e97be20283cbd0d49990d",
+   "bytes": 41500
+  },
+  "data/cc14/chains/2026-10-14/FORM.parquet": {
+   "sha256": "7ef53ac56bed82fc99a1cc752026bcc16edad7365f502f3a058c46b0f7983d21",
+   "bytes": 30278
+  },
+  "data/cc14/valuation/raw/yf/20261015T075356Z/ENTG_revenue_estimate.csv": {
+   "sha256": "d9ac5ac4375cc740e512fc5f067d3b7eb87eb7dd782acf54d138418c492660e7",
+   "bytes": 285
+  },
+  "data/cc14/valuation/raw/yf/20261015T075356Z/ENTG_earnings_estimate.csv": {
+   "sha256": "97d3b0edb2b925cca9d380ecdb4c136983cf7fa97fa7788fab3634fb7be64bf6",
+   "bytes": 213
+  },
+  "data/cc14/valuation/raw/yf/20261015T075356Z/ENTG_analyst_price_targets.json": {
+   "sha256": "d53af279e99c3ef6513d636b328beaa8a87ea437204a05bfd5d8ede0bb31b5ab",
+   "bytes": 90
+  },
+  "data/cc14/valuation/raw/yf/20261015T075356Z/FORM_revenue_estimate.csv": {
+   "sha256": "e4dedac50197bfaf0b4c1a7dc4ebacb6b1489c818f42947b120eff11098f2612",
+   "bytes": 284
+  },
+  "data/cc14/valuation/raw/yf/20261015T075356Z/FORM_earnings_estimate.csv": {
+   "sha256": "31cfa214cfac692fb6af030d6b7f9b5f07fb8dee51087399234f5c7202e78218",
+   "bytes": 203
+  },
+  "data/cc14/valuation/raw/yf/20261015T075356Z/FORM_analyst_price_targets.json": {
+   "sha256": "5fd85f6dcdbac42d9e78f5faae7b43ff6e9e5205594650ba52c2f714d7f83b90",
+   "bytes": 91
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/ENTG_analyst_price_targets.json": {
+   "sha256": "d53af279e99c3ef6513d636b328beaa8a87ea437204a05bfd5d8ede0bb31b5ab",
+   "bytes": 90
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/ENTG_earnings_estimate.csv": {
+   "sha256": "97d3b0edb2b925cca9d380ecdb4c136983cf7fa97fa7788fab3634fb7be64bf6",
+   "bytes": 213
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/ENTG_eps_revisions.csv": {
+   "sha256": "daa4d0a714dfe77771305d6b8fdc90b5bc3ec606b09ab3783741bedee314b416",
+   "bytes": 108
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/ENTG_eps_trend.csv": {
+   "sha256": "88a6a04688bd9c767b297f270f9a2dcc48adb2dc2e1afbebd447e3f205c291da",
+   "bytes": 227
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/ENTG_growth_estimates.csv": {
+   "sha256": "65c64138c27d1cf1d8bb4aa0fb6d4a576ae1f5323570001900f8a6b4908d70a6",
+   "bytes": 117
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/ENTG_history.csv": {
+   "sha256": "c5f8a54c50e18aca4782abf74c7701422906b601a1dc1748464011d80fd45b84",
+   "bytes": 91338
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/ENTG_info.json": {
+   "sha256": "d9dd4361e54a4ae7d8f6acd9143e70196e23e1fee5cead79968bc9cfe540f9ce",
+   "bytes": 9292
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/ENTG_quarterly_balance_sheet.csv": {
+   "sha256": "a98b516a65996ea1a62f3c1c86f92a861c5b73d75f1c5b8995eadaf2570378bc",
+   "bytes": 5861
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/ENTG_quarterly_cashflow.csv": {
+   "sha256": "7f369ef8aab18d26d93b61032ecba66046725a1022990649205ee44e1cca85cd",
+   "bytes": 4112
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/ENTG_quarterly_income_stmt.csv": {
+   "sha256": "23a28a373594c842b3987aa313e20c421d2c61f63271b3c1b32a02ab1168a208",
+   "bytes": 4386
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/ENTG_recommendations.csv": {
+   "sha256": "e7b1704878059491259f48d9649c500a0ff3027244683d8ba7aaf57487f50ab2",
+   "bytes": 107
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/ENTG_revenue_estimate.csv": {
+   "sha256": "d9ac5ac4375cc740e512fc5f067d3b7eb87eb7dd782acf54d138418c492660e7",
+   "bytes": 285
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/ENTG_upgrades_downgrades.csv": {
+   "sha256": "9bdd57b7aaf932f8db532d27c6b4ec5d1fee39e546f1ef1fc3c6f1c9bd4a5c96",
+   "bytes": 11145
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/FORM_analyst_price_targets.json": {
+   "sha256": "5fd85f6dcdbac42d9e78f5faae7b43ff6e9e5205594650ba52c2f714d7f83b90",
+   "bytes": 91
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/FORM_earnings_estimate.csv": {
+   "sha256": "31cfa214cfac692fb6af030d6b7f9b5f07fb8dee51087399234f5c7202e78218",
+   "bytes": 203
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/FORM_eps_revisions.csv": {
+   "sha256": "a9e16b11778c23402bccdf72cb62a453634f9a3be99127ee418cc1f5d3b316c5",
+   "bytes": 107
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/FORM_eps_trend.csv": {
+   "sha256": "893e18e66b98642523370de5223af8cb4ed1325c5b6ddda9b83ca0c453053e05",
+   "bytes": 226
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/FORM_growth_estimates.csv": {
+   "sha256": "c2072709c38f815cf0b4cf1e4db67638ccd677d420a02cb93f55fd6406428a85",
+   "bytes": 120
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/FORM_history.csv": {
+   "sha256": "db999736e280b9ddb9e363b7fd7ce804708df1ec8ca1e75f664ce48d611eaf1d",
+   "bytes": 90094
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/FORM_info.json": {
+   "sha256": "72ba35990beb7d94cb2b3432db95ae4826066dcb2210afff6299a6d37493d5fa",
+   "bytes": 9125
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/FORM_quarterly_balance_sheet.csv": {
+   "sha256": "8c7f0a7c8202c42352065ccb1213e8625a52e2d7b39cacdfb44ff758a498e315",
+   "bytes": 6012
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/FORM_quarterly_cashflow.csv": {
+   "sha256": "431cf96ae98a9e7b36d6738991dff30311283692f5089ad1fb1205867f4a423a",
+   "bytes": 4553
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/FORM_quarterly_income_stmt.csv": {
+   "sha256": "5e8da5103cca2bcb75f6511dd45ff779db8b00340e7aceeffc0a74ca4d5f5537",
+   "bytes": 3303
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/FORM_recommendations.csv": {
+   "sha256": "f27eb95c9be36449abf64b12e6a7db5211e9edf67ff0e3f4b7883535b683e4f8",
+   "bytes": 106
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/FORM_revenue_estimate.csv": {
+   "sha256": "e4dedac50197bfaf0b4c1a7dc4ebacb6b1489c818f42947b120eff11098f2612",
+   "bytes": 284
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/20261015T075853Z/FORM_upgrades_downgrades.csv": {
+   "sha256": "f83ec0c298af18ecc466d3a088bace35181a08e387ad9a8e56ef7bd2fe6673cc",
+   "bytes": 8938
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/ENTG_companyfacts_20261003.json": {
+   "sha256": "074a1d9523d775e969d02f6a41172c72b9f30a7a625edf6699be52956536a2c8",
+   "bytes": 3667030
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/ENTG_companyfacts_20261010.json": {
+   "sha256": "074a1d9523d775e969d02f6a41172c72b9f30a7a625edf6699be52956536a2c8",
+   "bytes": 3667030
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/ENTG_companyfacts_20261015.json": {
+   "sha256": "074a1d9523d775e969d02f6a41172c72b9f30a7a625edf6699be52956536a2c8",
+   "bytes": 3667030
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/ENTG_submissions_20261003.json": {
+   "sha256": "63c7284efe757cf2217c8f1c29228d8cec944865e4f601855438a9d979359ab7",
+   "bytes": 161880
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/ENTG_submissions_20261010.json": {
+   "sha256": "63c7284efe757cf2217c8f1c29228d8cec944865e4f601855438a9d979359ab7",
+   "bytes": 161880
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/ENTG_submissions_20261015.json": {
+   "sha256": "c6fe356d990d2404fedcacae0033e5c70b7a20b6aae2f0f05a2898817279a516",
+   "bytes": 162044
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/FORM_companyfacts_20261003.json": {
+   "sha256": "8264c9718cf7a7acdf51bdce420deadc3b74d468483cdd5d77ec2227f8eb2d54",
+   "bytes": 3568647
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/FORM_companyfacts_20261010.json": {
+   "sha256": "8264c9718cf7a7acdf51bdce420deadc3b74d468483cdd5d77ec2227f8eb2d54",
+   "bytes": 3568647
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/FORM_companyfacts_20261015.json": {
+   "sha256": "8264c9718cf7a7acdf51bdce420deadc3b74d468483cdd5d77ec2227f8eb2d54",
+   "bytes": 3568647
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/FORM_submissions_20261003.json": {
+   "sha256": "c41c025384e99f37179652a9206440f9e9e0332442213debf1181e9f4aac90d1",
+   "bytes": 162859
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/FORM_submissions_20261010.json": {
+   "sha256": "c41c025384e99f37179652a9206440f9e9e0332442213debf1181e9f4aac90d1",
+   "bytes": 162859
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/FORM_submissions_20261015.json": {
+   "sha256": "8d279db79d757f06e75c903f80c4293756c487326de175a6cc17c033d0cac315",
+   "bytes": 162834
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings_fetched_20261003.csv": {
+   "sha256": "db0526d8c2bdde7bdacfb01b910b8d02bd3a06ca733b3fa7eaedd8d4167b0210",
+   "bytes": 2337
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings_fetched_20261010.csv": {
+   "sha256": "db0526d8c2bdde7bdacfb01b910b8d02bd3a06ca733b3fa7eaedd8d4167b0210",
+   "bytes": 2337
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings_fetched_20261015.csv": {
+   "sha256": "5e2e1a62652c54bf32f96c6575fd431d67e3e39ffa2a16336e299a1d65e1a2c8",
+   "bytes": 2510
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000075_entg-20250730.htm": {
+   "sha256": "4488aa9d5abadb176b0666b54af7c439b41189af2b7df5c078dbea8de4f01cb3",
+   "bytes": 30878
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000075_entgq22025ex991.htm": {
+   "sha256": "b02aa8bacbd19fd512e6d93d7087a64c9675778eb16e7fb5d9b63fce2b5fed1a",
+   "bytes": 324122
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000075_entgq22025ex992.htm": {
+   "sha256": "f51b43ff16e2a50144e9a9e716d060bcbc205ba7551baed99368a976373b2eb9",
+   "bytes": 45388
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000075_index.json": {
+   "sha256": "d6b4cbf34050963d63d80f585ee436f4dc5fccbdabddd6e62eaa79995b4aa54e",
+   "bytes": 4483
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000079_entg-20250628.htm": {
+   "sha256": "9dce98bf44769542e9062164a8cefe82a76c0d3a39091025c0fd46c04a6264cc",
+   "bytes": 1571802
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000079_entg-20250628_htm_xml": {
+   "sha256": "8842b799f04bb09f52846454fc2329e99a505b114444cb6c455e545cf2fe2198",
+   "bytes": 1261681
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000079_index.json": {
+   "sha256": "5a9f349d56c9a5f45dc53a99b00da814c28e41e5fa72448d832fe72a2eef6c84",
+   "bytes": 8507
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000099_entg-20251030.htm": {
+   "sha256": "115e43e9dcb150e3b34b2c6332be62bc7b7d81cf3094dd6e71b829a3f1ce7bc1",
+   "bytes": 31474
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000099_entgq32025ex991.htm": {
+   "sha256": "681d5689776d1364957f860abf84112030ca9ffa9d58bcd1efc6e516c9cedebb",
+   "bytes": 334263
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000099_entgq32025ex992.htm": {
+   "sha256": "0314156a876b9f398d2205c8219e46a330975bff279875fdf72a8a8a11344de0",
+   "bytes": 49220
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000099_index.json": {
+   "sha256": "087b7fda98a2c439f924a16231dedb1bbce72afd2211cecac17c94bb77df1f96",
+   "bytes": 4484
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000103_entg-20250927.htm": {
+   "sha256": "c75aa0d52c28e78ea42b867f1ddb136c5a5719e793e9d9dbf23a2e358dbe0536",
+   "bytes": 1658943
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000103_entg-20250927_htm_xml": {
+   "sha256": "74b154e20125f9f68ac5260e7e05a8b417c440ce1573c1df44772ab8ba99f448",
+   "bytes": 1296323
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000103_index.json": {
+   "sha256": "94e8fe09de9d0b67461491ea97e361417b21f48c5a6d10bccad7650e86483700",
+   "bytes": 7658
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000009_entg-20260210.htm": {
+   "sha256": "1a9351fb6039ecf4b692d2e94fb2a2b7da11f777e70c66bbb78e758d031629c9",
+   "bytes": 30546
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000009_entgq42025ex991.htm": {
+   "sha256": "31acc330e59a6e5c12b1132eb5616d3de9f21fe71c6139568c09318f2804a4d7",
+   "bytes": 334597
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000009_entgq42025ex992.htm": {
+   "sha256": "da6b63078ffe1054f3969878ce4dcd37ab2105629410c605da1a850a986da885",
+   "bytes": 50743
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000009_index.json": {
+   "sha256": "6e7f4f8a2e2632b6d835d4272fb8450b8b806e4dcb9803c9a6a852caadc7cafe",
+   "bytes": 4487
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000012_entg-20251231.htm": {
+   "sha256": "80ded278f73531b9345d0ee3ac5e55309c9bbe5a63e2a6e6950abd3492de76b5",
+   "bytes": 2323732
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000012_entg-20251231_htm_xml": {
+   "sha256": "22c6b652fef46f4748c2f695f730e232509598334f347fb041f27b3083bb72ac",
+   "bytes": 2096989
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000012_index.json": {
+   "sha256": "a9891d90497a2cace207478e9ef08769b6755c02ba1f54455ad3246cc0f993ea",
+   "bytes": 12374
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000099_entg-20260430.htm": {
+   "sha256": "1eac7a2e6bbed90b62b66e06e68fb2053466d5a4373ffe11d85915fb74d0676f",
+   "bytes": 30562
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000099_entgq12026ex991.htm": {
+   "sha256": "e3000b00435ccd5f6516fafef291ce387955198418c63200aa53cda0f4bc8481",
+   "bytes": 235096
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000099_entgq12026ex992.htm": {
+   "sha256": "1a63f16ecc2fa2f1223a7dab53aacdf409e0346138480a44b23826d92b16549e",
+   "bytes": 34562
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000099_index.json": {
+   "sha256": "6498e70506289b9289b0799f03a95cb2d05ee0f8bd4c889d6675945b0c2f6843",
+   "bytes": 4047
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000102_entg-20260328.htm": {
+   "sha256": "3c925e4395c355feaf81a50f8a0dac3f121de27b060daa690bd4390a540ab617",
+   "bytes": 1083255
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000102_entg-20260328_htm_xml": {
+   "sha256": "6fa9cf9078b7972c02d1e9c9e0b37763c879c7b20fc820551f53e5289c1aba98",
+   "bytes": 804024
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000102_index.json": {
+   "sha256": "3df025f90fba0b42a7bbcb62358d6c17e06053449146fb14ffec7b667ff3520a",
+   "bytes": 6973
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000139_entg-20260715.htm": {
+   "sha256": "41523cc20f4559aa4d7545cdb83f252dd3fa8526a449e9ec45f047b8f22bf2f1",
+   "bytes": 29921
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000139_index.json": {
+   "sha256": "f2a7b5ec9b7700202cf4c44c7db4e99ef2c7cd9bcc1d6fda22657aa1540b593f",
+   "bytes": 1894
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000141_entg-20260728.htm": {
+   "sha256": "6dd5c8d7b02eef55205fac416d56b9ad8fcc181996f698cff64d05454174905b",
+   "bytes": 33515
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000141_index.json": {
+   "sha256": "136308701b44183ff82761a5f3d51865ee53a267f9f3ad2586aa0ee5126437da",
+   "bytes": 1982
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000146_entg-20260804.htm": {
+   "sha256": "a0aafac9fb6b96c4064a90820463f6737822636b538a7247dd46e8d578e946b5",
+   "bytes": 30727
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000146_entgq22026ex991.htm": {
+   "sha256": "710267ef5f8479d259d33e8f72ad301e5b99ce0028bbdfd38a76f86d328cab11",
+   "bytes": 311822
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000146_entgq22026ex992.htm": {
+   "sha256": "79351f88a053de10c5e4e9393e0f655ffbda115c4d1aa8db7a300904a50297e6",
+   "bytes": 33451
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000146_index.json": {
+   "sha256": "449ddef55d67549f4555d508d8ca23aaf74f697e2861538fa1b9835b2c9c391c",
+   "bytes": 3939
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000150_entg-20260627.htm": {
+   "sha256": "61d0e8d4528f94cec8f46aa8e52e43d79a91ec3bdc7e45916681cccf154e08f8",
+   "bytes": 1571778
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000150_entg-20260627_htm_xml": {
+   "sha256": "3143207c9c1e32bdd034df4941ce746c16ff5477d880a84a7e62631799f51ed3",
+   "bytes": 1291395
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000150_index.json": {
+   "sha256": "9ecd59c85c1baebbe89178f6271d990f293c89a0a0ca8b99f23bf432c3185a28",
+   "bytes": 7079
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000154_entg-20261014.htm": {
+   "sha256": "99e83fe2c406855f62ac2a3a7d354e0168f02033657420abaacf2e4d50a275c4",
+   "bytes": 28765
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000154_index.json": {
+   "sha256": "d83346fe43fb6b176feb2d8abcc4e678f1c6f825fe587431cdce16a310afccf6",
+   "bytes": 1894
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-25-000077_ex9901-earningsreleasexq225.htm": {
+   "sha256": "17234f05a31f87043248fc00d8587e7d0dc00ab2e445c123fa2bc34f3a0aafb7",
+   "bytes": 309629
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-25-000077_form-20250729.htm": {
+   "sha256": "83cdcc5b540cdca35158a322d932dd3fc66e2810bd71e117edbd0b1d7e04a785",
+   "bytes": 37712
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-25-000077_index.json": {
+   "sha256": "b9011c6426b3ea498015d40661efe998456f9f46131976613cc9c305ea42f3cd",
+   "bytes": 2126
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-25-000083_form-20250628.htm": {
+   "sha256": "b7b8c6d998e337b0f73fb798854fa7498c53d25df7f1efab5f2989fde693e50d",
+   "bytes": 1697557
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-25-000083_form-20250628_htm_xml": {
+   "sha256": "74f2ef7db4de402d825ff5ff4e5eaf33927d962509c1fc0dbe222d4a43a453b9",
+   "bytes": 1545120
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-25-000083_index.json": {
+   "sha256": "83b7e46bf13092ee17a5cb645935804b1646d596196b3c397ad342abc3a302b6",
+   "bytes": 8204
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-25-000110_ex9901-earningsreleasexq325.htm": {
+   "sha256": "00bfc9824faa2bfcfaf9bf03a4bfed68e5fe5294e6773915a9b911e078fbcb5e",
+   "bytes": 325677
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-25-000110_form-20251029.htm": {
+   "sha256": "611687b7acac21550134e3b49baeb27a5a98e96d9219eb2089ff3388f83cf950",
+   "bytes": 30019
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-25-000110_index.json": {
+   "sha256": "4ed642be7530cf77cfb0de4a55d29e10ac1828ef2754172127d0069776457ae4",
+   "bytes": 1798
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-25-000113_form-20250927.htm": {
+   "sha256": "66c34997d5519a046832001831be5cd7266050e7f5d277f74bc9d842c1896ceb",
+   "bytes": 1741843
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-25-000113_form-20250927_htm_xml": {
+   "sha256": "f69fca655a6a4adb4f288f3f7310cb95022537b0ad64ad6d9c60bec58af4f251",
+   "bytes": 1569107
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-25-000113_index.json": {
+   "sha256": "ff84d121172d86f584117b86c6bd99c0f2944f182222bef145a572ddebc79dab",
+   "bytes": 8109
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000004_ex9901-earningsreleasexq425.htm": {
+   "sha256": "b683a9f45394a0b28cb1ee329c43c8bd03daa52a85f1908b5c725f7fdc20561e",
+   "bytes": 330499
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000004_form-20260204.htm": {
+   "sha256": "2f96c9e87b7d2d9870b2c4335218eb109eec1a92df743dcf407c2479a5cca2ed",
+   "bytes": 30018
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000004_index.json": {
+   "sha256": "72bcce56d7f7dd17bcea0b568f3f3047d82c92139f544f86eeb6430c1772a7cd",
+   "bytes": 1799
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000009_form-20251227.htm": {
+   "sha256": "681a202f49435729de74e85ebfdf5323f047bb8b8082109715c4dbfd0854c0d8",
+   "bytes": 2522359
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000009_form-20251227_htm_xml": {
+   "sha256": "9ea1811cc28bf6bdc5d0fc6d5c0711f5739083e6a983a5e867a5f8bd5922f746",
+   "bytes": 2443235
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000009_index.json": {
+   "sha256": "f394fca0872af4c1693e254d707d9c2f7efe8a1d4191f14c201d0013f4235610",
+   "bytes": 12598
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000020_ex9901-earningsreleasexq126.htm": {
+   "sha256": "a866c98d0cd1b5b470b09ea21fc2820567a9e2a6a1fe06f4c346563994d79060",
+   "bytes": 254043
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000020_form-20260429.htm": {
+   "sha256": "debf4198b69a1361efa4d1bf2915a968e5f3d5904b277423bd6da2d21a05fae0",
+   "bytes": 30006
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000020_index.json": {
+   "sha256": "95a0ebe99068754e701c26c1735555839d99ff7702a1bb14dbe61c327db8f09a",
+   "bytes": 1798
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000023_form-20260328.htm": {
+   "sha256": "539a970e86d8159dbc6695d5736cd4827610d4f8dca9444b928acfd15ab14583",
+   "bytes": 1316295
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000023_form-20260328_htm_xml": {
+   "sha256": "7e8074033d4cfc6f5fac5bb321a2eaea2d3f6ba3d55ad9158345cf8287e2955a",
+   "bytes": 1253852
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000023_index.json": {
+   "sha256": "5c770f736e85844b3c2c18cf5da8878822c41b3b37b9ee9096083edd9f8d2f5a",
+   "bytes": 8767
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000030_ex9901-earningsreleasexq226.htm": {
+   "sha256": "e58f396bddf9771b168d2b117b9f7a9f38cea27a4e08d32806157cbf7392ae74",
+   "bytes": 330591
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000030_form-20260729.htm": {
+   "sha256": "1bd0e96d78025e4d670ebb41e09e520ce613ca1a01c7de9eafd57f6ea8d46239",
+   "bytes": 30457
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000030_index.json": {
+   "sha256": "bb9e0ebbab124bdc27c4a746f983d47a35ecd90c4ad668a0e1276db481d20ad2",
+   "bytes": 1799
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000033_form-20260627.htm": {
+   "sha256": "d6f6fa400fa7072a29e0da902dd8c717fa3d65d40fcc983d76955cac0f1cc87b",
+   "bytes": 1806519
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000033_form-20260627_htm_xml": {
+   "sha256": "94891de456a97a143711a956c2fbcc38df3169173306e5fc4a57704f7318756d",
+   "bytes": 1725503
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000033_index.json": {
+   "sha256": "079a983f6e6e50b32b06f81a45e0f2bb7eadda33b83b8be3a360cb8896b2afc7",
+   "bytes": 13089
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000037_ex-991.htm": {
+   "sha256": "7a1210d7b85d858576ffcf7141339c872349e4b7f1c800ba9158c7e6fb14c09e",
+   "bytes": 11549
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000037_form-20261006.htm": {
+   "sha256": "2106388c54154d8cde6b7b341da60646bec60761603c4ddd68f12966c440e3e9",
+   "bytes": 31203
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000037_index.json": {
+   "sha256": "f9e435e4039fcd8d2e876cee5fb9e11ef442a8d3f686bfc1576e603c7beb1754",
+   "bytes": 1664
+  }
+ },
+ "outputs": {
+  "research/cc14/sell/recheck/data_audit/xbrl_facts.csv": {
+   "sha256": "c5a4e0ca67372c4b789a44a449539b9ecae1963f6fed4d0a1d6d0c6f227f432b",
+   "bytes": 46875
+  },
+  "research/cc14/sell/recheck/data_audit/quarters.csv": {
+   "sha256": "fc82ecb6334f18851d6af5c7dca1fe44faf57b8f054ca5d1b2db0ce1390aa2f2",
+   "bytes": 7343
+  },
+  "research/cc14/sell/recheck/data_audit/quarter_table.csv": {
+   "sha256": "f5ec5b2abdf9256198bbc46085f55220cfe2f5168ffde4b1c2f3d9dc87001136",
+   "bytes": 3649
+  },
+  "research/cc14/sell/recheck/data_audit/releases.csv": {
+   "sha256": "f6cf0da119c0adba2093afbc743e9320d1ff4c0909c62ee5153ea914f4cb2a49",
+   "bytes": 7448
+  },
+  "research/cc14/sell/recheck/data_audit/ttm_crosscheck.csv": {
+   "sha256": "1334fc366ee09a0673d3ed2baff97d7952e15babe6ded24740880846adb2f2a5",
+   "bytes": 1307
+  },
+  "research/cc14/sell/recheck/data_audit/balance_ev.csv": {
+   "sha256": "6d354ecd3ba9d778836016a385cdaf59c9d89575aea153186ff6ab7ea3312eb5",
+   "bytes": 1075
+  },
+  "research/cc14/sell/recheck/data_audit/consensus_periods.csv": {
+   "sha256": "c9a98d350353f4466e3e9fd95278247a9f65515681e1742aa31aafbd5290c257",
+   "bytes": 2140
+  },
+  "research/cc14/sell/recheck/data_audit/consensus_ntm.csv": {
+   "sha256": "3d3507c0f30f56e75c6ef6f48bcca191f819ba8f2a18a4a11bcb250ae1f813f4",
+   "bytes": 1880
+  },
+  "research/cc14/sell/recheck/data_audit/price_targets.csv": {
+   "sha256": "75efb6712b384cf3629596351a09873d3a241ac6a576af9dc39ff30ff2880dbc",
+   "bytes": 746
+  },
+  "research/cc14/sell/recheck/data_audit/pt_firms.csv": {
+   "sha256": "18861585f74f0356d2a134ad8801f7bfcfc071bea7cc13a6897b1600ac562b39",
+   "bytes": 4192
+  },
+  "research/cc14/sell/recheck/data_audit/history_check.csv": {
+   "sha256": "a0d806829dfd5c9044114f282ee6db1b99bc99bb7b8b438edbc10ec9b592ffb8",
+   "bytes": 12141
+  },
+  "research/cc14/sell/recheck/data_audit/entg_proforma.csv": {
+   "sha256": "34a65aa75fe23cedea5f45d8f4c9c62009905866409d85ecc1842cdeb81d2b47",
+   "bytes": 824
+  },
+  "research/cc14/sell/recheck/data_audit/comparison.csv": {
+   "sha256": "90e93e3043d9d9b39b647140101cd439b924e0bacdd281ad9d97bfc470e0e53c",
+   "bytes": 12369
+  },
+  "research/cc14/sell/recheck/data_audit/lens_effects.csv": {
+   "sha256": "836f02f4aa9c5cd427825b4e83a7127d1ec8ca193a3e7d4027cb1d06f9ad8f7e",
+   "bytes": 2344
+  },
+  "research/cc14/sell/recheck/data_audit/sensitivity.csv": {
+   "sha256": "5a4ca3b2c4b2ca977de57b6052bec24e66453363e42d52de5615ab5305d91622",
+   "bytes": 3054
+  },
+  "research/cc14/sell/recheck/data_audit/multiples.csv": {
+   "sha256": "15ce9da8c6c851234ef599cb62f78f5069df13f0e9c84c5f99261c46e8237fb7",
+   "bytes": 617
+  },
+  "research/cc14/sell/recheck/data_audit/REPORT.md": {
+   "sha256": "60f9887e41171a105eefb94dc4306c74c7cf45780ae998ff3c4cd022d9d75f61",
+   "bytes": 24977
+  }
+ },
+ "sec_user_agent": "OptionsTradingStrategies research <email from config/sec_contact.local, redacted>",
+ "network": "build 不联网；fetch 子命令联网并写 raw/data/_manifest.json"
+}

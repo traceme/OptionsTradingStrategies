@@ -1,0 +1,27 @@
+key,family,lens,label,defensible,why
+base,原规则,,原判定（V1 两项都满足、V2 29 只毛利率回归、V3 β 截到 2.0、V4 平均目标价、V5 1.40）,是,SPEC v0.2 的实现
+v1_either,V1,V1,V1 任一项满足即贵,是,SPEC 字面没有规定两项如何合成；任一项满足同样符合字面
+v1_evs_only,V1,V1,V1 只看 EV/Sales,是（弱）,P/E 写作“盈利为正时”的补充，可理解为 EV/Sales 为主
+v1_avg,V1,V1,V1 两项平均（分位取平均、相对中位数取几何平均）,是,两项同权，既不放大也不缩小判贵的门槛
+v1_pe_first,V1,V1,V1 盈利为正时只看 P/E,是（弱）,盈利公司以 P/E 为准，亏损公司用 EV/Sales
+v2_op,V2,V2,V2 利润率改用营业利润率,是,SPEC 允许营业利润率或毛利率
+v2_growth_only,V2,V2,V2 只用增速（去掉系数为负的毛利率）,是,毛利率系数为负、p = 0.13，经济上反向
+v2_mean_only,V2,V2,V2 只与 29 只平均水平比（不做回归）,说明用,展示 V2 实际接近什么；不是规格的读法
+v2_loo,V2,V2,V2 用留一残差,是,高杠杆名字的样本内残差偏向 0
+v2_ebitda,V2,V2,V2 改为 ln(EV/TTM EBITDA) 对 ln(1+NTM 增速)（EBITDA > 0 全部）,否（杠杆点驱动）,调整 R² 来自 NBIS、AXTI、BE 三只 EBITDA 接近 0 的名字（倍数被分母放大），见 v2_ebitda_sweep.csv
+v2_ebitda_m10,V2,V2,V2 EV/EBITDA 版只用 EBITDA 利润率 ≥ 10% 的名字,否（杠杆点驱动）,AXTI、BE 仍在样本内，拟合同样由它们驱动
+v2_ebitda_m15,V2,V2,V2 EV/EBITDA 版只用 EBITDA 利润率 ≥ 15% 的名字,是,去掉 EBITDA 接近 0 的名字后倍数才可比；门槛是看到数据后定的，12% 给出相同结果
+v2_ebitda_median,V2,V2,V2 改为 EV/EBITDA 相对 EBITDA > 0 全体的中位数（不回归）,是,中位数不受极端倍数影响，不需要定门槛
+v2_group_median,V2,V2,V2 改为相对同 industry 其他成员的 EV/NTM 营收中位数（组内其他成员 ≥ 5）,是,同业更聚焦；不足 5 只的组沿用原 V2
+v2_group_reg,V2,V2,V2 改为同 industry 组内回归（组内 ≥ 10 只）,是,同业更聚焦且调整增速；不足 10 只沿用原 V2
+v2_group_reg_loo,V2,V2,V2 同组回归用留一残差,是,组内回归含本股，留一更保守
+v2_drop,V2,V2,V2 不计入（解释力太弱）,是（弱）,调整 R² 0.03，判定近似噪声
+v3_raw,V3,V3,V3 β 不截断,是,截断只是保守处理；截断降低 WACC
+v3_yf,V3,V3,V3 β 用 yfinance（5 年月度）,是,常用的公开 β，频率与窗口不同
+v3_blume,V3,V3,V3 β 用 Blume 调整,是,β 向 1 回归的常用调整
+v4_median,V4,V4,V4 用目标价中位数,是,平均数受个别过时目标价影响
+v4_no_exp,V4,V4,V4 的“贵（弱）”不计入,是,SPEC 自注为弱
+v5_135,V5,V5,V5 阈值 1.35,否（事后调参）,阈值本身没有依据可以改到 1.35；只作敏感性
+v5_130,V5,V5,V5 阈值 1.30,否（事后调参）,同上
+v5_off,V5,V5,V5 不计入,是（弱）,V5 不是估值
+rule_two_exp,综合,,综合改为“≥ 2 项贵即偏贵”（不要 V5）,否（改规则）,改变了规格的计票门槛，只作说明

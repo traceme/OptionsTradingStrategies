@@ -1,0 +1,41 @@
+# 四只标的的分红核实：SEC 原文摘录（脚本 src/cc_overvalued/options/fetch_facts_sources.py）
+
+[INTC] 8-K 附件 99.1（2024-08-01 Q2 2024 业绩稿）要点
+  URL：https://www.sec.gov/Archives/edgar/data/50863/000005086324000122/q224_earningsrelease.htm
+  原文：Suspending dividend starting in the fourth quarter of 2024.
+
+[INTC] 8-K 附件 99.1 Q3 2024 Dividend 段
+  URL：https://www.sec.gov/Archives/edgar/data/50863/000005086324000122/q224_earningsrelease.htm
+  原文：declared a quarterly dividend of $0.125 per share on the company’s common stock, which will be payable Sept. 1, 2024, to shareholders of record as of Aug. 7, 2024.
+
+[INTC] 10-K FY2025 流动性讨论
+  URL：https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm
+  原文：The increase in cash provided by financing activities in 2025 compared to 2024 was primarily due to higher accelerated funds received from the U.S. government that we attributed for accounting purposes to common stock, warrants and Escrowed Shares issued, proceeds received from private sales of our common stock to Nvidia and Softbank Group, the absence of dividend payments, and proceeds from the sale of Mobileye shares, in each case in 2025 as compared to 2024.
+
+[INTC] 10-K FY2025 现金流量表（2025 / 2024 / 2023，百万美元）
+  URL：https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm
+  原文：Payment of dividends to stockholders — ( 1,599 ) ( 3,088 )
+
+[LITE] 10-K FY2026（2026-08-17 提交）第 5 项
+  URL：https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm
+  原文：We do not expect to pay cash dividends on our common stock in the foreseeable future.
+
+[NBIS] 20-F FY2025（2026-04-30 提交）第 8 项 Dividends
+  URL：https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm
+  原文：We do not have any present plan to pay cash dividends on our shares in the near term.
+
+[NBIS] 20-F FY2025 股份支付附注
+  URL：https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm
+  原文：The Group did not declare any dividends with respect to 2023, 2024 or 2025.
+
+[CBRS] 424B4 招股书第 82 页
+  URL：https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm
+  原文：DIVIDEND POLICY We have never declared or paid any cash dividends on our capital stock.
+
+[CBRS] 10-Q 2026Q2 风险因素
+  URL：https://www.sec.gov/Archives/edgar/data/2021728/000162828026056357/cbrs-20260630.htm
+  原文：We have never declared or paid any cash dividends on shares of our capital stock.
+
+[INTC] XBRL companyfacts
+  URL：https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json
+  原文：us-gaap:PaymentsOfDividendsCommonStock（美元）：2024-12-29→2025-03-29 = 0（10-Q 2025-04-25）；2024-12-29→2025-06-28 = 0（10-Q 2025-07-24）；2024-12-29→2025-09-27 = 0（10-Q 2025-11-06）；2024-12-29→2025-12-27 = 0（10-K 2026-01-23）；2026 年起的期间条目数 = 0

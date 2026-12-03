@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>BE Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic BE</description>
+  <language>en</language>
+  <item>
+   <title>Noteworthy Friday Option Activity: MRNA, MCHP, BE</title>
+   <link>https://www.nasdaq.com/articles/noteworthy-friday-option-activity-mrna-mchp-be</link>
+   <description>
+        Looking at options trading activity among components of the S&amp;amp;P 500 index, there is noteworthy activity today in Moderna Inc (Symbol: MRNA), where a total volume of 69,658 contracts has been traded thus far today, a contract volume which is representative of approximately 7.
+    </description>
+   <pubDate>Fri, 27 Nov 2026 18:20:11 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/noteworthy-friday-option-activity-mrna-mchp-be?time=1795803611</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,Options</category>
+   <nasdaq:tickers>MRNA,MRNA,MCHP,BE</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.holdingschannel.com/13f/mrna/">MRNA 13F Filers</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.holdingschannel.com/insider-buying/mrna-insider-buying/">MRNA Insider Buying</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.holdingschannel.com/top/financials/">Financial Stocks Hedge Funds Are Buying</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>BE vs. FCEL: Which Fuel Cell Stock Has Stronger Long-Term Potential?</title>
+   <link>https://www.nasdaq.com/articles/be-vs-fcel-which-fuel-cell-stock-has-stronger-long-term-potential</link>
+   <description>
+        Bloom Energy and FuelCell Energy vie for growth in the expanding fuel-cell market, but differences in earnings outlook, profitability and valuations set them apart.
+    </description>
+   <pubDate>Fri, 27 Nov 2026 14:33:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/be-vs-fcel-which-fuel-cell-stock-has-stronger-long-term-potential?time=1795789980</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>FCEL,BE</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Can FuelCell Energy's 99.873% PJM Rating Win Data Center Deals?</title>
+   <link>https://www.nasdaq.com/articles/can-fuelcell-energys-99873-pjm-rating-win-data-center-deals</link>
+   <description>
+        FCEL is targeting a growing need for on-site power as grid constraints threaten data center timelines, but production economics remain a key test.
+    </description>
+   <pubDate>Fri, 27 Nov 2026 13:17:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/can-fuelcell-energys-99873-pjm-rating-win-data-center-deals?time=1795785420</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>FCEL,CMI,BE</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Goldman Sachs Sees 52 More GW of Data Center Power in 2028. These 3 Stocks Look Best Positioned to Cash In.</title>
+   <link>https://www.nasdaq.com/articles/goldman-sachs-sees-52-more-gw-data-center-power-2028-these-3-stocks-look-best-positioned</link>
+   <description>
+        Key PointsRapid AI expansion should tighten power markets further and lift gas demand.
+    </description>
+   <pubDate>Wed, 25 Nov 2026 19:26:11 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/goldman-sachs-sees-52-more-gw-data-center-power-2028-these-3-stocks-look-best-positioned?time=1795634771</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>BE,BE,GEV</nasdaq:tickers>
+  </item>
+  <item>
+   <title>This AI Power Stock More Than Doubled Its Revenue and Still Burned Cash. Which Number Matters More?</title>
+   <link>https://www.nasdaq.com/articles/ai-power-stock-more-doubled-its-revenue-and-still-burned-cash-which-number-matters-more</link>
+   <description>
+        Key PointsSurging power demand helped Bloom Energy&amp;rsquo;s third-quarter revenue jump 138% to $1.2 billion.
+    </description>
+   <pubDate>Wed, 25 Nov 2026 16:43:01 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/ai-power-stock-more-doubled-its-revenue-and-still-burned-cash-which-number-matters-more?time=1795624981</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>BE,BE,GEV</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Berkshire Hit a Record High While AI Power Stocks Sold Off. Here’s What That Says About Where Energy Money Is Going.</title>
+   <link>https://www.nasdaq.com/articles/berkshire-hit-record-high-while-ai-power-stocks-sold-heres-what-says-about-where-energy</link>
+   <description>
+        Key PointsInvestors frequently swing between excitement and fear, pushing high-profile stocks higher and lower as their moods shift.
+    </description>
+   <pubDate>Wed, 25 Nov 2026 00:02:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/berkshire-hit-record-high-while-ai-power-stocks-sold-heres-what-says-about-where-energy?time=1795564922</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CAT,BE</nasdaq:tickers>
+  </item>
+  <item>
+   <title>CEG or BE: Which Is the Better Value Stock Right Now?</title>
+   <link>https://www.nasdaq.com/articles/ceg-or-be-which-better-value-stock-right-now</link>
+   <description>
+        CEG vs. BE: Which Stock Is the Better Value Option?
+    </description>
+   <pubDate>Tue, 24 Nov 2026 15:40:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/ceg-or-be-which-better-value-stock-right-now?time=1795534802</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>CEG,BE</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Jensen Huang Is Back at Nvidia, but He Still Can't Compute Megawatts and Concrete Into Existence</title>
+   <link>https://www.nasdaq.com/articles/jensen-huang-back-nvidia-he-still-cant-compute-megawatts-and-concrete-existence</link>
+   <description>
+        Key PointsWall Street's 33% rally assumes Jensen Huang's aggressive ecosystem dealmaking will keep Nvidia's order book full, pushing the chipmaker back above a $4 trillion valuation.
+    </description>
+   <pubDate>Tue, 24 Nov 2026 12:47:01 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/jensen-huang-back-nvidia-he-still-cant-compute-megawatts-and-concrete-existence?time=1795524421</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA,NUE,GEV,BE</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Bloom Energy vs. NextEra Energy: Which Power Stock Is a Better Buy? </title>
+   <link>https://www.nasdaq.com/articles/bloom-energy-vs-nextera-energy-which-power-stock-better-buy</link>
+   <description>
+        Key PointsBloom Energy is scaling its solid oxide fuel cell technology to meet the rising power demands of data centers.
+    </description>
+   <pubDate>Tue, 24 Nov 2026 11:51:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/bloom-energy-vs-nextera-energy-which-power-stock-better-buy?time=1795521062</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>BE,BE,NEE</nasdaq:tickers>
+  </item>
+  <item>
+   <title>The Midterms Put Data Center Permitting Back in Play. Here Are 2 Industrial Stocks That Win if Power Moves Behind the Meter.</title>
+   <link>https://www.nasdaq.com/articles/midterms-put-data-center-permitting-back-play-here-are-2-industrial-stocks-win-if-power</link>
+   <description>
+        Key PointsThe pushback against AI data centers has picked up steam, playing an important role in the midterm elections.
+    </description>
+   <pubDate>Tue, 24 Nov 2026 00:31:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/midterms-put-data-center-permitting-back-play-here-are-2-industrial-stocks-win-if-power?time=1795480262</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>BE,BE,CAT</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Why Bloom Energy Is Up Today</title>
+   <link>https://www.nasdaq.com/articles/why-bloom-energy-today</link>
+   <description>
+        Key PointsBloom Energy shares rallied after Nvidia announced Jensen Huang was back as CEO.
+    </description>
+   <pubDate>Mon, 23 Nov 2026 18:40:01 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/why-bloom-energy-today?time=1795459201</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>BE,BE,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>S&amp;P 500 Movers: CRWD, NVDA  </title>
+   <link>https://www.nasdaq.com/articles/sp-500-movers-crwd-nvda</link>
+   <description>
+        In early trading on Monday, shares of NVIDIA topped the list of the day's best performing components of the S&amp;amp;P 500 index, trading up 26.8%.  Year to date, NVIDIA has lost about 14.6% of its value.
+
+And the worst performing S&amp;amp;P 500 component thus far on the day is CrowdS
+    </description>
+   <pubDate>Mon, 23 Nov 2026 15:18:27 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/sp-500-movers-crwd-nvda?time=1795447107</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks</category>
+   <nasdaq:tickers>CRWD,CRWD,NVDA,UNH,BE</nasdaq:tickers>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/cheaper-stocks-than-insiders/">10 Bargains You Can Buy Cheaper Than Insiders Did</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-stocks-below-book/">10 Stocks Crossing Below Book Value</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-oversold-stocks/">10 Oversold Stocks You Need To Know About</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Stifel Says SpaceX Could Buy Stalled Data Centers for One Reason: Their Power. Here’s Why Electricity Is the Real Asset.</title>
+   <link>https://www.nasdaq.com/articles/stifel-says-spacex-could-buy-stalled-data-centers-one-reason-their-power-heres-why</link>
+   <description>
+        Key PointsStifel analyst Jonathan Siegmann recently suggested that SpaceX could acquire stalled data centers.
+    </description>
+   <pubDate>Mon, 23 Nov 2026 01:21:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stifel-says-spacex-could-buy-stalled-data-centers-one-reason-their-power-heres-why?time=1795396862</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>BE,BE,NEE,BEP</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Bloom Energy Stock Has Crashed Nearly 60%. Is It a Once-in-a-Decade Opportunity at $145, or Should You Keep Waiting for a Bigger Drop?</title>
+   <link>https://www.nasdaq.com/articles/bloom-energy-stock-has-crashed-nearly-60-it-once-decade-opportunity-145-or-should-you-keep</link>
+   <description>
+        Key PointsRevenue rose 138% to $1.2 billion in the third quarter, and management raised full-year guidance for the third time this year.
+    </description>
+   <pubDate>Sun, 22 Nov 2026 14:36:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/bloom-energy-stock-has-crashed-nearly-60-it-once-decade-opportunity-145-or-should-you-keep?time=1795358162</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>BE,BE</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Should You Invest $1,000 in Bloom Energy Right Now?</title>
+   <link>https://www.nasdaq.com/articles/should-you-invest-1000-bloom-energy-right-now</link>
+   <description>
+        Key PointsBloom doubled revenue last quarter and raised its full-year 2026 outlook yet again.
+    </description>
+   <pubDate>Sun, 22 Nov 2026 00:50:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/should-you-invest-1000-bloom-energy-right-now?time=1795308602</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>BE,BE,BAM,ORCL</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

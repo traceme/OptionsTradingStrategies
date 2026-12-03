@@ -1,0 +1,42 @@
+date,ticker,type,confirmed,source,note
+2026-09-30,CBRS,lockup_release,True,research/cc_overvalued/FACTS.md §3.2；424B4 第 190、193、203 页；research/STRATEGY_OPTION_SELLING.md:915；data/cc_overvalued/raw/sec/CBRS_424B4_lockup.txt,"提前解禁约 1,940 万股（6:00 a.m. ET）（招股书）；合规未确认本基金股份是否受锁定（§9.0 G2）"
+2026-09-30,MU,earnings,True,"investors.micron.com PR 2026-08-26: call 2:30pm MT；cc14 核对：investors.micron.com 事件 JSON（data/cc14/raw/events/web/ir_MU_events_upcoming.json）：""Micron's Fourth Quarter 2026 Financial Call"" 09/30/2026 16:30:00 ET",scheduled；时段 AMC；§5 两日窗 d=2026-09-30、d+1=2026-10-01
+2026-10-09,MRVL,ex_dividend,True,"SEC 原文（data/cc14/raw/events/sec/filings/MRVL_801_2026-09-25_000162828026063592_mrvl-20260925.htm，申报 2026-09-25）：""declared the payment of its quarterly dividend of $0.06 per share to be paid on October 29, 2026 to stockholders of common stock, including preferred stock on an as converted to common stock basis, of record as of Octobe""；USD 0.06，登记日 2026-10-09、支付日 2026-10-29；除息日 = 登记日（T+1）；已宣告、尚未除息",declared；0.06 USD/股
+2026-10-12,MU,ex_dividend,False,"cc14 估计：下一次财报 2026-09-30 + 近 4 次'财报→除息'滞后中位数 12 天（[10, 12, 12, 12]）；金额 = 最近一次 0.15（美元）；未见公司宣告",estimated；0.15 USD/股
+2026-10-14,CBRS,lockup_release,True,research/cc_overvalued/FACTS.md §3.2；424B4 第 190、193、203 页；research/STRATEGY_OPTION_SELLING.md:917；data/cc_overvalued/raw/sec/CBRS_424B4_lockup.txt,"提前解禁约 1,940 万股（6:00 a.m. ET）（招股书）；合规未确认本基金股份是否受锁定（§9.0 G2）"
+2026-10-16,ALL,monthly_opex,True,OCC/Cboe 规则：标准月度期权在第三个周五到期（遇休市提前）；09-25 期权链（common.CHAIN_PATHS）含此到期日,规则推得并与链文件核对
+2026-10-22,INTC,earnings,False,cc14 估计：去年同季 2025-10-23 + 364 天；yfinance 对照 2026-10-22,estimated；时段 AMC；§5 两日窗 d=2026-10-22、d+1=2026-10-23
+2026-10-22,MXL,earnings,False,cc14 估计：去年同季 2025-10-23 + 364 天；yfinance 对照 2026-10-22,estimated；时段 AMC；§5 两日窗 d=2026-10-22、d+1=2026-10-23
+2026-10-27,BE,earnings,False,cc14 估计：去年同季 2025-10-28 + 364 天；公司 IR 未见公告（data/cc14/raw/events/web/ir_BE_events_upcoming.json 即将举行的事件为空）；yfinance 对照 2026-10-27,estimated；时段 AMC；§5 两日窗 d=2026-10-27、d+1=2026-10-28
+2026-10-28,ALL,fomc,True,federalreserve.gov FOMC 日程（data/cc14/raw/events/web/federalreserve_fomccalendars.htm）,会议 October 27-28，第二天 14:00 ET 声明
+2026-10-28,CBRS,lockup_release,True,research/cc_overvalued/FACTS.md §3.2；424B4 第 190、193、203 页；research/STRATEGY_OPTION_SELLING.md:922；data/cc_overvalued/raw/sec/CBRS_424B4_lockup.txt,"提前解禁约 1,940 万股（6:00 a.m. ET）（招股书）；合规未确认本基金股份是否受锁定（§9.0 G2）"
+2026-10-28,ENTG,ex_dividend,False,cc14 估计：去年同季除息 2025-10-29 + 364 天；金额 = 最近一次 0.1（美元）；未见公司宣告,estimated；0.1 USD/股
+2026-10-28,FORM,earnings,False,"cc14 估计：去年同季 2025-10-29 + 364 天；公司 IR 未见公告（data/cc14/raw/events/web/ir_FORM_events.xml 最新事件：September 10, 2026 : B. Riley Securities 9th Annual Consumer &amp; TMT Conference（尚无下一季））；yfinance 对照 2026-10-28",estimated；时段 AMC；§5 两日窗 d=2026-10-28、d+1=2026-10-29
+2026-10-29,AXTI,earnings,False,cc14 估计：去年同季 2025-10-30 + 364 天；yfinance 对照 2026-10-29,estimated；时段 AMC；§5 两日窗 d=2026-10-29、d+1=2026-10-30
+2026-10-29,ENTG,earnings,False,cc14 估计：去年同季 2025-10-30 + 364 天；另一估计法 B 为 2026-11-04（差 +6 天，估计不稳）；yfinance 对照 2026-11-04,estimated；时段 BMO；§5 两日窗 d=2026-10-29、d+1=2026-10-30
+2026-10-29,WDC,earnings,False,"cc14 估计：去年同季 2025-10-30 + 364 天；公司 IR 未见公告（data/cc14/raw/events/web/ir_WDC_events.xml 最新事件：September 9, 2026 8:50 AM EDT : Citi's 2026 Global TMT Conference（尚无下一季））；另一估计法 B 为 2026-11-05（差 +7 天，估计不稳）；yfinance 对照 2026-11-05",estimated；时段 AMC；§5 两日窗 d=2026-10-29、d+1=2026-10-30
+2026-11-01,ALL,dst_end,True,美国联邦规则：11 月第一个周日夏令时结束,新加坡时间 = 美东 + 13 小时（至 2027-03-14）
+2026-11-03,LITE,earnings,False,cc14 估计：去年同季 2025-11-04 + 364 天；公司 IR 未见公告（data/cc14/raw/events/web/ir_LITE_events_upcoming.json 即将举行的事件为空）；yfinance 对照 2026-11-05,estimated；时段 AMC；§5 两日窗 d=2026-11-03、d+1=2026-11-04
+2026-11-03,TEM,earnings,False,"cc14 估计：去年同季 2025-11-04 + 364 天；公司 IR 未见公告（data/cc14/raw/events/web/ir_TEM_events.xml 最新事件：September 15, 2026 8:30 AM EDT : Morgan Stanley 24th Annual Global Healthcare Conference（尚无下一季））；另一估计法 B 为 2026-10-26（差 -8 天，估计不稳）；yfinance 对照 2026-11-03",estimated；时段 AMC；§5 两日窗 d=2026-11-03、d+1=2026-11-04
+2026-11-10,CBRS,lockup_release,False,research/cc_overvalued/FACTS.md §3.2；424B4 第 190、201 页；S-1/A 附件 1.1 Exhibit A；research/STRATEGY_OPTION_SELLING.md:926；data/cc_overvalued/raw/sec/CBRS_424B4_lockup.txt,剩余锁定股解禁（锁定期结束；Q3 财报后第 2 个交易日 6:00 a.m. ET 若更早则提前）（招股书（日期为推算））；合规未确认本基金股份是否受锁定（§9.0 G2）
+2026-11-10,NBIS,earnings,False,cc14 估计：去年同季 2025-11-11 + 364 天；公司 IR 未见公告（data/cc14/raw/events/web/ir_NBIS_newsroom.html 最新日期公告为 Q2 2026，尚无 Q3 日期公告）；另一估计法 B 为 2026-11-16（差 +6 天，估计不稳）；yfinance 对照 2026-11-10,estimated；时段 BMO；§5 两日窗 d=2026-11-10、d+1=2026-11-11
+2026-11-11,CBRS,earnings,False,cc14 估计：最近一次 2026-08-12 + 91 天（不足一年历史）；yfinance 对照 2026-11-10,estimated；时段 AMC；§5 两日窗 d=2026-11-11、d+1=2026-11-12
+2026-11-11,HBM,earnings,False,cc14 估计：去年同季 2025-11-12 + 364 天；公司 IR 未见公告（data/cc14/raw/events/web/ir_HBM_events_upcoming.json 即将举行的事件为空）；另一估计法 B 为 2026-10-28（差 -14 天，估计不稳）；yfinance 对照 2026-10-29,estimated；时段 BMO；§5 两日窗 d=2026-11-11、d+1=2026-11-12
+2026-11-20,ALL,monthly_opex,True,OCC/Cboe 规则：标准月度期权在第三个周五到期（遇休市提前）；09-25 期权链（common.CHAIN_PATHS）含此到期日,规则推得并与链文件核对
+2026-11-26,ALL,market_holiday,True,nyse.com hours-calendars（data/cc14/raw/events/web/nyse_hours-calendars.html）；data/cc14/trading_calendar.csv,感恩节 Thanksgiving
+2026-11-27,ALL,early_close,True,nyse.com hours-calendars（data/cc14/raw/events/web/nyse_hours-calendars.html）；data/cc14/trading_calendar.csv,股票 13:00 ET 收盘，合格期权 13:15 ET
+2026-12-01,MRVL,earnings,False,cc14 估计：去年同季 2025-12-02 + 364 天；yfinance 对照 2026-12-01,estimated；时段 AMC；§5 两日窗 d=2026-12-01、d+1=2026-12-02
+2026-12-03,WDC,ex_dividend,False,"cc14 估计：下一次财报 2026-10-29 + 近 4 次'财报→除息'滞后中位数 35 天（[35, 35, 36, 34]）；金额 = 最近一次 0.15（美元）；未见公司宣告",estimated；0.15 USD/股
+2026-12-04,ALL,sp500_rebalance_announce,False,S&P DJI 惯例：季度再平衡的成分调整通常在生效前约两周的周五盘后公布（methodology PDF 对诚实 UA 返回 403，未存档）,估计日期；以 S&P DJI 公告为准
+2026-12-09,ALL,fomc,True,federalreserve.gov FOMC 日程（data/cc14/raw/events/web/federalreserve_fomccalendars.htm）,会议 December 8-9，第二天 14:00 ET 声明；含经济预测摘要（SEP）
+2026-12-10,HBM,ex_dividend,False,"cc14 估计：下一次财报 2026-11-11 + 近 4 次'财报→除息'滞后中位数 29 天（[20, 18, 39, 41]）；金额 = 最近一次 0.007（加元 C$0.01 的美元换算）；未见公司宣告",estimated；0.007 USD/股
+2026-12-11,ALL,ndx_reconstitution_announce,False,Nasdaq-100 方法论（data/cc14/raw/events/web/nasdaq_Methodology_NDX.pdf）：生效日前第六个交易日盘后公布,按规则推得；参考日 = 11 月最后一个交易日
+2026-12-18,ALL,monthly_opex,True,OCC/Cboe 规则：标准月度期权在第三个周五到期（遇休市提前）；09-25 期权链（common.CHAIN_PATHS）含此到期日,规则推得并与链文件核对
+2026-12-18,ALL,ndx_reconstitution_effective,False,Nasdaq-100 方法论：12 月第三个周五之后首个交易日开盘生效（data/cc14/raw/events/web/nasdaq_Methodology_NDX_schedule_excerpt.txt）,指数基金在 2026-12-18 收盘调仓；2026-12-21 开盘生效；同日也是 NDX 季度再平衡
+2026-12-18,ALL,sp500_rebalance_effective,False,S&P U.S. Indices Methodology：季度再平衡在 3、6、9、12 月第三个周五收盘后生效（未存档，见上）,2026-12-18 收盘后生效，即 2026-12-21 开盘前；当日收盘集合竞价量大
+2026-12-24,ALL,early_close,True,nyse.com hours-calendars（data/cc14/raw/events/web/nyse_hours-calendars.html）；data/cc14/trading_calendar.csv,股票 13:00 ET 收盘，合格期权 13:15 ET
+2026-12-25,ALL,market_holiday,True,nyse.com hours-calendars（data/cc14/raw/events/web/nyse_hours-calendars.html）；data/cc14/trading_calendar.csv,圣诞 Christmas
+2027-01-01,ALL,market_holiday,True,nyse.com hours-calendars（data/cc14/raw/events/web/nyse_hours-calendars.html）；data/cc14/trading_calendar.csv,新年 New Year's Day
+2027-01-15,ALL,monthly_opex,True,OCC/Cboe 规则：标准月度期权在第三个周五到期（遇休市提前）；09-25 期权链（common.CHAIN_PATHS）含此到期日,规则推得并与链文件核对
+2027-01-18,ALL,market_holiday,True,nyse.com hours-calendars（data/cc14/raw/events/web/nyse_hours-calendars.html）；data/cc14/trading_calendar.csv,马丁·路德·金纪念日 MLK Day
+2027-01-27,ALL,fomc,True,federalreserve.gov FOMC 日程（data/cc14/raw/events/web/federalreserve_fomccalendars.htm）,会议 January 26-27，第二天 14:00 ET 声明

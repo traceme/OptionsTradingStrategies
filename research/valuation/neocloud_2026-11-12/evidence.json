@@ -1,0 +1,732 @@
+[
+  {
+    "ticker": "NBIS",
+    "field": "revenue_q3",
+    "value": 0.9808,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 239,
+    "excerpt": "Revenues |  |  | 146.1 |  |  |  | 980.8 |  |  |  | 302.1 |  |  |  | 1,962.1 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "revenue_ytd",
+    "value": 1.9621,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 239,
+    "excerpt": "Revenues |  |  | 146.1 |  |  |  | 980.8 |  |  |  | 302.1 |  |  |  | 1,962.1 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "cash",
+    "value": 7.4256,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 190,
+    "excerpt": "Cash and cash equivalents |  |  | 3,678.1 |  |  |  | 7,425.6 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "ppe",
+    "value": 19.341900000000003,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 196,
+    "excerpt": "Property and equipment, net |  |  | 5,553.3 |  |  |  | 19,341.9 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "ar",
+    "value": 4.0399,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 191,
+    "excerpt": "Accounts receivable |  |  | 720.3 |  |  |  | 4,039.9 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "dr_current",
+    "value": 1.4455,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 210,
+    "excerpt": "Deferred revenue, current |  |  | 275.5 |  |  |  | 1,445.5 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "dr_long",
+    "value": 7.9637,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 214,
+    "excerpt": "Deferred revenue, non-current |  |  | 1,302.0 |  |  |  | 7,963.7 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "da_q3",
+    "value": 0.3547,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 244,
+    "excerpt": "Depreciation and amortization |  |  | 99.0 |  |  |  | 354.7 |  |  |  | 223.3 |  |  |  | 826.4 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "da_ytd",
+    "value": 0.8264,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 244,
+    "excerpt": "Depreciation and amortization |  |  | 99.0 |  |  |  | 354.7 |  |  |  | 223.3 |  |  |  | 826.4 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "cfo_q3",
+    "value": -0.273,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 308,
+    "excerpt": "Net cash provided by / (used in) operating activities |  |  | (80.6 | ) |  |  | (273.0 | ) |  |  | (449.5 | ) |  |  | 4,231.1 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "cfo_ytd",
+    "value": 4.2311000000000005,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 308,
+    "excerpt": "Net cash provided by / (used in) operating activities |  |  | (80.6 | ) |  |  | (273.0 | ) |  |  | (449.5 | ) |  |  | 4,231.1 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "capex_cash_ytd",
+    "value": -15.4307,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 310,
+    "excerpt": "Purchases of property and equipment and intangible assets |  |  | (955.5 | ) |  |  | (7,300.4 | ) |  |  | (2,010.0 | ) |  |  | (15,430.7 | )",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "dr_flow_ytd",
+    "value": 7.829,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 303,
+    "excerpt": "Deferred revenue |  |  | (3.8 | ) |  |  | 3,434.0 |  |  |  | (0.7 | ) |  |  | 7,829.0 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "sbc_q3",
+    "value": 0.0587,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 291,
+    "excerpt": "Share-based compensation expense |  |  | 26.1 |  |  |  | 58.7 |  |  |  | 58.3 |  |  |  | 196.5 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "revenue_q3",
+    "value": 3.661,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 143,
+    "excerpt": "Revenue |  | $ | 3,661 |  |  | $ | 1,365 |  |  | $ | 8,314 |  |  | $ | 3,559 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "revenue_ytd",
+    "value": 8.314,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 143,
+    "excerpt": "Revenue |  | $ | 3,661 |  |  | $ | 1,365 |  |  | $ | 8,314 |  |  | $ | 3,559 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "cash",
+    "value": 4.122,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 169,
+    "excerpt": "Cash and cash equivalents | $ | 4,122 |  |  | $ | 3,127 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "ppe",
+    "value": 56.778,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 176,
+    "excerpt": "Property and equipment, net |  | 56,778 |  |  |  | 30,557 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "ar",
+    "value": 4.28,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 172,
+    "excerpt": "Accounts receivable, net |  | 4,280 |  |  |  | 3,169 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "dr_current",
+    "value": 2.269,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 188,
+    "excerpt": "Deferred revenue, current |  | 2,269 |  |  |  | 1,709 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "dr_long",
+    "value": 7.733,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 195,
+    "excerpt": "Deferred revenue, non-current |  | 7,733 |  |  |  | 6,476 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "da_q3",
+    "value": 1.889,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 221,
+    "excerpt": "Depreciation and amortization |  |  | 1,889 |  |  |  | 630 |  |  |  | 4,429 |  |  |  | 1,633 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "da_ytd",
+    "value": 4.429,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 221,
+    "excerpt": "Depreciation and amortization |  |  | 1,889 |  |  |  | 630 |  |  |  | 4,429 |  |  |  | 1,633 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "cfo_q3",
+    "value": 1.975,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 235,
+    "excerpt": "Net cash provided by operating activities |  | $ | 1,975 |  |  | $ | 1,689 |  |  | $ | 5,638 |  |  | $ | 1,499 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "cfo_ytd",
+    "value": 5.638,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 235,
+    "excerpt": "Net cash provided by operating activities |  | $ | 1,975 |  |  | $ | 1,689 |  |  | $ | 5,638 |  |  | $ | 1,499 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "capex_cash_ytd",
+    "value": -23.558,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 237,
+    "excerpt": "Purchases of property and equipment, including capitalized internal-use software |  |  | (9,441 | ) |  |  | (3,279 | ) |  |  | (23,558 | ) |  |  | (6,249 | )",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "dr_flow_ytd",
+    "value": 3.492,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 233,
+    "excerpt": "Deferred revenue |  |  | 2,127 |  |  |  | 659 |  |  |  | 3,492 |  |  |  | 1,402 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "sbc_q3",
+    "value": 0.16,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 223,
+    "excerpt": "Stock-based compensation expense |  |  | 160 |  |  |  | 144 |  |  |  | 478 |  |  |  | 473 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "debt_current",
+    "value": 0.1875,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 208,
+    "excerpt": "Debt, current |  |  | 24.5 |  |  |  | 187.5 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "debt_long",
+    "value": 14.0033,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 213,
+    "excerpt": "Debt, non-current |  |  | 4,103.2 |  |  |  | 14,003.3 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "investments",
+    "value": 1.6039,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 201,
+    "excerpt": "Investments in non-marketable equity securities |  |  | 836.6 |  |  |  | 1,603.9 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "ap",
+    "value": 0.779,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 207,
+    "excerpt": "Accounts payable, accrued and other liabilities |  |  | 1,210.1 |  |  |  | 779.0 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "securities",
+    "value": 0.062,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 171,
+    "excerpt": "Marketable securities |  | 62 |  |  |  | 34 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "recourse_current",
+    "value": 9.183,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 186,
+    "excerpt": "Recourse debt, current |  | 9,183 |  |  |  | 6,118 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "recourse_long",
+    "value": 32.417,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 193,
+    "excerpt": "Recourse debt, non-current |  | 32,417 |  |  |  | 14,608 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "nonrecourse_current",
+    "value": 1.389,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 187,
+    "excerpt": "Non-recourse debt, current |  | 1,389 |  |  |  | 590 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "nonrecourse_long",
+    "value": 3.884,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 194,
+    "excerpt": "Non-recourse debt, non-current |  | 3,884 |  |  |  | 57 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "financelease_current",
+    "value": 0.296,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 190,
+    "excerpt": "Finance lease liabilities, current |  | 296 |  |  |  | 38 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "financelease_long",
+    "value": 0.353,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 197,
+    "excerpt": "Finance lease liabilities, non-current |  | 353 |  |  |  | 216 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "restricted_current",
+    "value": 1.405,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 170,
+    "excerpt": "Restricted cash and cash equivalents, current |  | 1,405 |  |  |  | 819 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "restricted_long",
+    "value": 0.877,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 175,
+    "excerpt": "Restricted cash and cash equivalents, non-current |  | 877 |  |  |  | 184 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "ap",
+    "value": 2.928,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 184,
+    "excerpt": "Accounts payable | $ | 2,928 |  |  | $ | 1,623 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "accrued",
+    "value": 5.641,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 185,
+    "excerpt": "Accrued liabilities |  | 5,641 |  |  |  | 5,773 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "shares",
+    "value": 292902405,
+    "unit": "股",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 50,
+    "excerpt": "total number of shares issued and outstanding as of September 30,\n2026 was 292,902,405",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "warrants",
+    "value": 21065936,
+    "unit": "股，三月发行；六月仍在，九月状态作假设",
+    "path": "research/valuation/nbis_2026-09-28/inputs/sec/6k_2026-08-12_094844_ex99-2.txt",
+    "line": 1005,
+    "excerpt": "into a securities purchase agreement with NVIDIA to issue Pre-Funded Warrants to purchase 21,065,936 Class A ordinary shares (“Pre-Funded Warrant Shares”) for aggregate gross proceeds of $2,000.0. The Pre-Funded Warrants have an exercise price of $0.0001 per Class A ordinary shar",
+    "source_sha256": "4922f1b5a02a644f122fa0bfcdd8aa6e805b9793c162906f52ac208374d5ec93"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "one_off_q3",
+    "value": 0.325,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_letter/source.txt",
+    "line": 19,
+    "excerpt": " Revenue growth in the quarter was driven by new capacity coming online and revenue from our asset-light model. • • • • • • In Q3, we recognized approximately $325 million of non-recurring revenue as part of our asset-light model. This reflects an initial phase of a roll-out, as we engage partners to deploy Nebius archite",
+    "source_sha256": "8913f40c907941080a908ef0c2e9a1d323391b077c20304712cf702b166468b0"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "capex_2026_guidance",
+    "value": 27,
+    "unit": "十亿美元，公司指引",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_letter/source.txt",
+    "line": 22,
+    "excerpt": "Capital expenditures: Approximately $27 billion",
+    "source_sha256": "8913f40c907941080a908ef0c2e9a1d323391b077c20304712cf702b166468b0"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "revenue_2027_guidance_low",
+    "value": 12,
+    "unit": "十亿美元，公司指引",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_letter/source.txt",
+    "line": 7,
+    "excerpt": "$12–13B",
+    "source_sha256": "8913f40c907941080a908ef0c2e9a1d323391b077c20304712cf702b166468b0"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "revenue_2027_guidance_high",
+    "value": 13,
+    "unit": "十亿美元，公司指引",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_letter/source.txt",
+    "line": 7,
+    "excerpt": "$12–13B",
+    "source_sha256": "8913f40c907941080a908ef0c2e9a1d323391b077c20304712cf702b166468b0"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "capex_2027_guidance_low",
+    "value": 40,
+    "unit": "十亿美元，公司指引",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_letter/source.txt",
+    "line": 9,
+    "excerpt": "anticipate capex of $40-45 billion",
+    "source_sha256": "8913f40c907941080a908ef0c2e9a1d323391b077c20304712cf702b166468b0"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "capex_2027_guidance_high",
+    "value": 45,
+    "unit": "十亿美元，公司指引",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_letter/source.txt",
+    "line": 9,
+    "excerpt": "anticipate capex of $40-45 billion",
+    "source_sha256": "8913f40c907941080a908ef0c2e9a1d323391b077c20304712cf702b166468b0"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "revenue_2026_guidance_low",
+    "value": 13,
+    "unit": "十亿美元，公司指引",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 95,
+    "excerpt": "2026 revenue guidance to a range of $13.0 billion to $13.3 billion",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "revenue_2026_guidance_high",
+    "value": 13.3,
+    "unit": "十亿美元，公司指引",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 95,
+    "excerpt": "2026 revenue guidance to a range of $13.0 billion to $13.3 billion",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "capex_2026_guidance_low",
+    "value": 37,
+    "unit": "十亿美元，公司指引",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 100,
+    "excerpt": "2026 capital expenditures of $37 billion to $39 billion",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "capex_2026_guidance_high",
+    "value": 39,
+    "unit": "十亿美元，公司指引",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 100,
+    "excerpt": "2026 capital expenditures of $37 billion to $39 billion",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "prepayments_3m_outlook",
+    "value": 9,
+    "unit": "十亿美元，公司预期、非现金余额",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 32,
+    "excerpt": "approximately $9 billion in customer prepayments and deposits expected in the next three months",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "shares_A",
+    "value": 465847732,
+    "unit": "股，截至十月三十日",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.txt",
+    "line": 2076,
+    "excerpt": "k whether the registrant is a shell company (as defined in Rule 12b-2 of the Act).\nYes\no\nNo\n☒\nAs of October 30, 2026, CoreWeave, Inc. had outstanding\n465,847,732\nshares of Class A common stock,\n90,277,992\nshares of Class B common stock, and\n0\nshares of Class C common stock, each with a par value of $0.000005.\n|  |\n1\nTable of Content\ns\nTABLE OF CONTENTS\n|  |  |  |  |\n| Page\n|\nSpecial Note Regarding Forward-Lo",
+    "source_sha256": "f324f469aa7147f2de141cfa662706b3936ec5e46ab7cb0f21a0a6a91a258115"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "shares_B",
+    "value": 90277992,
+    "unit": "股，截至十月三十日",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.txt",
+    "line": 2076,
+    "excerpt": "(as defined in Rule 12b-2 of the Act).\nYes\no\nNo\n☒\nAs of October 30, 2026, CoreWeave, Inc. had outstanding\n465,847,732\nshares of Class A common stock,\n90,277,992\nshares of Class B common stock, and\n0\nshares of Class C common stock, each with a par value of $0.000005.\n|  |\n1\nTable of Content\ns\nTABLE OF CONTENTS",
+    "source_sha256": "f324f469aa7147f2de141cfa662706b3936ec5e46ab7cb0f21a0a6a91a258115"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "debt_face",
+    "value": 47.505,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.txt",
+    "line": 3219,
+    "excerpt": "974 |\n2028 |  | 5,479 |\n2029 |  | 4,727 |\n2030 |  | 4,247 |\nThereafter |  | 19,645 |\nTotal |  | $ | 47,505 |\nThe total interest expense for the Company's debt obligations was as follows (in millions):\n|  | ",
+    "source_sha256": "f324f469aa7147f2de141cfa662706b3936ec5e46ab7cb0f21a0a6a91a258115"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "debt_due_2027",
+    "value": 10.974,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.txt",
+    "line": 3216,
+    "excerpt": "|  | Amount\n|  |\nRemaining portion of 2026 |  | $ | 2,433 |\n2027 |  | 10,974 |\n2028 |  | 5,479 |\n2029 |  | 4,727 |\n2030 |  | 4,247 |\nThereafter | ",
+    "source_sha256": "f324f469aa7147f2de141cfa662706b3936ec5e46ab7cb0f21a0a6a91a258115"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "existing_options",
+    "value": 23000000,
+    "unit": "股，保守全额稀释、不计行权现金",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.txt",
+    "line": 3816,
+    "excerpt": "Outstanding stock options |  | 23",
+    "source_sha256": "f324f469aa7147f2de141cfa662706b3936ec5e46ab7cb0f21a0a6a91a258115"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "existing_warrants",
+    "value": 4000000,
+    "unit": "股，保守全额稀释、不计行权现金",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.txt",
+    "line": 3818,
+    "excerpt": "Outstanding warrants to purchase common stock |  | 4 |  |  | 4",
+    "source_sha256": "f324f469aa7147f2de141cfa662706b3936ec5e46ab7cb0f21a0a6a91a258115"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "prepaid",
+    "value": 0.152,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 192,
+    "excerpt": "Prepaid expenses |  |  | 34.8 |  |  |  | 152.0 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "vat",
+    "value": 0.16240000000000002,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+    "line": 193,
+    "excerpt": "VAT reclaimable |  |  | 131.4 |  |  |  | 162.4 |",
+    "source_sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "prepaid",
+    "value": 0.937,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_results/source.txt",
+    "line": 173,
+    "excerpt": "Prepaid expenses and other current assets |  | 937 |  |  |  | 339 |",
+    "source_sha256": "a6739bc7fbe2391bcc8270f7923df6c71f9585b80e6dd8e67b86f840e5156b13"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "accrued_purchases",
+    "value": 4.476,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.txt",
+    "line": 2991,
+    "excerpt": "Accrued purchases | $ | 4,476 |  |  | $ | 5,196 |",
+    "source_sha256": "f324f469aa7147f2de141cfa662706b3936ec5e46ab7cb0f21a0a6a91a258115"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "accrued_interest",
+    "value": 0.618,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.txt",
+    "line": 2992,
+    "excerpt": "Accrued interest | 618 |  |  | 332 |",
+    "source_sha256": "f324f469aa7147f2de141cfa662706b3936ec5e46ab7cb0f21a0a6a91a258115"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "other_accrued",
+    "value": 0.547,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.txt",
+    "line": 2993,
+    "excerpt": "Other accrued liabilities | 547 |  |  | 245 |",
+    "source_sha256": "f324f469aa7147f2de141cfa662706b3936ec5e46ab7cb0f21a0a6a91a258115"
+  },
+  {
+    "ticker": "CRWV",
+    "field": "customer_liabilities",
+    "value": 1.915,
+    "unit": "十亿美元",
+    "path": "research/valuation/neocloud_2026-11-12/raw/crwv_10q/source.txt",
+    "line": 3000,
+    "excerpt": "Customer liabilities | $ | 1,915 |  |  | $ | 137 |",
+    "source_sha256": "f324f469aa7147f2de141cfa662706b3936ec5e46ab7cb0f21a0a6a91a258115"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "convertible_terms_source",
+    "value": null,
+    "unit": "资本事件原文",
+    "path": "research/valuation/nbis_2026-09-28/inputs/sec/20f_fy2025.txt",
+    "line": 1,
+    "excerpt": "原文整体通过 SHA256 绑定；本金额及赎回累增见 capital_assumptions 注释。",
+    "source_sha256": "c631bd5b200e7cb8aeedb6470f66403c5bd322254778ba24d5511371a5c0bc41"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "convertible_terms_source",
+    "value": null,
+    "unit": "资本事件原文",
+    "path": "research/valuation/nbis_2026-09-28/inputs/sec/6k_2026-08-12_094844_ex99-2.txt",
+    "line": 1,
+    "excerpt": "原文整体通过 SHA256 绑定；本金额及赎回累增见 capital_assumptions 注释。",
+    "source_sha256": "4922f1b5a02a644f122fa0bfcdd8aa6e805b9793c162906f52ac208374d5ec93"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "convertible_terms_source",
+    "value": null,
+    "unit": "资本事件原文",
+    "path": "research/valuation/nbis_2026-09-28/inputs/sec/6k_2026-08-20_098924_ex99-1.txt",
+    "line": 1,
+    "excerpt": "原文整体通过 SHA256 绑定；本金额及赎回累增见 capital_assumptions 注释。",
+    "source_sha256": "0eb3100e223e8fbfcfdc9d4b6d5555dc0e5e5e0b1b88e93bf3928924e900fa84"
+  },
+  {
+    "ticker": "NBIS",
+    "field": "convertible_terms_source",
+    "value": null,
+    "unit": "资本事件原文",
+    "path": "research/valuation/nbis_2026-09-28/inputs/sec/6k_2026-08-24_100347_ex99-1.txt",
+    "line": 1,
+    "excerpt": "原文整体通过 SHA256 绑定；本金额及赎回累增见 capital_assumptions 注释。",
+    "source_sha256": "84d792fa988e91da524d2219a21a084d38111186212f8a8b5107c83c975d2a77"
+  }
+]

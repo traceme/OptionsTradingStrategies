@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>NBIS Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic NBIS</description>
+  <language>en</language>
+  <item>
+   <title>Stock Indexes Settle Mostly Lower as Chipmakers Slide</title>
+   <link>https://www.nasdaq.com/articles/stock-indexes-settle-mostly-lower-chipmakers-slide</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -0.40% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.10%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.22%.  December E-mini S&amp;P futures (ESZ26 ) fell -0.46%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 23:19:04 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-indexes-settle-mostly-lower-chipmakers-slide?time=1794611944</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>BLSH,MSTR,ANET,HRL,SNDK,STE,ADI,GLXY,CRCL,KHC,ADM,LITE,COIN,CRWV,STX,WDC,AMD,SPY,MU,ORCL,HSY,QQQ,IREN,GIS,ARM,HOOD,MRVL,AMAT,MDLZ,CSCO,NU,TXN,NHI,BMNR,QCOM,SJM,LRCX,DIA,KLAC,MARA,MOD,MKC,INTC,APLD,SOXX,NBIS,RIOT,FND,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Retreat as Chipmakers Sink and Bond Yields Rise</title>
+   <link>https://www.nasdaq.com/articles/stocks-retreat-chipmakers-sink-and-bond-yields-rise</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.93% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.17%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -2.06%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.92%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 23:19:03 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-retreat-chipmakers-sink-and-bond-yields-rise?time=1794611943</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>BLSH,MSTR,ANET,SNDK,STE,GLXY,LITE,COIN,CRWV,STX,WDC,AMD,SPY,MU,ORCL,QQQ,IREN,MCHP,ARM,HOOD,MRVL,AMAT,AVGO,CSCO,NU,TXN,NHI,BMNR,QCOM,LRCX,DIA,KLAC,MARA,MOD,NXPI,INTC,APLD,SOXX,NBIS,RIOT,FND,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Chartstopper: November 13, 2026</title>
+   <link>https://www.nasdaq.com/economic-institute/chartstopper-111326</link>
+   <description>
+        It was a busy week for markets, with jobs and inflation data, more Iran developments, and major updates in the artificial intelligence (AI) trade.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 21:52:59 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/economic-institute/chartstopper-111326?time=1794606779</guid>
+   <dc:creator>Michael Normyle</dc:creator>
+   <category>Economy,Oil,Artificial Intelligence,Earnings,Central Banks</category>
+   <nasdaq:tickers>CRWV,NVDA,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Pressured by Rising Bond Yields</title>
+   <link>https://www.nasdaq.com/articles/stocks-pressured-rising-bond-yields-2</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.22% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.07%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.77%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.24%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 21:52:06 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-pressured-rising-bond-yields-2?time=1794606726</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,BLSH,ANET,CSCO,SNDK,STE,GLXY,NU,LITE,BMNR,CRWV,WDC,AMD,SPY,DIA,KLAC,MARA,NVDA,MOD,NXPI,MU,ORCL,QQQ,IREN,LOW,INTC,APLD,NBIS,RIOT,ARM,HOOD,FND,MRVL,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>CoreWeave and Nebius Group: 1 Soars, the Other 1 Plunges. A Tale of 2 Neoclouds</title>
+   <link>https://www.nasdaq.com/articles/coreweave-and-nebius-group-1-soars-other-1-plunges-tale-2-neoclouds</link>
+   <description>
+        Key PointsCoreWeave and Nebius Group each delivered results that surpassed Wall Street's expectations.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 20:19:12 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/coreweave-and-nebius-group-1-soars-other-1-plunges-tale-2-neoclouds?time=1794601152</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CRWV,CRWV,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Settle Lower on Nvidia Rout and Higher Crude and Bond Yields</title>
+   <link>https://www.nasdaq.com/articles/stocks-settle-lower-nvidia-rout-and-higher-crude-and-bond-yields</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -0.35% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.36%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.30%.  December E-mini S&amp;P futures (ESZ26 ) fell -0.33%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 18:59:12 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-settle-lower-nvidia-rout-and-higher-crude-and-bond-yields?time=1794596352</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,ALK,TTEK,GOOGL,SNDK,GPN,GLXY,LITE,COIN,CRWV,GLW,STX,KDP,AMD,SPY,MU,YETI,ORCL,AAL,LUNR,QQQ,IREN,RCL,ARM,HOOD,MRVL,AMAT,UAL,CTVA,AVGO,ASML,BMNR,NCLH,DIA,KLAC,MARA,SMCI,INGM,LUV,CCL,DAL,INTC,APLD,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Why Nebius Group Stock Plunged (Again) Today</title>
+   <link>https://www.nasdaq.com/articles/why-nebius-group-stock-plunged-again-today</link>
+   <description>
+        Key PointsNebius Group reported results that exceeded expectations but lowered its full-year forecast.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 18:06:35 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/why-nebius-group-stock-plunged-again-today?time=1794593195</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NBIS,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Should You Buy Nebius Stock After Its Third-Quarter Sell-Off?</title>
+   <link>https://www.nasdaq.com/articles/should-you-buy-nebius-stock-after-its-third-quarter-sell</link>
+   <description>
+        Key PointsAround a third of Nebius' third-quarter revenue was non-recurring.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 15:57:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/should-you-buy-nebius-stock-after-its-third-quarter-sell?time=1794585422</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NBIS,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Nasdaq 100 Movers: NBIS, HONIV  </title>
+   <link>https://www.nasdaq.com/articles/nasdaq-100-movers-nbis-honiv-0</link>
+   <description>
+        In early trading on Friday, shares of Honeywell International topped the list of the day's best performing components of the Nasdaq 100 index, trading up 7.5%.  Year to date, Honeywell International registers a 42.2% gain.
+
+And the worst performing Nasdaq 100 component thus far
+    </description>
+   <pubDate>Fri, 13 Nov 2026 15:25:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nasdaq-100-movers-nbis-honiv-0?time=1794583500</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks</category>
+   <nasdaq:tickers>NBIS,NBIS</nasdaq:tickers>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/cheaper-stocks-than-insiders/">10 Bargains You Can Buy Cheaper Than Insiders Did</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-stocks-below-book/">10 Stocks Crossing Below Book Value</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-oversold-stocks/">10 Oversold Stocks You Need To Know About</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>NBIS Q3 Earnings Call Highlights Expansion Plans and Funding</title>
+   <link>https://www.nasdaq.com/articles/nbis-q3-earnings-call-highlights-expansion-plans-and-funding</link>
+   <description>
+        Nebius targets fourfold revenue growth in 2027, backed by surging AI demand, stronger customer prepayments and massive infrastructure investments despite delays.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 14:00:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nbis-q3-earnings-call-highlights-expansion-plans-and-funding?time=1794578400</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>CRWV Q3 Earnings Impress, Outlook Raised: How to Play the Stock Now?</title>
+   <link>https://www.nasdaq.com/articles/crwv-q3-earnings-impress-outlook-raised-how-play-stock-now</link>
+   <description>
+        CoreWeave's Q3 revenue grew 168% as infrastructure expansion, a $132.5 billion backlog and a raised 2026 view strengthen growth prospects despite mounting debt.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 13:08:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/crwv-q3-earnings-impress-outlook-raised-how-play-stock-now?time=1794575280</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>CRWV,MSFT,NVDA,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Can Nebius Sustain 571% Revenue Growth Beyond Its Q3 AI Cloud Boom?</title>
+   <link>https://www.nasdaq.com/articles/can-nebius-sustain-571-revenue-growth-beyond-its-q3-ai-cloud-boom</link>
+   <description>
+        NBIS' Q3 revenues surged 571% on robust AI infrastructure demand, while rising customer commitments and aggressive capacity expansion fuel its growth outlook.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 11:54:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/can-nebius-sustain-571-revenue-growth-beyond-its-q3-ai-cloud-boom?time=1794570840</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>NBIS,MSFT,CRWV</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Microsoft Just Piled Onto the Bad News for CoreWeave, Oracle, and Nebius</title>
+   <link>https://www.nasdaq.com/articles/microsoft-just-piled-bad-news-coreweave-oracle-and-nebius</link>
+   <description>
+        Key PointsMicrosoft is reevaluating its contracts with neocloud companies, prioritizing its own data centers.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 11:40:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/microsoft-just-piled-bad-news-coreweave-oracle-and-nebius?time=1794570002</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CRWV,CRWV,NBIS,ORCL,MSFT,GOOGL,GOOG</nasdaq:tickers>
+  </item>
+  <item>
+   <title>NBIS Q3 Earnings Beat Estimates on AI Cloud Growth, Asset-Light Gains</title>
+   <link>https://www.nasdaq.com/articles/nbis-q3-earnings-beat-estimates-ai-cloud-growth-asset-light-gains</link>
+   <description>
+        Nebius' Q3 2026 revenues soared 571% on AI cloud demand, while earnings beat estimates. Yet, rising capex and revised guidance signal challenges ahead.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 11:12:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nbis-q3-earnings-beat-estimates-ai-cloud-growth-asset-light-gains?time=1794568320</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>NBIS,AMZN,TTD,CRWV</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Nebius Group N.V. Reports Q3 2026 Financial Results and Updates Guidance</title>
+   <link>https://www.nasdaq.com/articles/nebius-group-nv-reports-q3-2026-financial-results-and-updates-guidance</link>
+   <description>
+        Nebius Group N.V. announced its unaudited financial results for the three months ended September 30, 2026. Group revenue in Q3 of $980.8 million was up 571% year-over-year. The company reported that its Nebius AI cloud business accounted for approximately 99% of total group reven
+    </description>
+   <pubDate>Fri, 13 Nov 2026 10:58:23 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nebius-group-nv-reports-q3-2026-financial-results-and-updates-guidance?time=1794567503</guid>
+   <dc:creator>Fintel</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>NBIS</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://fintel.io/n/us/nbis">Check out our Unique Analysis of Insider Sentiment for Nebius Group N.V.</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://fintel.io/sopt/us/nbis">Find out what the Options Markets think of Nebius Group N.V.</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://fintel.io/seps/us/nbis">See our take on Nebius Group N.V. Upcoming Earnings</nasdaq:partnerlink>
+  </item>
+ </channel>
+</rss>

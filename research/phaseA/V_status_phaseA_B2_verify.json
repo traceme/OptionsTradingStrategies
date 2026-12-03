@@ -1,0 +1,14 @@
+{
+ "status": "passed",
+ "script": "phaseA_B2_verify",
+ "n_checks": 92,
+ "n_failures": 0,
+ "failures": [],
+ "caveat": "只证明所列核查项与当前输入、输出文件一致（算术、口径、独立复算）；不证明策略有效，也不预测未来收益。范围：买回规则变体（R0–R6）的逐事件独立重算、两组 (ticker,x,T) 全规则汇总、报告引用数字与 BE_adj 概念检验（零漂移 GBM，固定种子）。",
+ "inputs_manifest": "research/manifests/inputs_2026-09-28_snapshot-first.json",
+ "inputs_manifest_sha256": "8ef275120f35322450777df2d4f696b32927ddd50f5374887ea783175eaf309b",
+ "generated_at": "2026-11-28T08:43:15+08:00",
+ "outputs": [
+  "research/phaseA/B2_verify_spotchecks.csv"
+ ]
+}

@@ -1,0 +1,93 @@
+URL: https://assets.bbhub.io/professional/sites/41/Bloomberg-Intelligence-AI-Accelerators-Deep-Dive-January-Update.pdf?lid=pno3zqydps1p | Published: 2026-01-12 (report date printed on each page) | Retrieved: 2026-09-28T05:54:36Z
+Title: Bloomberg Intelligence - AI Accelerator Chips 2026 Outlook (Deep Dive, PDF, pdftotext -layout)
+Verbatim excerpt(s) of page text (line numbers refer to extracted page text):
+
+[lines 6-40]
+AI Accelerator Chips
+2026 Outlook
+Rapidly Growing Market
+To Top $600 Billion by 2033
+AI accelerators — GPUs and ASICs — are becoming the backbone of AI infrastructure
+as computing demand increasingly outpaces Moore’s Law of chip capability. The
+market looks set to log 16% compound annual growth to exceed $600 billion by
+2033 on rising hyperscale capital spending, expanding inferencing infrastructure,
+and broader AI adoption by enterprises and national governments. Nvidia, AMD,
+Broadcom and Marvell are at the center of the transformation, capturing value as
+computing shifts from general purpose CPUs to accelerated, vertically integrated
+systems.
+
+•   Enabling $3.5 Trillion of Capex: The rapid scaling of Gen AI models is fueling
+    hyperscale and Tier 2 cloud capex, projected at more than $3.5 trillion over the
+    next five years, with GPUs and ASICs as the foundation. Upgrade potential is
+    significant since 65% of global servers still aren’t made for AI.
+
+•   GPUs Evolve From Chips: Surging AI model complexity has turned GPUs from
+
+
+
+                                                                                       BI on AI
+    stand-alone chips into systems combining computing, memory, networking and
+    cooling. Clusters of about 100,000 GPUs are being deployed today and could
+    exceed sizes of 1 million by the end of this decade, driving rapid growth in
+    system value.
+
+•   ASIC Market Heads to $120 Billion: Hyperscalers are deepening their push
+    into custom ASICs to lower costs and differentiate architectures, driving that
+    market toward $120 billion by 2033 at a 27% CAGR, dominated by Broadcom
+    and Marvell. Yet even as ASIC adoption accelerates, sovereign and enterprise       Jan. 12, 2026
+    AI deployments will sustain GPU demand.
+
+Featured in This Report: Bloomberg Intelligence’s interactive model, available on
+
+[lines 272-278]
+
+                                         By 2033, the total AI accelerator market, spanning GPUs, ASICs and emerging architectures, will
+                                         be more than five times what it was in 2024. Though GPUs will retain the dominant share, at 81%
+                                         of revenue, custom ASICs are growing nearly three times faster, expanding to 19% of the market
+                                         from 8% in 2024 as hyperscalers ramp up proprietary inferencing silicon. GPU revenue is
+                                         projected to grow at more than a 14% compound annual rate through 2033, as they remain
+                                         crucial to AI data centers due to continuing system integration, memory expansion and software
+
+[lines 343-348]
+                                3.2        Custom AI ASIC Chips Not the End for AI GPUs
+                                           AI ASICs are optimizing hyperscaler computing, reducing reliance on Nvidia for inferencing and
+                                           repetitive AI tasks. Custom ASICs like Google's TPU and Amazon's Trainium are scaling across
+                                           inferencing and reasoning workloads, with ASIC unit shipments projected to grow at a 21%
+                                           compound annual rate through 2033, outpacing GPUs’ 11%. ASIC unit volumes should match
+                                           those for GPUs by 2033 (Figure 5).
+
+[lines 865-872]
+
+                               6.1       Nvidia Can Keep Grip on at Least 70% of Training Market
+                                         Though competition from custom ASICs and alternative accelerators is increasing, Nvidia’s CUDA
+                                         ecosystem, deep software integration, NVLink networking and superior training performance
+                                         create a wide competitive moat. The transition from Hopper (H100) to Blackwell (B100/GB200)
+                                         further entrenched Nvidia’s lead, with substantial performance and efficiency gains expected. We
+                                         project that Nvidia will command 70-75% of the AI accelerator market through 2030 (Figure 17).
+                                         Blackwell is extending the company’s dominance with higher computing throughput, expanded
+
+[lines 978-990]
+                                           visibility into high-volume GPU deployments across multiple generations. The first 1 GW of MI450
+                                           chips is scheduled to ship in the second half of 2026, with guidance for incremental data-center
+                                           AI sales in the double-digit billions once fully ramped up and a clear line to about $10 billion
+                                           annually by 2027. Management also expects the partnership and associated halo effects to
+                                           generate up to $100 billion in cumulative ecosystem revenue over the next several years.
+                                           Consensus following the deal's announcement implied roughly $70 billion in cumulative AI GPU
+                                           revenue through fiscal 2029, reflecting rising confidence in AMD’s long-term competitiveness.
+                                           The deal could imply additional upside as AMD solidifies its No. 2 spot behind Nvidia in merchant
+                                           GPUs.
+
+
+                                6.3        Broadcom, Marvell to Maintain Hold on ASIC Market
+                                           Broadcom has 60-80% of the AI ASIC market, enjoying a first mover advantage with the fifth
+
+[lines 1497-1505]
+                                            ZT Systems expand its design capabilities, while ROCm gains traction as an open alternative to
+14%
+                                            CUDA. AMD’s outlook is improving as it makes inroads with Tier 2 cloud and enterprise buyers,
+Projected share of GPUs for
+training and inferencing,                   though execution risk remains. The company’s shift to rack-scale accelerators positions it as the
+2030                                        main credible second source behind Nvidia of GPUs for training and inferencing, with its unit
+                                            share modeled to reach about 14% by 2030. Even with modest market share gains, average AI
+>$28,000                                    GPU average selling prices rising to at least $28,000 by decade’s end from $12,000 in 2024
+GPU expected average                        should increase margins as memory, interconnect and rack integration lift dollar content.

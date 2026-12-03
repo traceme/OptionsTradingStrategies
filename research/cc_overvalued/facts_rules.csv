@@ -1,0 +1,48 @@
+topic,quote,status,source,kind
+保证金,"8. 保证金：股票已全额持有时，IB 现金账户对备兑 call 不需额外保证金（IB 规则为 ""Stock paid in full""）；保证金账户初始要求为 max(call 价值, 多头股票初始保证金)。基金实际适用的券商内部保证金可能更高，以 IB 账户显示为准。",已核实（IB 页面，经容量研究）,research/STRATEGY_OPTION_SELLING.md:1215,rule
+保证金,"IB 备兑 call 的保证金；**已核实**；保证金账户：初始/RegT = Max(Call Value, Long Stock Initial Margin)；维持 = MAX[ITM amount + Margin(long stock evaluated at min(mark, strike)), min(stock value, max(call value, long stock margin))]。现金/IRA 账户：""Stock paid in full or None""（[IB US 期权保证金](https://www.interactivebrokers.com/en/trading/margin-options.php?hm=us&ex=us&rgt=1&rsk=0&pm=1&rst=101004100808)）。13F 持仓如为全额持有，卖备兑 call 不占用额外资金",已核实,research/strategy/K_capacity_state.md:210,rule
+期权权限,IB Level 1 期权权限允许备兑 call；已核实；IB,已核实,research/STRATEGY_OPTION_SELLING.md:1252,rule
+持股要求,call 失去覆盖（股票被出借、被另行卖出、交割失败）；专用 IB 子账户，只开 Level 1 期权权限，无裸卖权限；下单前确认股票未出借、未质押，在证券借出计划中的先召回并完成交收；每日按附录 F.2 库存公式核对；取得 IB 书面确认该账户会拒绝造成 call 失去覆盖的股票卖单，确认前账户权限不算控制,设计值；IB 书面确认待取得,research/STRATEGY_OPTION_SELLING.md:717,rule
+持股要求,1. 股票在专用 IB 子账户，call 分配账户与持股账户相同。,设计值,research/STRATEGY_OPTION_SELLING.md:1179,rule
+持股要求,2. 股票未出借、未质押；在证券借出计划（如 IB 的股票收益增强计划）中的，先召回并完成交收，IB 显示可用后才下单；call 未平仓期间不得再出借。IB 平台对已出借股票卖 call 的处理须向 IB 确认。,设计值；IB 处理方式须确认,research/STRATEGY_OPTION_SELLING.md:1180,rule
+持股要求,3. 第二人签字核对库存公式：**IB 可用持股（不含已出借）− Σ(空头 call 张数 × 每张交割股数) − Σ未成交卖单股数 ≥ 本次张数 × 每张交割股数**。每日核对；< 0 时停止新单并报风控。,设计值,research/STRATEGY_OPTION_SELLING.md:1181,rule
+持股要求,未覆盖的空头 call；0；硬限额,设计值（零容忍）,research/STRATEGY_OPTION_SELLING.md:693,rule
+合约,美股个股期权为美式行权，1 张 = 100 股；已核实；OIC、IB,已核实,research/STRATEGY_OPTION_SELLING.md:1249,rule
+合约,标准月度到期为当月第三个周五，遇假日提前到周四；已核实；OIC,已核实,research/STRATEGY_OPTION_SELLING.md:1250,rule
+提前指派,"卖出 call 的被指派风险在除息日前上升；已核实（机制）；""时间价值小于股息时提前行权""是经济推论；OIC",已核实（机制）,research/STRATEGY_OPTION_SELLING.md:1254,rule
+提前指派,除息前一交易日、call 价内且时间价值小于股息；预期被提前行权，不干预,设计值,research/STRATEGY_OPTION_SELLING.md:1228,rule
+提前指派,6. 部分指派：已指派部分交付，其余继续锁定。提前指派：当日按同一流程处理。,设计值,research/STRATEGY_OPTION_SELLING.md:1238,rule
+提前指派,- P(盘中触及 K) 比 P(到期行权) 高 1.5–1.9 倍（NVDA：52.4% vs 32.4%），提前指派风险大于到期数字。,研究结论（价格统计）,research/RESEARCH_FINDINGS.md:176,rule
+自动行权,7. OCC 对到期价内 ≥ 0.01 美元的股票期权自动行权，买方可提交 contrary intentions（价内可以不行权，价外也可以行权），所以到期价位接近 K 时是否被指派以 IB 报表为准：已核实（F.9），下单前交易台仍要复核 IB 页面。,已核实（IBKR 页面）,research/STRATEGY_OPTION_SELLING.md:1239,rule
+自动行权,"到期价内 ≥ $0.01 的股票期权由 OCC 自动行权，买方可以提交 contrary intentions；交割有风险时，IB 可能在最后交易日强平；已核实（下单前交易台仍要复核页面）；IBKR ""Delivery, Exercise and Corporate Actions"" 页面，2026-09-27 取回；副本在 Codex 目录 `work/raw/2026-09-27-strategy/ibkr-exercise.txt`；OCC 原页被 403 拦截",已核实（IBKR 页面，2026-09-27 取回）,research/STRATEGY_OPTION_SELLING.md:1255,rule
+交割,3. 下一交易日开盘前，按 IB 的行权、指派与到期报表核对：股数 −（被指派张数 × 每张交割股数）；现金 + K × 交割股数 − 费用（T+1 交收，遇假日顺延，例如 2027-01-15 到期若被指派，因 01-18 马丁·路德·金日交收顺延至 01-19）；空头 call 归零。,设计值,research/STRATEGY_OPTION_SELLING.md:1235,rule
+订单类型,1. 单腿 SELL TO OPEN 限价单，TIF = DAY；15:55 ET 前撤销当日未成交部分（半日交易日 12:55）。,设计值,research/STRATEGY_OPTION_SELLING.md:1208,rule
+订单类型,2. 起始价 = OPRA 全国最优买卖价的中间价，按最小报价单位向上取整。,设计值,research/STRATEGY_OPTION_SELLING.md:1209,rule
+订单类型,"3. 每 2 分钟下调 max(1 个最小报价单位, (起始价 − bid) / 3)，最多 3 步到 bid；改价在原单（同一 order ID）上修改，不撤单重下；在 bid 停留 5 分钟仍未成交则撤单，确认撤单后 ≥ 30 分钟用新报价重来（须确认）。",设计值（须确认）,research/STRATEGY_OPTION_SELLING.md:1210,rule
+订单类型,最低成交价；bid；附录 F.5；设计值（与研究口径一致）,设计值,research/STRATEGY_OPTION_SELLING.md:1055,rule
+订单类型,6. 不挂无截止日的 GTC 卖单。,设计值,research/STRATEGY_OPTION_SELLING.md:51,rule
+订单类型,- 路由 SMART；不勾选 Outside RTH（只在常规交易时段成交）。,设计值,research/STRATEGY_OPTION_SELLING.md:1188,rule
+订单类型,- 提交时点：交易所收盘竞价截止前（NYSE 约 15:50、Nasdaq 约 15:55 ET；半日交易日相应提前），截止后能否撤单、改单须向 IB 确认。,待交易台向 IB 确认,research/STRATEGY_OPTION_SELLING.md:1197,rule
+交易时段,"所有时点为美东时间（ET）。新加坡时间 = ET + 12 小时（夏令时）或 + 13 小时（2026-11-01 至 2027-03-13）。半日交易日（2026-11-27、2026-12-24）13:00 ET 收盘：期权单撤单时点改为 12:55，LOC 截止相应提前；该日计入""3 个交易日""；当日成交量不用于容量计算。每年 1 月按 NYSE 与 OCC 日历列出全年月度到期日，并注明因假日提前的月份（例如 2027 年 6 月到期因六月节补休提前到 06-17 周四）。标注""须确认""的参数由交易台确认后固定。标注〔仅当保留 call 替代〕的小节在不保留时停用。",规则,research/STRATEGY_OPTION_SELLING.md:1143,rule
+交易时段,5. 避开开盘后 15 分钟与收盘前 5 分钟。,设计值,research/STRATEGY_OPTION_SELLING.md:1212,rule
+行情,- 研究所用 Cboe 免费快照有约 15 分钟延迟，只用于盘后研究；下单一律以 IB 实时报价为准，须订阅 OPRA 实时期权行情。,事实 + 设计值,research/STRATEGY_OPTION_SELLING.md:712,rule
+公司行为,- 拆股：按 OCC 规则调整（2:1 拆股时行权价减半、张数加倍；反向拆股时行权价与张数不变、交割股数改变）。调整后的非标合约不加卖、不展期，只持有到期或买回；锁定股数 = 调整后每张交割股数 × 张数。GTD 与 LOC 挂单按调整后比例重下。,已核实（OIC）,research/STRATEGY_OPTION_SELLING.md:1242,rule
+公司行为,- 特别现金股息：OCC 仅在达到一定阈值时调整合约（常见说法为每张 12.50 美元，即每股 0.125 美元，**未核实**）。,未核实,research/STRATEGY_OPTION_SELLING.md:1243,rule
+未核实清单,LOC 截止时间与撤单规则、特别股息调整阈值、TSM 交割 ADR、IB 是否拒绝造成 call 失去覆盖的股票卖单；未核实，使用前人工确认,未核实,research/STRATEGY_OPTION_SELLING.md:1256,rule
+容量闸门,1. 所选合约 bid > 0，且（ask − bid）/ 中间价 ≤ 10%。,设计值（未优化）,research/STRATEGY_OPTION_SELLING.md:506,rule
+容量闸门,2. 单日可卖张数 = floor(min(Σ前一交易日成交量 × 20%，Σ最新未平仓量 × 10%))。Σ 只对决定单签字的行权价（含拆分）求和。有 5 日数据后，成交量取 5 日中位与前一日的较小者；半日交易日的成交量不计入。按标的跨决定、跨账户合计。计划张数须在 3 个交易日内卖完。,设计值（未优化）,research/STRATEGY_OPTION_SELLING.md:507,rule
+容量闸门,3. 单一合约累计卖出 ≤ 前一日未平仓量（扣除自己的未平仓张数）的 15%；签字的合约合计 ≤ 合计未平仓量的 15%。,设计值（未优化）,research/STRATEGY_OPTION_SELLING.md:508,rule
+合规,2. 核对股份来源与锁定：CBRS 在解禁期内，若持有上市前股份且受锁定协议约束，通常禁止卖出期权，合规确认前不下单；Rule 144 限制。,待合规确认,research/STRATEGY_OPTION_SELLING.md:858,rule
+合规,解禁；CBRS 在解禁期内；下单前须合规核对锁定协议（§11.6）,待合规确认,research/STRATEGY_OPTION_SELLING.md:707,rule
+合规,3. 期权持仓未接近交易所限额；单一标的 ≥ 200 张时确认 IB 已做大额持仓申报。,待确认,research/STRATEGY_OPTION_SELLING.md:859,rule
+合规,4. 交易所期权持仓限额与多账户合并计算；券商大额期权持仓申报。,待合规书面确认,research/STRATEGY_OPTION_SELLING.md:843,rule
+合规,5. 基金文件（募集说明书、投资管理协议）是否授权卖出期权，以及向投资者的披露要求。,待合规书面确认,research/STRATEGY_OPTION_SELLING.md:844,rule
+税务,"8. 税务：权利金与被行权的美国预扣税处理；新加坡基金税收优惠的条件是否受影响。用户陈述""被行权不是应税事件""，待税务顾问确认。",待税务顾问确认,research/STRATEGY_OPTION_SELLING.md:847,rule
+§0.1 默认不卖 call,"**默认不卖 call。减仓用股票订单：触及即卖挂 GTD 限价单，""到指定日收盘仍高于 P* 才卖""挂 LOC，权重或风险类减仓由风控发起、算法卖出。在所有已检验的情形里，备兑 call 都不优于对应的股票订单，本文建议不保留""备兑 call 替代""；若基金经理决定保留，只能在七个准入条件全满足时用。任何以""增厚收益""为目的的卖 call 规则，必须先在前推的新数据上通过预注册检验，才能用真钱。**",与用户决定冲突,research/STRATEGY_OPTION_SELLING.md:26,conflict
+§0.3 第 1 条,1. 不以增厚收益为目的卖 call（模式 2 晋级之前）。,与用户决定冲突,research/STRATEGY_OPTION_SELLING.md:46,conflict
+§6.2 覆盖比例,"- 本次执行股数 = 决定单中的 N，一律向下取整；按腿分别计。不再使用""每只 20–30%""的固定比例。",与用户决定冲突,research/STRATEGY_OPTION_SELLING.md:411,conflict
+§6.4 条件③,"③ 不是 INTC；INTC 一律用股票订单。⑤ 的名单已不含 INTC，单列是为了记录""限价单 6/6 占优""这条反证",与用户决定冲突,research/STRATEGY_OPTION_SELLING.md:480,conflict
+§6.4 条件⑤,⑤ 名字；NVDA；MU（合格区优势全部来自 2025–26，剔除后约 −0.03%，决定单须注明）；GOOGL（允许，但权重只有 0.49%）,与用户决定冲突,research/STRATEGY_OPTION_SELLING.md:482,conflict
+§8 禁止（名字）,对 TSM、LITE、CRWV、NBIS、CBRS、HBM 用 call；§6.4 条件⑤、§6.5,与用户决定冲突,research/STRATEGY_OPTION_SELLING.md:671,conflict
+§8 禁止（期限）,用约 30 天或周度到期的 call；§6.4 条件④,与用户决定冲突,research/STRATEGY_OPTION_SELLING.md:670,conflict
+§8 禁止（买回）,挂任何以卖出价或 K 为参照的自动买回单（适用于所有实盘交易；模式 2 可以在纸面上包含买回腿）；无期限版贡献 72–81% 代价（删失口径 70–78%）。已决定减仓后的限时回补不增厚收益，相对持有全部为负；只有在基金经理书面开放 §6.6 选项 (b) 时，才可按决定单写定的条件挂回补单,与用户决定冲突,research/STRATEGY_OPTION_SELLING.md:661,conflict

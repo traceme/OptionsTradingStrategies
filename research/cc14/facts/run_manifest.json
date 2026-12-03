@@ -1,0 +1,624 @@
+{
+ "script": "src/cc14/facts/build_facts.py",
+ "run_at_utc": "2026-09-28T23:08:17+00:00",
+ "parameters": {
+  "asof": "2026-09-25",
+  "run_date": "2026-09-28",
+  "tickers": [
+   "BE",
+   "TEM",
+   "AXTI",
+   "FORM",
+   "WDC",
+   "ENTG",
+   "MRVL",
+   "MXL",
+   "MU",
+   "HBM",
+   "INTC",
+   "NBIS",
+   "LITE",
+   "CBRS"
+  ],
+  "finra_settlement": "2026-09-15",
+  "penny_report": "cone_options_rpt_penny_tick_type_20260928.csv"
+ },
+ "inputs_sha256": {
+  "data/cc14/chains/2026-09-25/AXTI.parquet": "dac709af003ace73a1aa9a86d1f4d1f2bac626f8e066da5f99fccff9bfe03986",
+  "data/cc14/chains/2026-09-25/BE.parquet": "d8b5d34038d501e5be7001510c4c27422ece91c4fed8ee0960cd50202e12f91f",
+  "data/cc14/chains/2026-09-25/ENTG.parquet": "f0aa39e04311c231bc8fad2bad96c52903fe7d543f165e0adad57a775b2c48ea",
+  "data/cc14/chains/2026-09-25/FORM.parquet": "f89bd57aab439dd4a154611c97ef0a600fc27a795db05a8d09d0efd8c05734bb",
+  "data/cc14/chains/2026-09-25/MRVL.parquet": "cf2457bb4cc5a6f967380ab2d250e368602ae6c9c8c8c2bf5afe5e79e53480f7",
+  "data/cc14/chains/2026-09-25/MXL.parquet": "f5968c2a0b1be2f33d90818d023d1d5c04649c6820324e419f4914b27bc7c968",
+  "data/cc14/chains/2026-09-25/TEM.parquet": "ab094ee415146922181b3586dfe668cf2b084408de1ba7c369a2388e506df805",
+  "data/cc14/chains/2026-09-25/WDC.parquet": "e03e7efd6f594000943d7d366bb18c7d5b2fb3249d6be288ad97d3f073d14b93",
+  "data/cc14/earnings_dates.csv": "7e05bc71fae7cc3f31566b7cee09ed6464862f3bfd8c0273ba796f4c81fe0ae3",
+  "data/cc14/event_calendar.csv": "f57d40ea341f9c36f32743139e97e43b8b2c2cebfacb113e0dcceb114749f6e8",
+  "data/cc14/index_membership.csv": "5474eab7840ed41890c708faef2b0caa2cf349ececb0a017a6c5217f2b7ee194",
+  "data/cc14/prices_daily.csv": "5e12830acb6658db5f22c1cd8eadcc611473db1ca6a8999518411ce98e10bfc5",
+  "data/cc14/raw/web/_manifest.json": "a8d5257959fbac7b59a3227f86ae42edf5f0bf9912a015ee82cb7f98dccfca69",
+  "data/cc14/raw/web/cboe/C1_Exchange_Rule_Book.pdf": "3a46dbe7d268bed2ca692ba2199247be1dfde2541a68f9994f3590f04adb8436",
+  "data/cc14/raw/web/cboe/C1_Exchange_Rule_Book.txt": "f9f9eb25643e2da6ef939da34c2f548a817779f96ec12778976a778f2302ff4d",
+  "data/cc14/raw/web/cboe/cone_options_rpt_penny_tick_type_20260901.csv": "a0228f78c54dc295a45df44850c29e83e43f93d7343263fa5260881d6aa268b8",
+  "data/cc14/raw/web/cboe/cone_options_rpt_penny_tick_type_20260925.csv": "8a4a3799bf11522c1015005a226d2ba690d94a1f55c7ea19b3fe73c0841c443a",
+  "data/cc14/raw/web/cboe/cone_options_rpt_penny_tick_type_20260928.csv": "e92fbb4a4bf3b3167eb56c51bd84cf09a573ebf569981efddd5c6e0143101e22",
+  "data/cc14/raw/web/cboe/hours_us_options.html": "aeb82e9d8fc447547a69b1b63bd526df08f00c251828aee05d1e451a4d993328",
+  "data/cc14/raw/web/finra/consolidatedShortInterest_2026-09-15.json": "19134ccf4413161054c77d8e0f6a22e4f350c4bd02b80d4e567002a0f64367a4",
+  "data/cc14/raw/web/ib/campus_exercise-and-assignment.html": "f6118426759c1de86a97af44f29d0fb93a6d235ce138bcca96f6382e1475dac2",
+  "data/cc14/raw/web/ib/delivery-exercise-actions.html": "bff1f702eaca09c507ba976aa74b69fd10dbadf2761a69523e783f2a49d063bc",
+  "data/cc14/raw/web/ib/ibkrguides_clientportal_alertnotification.htm": "8076a8de418e48e021c4dfdcbf6294a399a34c471b3e3c6e187f6af868f9de6b",
+  "data/cc14/raw/web/ib/ibkrguides_clientportal_ibfyi.htm": "ca374747040d98b9f56475fb704145c0912976cd96da3514671fa5c0f92114c8",
+  "data/cc14/raw/web/ib/ibkrguides_clientportal_trade-button.htm": "a9620036c3287b9b26e4372192f785a39f10970fb897dfaba2eebf46012c3613",
+  "data/cc14/raw/web/ib/ibkrguides_ibkrdesktop_algorithmic-trading.htm": "ccf2f70bf5932d27671fa637fd0e1486d58bcebe106e55fd05b459543173d3a4",
+  "data/cc14/raw/web/ib/ibkrguides_ibkrdesktop_parameters-order-ticket.htm": "b14121ac366acc134cd725b30c696e5e499fae8f179c634b098cc1a4f283de34",
+  "data/cc14/raw/web/ib/orders_adaptive-algo.html": "2aca56c16f49a77cdbff389c602308cace43906566b68b16f327500e301cb338",
+  "data/cc14/raw/web/ib/orders_limit.html": "6b991fbde6b06657f6370fa12031626d8aa1c84a20e7120677acab09c61e6ce5",
+  "data/cc14/raw/web/ib/orders_loo.html": "d317467f2aa167ebc1571d2b343942d63ff25d94d2fd6be96d5a4b7815884680",
+  "data/cc14/raw/web/index/Methodology_NDX.pdf": "30949663d86e59f3a26422e1e18102edabae347ea315a3a01b9fbb2a0097a70d",
+  "data/cc14/raw/web/index/Methodology_NDX.txt": "c2155fc9a513800a979974e74c6998bcd9071641bc63a76c6538e22e4cac81ee",
+  "data/cc14/raw/web/index/holdings-daily-us-en-mdy.xlsx": "7f615c7d76150478bc389b690a0c4fb671b7380d30ae83f311c36ab0e1276cf7",
+  "data/cc14/raw/web/index/holdings-daily-us-en-spsm.xlsx": "c658873d366cf2dbe6428e522a4ac1d90526eaaba4ef71dd4054f3bebb1f870a",
+  "data/cc14/raw/web/index/holdings-daily-us-en-spy.xlsx": "b6f544c847c7c9f9f22f3a239425b98fe2f283fcd68182e370664a2fdbe049be",
+  "data/cc14/raw/web/index/invesco_qqq_holdings.json": "63252f2db0fe418e5ae0cb4bc98dbdd0d24019991d69935cd84ddba939c23c71",
+  "data/cc14/raw/web/nyse/hours-calendars.html": "b7c8c2fa1923de735a0bc29a4697b94957a6cc6ad7e219739282fea871d2de6f",
+  "data/cc14/raw/web/sec/AXTI_10-Q_2026-08-13_axti20260630_10q.htm": "d00d5515d99b141c905154ac3f548f9b63876e938ec2b5fb7ba7534b60a02b7e",
+  "data/cc14/raw/web/sec/AXTI_8-K_2026-04-21_ea0286957-8k_axt.htm": "94170f479100eba0290686039157f7c095a5515ccccebc3d78457f345ffe8edc",
+  "data/cc14/raw/web/sec/AXTI_submissions.json": "572be0718faf26e0230270b3bd56074f1e9bae74a4b2d0cb2828ba0c536a8dae",
+  "data/cc14/raw/web/sec/BE_10-Q_2026-07-28_be-20260630.htm": "2b31130a23f6484b16fed9d898ce279607618f0c03ed3343a842df67a40356fb",
+  "data/cc14/raw/web/sec/BE_submissions.json": "928c1926ea9313ee006b36de18056a878b12e710949e8223878c8d4be250f642",
+  "data/cc14/raw/web/sec/CBRS_10-Q_2026-08-12_cbrs-20260630.htm": "b6478fb5249b5053368ba85806052332f4fcebe908b90c69ed51309efa9e3f9e",
+  "data/cc14/raw/web/sec/CBRS_424B4_2026-05-14_cerebras-424b4.htm": "78f717d0ed48af0cd9ee991628221ee1f9af0b2dc13f30590f4dbf97fb0dee0d",
+  "data/cc14/raw/web/sec/CBRS_submissions.json": "aadd85e06ab347ad85b8650e64fcaf026287991fee15adf07ce2f0466ed830e4",
+  "data/cc14/raw/web/sec/ENTG_10-Q_2026-08-04_entg-20260627.htm": "864e6392968963cd352c0b70a57cda05d0fcba48cce679bb9cac920b9afd38b8",
+  "data/cc14/raw/web/sec/ENTG_submissions.json": "33fdd6dc4d3cb8f51f488daad333275a2ecf6abf5845ff4d9e87fbaa6743355a",
+  "data/cc14/raw/web/sec/FORM_10-Q_2026-08-04_form-20260627.htm": "9a89549b77e44899300765f18c01cf7c5f9d546e36bdd1995d758c6c1d49c37b",
+  "data/cc14/raw/web/sec/FORM_submissions.json": "68fc051ff88537cb37070aaeb6efba49703cadbc36fd0b24aee1da453a78717e",
+  "data/cc14/raw/web/sec/HBM_0001062993-26-003325_exhibit99-1.htm": "9390bc11d5752cde8e25a5f692025f47c43a79a6d2203ee436e9a210df602fa4",
+  "data/cc14/raw/web/sec/HBM_0001062993-26-003425_exhibit99-1.htm": "4dca0f47ee1b1008661052fea950826a2c553369f8e064c505d5f1589c521c1b",
+  "data/cc14/raw/web/sec/HBM_0001062993-26-003907_exhibit99-2.htm": "ba2dc63535b2dd89294b6bf3c1b969a5656eb9e6e84cfc0a8763d4ffd18f59ca",
+  "data/cc14/raw/web/sec/HBM_submissions.json": "c069f3483a801ac49b457cdebfb86f2378d1b9c5c33b93c07cbb8afe04f0534b",
+  "data/cc14/raw/web/sec/INTC_10-Q_2026-07-24_intc-20260627.htm": "a814a264f6cb336c67123b8f942ff1f7550e408af594506b3ac6587595513afe",
+  "data/cc14/raw/web/sec/INTC_424B5_2026-08-12_d98483d424b5.htm": "2590f57c2a515e7b326144bccf984e9bfa38a2a226555d17d83ff26f7413955c",
+  "data/cc14/raw/web/sec/INTC_8-K_2026-08-12_d117670d8k.htm": "82a0c89eb0a3045fde9870254293ced30f0625ca18542045c362f39207704ad5",
+  "data/cc14/raw/web/sec/INTC_submissions.json": "2571798058d2159930fc29f2071045d6f5f03251ba604d4fefda4dc7d8dfc5e9",
+  "data/cc14/raw/web/sec/LITE_10-K_2026-08-17_lite-20260627.htm": "209318519f5e870a5d3ea03c7b9c0cd65bd90ea7ec5643a2ea6874bc5d73f1e2",
+  "data/cc14/raw/web/sec/LITE_8-K_2026-04-08_d13152d8k.htm": "d49f32f7cd6188dc2f7be2d09a5a4f7b32309e8ccb2faaa3af730a7330b7f377",
+  "data/cc14/raw/web/sec/LITE_8-K_2026-06-01_d112771d8k.htm": "77061d69c122aab86be8a4a8b40f39e400828a5b40c274467821919799c59f3f",
+  "data/cc14/raw/web/sec/LITE_submissions.json": "4ac3597b4ce8b31762c02ee424da8a7433034013357a7c6c2320ad6d84aa18cb",
+  "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+  "data/cc14/raw/web/sec/MRVL_8-K_2026-08-19_d412696d8k.htm": "935cdde40e286c41ecb2f9f260ca59f3e1f0f684fc6723c3ec8aa22ab1b0fb6d",
+  "data/cc14/raw/web/sec/MRVL_submissions.json": "ab3029547fa789c274422281f3f7a3a9208c410528b3beacfda6ccfc915aa8e0",
+  "data/cc14/raw/web/sec/MU_10-Q_2026-06-25_mu-20260528.htm": "ea1d83a1098d683b8d3084a13b135da086c970c2437b348fa6546a4354a15390",
+  "data/cc14/raw/web/sec/MU_submissions.json": "1792d677ccb061981e1d9c868502c9e2d05fd0ec583bc1dfec8b8be377518aae",
+  "data/cc14/raw/web/sec/MXL_10-Q_2026-07-23_mxl-20260630.htm": "59850a3b43cf89d7554ec73907f817d31bf5404261f50f4477e61c78177b9c11",
+  "data/cc14/raw/web/sec/MXL_submissions.json": "98bd3d9ef835fc77aa370329d4b3fe34cdb3699cb825807e9c58d8eb6a627dc5",
+  "data/cc14/raw/web/sec/NBIS_0001104659-26-098924_tm2623617d1_ex99-1.htm": "0775de7042949da0ddf223be8547ba0ff1c5eaaf9543b5ba77a97a707a15d1c3",
+  "data/cc14/raw/web/sec/NBIS_submissions.json": "95b055faba021d37054af95853a7190195a5f4649e82da05370deefabf595a69",
+  "data/cc14/raw/web/sec/TEM_10-Q_2026-07-30_tem-20260630.htm": "e356114541e4ebd6d96e0dec7c7b0f31d73fbae8ed011e16e2b89167cc57ca81",
+  "data/cc14/raw/web/sec/TEM_8-K_2026-05-13_d117982d8k.htm": "e268ed87fdd57585c6c2edec0ae40eba41befa7c3f83581fcee2dc1863052677",
+  "data/cc14/raw/web/sec/TEM_8-K_2026-07-20_d128960d8k.htm": "17f853cbdacc93a143cc538edeaedba2f1ed56a84907b03edd9ae5beabc88aa5",
+  "data/cc14/raw/web/sec/TEM_submissions.json": "62fc0a2fdd88e1ffc795d521ca770df22701dd76e125053f20327b564d322d22",
+  "data/cc14/raw/web/sec/WDC_10-K_2026-08-14_wdc-20260703.htm": "47b9daa6866d6ec5976c37d1a5cec8d4100e1b1ff36fdd275fb16e071baa6303",
+  "data/cc14/raw/web/sec/WDC_8-K_2026-09-14_d23939d8k.htm": "30f6b965e949f0751f85acfcae265ecbedf60f31669cc46b1bf957b4964a42c3",
+  "data/cc14/raw/web/sec/WDC_submissions.json": "7d80a2dc0b5eb6c2df1e7934abb912da524e01fe98608920bd0fff9bbf9ee60f",
+  "data/cc14/ticker_meta.csv": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c",
+  "data/cc14/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55",
+  "data/forward/2026-09-25/cboe/chains/HBM.parquet": "e69899c0e7af0dc0b49da40f6476ce03d4e35c7f804ba92a6219260429d09580",
+  "data/himension_13f_2026Q2_full.csv": "e51a5cf5e0a49b55383e2ce6c4c18ac0c44df5b4622f36ff5185718b2f539ee0",
+  "data/options/chains/CBRS_2026-09-27.parquet": "e2183c0e42e9afa10e8347af30ddb4d62bf33c1938db7a80ac67b8c5e9237f72",
+  "data/options/chains/INTC_2026-09-27.parquet": "27b1e579d051b12abc0f5be7932090bd32a97f68ddeb4ce79b225816c5ed942e",
+  "data/options/chains/LITE_2026-09-27.parquet": "57bc5b2c2784f5d7921f21c2cb564062732f48bd6f6db1f443d09c77085204ff",
+  "data/options/chains/MU_2026-09-27.parquet": "08fe9b7c041a4779b3476feb7dac9297e959e1c030d218d755050439f61c80e3",
+  "data/options/chains/NBIS_2026-09-27.parquet": "be638409724a9db20a6c6978fc2012dfb90cab0d3881639282f792134aea0010",
+  "research/BRIEFING.md": "6e652c2b211e6eb1c37ef0081027d8c8935d89519df406cff42eb25a398463ee",
+  "research/RESEARCH_FINDINGS.md": "380d5b81e72388bb828eb6bff86bdb9e8874e92f39012bbf1e7dddee26a163b0",
+  "research/STRATEGY_CC_OVERVALUED.md": "8fca8bc9980ba42d9ee2bbd71eb5e968a36a8af590221e10812b860dcf47cff1",
+  "research/STRATEGY_OPTION_SELLING.md": "6077aec760bd2b7bad9882aa3694ddc1a1e2ef07aeedb4438f48c5b5b9e8bb75",
+  "research/cc14/MODEL_SPEC.md": "36d520a409d56fcf11065b699d3ca4e9e43b74c2cbcf1acc1872579f1968edd4",
+  "research/cc14/screen/gates.csv": "99b14b1dfad15164577cf64084eff8a3e4a9513ed125a0d1d679fa6c27c65252",
+  "research/cc_overvalued/FACTS.md": "8e5b3608fa782aedb147de0ce4ee36244f03d7edc1a574b3facd79905b013a66",
+  "research/cc_overvalued/facts_cbrs_lockup_check.csv": "21f570772c82816edd12b0108bea9827ddd9959f1d33ea7e442b93c294ea0aae",
+  "research/cc_overvalued/gate/GATE_TEST.md": "2e6687c8576bff2f9edcc7fb2052090c24ae0e309a0069bbe8d066b65f594fa6",
+  "research/cc_overvalued/options/SCREEN.md": "ee1ad08de6fe3af0daa11cfdd70dcf767c51aea7ca8cd95eb707f6737e4e3290",
+  "research/phaseB2/C_peers_data.md": "f9b35ac532d0f6d202c2e61d201a2546e7fc9131bd7329291f9629d984f6df85",
+  "research/phaseB2/PHASE_B2_SUMMARY.md": "5299677912e60493e49e5509aabf4fd3560dd8da10ca57f42ed1a6b21159114d",
+  "research/phaseB2/PREREGISTRATION.md": "8ed58644bbf5b65da436229b23f1d4f2ad3d36ec2cd534fa615be0ec37b73099"
+ },
+ "outputs_sha256": {
+  "gates.csv": "7d135cd48b2a41b969915b66129cf445f15e265c9a7334f966e88ebf8e221f1d",
+  "tick_classes.csv": "ac5d2ba66d26c3027620c68bfb28573bc86b7fbf99a2fd0bda348b7679d781a7",
+  "prior_evidence.csv": "c3ce4647634dbaeb6b65c868af15cae484819a4ed86f5b7be87e754d53ff7c07",
+  "event_risks.csv": "073ced3fd0756bcd66aaf680adf94f659d60ee7dff349b9e4010336729a3cf0b",
+  "ib_execution.csv": "ca109ba9fe4fb14822c330c113a75b6c215717ef01451d6fb537cc5f0cf0406d",
+  "FACTS.md": "f9261c93f62e11c25fe6aa5c8db7d20e5ecf5fd7729fbf9977981ceb6a55b754"
+ },
+ "line_citations": [
+  {
+   "file": "data/himension_13f_2026Q2_full.csv",
+   "line": 3,
+   "anchor": "INTEL CORP,COM,458140100"
+  },
+  {
+   "file": "data/himension_13f_2026Q2_full.csv",
+   "line": 7,
+   "anchor": "MICRON TECHNOLOGY INC,COM,595112103"
+  },
+  {
+   "file": "data/himension_13f_2026Q2_full.csv",
+   "line": 8,
+   "anchor": "NEBIUS GROUP N.V.,SHS CLASS A,N97284108"
+  },
+  {
+   "file": "data/himension_13f_2026Q2_full.csv",
+   "line": 16,
+   "anchor": "LUMENTUM HLDGS INC,COM,55024U109"
+  },
+  {
+   "file": "data/himension_13f_2026Q2_full.csv",
+   "line": 18,
+   "anchor": "MARVELL TECHNOLOGY INC,COM,573874104"
+  },
+  {
+   "file": "data/himension_13f_2026Q2_full.csv",
+   "line": 33,
+   "anchor": "WESTERN DIGITAL CORP,COM,958102105"
+  },
+  {
+   "file": "data/himension_13f_2026Q2_full.csv",
+   "line": 35,
+   "anchor": "CEREBRAS SYSTEMS INC,COM CL A,15675D103"
+  },
+  {
+   "file": "data/himension_13f_2026Q2_full.csv",
+   "line": 47,
+   "anchor": "HUDBAY MINERALS INC,COM,443628102"
+  },
+  {
+   "file": "data/himension_13f_2026Q2_full.csv",
+   "line": 76,
+   "anchor": "TEMPUS AI INC,CL A,88023B103"
+  },
+  {
+   "file": "data/himension_13f_2026Q2_full.csv",
+   "line": 103,
+   "anchor": "ENTEGRIS INC,COM,29362U104"
+  },
+  {
+   "file": "data/himension_13f_2026Q2_full.csv",
+   "line": 112,
+   "anchor": "BLOOM ENERGY CORP,COM CL A,093712107"
+  },
+  {
+   "file": "data/himension_13f_2026Q2_full.csv",
+   "line": 132,
+   "anchor": "FORMFACTOR INC,COM,346375108"
+  },
+  {
+   "file": "data/himension_13f_2026Q2_full.csv",
+   "line": 136,
+   "anchor": "AXT INC,COM,00246W103"
+  },
+  {
+   "file": "research/BRIEFING.md",
+   "line": 18,
+   "anchor": "结论：没有证据表明卖备兑 call 能让总回报高于持仓不动。"
+  },
+  {
+   "file": "research/BRIEFING.md",
+   "line": 52,
+   "anchor": "2. **INTC 预注册检验 0/4**"
+  },
+  {
+   "file": "research/BRIEFING.md",
+   "line": 60,
+   "anchor": "- **证据只覆盖五只**"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 66,
+   "anchor": "HBM 不做期权覆盖（流动性差、与 AI 因子低相关）"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 85,
+   "anchor": "13. **全研究的结论**"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 164,
+   "anchor": "| MU | 21 | 29.6% |"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 168,
+   "anchor": "| LITE | 21 | 31.1% |"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 170,
+   "anchor": "| NBIS | 21 | 50.6% |"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 286,
+   "anchor": "| MU | 34 | 5.6% | 15.1% |"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 287,
+   "anchor": "| INTC | 35 | 8.1% | 19.0% |"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 288,
+   "anchor": "| LITE | 35 | 6.9% | 21.6% |"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 289,
+   "anchor": "| NBIS | 7 | 7.0% | 29.5% |"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 291,
+   "anchor": "| CBRS | 2 | 15.7% | 19.2% |"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 332,
+   "anchor": "LITE/CRWV/NBIS/CBRS 作前瞻性估算不做回测；HBM 不做"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 457,
+   "anchor": "| MU | 955 | 33% | 1.65% |"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 458,
+   "anchor": "| INTC | 950 | 22% | 1.25% |"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 459,
+   "anchor": "| LITE | 876 | 34% | 1.81% |"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 497,
+   "anchor": "| MU | 不通过，无可执行触发 | 不通过 |"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 498,
+   "anchor": "| INTC | **有条件通过，唯一候选** | 不通过 |"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 499,
+   "anchor": "| LITE | 不通过，无可执行触发 | 不通过 |"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 519,
+   "anchor": "| C1 | 全期 slice 超额总回报 > 0"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 522,
+   "anchor": "| C4 | 同业至少一半超额 > 0 且中位 > 0 |"
+  },
+  {
+   "file": "research/RESEARCH_FINDINGS.md",
+   "line": 554,
+   "anchor": "- 按预注册 §7：期权定价线在全部可检验名字上关闭"
+  },
+  {
+   "file": "research/STRATEGY_CC_OVERVALUED.md",
+   "line": 37,
+   "anchor": "1. 〔推论〕D1 决定之前按 σ_P 判定"
+  },
+  {
+   "file": "research/STRATEGY_CC_OVERVALUED.md",
+   "line": 40,
+   "anchor": "4. 〔推论〕但 NBIS K380 在 09-25 只成交 9 张"
+  },
+  {
+   "file": "research/STRATEGY_CC_OVERVALUED.md",
+   "line": 42,
+   "anchor": "6. 〔推论〕改用行权价自身的 IV"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 26,
+   "anchor": "**默认不卖 call。减仓用股票订单"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 46,
+   "anchor": "1. 不以增厚收益为目的卖 call（模式 2 晋级之前）"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 65,
+   "anchor": "2. **卖 call 在到期时就已跑输持有。**"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 67,
+   "anchor": "4. **唯一的候选 INTC 在预注册严格检验中四条标准全部未满足（0/4）。**"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 81,
+   "anchor": "| 跨财报 | 待检验变量 |"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 344,
+   "anchor": "| INTC | 11.66% | 否：条件③"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 346,
+   "anchor": "| MU | 3.03% | 条件满足时可"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 347,
+   "anchor": "| NBIS | 2.89% | 否：条件⑤（无历史证据）"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 349,
+   "anchor": "| LITE | 0.92% | 否：条件⑤"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 351,
+   "anchor": "| CBRS | 0.29% | 否：条件⑤"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 352,
+   "anchor": "| HBM | 0.19% | 否：条件⑤；期权流动性差"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 443,
+   "anchor": "| MU | 694 | +11.92%"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 480,
+   "anchor": "| ③ 不是 INTC | INTC 一律用股票订单。"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 482,
+   "anchor": "| ⑤ 名字 | NVDA；MU（合格区优势全部来自 2025–26"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 488,
+   "anchor": "- ② 跨财报时五只等权 call − 限价单为"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 489,
+   "anchor": "- ③ INTC 6 个组合 call − 限价单全为负"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 500,
+   "anchor": "合格区按市场阶段拆分"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 605,
+   "anchor": "资格：NVDA、GOOGL、MU、INTC、LITE 可做回测与前推"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 671,
+   "anchor": "| 对 TSM、LITE、CRWV、NBIS、CBRS、HBM 用 call |"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 850,
+   "anchor": "- **Cboe**：网站数据条款为\"个人非商业使用"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 851,
+   "anchor": "许可有效性无法核实"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 852,
+   "anchor": "- **yfinance**：Yahoo 条款限个人使用"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 858,
+   "anchor": "2. 核对股份来源与锁定：CBRS"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 882,
+   "anchor": "| HBM | 56.3%（低质量）"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 892,
+   "anchor": "| INTC | 123.00 | 10-22（估算）"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 894,
+   "anchor": "| MU | 1082.28 | 09-30（已确认）"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 895,
+   "anchor": "| NBIS | 237.33 | 11-10（估算）"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 897,
+   "anchor": "| LITE | 941.65 | 11-05（估算"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 899,
+   "anchor": "| CBRS | 206.75 | 11-10（估算"
+  },
+  {
+   "file": "research/STRATEGY_OPTION_SELLING.md",
+   "line": 900,
+   "anchor": "| HBM | 26.63 | 10-29（估算）"
+  },
+  {
+   "file": "research/cc14/MODEL_SPEC.md",
+   "line": 57,
+   "anchor": "期权链（全部代表 09-25 收盘）"
+  },
+  {
+   "file": "research/cc14/MODEL_SPEC.md",
+   "line": 149,
+   "anchor": "- **底价函数** p_min(S') = (C(μ_base; S')"
+  },
+  {
+   "file": "research/cc14/MODEL_SPEC.md",
+   "line": 151,
+   "anchor": "下单时按实时 S 查表，按最小变动价位**向上**取整"
+  },
+  {
+   "file": "research/cc14/MODEL_SPEC.md",
+   "line": 196,
+   "anchor": "- G5 数据源：下单所用报价来自 IB 界面"
+  },
+  {
+   "file": "research/cc14/MODEL_SPEC.md",
+   "line": 200,
+   "anchor": "- 过滤：bid ≥ 0.05；价差 ≤ 15%；OI > 0"
+  },
+  {
+   "file": "research/cc14/MODEL_SPEC.md",
+   "line": 218,
+   "anchor": "1. **冻结**：入场时把 σ_P、J、μ_base、r 写入决策卡"
+  },
+  {
+   "file": "research/cc14/MODEL_SPEC.md",
+   "line": 221,
+   "anchor": "格内是买回上限 B_max = C(μ_base | S, τ)·e^{−rτ} − f − h"
+  },
+  {
+   "file": "research/cc14/MODEL_SPEC.md",
+   "line": 222,
+   "anchor": "执行人每天只看标的现价和该合约的 ask"
+  },
+  {
+   "file": "research/cc14/MODEL_SPEC.md",
+   "line": 236,
+   "anchor": "实时 S 超出底价表 ±6% 时，当天不下单"
+  },
+  {
+   "file": "research/cc14/MODEL_SPEC.md",
+   "line": 239,
+   "anchor": "8. 法务确认每日数据源之前，一律用阈值表"
+  },
+  {
+   "file": "research/cc_overvalued/FACTS.md",
+   "line": 549,
+   "anchor": "【事实】13F 只显示 06-30 持有"
+  },
+  {
+   "file": "research/cc_overvalued/FACTS.md",
+   "line": 550,
+   "anchor": "用 13F 前后对比也分不出股份来源"
+  },
+  {
+   "file": "research/cc_overvalued/FACTS.md",
+   "line": 551,
+   "anchor": "【推论】若这些股份是 IPO 配售或二级市场买入"
+  },
+  {
+   "file": "research/cc_overvalued/gate/GATE_TEST.md",
+   "line": 11,
+   "anchor": "4. 【事实】按用户选约规则回放"
+  },
+  {
+   "file": "research/cc_overvalued/gate/GATE_TEST.md",
+   "line": 12,
+   "anchor": "5. 【事实】差距来自 2025 至 2026 年。"
+  },
+  {
+   "file": "research/cc_overvalued/gate/GATE_TEST.md",
+   "line": 14,
+   "anchor": "7. 【推论】历史数据不支持"
+  },
+  {
+   "file": "research/cc_overvalued/gate/GATE_TEST.md",
+   "line": 16,
+   "anchor": "9. 【事实】NBIS、CBRS 无法检验"
+  },
+  {
+   "file": "research/cc_overvalued/options/SCREEN.md",
+   "line": 9,
+   "anchor": "1. 〔推论〕按统一定义的基准判定，四只都没有"
+  },
+  {
+   "file": "research/cc_overvalued/options/SCREEN.md",
+   "line": 114,
+   "anchor": "- 〔推论〕基准：无合约通过。σ_P = 72.1%"
+  },
+  {
+   "file": "research/cc_overvalued/options/SCREEN.md",
+   "line": 132,
+   "anchor": "- 〔推论〕基准：无合约通过。σ_P = 93.2%"
+  },
+  {
+   "file": "research/cc_overvalued/options/SCREEN.md",
+   "line": 146,
+   "anchor": "- 〔推论〕基准：无合约通过。σ_P = 86.3%"
+  },
+  {
+   "file": "research/cc_overvalued/options/SCREEN.md",
+   "line": 164,
+   "anchor": "- 〔事实〕CBRS 通过过滤的合约都在 11-20 到期，跨越全部解禁"
+  },
+  {
+   "file": "research/cc_overvalued/options/SCREEN.md",
+   "line": 165,
+   "anchor": "- 〔推论〕CBRS 跳空改用同业池"
+  },
+  {
+   "file": "research/phaseB2/C_peers_data.md",
+   "line": 7,
+   "anchor": "1. **可检验同业 = 11 只**。不可检验：MRVL"
+  },
+  {
+   "file": "research/phaseB2/PHASE_B2_SUMMARY.md",
+   "line": 9,
+   "anchor": "**INTC 未通过 B-2：预注册 C1–C4 四条全部不满足。"
+  },
+  {
+   "file": "research/phaseB2/PREREGISTRATION.md",
+   "line": 1,
+   "anchor": "# Phase B-2 预注册：INTC 条件性备兑 call 的严格检验"
+  },
+  {
+   "file": "research/phaseB2/PREREGISTRATION.md",
+   "line": 47,
+   "anchor": "预注册同业（大市值半导体，期权流动）：AMD、QCOM、TXN、AVGO、MRVL"
+  }
+ ],
+ "counts": {
+  "gates": 70,
+  "tick_classes": 14,
+  "prior_evidence": 179,
+  "event_risks": 68,
+  "ib_execution": 14
+ }
+}

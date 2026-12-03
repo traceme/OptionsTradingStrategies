@@ -1,0 +1,6 @@
+id,signal,label,n_rows,uses_actual,source,n_affected,n_uncertain,n_opposite,affected_def,share_affected
+H1,G3_pct,G3 IV 对预测（剔除财报事件）高,91772,True,G3（由 G1_ex 算出）,66050,0,0,下一次财报在 t 时仍属估计日,0.7197184326374058
+H2,G4_pct,G4 模型溢价高,91538,True,G4（cross_J、n_ex）,7908,7745,163,时点一致三态为“不确定”或与实际日版相反,0.086390351547991
+H3,G1_pct,G2 IV 分位高,91858,False,G1_pct,0,0,0,,0.0
+H4,G7_evratio,跨财报且事件波动比 σ_E/s 高,38799,True,G7_evratio,12303,0,0,下一次财报在 t 时仍属估计日,0.3170958014381814
+H5,G6_pct,G6 call 偏度高（只看虚值 ≥ 5%）,60648,False,G6_pct,0,0,0,,0.0

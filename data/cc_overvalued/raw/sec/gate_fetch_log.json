@@ -1,0 +1,52 @@
+{
+ "entries": [
+  {
+   "what": "company_tickers.json",
+   "url": "https://www.sec.gov/files/company_tickers.json",
+   "fetched_utc": "2026-09-28T07:08:14+00:00",
+   "status": 200,
+   "bytes": 798244,
+   "sha256": "016ae8ffe06c0f8f8bed5aff9af1bb69ae12b197a3441851c712f88a5d7f64f1"
+  },
+  {
+   "what": "INTC",
+   "cik": 50863,
+   "fetched_utc": "2026-09-28T07:08:14+00:00",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
+   "status": 200,
+   "bytes": 4311809,
+   "sha256": "70056711b8b04d3a27e4a42b6d86e26f85ddaa3d59e480039d66ccfb353eb0b8",
+   "entity": "INTEL CORP"
+  },
+  {
+   "what": "LITE",
+   "cik": 1633978,
+   "fetched_utc": "2026-09-28T07:08:16+00:00",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001633978.json",
+   "status": 200,
+   "bytes": 3233495,
+   "sha256": "6caa124f2d400c96538bae012202703358330eb2ee8b692c069d8916c49bec6a",
+   "entity": "Lumentum Holdings Inc."
+  },
+  {
+   "what": "NBIS",
+   "cik": 1513845,
+   "fetched_utc": "2026-09-28T07:08:17+00:00",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001513845.json",
+   "status": 200,
+   "bytes": 1568737,
+   "sha256": "7e21951ecf0fed0fb2a26b5e2464c7b15d69bcdd1928d8cda52a875a29ca04f7",
+   "entity": "NEBIUS GROUP N.V."
+  },
+  {
+   "what": "CBRS",
+   "cik": 2021728,
+   "fetched_utc": "2026-09-28T07:08:18+00:00",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002021728.json",
+   "status": 200,
+   "bytes": 149839,
+   "sha256": "23e69d648e7317ce4beebc3c32167fcd7e9b20e86c06be4fe87ac8ecbfd4c459",
+   "entity": "Cerebras Systems Inc."
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "schema": "cc14-events-web/1",
+ "user_agent": "OptionsTradingStrategies research (one-off archival of a public page; no login)",
+ "files": {
+  "federalreserve_fomccalendars.htm": {
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "http_status": 200,
+   "content_type": "text/html",
+   "retrieved_at_utc": "2026-09-28T10:45:37+00:00",
+   "sha256": "803155a07d62021cfa81359a9832d6b9cdfc189ddb31ccd190e96ffba9df4cc0",
+   "bytes": 165460
+  },
+  "nyse_hours-calendars.html": {
+   "url": "https://www.nyse.com/markets/hours-calendars",
+   "http_status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "retrieved_at_utc": "2026-09-28T10:45:38+00:00",
+   "sha256": "b7c8c2fa1923de735a0bc29a4697b94957a6cc6ad7e219739282fea871d2de6f",
+   "bytes": 109133
+  },
+  "nasdaq_Methodology_NDX.pdf": {
+   "url": "https://indexes.nasdaqomx.com/docs/Methodology_NDX.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "retrieved_at_utc": "2026-09-28T10:45:41+00:00",
+   "sha256": "30949663d86e59f3a26422e1e18102edabae347ea315a3a01b9fbb2a0097a70d",
+   "bytes": 422314
+  },
+  "nasdaq_api_nasdaq100.json": {
+   "url": "https://api.nasdaq.com/api/quote/list-type/nasdaq100",
+   "http_status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "retrieved_at_utc": "2026-09-28T10:45:42+00:00",
+   "sha256": "311ac19c64560fdd1c4c694208e11c521b11f02810526c624d66382e9aa05b7e",
+   "bytes": 21663
+  },
+  "ishares_IVV_holdings.csv": {
+   "url": "https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf/1467271812596.ajax?fileType=csv&fileName=IVV_holdings&dataType=fund",
+   "error": "返回的是 HTML 同意页而不是 CSV，已删除存档（2026-09-28）"
+  },
+  "ishares_IJH_holdings.csv": {
+   "url": "https://www.ishares.com/us/products/239763/ishares-core-sp-midcap-etf/1467271812596.ajax?fileType=csv&fileName=IJH_holdings&dataType=fund",
+   "error": "返回的是 HTML 同意页而不是 CSV，已删除存档（2026-09-28）"
+  },
+  "ishares_IJR_holdings.csv": {
+   "url": "https://www.ishares.com/us/products/239774/ishares-core-sp-smallcap-etf/1467271812596.ajax?fileType=csv&fileName=IJR_holdings&dataType=fund",
+   "error": "返回的是 HTML 同意页而不是 CSV，已删除存档（2026-09-28）"
+  },
+  "wikipedia_sp500.html": {
+   "url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
+   "http_status": 200,
+   "content_type": "text/html; charset=UTF-8",
+   "retrieved_at_utc": "2026-09-28T10:45:53+00:00",
+   "sha256": "066d975c4bf4c0e7e4073ae3796a31e0710be67c4c0060782483e38de0d010b9",
+   "bytes": 570525
+  },
+  "wikipedia_sp400.html": {
+   "url": "https://en.wikipedia.org/wiki/List_of_S%26P_400_companies",
+   "http_status": 200,
+   "content_type": "text/html; charset=UTF-8",
+   "retrieved_at_utc": "2026-09-28T10:45:55+00:00",
+   "sha256": "2ea2a909ce92766a515e12e65ab283865be09fb30331f90833a1e35c8ed2dd0b",
+   "bytes": 1934656
+  },
+  "wikipedia_sp600.html": {
+   "url": "https://en.wikipedia.org/wiki/List_of_S%26P_600_companies",
+   "http_status": 200,
+   "content_type": "text/html; charset=UTF-8",
+   "retrieved_at_utc": "2026-09-28T10:45:56+00:00",
+   "sha256": "3d9a53e2f7d6530c02bf27a83f416b5be3f96b22ded1e5046fd35ec531bb24ca",
+   "bytes": 1575414
+  },
+  "wikipedia_nasdaq100.html": {
+   "url": "https://en.wikipedia.org/wiki/Nasdaq-100",
+   "http_status": 200,
+   "content_type": "text/html; charset=UTF-8",
+   "retrieved_at_utc": "2026-09-28T10:45:57+00:00",
+   "sha256": "ad840747e86eca965333f8cb8a579e18f17e9efd1f0706db91835e5f1358c11b",
+   "bytes": 210384
+  },
+  "ir_WDC_events.xml": {
+   "url": "https://investor.wdc.com/rss/events.xml",
+   "http_status": 200,
+   "content_type": "application/rss+xml; charset=utf-8",
+   "retrieved_at_utc": "2026-09-28T10:45:59+00:00",
+   "sha256": "0780499323e002ada8d19bcea2cf7f54302e2a701a39f4383fc06691a720d567",
+   "bytes": 4388
+  },
+  "ir_WDC_news.xml": {
+   "url": "https://investor.wdc.com/rss/news-releases.xml",
+   "http_status": 200,
+   "content_type": "application/rss+xml; charset=utf-8",
+   "retrieved_at_utc": "2026-09-28T10:46:01+00:00",
+   "sha256": "bb4289bbfb25b26e25a91e0de0b96af5c5b05a5da08c3010e50c62b0e5b29eda",
+   "bytes": 7696
+  },
+  "ir_TEM_events.xml": {
+   "url": "https://investors.tempus.com/rss/events.xml",
+   "http_status": 200,
+   "content_type": "application/rss+xml; charset=utf-8",
+   "retrieved_at_utc": "2026-09-28T10:46:02+00:00",
+   "sha256": "f78737e198956eebaf8bfc945ddc0507896949f779ba965c3c57805eaebe67e2",
+   "bytes": 4169
+  },
+  "ir_TEM_news.xml": {
+   "url": "https://investors.tempus.com/rss/news-releases.xml",
+   "http_status": 200,
+   "content_type": "application/rss+xml; charset=utf-8",
+   "retrieved_at_utc": "2026-09-28T10:46:04+00:00",
+   "sha256": "6473fc25b5050fb5b62af8cae000896933c9c98d2f7bba941f92f7e3bd8d62e6",
+   "bytes": 7981
+  },
+  "ir_FORM_events.xml": {
+   "url": "https://investors.formfactor.com/rss/events.xml",
+   "http_status": 200,
+   "content_type": "application/rss+xml; charset=utf-8",
+   "retrieved_at_utc": "2026-09-28T10:46:05+00:00",
+   "sha256": "cf67f563c4b2062dff820bf19e68a025a048b020ab168ddbe904841af93b47a3",
+   "bytes": 4307
+  },
+  "ir_FORM_news.xml": {
+   "url": "https://investors.formfactor.com/rss/news-releases.xml",
+   "http_status": 200,
+   "content_type": "application/rss+xml; charset=utf-8",
+   "retrieved_at_utc": "2026-09-28T10:46:06+00:00",
+   "sha256": "39965e5918da3ab729bbca24c913476e8d29e5440580f9565115dfe29927f29d",
+   "bytes": 7778
+  },
+  "ir_MU_events_upcoming.json": {
+   "url": "https://investors.micron.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "http_status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "retrieved_at_utc": "2026-09-28T10:46:08+00:00",
+   "sha256": "34df338316f432e83b10c8848e19d22dd9f16f70ecd61d2d914262de7d3a0b4f",
+   "bytes": 2086
+  },
+  "ir_BE_events_upcoming.json": {
+   "url": "https://investor.bloomenergy.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "http_status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "retrieved_at_utc": "2026-09-28T10:46:10+00:00",
+   "sha256": "4484ebcb5a5e5095e5e283fe0e986de5de71db7fef11747998505402dad1f8bb",
+   "bytes": 25
+  },
+  "ir_LITE_events_upcoming.json": {
+   "url": "https://investor.lumentum.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "http_status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "retrieved_at_utc": "2026-09-28T10:46:11+00:00",
+   "sha256": "4484ebcb5a5e5095e5e283fe0e986de5de71db7fef11747998505402dad1f8bb",
+   "bytes": 25
+  },
+  "ir_NBIS_newsroom.html": {
+   "url": "https://nebius.com/newsroom",
+   "http_status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "retrieved_at_utc": "2026-09-28T10:46:14+00:00",
+   "sha256": "e55fd9384636aea351a635b9222d07fecf4b1d80f67f19909c20b1859b7cc661",
+   "bytes": 343810
+  },
+  "ssga_SPY_holdings.xlsx": {
+   "url": "https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/holdings-daily-us-en-spy.xlsx",
+   "http_status": 200,
+   "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "retrieved_at_utc": "2026-09-28T10:50:03+00:00",
+   "sha256": "b6f544c847c7c9f9f22f3a239425b98fe2f283fcd68182e370664a2fdbe049be",
+   "bytes": 54415
+  },
+  "ssga_MDY_holdings.xlsx": {
+   "url": "https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/holdings-daily-us-en-mdy.xlsx",
+   "http_status": 200,
+   "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "retrieved_at_utc": "2026-09-28T10:50:04+00:00",
+   "sha256": "7f615c7d76150478bc389b690a0c4fb671b7380d30ae83f311c36ab0e1276cf7",
+   "bytes": 47331
+  },
+  "ssga_SPSM_holdings.xlsx": {
+   "url": "https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/holdings-daily-us-en-spsm.xlsx",
+   "http_status": 200,
+   "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "retrieved_at_utc": "2026-09-28T10:50:06+00:00",
+   "sha256": "c658873d366cf2dbe6428e522a4ac1d90526eaaba4ef71dd4054f3bebb1f870a",
+   "bytes": 61384
+  },
+  "nasdaq_Methodology_NDX_schedule_excerpt.txt": {
+   "derived_from": "nasdaq_Methodology_NDX.pdf",
+   "note": "pypdf 文本抽取；日程条款摘录",
+   "written_at_utc": "2026-09-28T10:50:07+00:00",
+   "sha256": "942e22fa18564c23f0550b238118451d51362ddebaa385b8441a64b7721393e1",
+   "bytes": 2537
+  },
+  "ir_HBM_events_upcoming.json": {
+   "url": "https://www.hudbayminerals.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "http_status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "retrieved_at_utc": "2026-09-28T10:51:27+00:00",
+   "sha256": "4484ebcb5a5e5095e5e283fe0e986de5de71db7fef11747998505402dad1f8bb",
+   "bytes": 25
+  },
+  "ir_NVDA_events_upcoming.json": {
+   "url": "https://investor.nvidia.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "http_status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "retrieved_at_utc": "2026-09-28T10:51:28+00:00",
+   "sha256": "4484ebcb5a5e5095e5e283fe0e986de5de71db7fef11747998505402dad1f8bb",
+   "bytes": 25
+  },
+  "ir_TSM_financial_calendar.html": {
+   "url": "https://investor.tsmc.com/english/financial-calendar",
+   "http_status": 200,
+   "content_type": "text/html; charset=UTF-8",
+   "retrieved_at_utc": "2026-09-28T10:51:29+00:00",
+   "sha256": "cd4b2afbe0b5c2750397de5c3c95d5c41bede3998d6666d8b7f84271617899d8",
+   "bytes": 304356
+  }
+ }
+}

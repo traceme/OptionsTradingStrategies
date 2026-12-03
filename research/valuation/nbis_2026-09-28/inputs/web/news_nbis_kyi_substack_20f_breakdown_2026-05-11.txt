@@ -1,0 +1,306 @@
+https://knowyourinvestments.substack.com/p/nebius-watch-breaking-down-the-20 | published 2026-05-11 (secondary: author's reading of FY2025 20-F) | retrieved 2026-09-28T06:54:35Z
+Background
+In late April, Nebius
+published
+its 2025 Annual Report (Form 20-F), revealing several interesting details that had not been previously disclosed. I have analyzed the 20-F, and in this article, I will highlight the most compelling insights, specifically:
+The 40% prepayment rate
+under the Microsoft contract, along with my thoughts on prepayment structures in Meta contracts.
+RPO figures
+, including the fact that approximately $1 billion of RPO as of year-end 2025 came from clients other than Microsoft and Meta.
+The exact Nebius’ market capitalization
+based on the fully diluted share count (spoiler: it’s not $45 billion, as many financial data services suggest).
+Potential risks
+regarding whether Arkady Volozh might lose control of the company due to dilution.
+Business updates
+for TripleTen and Avride, as well as stakes in ClickHouse and Toloka.
+Finally,
+an update to my fair value
+of Nebius Group.
+Let’s dive in.
+Nebius AI
+Prepayments
+Perhaps the most significant news from the 20-F was the disclosure that prepayments under the Microsoft contract will total
+$6.96 billion
+, representing
+40% of the total contract value
+. This is undoubtedly a major positive for the company, significantly boosting its liquidity cushion for the current year.
+To recap, my previous calculations assumed a prepayment rate of around 26%. That estimate was based on Nebius reporting $1.57 billion in deferred revenue as of year-end 2025, which covered the entire first Meta contract and 50 MW of the Microsoft contract—amounting to a total of $5.8 billion in contracted revenue.
+However, the 20-F provided more granularity. The
+$17.4 billion Microsoft contract
+is structured into nine tranches. Capacity has already been delivered for two tranches: the first in November 2025 and the second in February 2026. Therefore, the total prepayment for all nine tranches should be $6.96 billion, or
+$0.773 billion per tranche
+.
+As before, I assume that prepayments are paid upon delivery of capacity. By the end of December, one out of nine tranches had been delivered; thus, the prepayment for that portion would be 1/9 of the total, or $0.773 billion. This leaves two possibilities for where the remaining deferred revenue came from:
+Option One:
+By late December, Nebius had already received the prepayment for the second tranche (delivered in February). This is supported by the fact that prepayments for these two tranches ($1.546 billion) almost perfectly match the reported deferred revenue ($1.57 billion), with the minor difference attributable to rounding.
+Option Two:
+The remaining portion came from the Meta contract. The 20-F states that the November 1 Meta contract is worth $2.88 billion and consists of two tranches (delivered in November and February). If we assume only the first Meta tranche was paid by year-end, the math ($1.57B - $0.77B = $0.8B) would imply a 55.6% prepayment rate for Meta. This seems unlikely.
+Consequently, I lean toward the first option. This suggests that
+Microsoft prepayments are received several months ahead of capacity delivery
+, allowing Nebius to use these funds to purchase the server hardware required for that specific contract.
+Based on these assumptions, we should expect the remaining Microsoft prepayment of
+$5.39 billion
+to arrive this year. I previously modeled the remaining Microsoft prepayment at $3.6 billion and another $0.75 billion (25% rate) from the new Meta contract. Prepayments for the
+new Meta deal
+(if they exist) will likely start hitting in 2027 as capacity is delivered. We should get more clarity on the Meta prepayment structure following the Q1 2026
+earnings release
+this Wednesday.
+Regarding the
+Financial Times
+article
+mentioning potential delays in commissioning new capacity at the New Jersey data center, it’s worth noting that, according to the 20-F, Microsoft has the right to reject a tranche if it isn’t delivered on time or fails to meet specific requirements. While this risk cannot be entirely ruled out, given the industry-wide shortage of compute, I doubt Microsoft would walk away from Nebius capacity even in the event of a delay. Furthermore, Arkady Volozh and his team likely took a conservative approach to their delivery timelines.
+RPO (Remaining Performance Obligations)
+The 20-F also clarifies the company’s RPO status. As of December 31, 2025, RPO stood at
+$21.33 billion
+. According to the report:
+28%
+will be recognized within 24 months (by December 2027);
+39%
+between months 25 and 48;
+The remainder thereafter.
+What stands out is that approximately
+$1 billion
+of this RPO ($21.3B minus the first Meta contract and the Microsoft contract) is attributable to customers outside of the “Big Tech” duo. Growing the revenue share from non-Big Tech clients is a vital part of the long-term investment case. Once the global capacity crunch eases, Big Tech firms are less likely to renew leases with “neoclouds,” making a diversified client base essential for sustainability.
+What is Nebius’s Actual Market Capitalization?
+Another key objective of my 20-F deep dive was determining the company’s true fully diluted share count. Most financial data services currently report a market cap of approximately $45 billion (at the current price of ~$177). However, in my
+previous article
+, I calculated a share count of 325 million, which implies a market cap of
+$57.5 billion
+.
+My earlier calculations were based on the September listing prospectus and subsequent filings, but my data on options and RSUs was slightly outdated. The 20-F has finally provided the missing pieces to refine this calculation. Let’s break down the instruments impacting the diluted share count as of the end of Q1 2026.
+Stock Options
+As of late December, the company had
+7.32 million
+options outstanding. During the year, 6.35 million options were granted and 209.8k were exercised.
+As a reminder, 6 million of these options were granted to three top managers—Roman Chernin (CBO), Andrey Korolenko (Chief Infrastructure Officer), and Ophir Nave (COO)—with 2 million options each at an
+exercise price of $100
+. Arkady Volozh declined this grant. These options vest quarterly over four years, and by year-end 2025, 1.5 million were already vested. The remaining options have an average exercise price of
+$40
+.
+To calculate the impact of these options on the diluted share count, I use the
+Treasury Stock Method
+, accounting for all outstanding options rather than just those currently exercisable:
+$40 strike group:
+adds 1.019 million shares;
+$100 strike group:
+adds 2.61 million shares.
+Total dilution from options: 3.629 million shares.
+RSUs (Restricted Stock Units)
+As of year-end, there were
+5.73 million
+RSUs. In a fully diluted share count calculation, RSUs are added in full.
+Combined, options and RSUs add
+9.359 million shares
+to the total. Next, we turn to the dilution from convertible bonds.
+Dilution from Convertible Bonds
+As a reminder, the company has six series of convertible bonds:
+June 2025
+Issuances
+(Due 2029 & 2031):
+Both carry a conversion price of
+$51.50
+. Together, these two series add
+19.43 million shares
+to the diluted count. The conditions for conversion have already been met. According to the 20-F, $12.5 million worth of bonds from each series were converted in 2025, increasing the basic share count by 243,000 shares for each issuance. Consequently,
+18.944 million shares
+remain to be converted from these two series.
+September 2025
+Issuances
+(Due 2030 & 2032):
+These have a conversion price of
+$138.75
+. However, these bonds only become exercisable if the stock price stays 30% above the “applicable conversion price” (which includes a 15% accretion by the end of the term). The current applicable conversion price is approximately $142.50, meaning they become convertible at roughly
+$185.30
+($142.5 * 1.3). Although the stock closed lower last Friday, the price is close enough that I am including these
+22.8 million shares
+in the fully diluted count and excluding them from debt.
+March 2026
+Issuances
+(Due 2031 & 2033):
+With conversion prices of
+$183.22 and $180.31
+, these are only convertible if the stock reaches
+$238.20 and $234.40
+respectively. Given that these targets are currently far from the market price, I am excluding them from the diluted share count for now.
+The Real Market Cap
+Based on the above, the true fully diluted share count consists of:
+219.5 million
+— Class A Common Shares
+33.5 million
+— Class B Shares
+21.06 million
+— Dilution from Nvidia warrants
+3.63 million
+— Dilution from outstanding options
+5.74 million
+— Dilution from outstanding RSUs
+18.95 million
+— Dilution from the June 2025 convertible bonds
+22.8 million
+— Dilution from the September 2025 convertible bonds
+Total: 325.18 million shares.
+At a market price of
+$177
+, the real market capitalization of Nebius is
+$57.6 billion
+, significantly higher than the
+$45 billion
+reported by most financial data providers.
+It is also worth noting that the
+25 million share ATM (At-The-Market) program
+announced in November remained unused as of the end of Q1 2026. However, I wouldn’t rule out the company taking advantage of the price rally in April and May to bolster liquidity.
+While heavy dilution is inevitable given the capital-intensive nature of building data centers, it raises a critical question: Could Arkady Volozh lose his majority voting control (50%+)? Let’s run the numbers.
+Could Arkady Volozh Lose Control?
+First, it is important to note that according to the 20-F, as of March 31, Arkady Volozh (CEO), the Board of Directors, employees, and pre-IPO shareholders held
+59% of the voting power
+. The CEO, through his trust, held
+52% of the votes
+and 11% of the economic interest. However, these figures are based on the basic share count. What happens after dilution? Let’s run the numbers.
+As of March 31, Arkady Volozh held 118.2k Class A shares (1 vote each) and 28.65 million Class B shares (10 votes each), totaling
+286.618 million votes
+. If the total share count increases to the 325.18 million shares I calculated earlier, then 286.7 million votes will be held by the remaining Class A shareholders (excluding Vladimir Ivanov, who held 6.49 million Class A and 3.31 million Class B shares, providing him with 33.1 million votes).
+In this scenario, with a total voting pool of
+612.97 million votes
+:
+Arkady Volozh
+would hold
+46.8%
+of the votes.
+Vladimir Ivanov
+would hold
+6.46%
+.
+Other employees and shareholders
+would account for the remaining
+46.8%
+.
+While Arkady himself (via the LASTAR Trust) would technically lose absolute majority control, the group consisting of Volozh, Ivanov, and top management would still maintain collective control. However, further dilution could eventually strip this group of its majority—a scenario that is less than ideal for long-term stability.
+Avride
+Financial results for Avride were also disclosed. In 2025, revenue was negligible at just
+$1.3 million
+, which is unsurprising given that the robotaxi service in Dallas only launched late in the year; most of the revenue came from the robot-delivery service. The
+Adjusted EBITDA loss
+widened from $67 million in 2024 to
+$82.7 million
+, consistent with the company’s aggressive growth investments.
+The 20-F also provided details on the
+Uber financing round
+from October 2025. It was structured as a
+$100 million SAFE
+(Simple Agreement for Future Equity), with an additional right to receive another
+$75 million SAFE
+upon meeting specific operational and financial milestones. This instrument allows Uber to convert its SAFE into Avride equity during a future funding round at a
+20% discount
+(80% of the price paid by new investors).
+Given that the total deal size was
+announced
+at up to $375 million, the remaining
+$200 million
+was invested by Nebius itself. A key quote from the report stands out:
+“In addition, we are actively pursuing third-party investment into Avride, including transactions in which we may cede control, as we did in May 2025 in the case of our former Toloka business unit.”
+This clearly indicates that we should expect further external funding and a potential divestment of a controlling stake in Avride. News surrounding Avride remains mixed: on one hand, they
+expanded
+their fleet to
+200 robotaxis
+, but on the other,
+TechCrunch
+reported
+instances of Avride vehicles being involved in accidents. This is a headwind, especially as
+Waymo
+launched
+in Dallas this year. It will be fascinating to watch this space, especially considering that their peer,
+Wayve
+, recently
+raised
+$1.2 billion at an $8.6 billion valuation.
+TripleTen
+TripleTen also reported financial updates. Revenue for the year grew
+88% to $54.1 million
+, while the Adjusted EBITDA loss increased from $30.8 million in 2024 to
+$41.2 million
+. Given the rapid revenue scaling, I wouldn’t view this EBITDA trend negatively at this stage of the company’s lifecycle.
+Stake in ClickHouse
+Details regarding the
+financing round
+from last May have emerged, specifically concerning Nebius’s participation. Nebius invested
+$50 million
+, while the total round size reached
+$350 million
+. Given Nebius’s prior
+27% stake
+, they would have needed to invest
+$94.5 million
+to maintain their position. Consequently, the company accepted some dilution. This was followed by a
+round extension
+and a subsequent
+$400 million round
+in January
+, in which Nebius did not participate.
+As a result, Nebius’s stake has been reduced to
+25%
+. Notably, the May investment of $50 million was structured into
+warrants
+, which are exercisable only in the event of a direct listing, an IPO, or a sale of ClickHouse.
+The stock’s rally in recent weeks has been partially fueled by speculation that Nebius’s stake in ClickHouse could see a massive valuation markup. This is linked to
+Anthropic
+, which uses
+ClickStack
+(a ClickHouse product) for log monitoring. Anthropic’s revenue is scaling at a staggering pace:
+ARR reached $44 billion in May
+, up from $30 billion in April and just $9 billion in December 2025. If time permits, I will dive into this topic separately to assess how much ClickHouse truly stands to gain from Anthropic’s explosive growth.
+Toloka
+We must also look at the news regarding Nebius’s remaining stake in
+Toloka
+. In May 2025, following a
+financing round
+that included
+Bezos Expeditions
+(Jeff Bezos’s family office), Nebius lost control of the company. I previously assumed Toloka’s share structure might mirror Nebius’s (multiple share classes), which led me to estimate Nebius’s economic interest at roughly 90%.
+The reality is slightly lower: Nebius retains an
+81% economic interest
+in Toloka, with voting power at
+49%
+. The valuation at which these investments were made remains an open question. The 20-F reveals that Nebius holds both preferred and common shares in Toloka, but determining a fair value from this data is complex. I may attempt a deeper valuation in a dedicated article.
+Valuation Updates
+Incorporating the new information above, I have made the following adjustments to my model:
+Updated Prepayment Expectations:
+Adjusted the timing for Microsoft and Meta cash inflows for this year.
+Toloka Adjustment:
+Reduced the ownership stake from 90% to 81% (keeping the valuation flat for now).
+Peer Multiples:
+Since my
+last article
+, the average
+EV/EBIT
+multiple for the peer group (Microsoft, Amazon, Alphabet, and Oracle) has risen from
+14.9x to 16.7x
+.
+The increase in peer multiples was the primary driver of the valuation change. Despite keeping adjusted operating profit forecasts steady and making minor cash flow tweaks, the new valuation for
+Nebius AI (core AI Cloud business)
+stands at
+$60.7 billion
+. This is net of the financing required to develop current capacity. Thus, the new fair value for
+Nebius AI is $186.3 per share
+, and for the entire
+Nebius Group, it is $215 per share
+.
+Final Thoughts
+Because my fair value increase is largely driven by rising peer multiples while indices are at all-time highs, I decided to trim my position. Upon reaching my previous price target, I reduced my Nebius holdings to
+25% of the peak size
+.
+I do not plan to sell the remaining portion before the Q1 2026
+earnings release
+this Wednesday. However, I took advantage of the spike in volatility to sell
+September call options
+(with strikes at $180 and $190) against 15% of that 25% holding.
+That’s all for today. My next stop will be a column on Nebius’s earnings results, which I expect to publish no earlier than the end of this week—likely on
+Seeking Alpha
+. I will be sure to share the link here if it goes live.
+Disclaimer
+This article is for informational purposes only and does not constitute investment, financial, or legal advice.
+The analysis provided is based on the author’s personal research and interpretation of public filings, including Nebius Group’s Form 20-F. While the information is believed to be accurate at the time of publication, no guarantees are made regarding its completeness or future accuracy.
+Disclosure:
+The author holds a long position in Nebius Group shares and has recently engaged in option strategies (selling covered calls) as described in the text. These positions may change at any time without notice. Investing in high-tech sectors and “neocloud” companies involves significant risks, including dilution, execution risks, and market volatility. Always conduct your own due diligence or consult with a licensed financial advisor before making any investment decisions.
+Subscribe
+Share
+Leave a comment

@@ -1,0 +1,10 @@
+  来源复核           4393/4396
+  位置查找：表格        2792/2792
+  位置查找：章节        1791/1791
+  未登记数字          3890/3890
+  结构             7/7
+  反引号路径          41/41
+  FAIL [来源复核] c.NBIS.rsrc：现场重算为 'R_pool（历史不足 756 日，用池化压力）'，登记为 'R_pool（历史不足 756 日，用池化压力；取 max(R_own, R_pool)）'
+  FAIL [来源复核] c.CBRS.rsrc：现场重算为 'R_pool（历史不足 756 日，用池化压力）'，登记为 'R_pool（历史不足 756 日，用池化压力；取 max(R_own, R_pool)）'
+  FAIL [来源复核] c.TEM.rsrc：现场重算为 'R_own（历史不足 756 日，已取 max(R_own, R_pool)）'，登记为 'R_own（历史不足 756 日，用池化压力；取 max(R_own, R_pool)）'
+[V_status] failed: verify_cc14_doc 12914/12917 checks -> research/cc14/V_status_verify_cc14_doc.json

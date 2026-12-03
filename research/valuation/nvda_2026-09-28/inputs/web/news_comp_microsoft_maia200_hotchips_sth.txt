@@ -1,0 +1,9 @@
+URL: https://www.servethehome.com/microsofts-maia-200-accelerator-at-hot-chips-2026/ | Published: 2026-08-25 | Retrieved: 2026-09-28T05:49:06Z
+Title: Microsoft’s Maia 200 AI Accelerator at Hot Chips 2026 - ServeTheHome
+Verbatim excerpt(s) of page text (line numbers refer to extracted page text):
+
+[lines 117-120]
+The fourth AI accelerator presentation of Hot Chips 2026 comes from Microsoft, who like so many other hyperscalers has gone into the business of designing their own AI accelerator. Now in their second generation, Microsoft is preparing to deploy their Maia 200 accelerator inside their Azure data centers. The 3nm chip was announced early this year, while today’s presentation will be the deepest Microsoft has gone into the chip’s architecture and the many design tweaks they have made to improve its performance over the original Maia 100.
+This article is being written live from the presentation, so please excuse any typos.
+Microsoft’s Maia 200 Accelerator at Hot Chips 2026
+Maia is notable right off the bat for not being quite as aggressive of a design in terms of chip size. Though by no means a small chip at 140 billion transistors, Microsoft has paired the accelerator with just 6 stacks of HBM3e memory, and the total chip TDP is just 750 Watts. Though as these are designed to go into racks (just as with any other AI accelerator), the performance and power consumption still add up quickly.

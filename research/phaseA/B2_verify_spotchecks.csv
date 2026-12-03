@@ -1,0 +1,93 @@
+check,reported,recomputed,match
+max|R0 rel_mean_all − B rel_pnl_mean| (n=48 combos),0.0,0.00e+00,True
+max|R1 rel_mean_all − B rel_imm_mean|,0.0,0.00e+00,True
+max|n_pnl − n_pnl_B|,0,0,True
+NVDA x=10% T=21 R0 BE 月化(非重叠) vs B no_breakeven_monthly,0.238672,0.238672,True
+NVDA x=10% T=21 R0 BE 月化(重叠) = 23.86%,0.2386,0.2386386494943382,True
+NVDA x=10% T=21 R1 BE 月化 = 6.66%,0.0666,0.0666220430990112,True
+"随机 11 个行权事件 × 5 规则 逐位一致 (|diff|≤1.5e-6, cash/hit 相等)",55,55,True
+NVDA x=0.1 T=21 R0 rel_mean_all,-0.238639,-0.238639,True
+NVDA x=0.1 T=21 R0 BE_monthly,0.238672,0.238672,True
+NVDA x=0.1 T=21 R0 BE_over_BS,10.744158,10.744158,True
+NVDA x=0.1 T=21 R0 f_cash,0.670866,0.670866,True
+NVDA x=0.1 T=21 R0 P_hit,0.577211,0.577211,True
+NVDA x=0.1 T=21 R1 rel_mean_all,-0.066629,-0.066629,True
+NVDA x=0.1 T=21 R1 BE_monthly,0.066622,0.066622,True
+NVDA x=0.1 T=21 R1 BE_over_BS,2.999083,2.999083,True
+NVDA x=0.1 T=21 R1 f_cash,0.000000,0.000000,True
+NVDA x=0.1 T=21 R2 rel_mean_all,-0.092912,-0.092912,True
+NVDA x=0.1 T=21 R2 BE_monthly,0.092908,0.092908,True
+NVDA x=0.1 T=21 R2 BE_over_BS,4.182395,4.182395,True
+NVDA x=0.1 T=21 R2 f_cash,0.206191,0.206191,True
+NVDA x=0.1 T=21 R2 P_hit,0.374813,0.374813,True
+NVDA x=0.1 T=21 R3 rel_mean_all,-0.114886,-0.114886,True
+NVDA x=0.1 T=21 R3 BE_monthly,0.114907,0.114907,True
+NVDA x=0.1 T=21 R3 BE_over_BS,5.172700,5.172700,True
+NVDA x=0.1 T=21 R3 f_cash,0.314201,0.314201,True
+NVDA x=0.1 T=21 R3 P_hit,0.469265,0.469265,True
+NVDA x=0.1 T=21 R4 rel_mean_all,-0.136663,-0.136663,True
+NVDA x=0.1 T=21 R4 BE_monthly,0.136680,0.136680,True
+NVDA x=0.1 T=21 R4 BE_over_BS,6.152833,6.152833,True
+NVDA x=0.1 T=21 R4 f_cash,0.387926,0.387926,True
+NVDA x=0.1 T=21 R4 P_hit,0.515742,0.515742,True
+NVDA x=0.1 T=21 R5 rel_mean_all,-0.106740,-0.106740,True
+NVDA x=0.1 T=21 R5 BE_monthly,0.106755,0.106755,True
+NVDA x=0.1 T=21 R5 BE_over_BS,4.805704,4.805704,True
+NVDA x=0.1 T=21 R5 f_cash,0.264876,0.264876,True
+NVDA x=0.1 T=21 R5 P_hit,0.725637,0.725637,True
+NVDA x=0.1 T=21 R6 rel_mean_all,-0.087213,-0.087213,True
+NVDA x=0.1 T=21 R6 BE_monthly,0.087228,0.087228,True
+NVDA x=0.1 T=21 R6 BE_over_BS,3.926683,3.926683,True
+NVDA x=0.1 T=21 R6 f_cash,0.182724,0.182724,True
+NVDA x=0.1 T=21 R6 P_hit,0.842579,0.842579,True
+NVDA x=0.1 T=21 n_pnl / n_assigned_pnl,1922/667,1922/667,True
+TSM x=0.15 T=42 R0 rel_mean_all,-0.087788,-0.087788,True
+TSM x=0.15 T=42 R0 BE_monthly,0.043898,0.043898,True
+TSM x=0.15 T=42 R0 BE_over_BS,6.063592,6.063592,True
+TSM x=0.15 T=42 R0 f_cash,0.421653,0.421653,True
+TSM x=0.15 T=42 R0 P_hit,0.564378,0.564378,True
+TSM x=0.15 T=42 R1 rel_mean_all,-0.035494,-0.035494,True
+TSM x=0.15 T=42 R1 BE_monthly,0.017755,0.017755,True
+TSM x=0.15 T=42 R1 BE_over_BS,2.452517,2.452517,True
+TSM x=0.15 T=42 R1 f_cash,0.000000,0.000000,True
+TSM x=0.15 T=42 R2 rel_mean_all,-0.046709,-0.046709,True
+TSM x=0.15 T=42 R2 BE_monthly,0.023361,0.023361,True
+TSM x=0.15 T=42 R2 BE_over_BS,3.226824,3.226824,True
+TSM x=0.15 T=42 R2 f_cash,0.085293,0.085293,True
+TSM x=0.15 T=42 R2 P_hit,0.360515,0.360515,True
+TSM x=0.15 T=42 R3 rel_mean_all,-0.052006,-0.052006,True
+TSM x=0.15 T=42 R3 BE_monthly,0.026009,0.026009,True
+TSM x=0.15 T=42 R3 BE_over_BS,3.592623,3.592623,True
+TSM x=0.15 T=42 R3 f_cash,0.141114,0.141114,True
+TSM x=0.15 T=42 R3 P_hit,0.457082,0.457082,True
+TSM x=0.15 T=42 R4 rel_mean_all,-0.062388,-0.062388,True
+TSM x=0.15 T=42 R4 BE_monthly,0.031190,0.031190,True
+TSM x=0.15 T=42 R4 BE_over_BS,4.308335,4.308335,True
+TSM x=0.15 T=42 R4 f_cash,0.187077,0.187077,True
+TSM x=0.15 T=42 R4 P_hit,0.463519,0.463519,True
+TSM x=0.15 T=42 R5 rel_mean_all,-0.051652,-0.051652,True
+TSM x=0.15 T=42 R5 BE_monthly,0.025842,0.025842,True
+TSM x=0.15 T=42 R5 BE_over_BS,3.569511,3.569511,True
+TSM x=0.15 T=42 R5 f_cash,0.111346,0.111346,True
+TSM x=0.15 T=42 R5 P_hit,0.701717,0.701717,True
+TSM x=0.15 T=42 R6 rel_mean_all,-0.046478,-0.046478,True
+TSM x=0.15 T=42 R6 BE_monthly,0.023262,0.023262,True
+TSM x=0.15 T=42 R6 BE_over_BS,3.213216,3.213216,True
+TSM x=0.15 T=42 R6 f_cash,0.068170,0.068170,True
+TSM x=0.15 T=42 R6 P_hit,0.832618,0.832618,True
+TSM x=0.15 T=42 n_pnl / n_assigned_pnl,1901/466,1901/466,True
+MU x=10% T=21 R0 BE 月化 2018–2024,0.004965,0.004965,True
+MU x=10% T=21 R1 BE/BS 2018–2024,1.0995,1.0995,True
+NVDA 2023-2024 R1 BE 月化(重叠),0.128884,0.128884,True
+NVDA 2023-2024 R3 BE 月化(重叠),0.235382,0.235382,True
+MU 2025-今 R1 BE 月化 censored,0.449698 (n=412),0.449698 (n=412),True
+MU 2025-今 R3 BE 月化 censored,0.727902 (n=412),0.727902 (n=412),True
+NVDA R3−R1 胜率,0.5127,0.5127,True
+NVDA R3−R1 中位差,0.009033,0.009033,True
+NVDA R3−R1 均值差,-0.139053,-0.139053,True
+NVDA R3−R1 P10,-0.605145,-0.605145,True
+R6 到期当天触发比例范围（报告 65%–95%）,0.65–0.95,0.648–0.953,True
+结论1 现文字列出的 R1 输掉组合 = csv 中全部 9 个,9 个,全部命名,True
+R6 从 e+1 起后 NVDA/TSM/MU/INTC 仍高于 R1（结论 4 稳健）,True,True,True
+零漂移 GBM：串联真实 p*(W42)/p*(R1) 接近 BE 比值(≈1) 而非 BE_adj 比值,BE_adj 比值 1.384,串联 0.985（BE 比值 1.006）,True
+零漂移 GBM：串联真实 p*(R3)/p*(R1) 接近 BE 比值(≈1) 而非 BE_adj 比值,BE_adj 比值 1.183,串联 0.980（BE 比值 0.996）,True

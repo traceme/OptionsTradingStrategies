@@ -1,0 +1,235 @@
+{
+ "schema": "cc_overvalued-sec-raw/1",
+ "user_agent": "OptionsTradingStrategies research <email from config/sec_contact.local, redacted>",
+ "rate_limit": "min interval 0.25s between requests (<= 4 req/s)",
+ "files": {
+  "snap/2026-11-20/company_tickers.json": {
+   "url": "https://www.sec.gov/files/company_tickers.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:10+00:00",
+   "bytes": 795972,
+   "sha256": "6b59e0ed15932cceb6917a79be900062751c66b6c038168abd9d4bff64ae0210"
+  },
+  "snap/2026-11-20/AEHR_companyfacts.json": {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001040470.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:12+00:00",
+   "bytes": 2724607,
+   "sha256": "2db889c59130bf07549930fcf6f0f38e3dc16ef4387c6f4668490c0c3de4fdf7"
+  },
+  "snap/2026-11-20/AEHR_submissions.json": {
+   "url": "https://data.sec.gov/submissions/CIK0001040470.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:12+00:00",
+   "bytes": 160032,
+   "sha256": "6695aa24332e958b82bdc458c75dc6c2ffb5d0ddf286caaa1671fabe98c695d4"
+  },
+  "snap/2026-11-20/CAMT_companyfacts.json": {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001109138.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:13+00:00",
+   "bytes": 1596985,
+   "sha256": "a66db0e34f942fc8015b5a58ac41c0c57a6d924f803c702c6aa268670963b664"
+  },
+  "snap/2026-11-20/CAMT_submissions.json": {
+   "url": "https://data.sec.gov/submissions/CIK0001109138.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:14+00:00",
+   "bytes": 115265,
+   "sha256": "ad6f51079a29695da115df19fccdbdb800cd174b0d7aa4fbed1866845c83bfb2"
+  },
+  "snap/2026-11-20/COHU_companyfacts.json": {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021535.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:15+00:00",
+   "bytes": 3852746,
+   "sha256": "682d4e9f36126fd993fa2e6ef0bed564eb3ee323a01a2c0fce16d27c0ff384a1"
+  },
+  "snap/2026-11-20/COHU_submissions.json": {
+   "url": "https://data.sec.gov/submissions/CIK0000021535.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:15+00:00",
+   "bytes": 159100,
+   "sha256": "5a3a08248bad739b4e09302e15907ad63b44f1d4e5d70bf4853f6e407ad8fbb3"
+  },
+  "snap/2026-11-20/ICHR_companyfacts.json": {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652535.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:16+00:00",
+   "bytes": 1830945,
+   "sha256": "1e4c303cb29ab3a5c2070dbc00fad3b367f280af065460e1db092a30ffcb2a6e"
+  },
+  "snap/2026-11-20/ICHR_submissions.json": {
+   "url": "https://data.sec.gov/submissions/CIK0001652535.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:17+00:00",
+   "bytes": 103383,
+   "sha256": "2f0e691ba863bba7e914461a99eae85e7021ae03c6ea790b0167ae9c84963160"
+  },
+  "snap/2026-11-20/MKSI_companyfacts.json": {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001049502.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:18+00:00",
+   "bytes": 3890177,
+   "sha256": "ea55a8f4ce93d4f274be14e820b844c11c4c761ba49f414675b6b452c34075bc"
+  },
+  "snap/2026-11-20/MKSI_submissions.json": {
+   "url": "https://data.sec.gov/submissions/CIK0001049502.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:18+00:00",
+   "bytes": 158993,
+   "sha256": "a53fd63cd5e33dc2fe88ade4ae94c09a2a307b3b69360e3823613eae4af2f656"
+  },
+  "snap/2026-11-20/NVMI_companyfacts.json": {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001109345.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:19+00:00",
+   "bytes": 954976,
+   "sha256": "f13e710a49d955cabc897bcc6600c11bb8b08b5dedf79fbf58722945d46f99ed"
+  },
+  "snap/2026-11-20/NVMI_submissions.json": {
+   "url": "https://data.sec.gov/submissions/CIK0001109345.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:19+00:00",
+   "bytes": 151203,
+   "sha256": "cef5a5316df371336c5211bb3a2d1d4c8abe4f72fd9add6bf5c8172aacd2d143"
+  },
+  "snap/2026-11-20/ONTO_companyfacts.json": {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000704532.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:20+00:00",
+   "bytes": 3235607,
+   "sha256": "cf259187b1bbee481c7e080f95b33c812b4506372ccc6e4e19ce53de8ca6fd85"
+  },
+  "snap/2026-11-20/ONTO_submissions.json": {
+   "url": "https://data.sec.gov/submissions/CIK0000704532.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:21+00:00",
+   "bytes": 160148,
+   "sha256": "f0c1e98ac69ffabb9ce43252be446052985fbe84541769f87dfc35d0f16200ea"
+  },
+  "snap/2026-11-20/PLAB_companyfacts.json": {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000810136.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:22+00:00",
+   "bytes": 3230164,
+   "sha256": "d5be2991411bc641e8aa7927cb0e1493ce5d2a881d09bcbfbf0bc3ad262750a2"
+  },
+  "snap/2026-11-20/PLAB_submissions.json": {
+   "url": "https://data.sec.gov/submissions/CIK0000810136.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:22+00:00",
+   "bytes": 161625,
+   "sha256": "ae2f6cd10e495871813334dba30858031096c87f3995660bea433bd3141983b1"
+  },
+  "snap/2026-11-20/Q_companyfacts.json": {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002058873.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:23+00:00",
+   "bytes": 394007,
+   "sha256": "8fe82cf124df0a475dbac55c391db9f997f2a6e1a8df6aed1298eacef45309bf"
+  },
+  "snap/2026-11-20/Q_submissions.json": {
+   "url": "https://data.sec.gov/submissions/CIK0002058873.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:23+00:00",
+   "bytes": 24164,
+   "sha256": "a114f8e2f696de108f6f31abe4ae5ad4b3f56733d9a79432eee83c5e0ace98df"
+  },
+  "snap/2026-11-20/TER_companyfacts.json": {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000097210.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:24+00:00",
+   "bytes": 5195213,
+   "sha256": "2fd91361ee3902917c0a1e3d72dfae1c4113bc809c0f4f375a302b7a965119fb"
+  },
+  "snap/2026-11-20/TER_submissions.json": {
+   "url": "https://data.sec.gov/submissions/CIK0000097210.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:24+00:00",
+   "bytes": 156766,
+   "sha256": "c380805cfba95a6f2fe26349ceb365914d82765961ab616a2e5992cdd7e0764c"
+  },
+  "snap/2026-11-20/UCTT_companyfacts.json": {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001275014.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:25+00:00",
+   "bytes": 3022509,
+   "sha256": "623d67d10c365af26f5b430380730ca74f2bf57630dd5fa272877d87221a0c53"
+  },
+  "snap/2026-11-20/UCTT_submissions.json": {
+   "url": "https://data.sec.gov/submissions/CIK0001275014.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:49:26+00:00",
+   "bytes": 160211,
+   "sha256": "3af30e4a7d8de894cbc46a02fc86e7f455a6ad7dc98b103f92d7e7bfc3d96287"
+  },
+  "filings/ONTO_0001193125-26-462318_onto-20261116.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526462318/onto-20261116.htm",
+   "http_status": 200,
+   "content_type": "text/html",
+   "retrieved_at_utc": "2026-11-21T10:49:31+00:00",
+   "bytes": 45652,
+   "sha256": "14671e145be9adb998be112c0940f46cb818e294417acb3983b5eb58aab33d88"
+  },
+  "filings/ONTO_0001193125-26-453582_onto-20261109.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526453582/onto-20261109.htm",
+   "last_used_utc": "2026-11-21T10:49:31+00:00",
+   "sha256": "d7a293c55f6cf5b6e163b55f23b31111f5f75738476bfef563244c42592e5197",
+   "bytes": 46209
+  },
+  "filings/ONTO_0001193125-26-341337_d125405d8k.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526341337/d125405d8k.htm",
+   "last_used_utc": "2026-11-21T10:49:31+00:00",
+   "sha256": "2131082638fc40edc9dbb91d6ec4a8dd22f556d46106aa79ab01161c03fcda48",
+   "bytes": 31996
+  },
+  "filings/ONTO_0001193125-26-337990_onto-20260806.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526337990/onto-20260806.htm",
+   "last_used_utc": "2026-11-21T10:49:31+00:00",
+   "sha256": "34fac4dd13384affd81f6f14dcdcdb0bdd953c1b600510f4947c9ba577541fcb",
+   "bytes": 44730
+  },
+  "filings/ONTO_0001193125-26-234610_d17904d8k.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526234610/d17904d8k.htm",
+   "last_used_utc": "2026-11-21T10:49:31+00:00",
+   "sha256": "aade2319a439a4ce0454d25f0c0db4d11f89453566a4b4b7298f78ef697a7b83",
+   "bytes": 56748
+  },
+  "filings/ONTO_0001193125-26-232522_onto-20260520.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526232522/onto-20260520.htm",
+   "last_used_utc": "2026-11-21T10:49:31+00:00",
+   "sha256": "d1b471fd754ce92dcb2494aa0e2ebc97e1ba32ff87cd8a5234723d35341ef070",
+   "bytes": 115659
+  },
+  "filings/ONTO_0001193125-26-227915_d147805d8k.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526227915/d147805d8k.htm",
+   "last_used_utc": "2026-11-21T10:49:31+00:00",
+   "sha256": "ecb1afdbc1dc4399d0cb36a97441a9634a980202b677c59733ca44c24578a723",
+   "bytes": 30453
+  }
+ }
+}

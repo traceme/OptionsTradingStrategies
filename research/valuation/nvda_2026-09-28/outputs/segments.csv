@@ -1,0 +1,38 @@
+item,period,revenue_m,source,share
+Compute & Networking,Q2 FY27,88299.0,q2fy27_cfo.txt:27,0.9176687001797944
+Compute & Networking,Q1 FY27（重述）,74550.0,q2fy27_cfo.txt:27,0.9134350303253078
+Compute & Networking,Q2 FY26（重述）,41331.0,q2fy27_cfo.txt:27,0.8842179577690777
+Graphics,Q2 FY27,7922.0,q2fy27_cfo.txt:28,0.08233129982020557
+Graphics,Q1 FY27（重述）,7065.0,q2fy27_cfo.txt:28,0.08656496967469215
+Graphics,Q2 FY26（重述）,5412.0,q2fy27_cfo.txt:28,0.11578204223092228
+Data Center,Q2 FY27,89023.0,q2fy27_cfo.txt:32,0.9251930451772482
+Data Center,Q1 FY27（重述）,75246.0,q2fy27_cfo.txt:32,0.9219628744716045
+Data Center,Q2 FY26（重述）,41096.0,q2fy27_cfo.txt:32,0.8791904670218
+Hyperscale,Q2 FY27,48710.0,q2fy27_cfo.txt:33,0.5062304486546596
+Hyperscale,Q1 FY27（重述）,43050.0,q2fy27_cfo.txt:33,0.5274765668075722
+Hyperscale,Q2 FY26（重述）,24168.0,q2fy27_cfo.txt:33,0.5170399845966241
+"AI Clouds, Industrial, & Enterprise",Q2 FY27,40313.0,q2fy27_cfo.txt:34,0.4189625965225886
+"AI Clouds, Industrial, & Enterprise",Q1 FY27（重述）,32196.0,q2fy27_cfo.txt:34,0.39448630766403237
+"AI Clouds, Industrial, & Enterprise",Q2 FY26（重述）,16928.0,q2fy27_cfo.txt:34,0.36215048242517595
+Edge Computing,Q2 FY27,7198.0,q2fy27_cfo.txt:35,0.07480695482275179
+Edge Computing,Q1 FY27（重述）,6369.0,q2fy27_cfo.txt:35,0.07803712552839552
+Edge Computing,Q2 FY26（重述）,5647.0,q2fy27_cfo.txt:35,0.12080953297819995
+Total,Q2 FY27,96221.0,q2fy27_cfo.txt:29,1.0
+Total,Q1 FY27（重述）,81615.0,q2fy27_cfo.txt:29,1.0
+Total,Q2 FY26（重述）,46743.0,q2fy27_cfo.txt:29,1.0
+Data Center,FY2026,193737.0,q4fy26_cfo.txt:64,0.89718808176421
+Gaming,FY2026,16042.0,q4fy26_cfo.txt:67,0.07428984245477868
+Professional Visualization,FY2026,3191.0,q4fy26_cfo.txt:68,0.014777389806333299
+Automotive,FY2026,2349.0,q4fy26_cfo.txt:69,0.01087812242402912
+OEM and Other,FY2026,619.0,q4fy26_cfo.txt:70,0.0028665635506487973
+Total,FY2026,215938.0,q4fy26_cfo.txt:71,1.0
+Data Center compute,Q1 FY27,60400.0,q1fy27_cfo.txt（正文）,
+Data Center networking,Q1 FY27,14800.0,q1fy27_cfo.txt（正文）,
+geo:United States,Q2 FY27,60074.0,10q_q2fy27.txt:2236,0.6243335654378982
+geo:United States,Q2 FY26（重述）,32897.0,10q_q2fy27.txt:2236,0.7037845238859295
+geo:Taiwan,Q2 FY27,26985.0,10q_q2fy27.txt:2237,0.28044813502250027
+geo:Taiwan,Q2 FY26（重述）,8902.0,10q_q2fy27.txt:2237,0.19044562822240763
+geo:China (including Hong Kong),Q2 FY27,7880.0,10q_q2fy27.txt:2238,0.08189480466841957
+geo:China (including Hong Kong),Q2 FY26（重述）,3985.0,10q_q2fy27.txt:2238,0.08525340692724044
+geo:Other,Q2 FY27,1282.0,10q_q2fy27.txt:2239,0.013323494871181967
+geo:Other,Q2 FY26（重述）,959.0,10q_q2fy27.txt:2239,0.02051644096442248

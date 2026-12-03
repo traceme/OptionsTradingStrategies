@@ -1,0 +1,348 @@
+{
+ "schema": "cc14-sell-options-manifest/1",
+ "spec": {
+  "path": "research/cc14/sell/SPEC.md",
+  "sha256": "45dfa6f1a26f1790efdb27d94aae64b264cdeb028a4d4a0afb76f84a68b339b0",
+  "section": "§3.1"
+ },
+ "run_at_utc": "2026-11-21T11:30:27+00:00",
+ "finished_at_utc": "2026-11-21T11:30:31+00:00",
+ "python": "3.12.0",
+ "numpy": "2.4.2",
+ "pandas": "2.3.3",
+ "command": "python3 -W ignore src/cc14/sell/options.py --fair-range research/cc14/sell/valuation/composite.csv",
+ "params": {
+  "asof": "2026-11-20",
+  "dte_range": [
+   7,
+   110
+  ],
+  "fit_dates": [
+   "2026-09-30",
+   "2026-10-30"
+  ],
+  "sigma_method": "F5",
+  "h_rule": "core.nearest_h(N − n_ex) ≤ 30 → h21，否则 h42",
+  "jump_k": 8,
+  "mu_fair": "r",
+  "mu_real": "mu1 = r + clip(beta,0.8,2.0)*0.05",
+  "cap_max_frac": 0.25,
+  "spread_tight": 0.15,
+  "min_bid": 0.05,
+  "target_deltas": [
+   0.3,
+   0.2,
+   0.1
+  ],
+  "delta_band": 0.05,
+  "window": [
+   25,
+   70
+  ],
+  "fee": 0.01,
+  "r": 0.04201175506382687,
+  "r_date": "2026-11-20",
+  "fair_range": "research/cc14/sell/valuation/composite.csv",
+  "fair_range_sha256": "a31e07ece8d1f82725bedc61dc52e56b02b0330054bba39fb6910231eb909654",
+  "floor_binding": "p_floor_spec_tick = round_sell_up((C(r) + f)·e^{−rT})；p_floor_A（cc14 p_min，含 c_R1·P）只作对照"
+ },
+ "runtime_pointer": "cc14.sell.data.use_refresh()：common.CC/ASOF/CHAIN_PATHS/_dtb3 临时指向 data/cc14/refresh/2026-11-20 与 data/cc14/chains/2026-11-20，退出恢复；不改 cc14 文件",
+ "inputs": {
+  "data/cc14/chains/2026-11-20/BE.parquet": "a79151f2e8df046162a2900a2e3899736627f598cc5e4c0a67ef34805d001f41",
+  "data/cc14/chains/2026-11-20/TEM.parquet": "e1de67eabb0ec97ff077f7efd20e96efc037e57eab62073bf3e59b3c1efac6ba",
+  "data/cc14/chains/2026-11-20/AXTI.parquet": "3714b5cbfea77d8de086ebf06ea822ce4bd8ad72baa85f96c25c1c8299a110e3",
+  "data/cc14/chains/2026-11-20/FORM.parquet": "724a185f80e93ed852e96809239519bdeae933424b92cd6c3a7cc74160a5d1e7",
+  "data/cc14/chains/2026-11-20/WDC.parquet": "ee94f43cc87e6c90948595de45f22c69540fa19d47e2f846013c744a8bd571b7",
+  "data/cc14/chains/2026-11-20/ENTG.parquet": "6bad08fa5cd47a8405b5d7277d003505adabae64c1a04f2e0cd7dc86f0642b9a",
+  "data/cc14/chains/2026-11-20/MRVL.parquet": "d7e535145646a99c9ecad969d7c44260d12d4efd733db7caa0561fdbf520f7ff",
+  "data/cc14/chains/2026-11-20/MXL.parquet": "872fc4b313383b9502b3303950c8a34b190c2d43e6e4470b246c3427ebfa27eb",
+  "data/cc14/chains/2026-11-20/MU.parquet": "3f1bce0886aa4be3076cf47bef457eeb0dc839684ecb59781530599f02467494",
+  "data/cc14/chains/2026-11-20/HBM.parquet": "16f235e97e3452ea2c6bbf86490a80995d958c4651202ab7bd6dda46a9054139",
+  "data/cc14/chains/2026-11-20/INTC.parquet": "07218092891d52a87ba0489a10285f80e87879e3ed26593f0c79e02dba66c293",
+  "data/cc14/chains/2026-11-20/NBIS.parquet": "eda41abfa5a7d719e2b661847fd1844c1d1b07690a7ec251949d3e2869e1824c",
+  "data/cc14/chains/2026-11-20/LITE.parquet": "6b267c1c7bce3f20e4104bd13c87a72099b14cdfc250c54a88569856143bbef0",
+  "data/cc14/chains/2026-11-20/CBRS.parquet": "0a8ab730d378367e79f0fe4f9b434d43e6a16e68b8e5084b6cd600920c745c90",
+  "data/cc14/chains/2026-11-20/TSM.parquet": "07f58b7dc4b2faca6f13e767cbfab9a8f3aab6c15c4ace7820142728a1959467",
+  "data/cc14/chains/2026-11-20/NVDA.parquet": "afc019fd9635b2872f541f3b3113cbfcd080bda806b170d632e1de27ae8e3500",
+  "data/cc14/chains/2026-11-20/GOOGL.parquet": "107b1cd0d3fb9996fdcfe55dace34aaf398c3784eb19492b6a28e49da4a24dae",
+  "data/cc14/chains/2026-11-20/CRWV.parquet": "22b3005790ac41cdb5712e8832653cc5441fd0a11538744a475dd3335da59a45",
+  "research/cc14/sell/valuation/composite.csv": "a31e07ece8d1f82725bedc61dc52e56b02b0330054bba39fb6910231eb909654",
+  "data/cc14/refresh/2026-11-20/prices_daily.csv": "ce080ad34bdbd11066d73725acf9a9a9f262d3431779a5f4472d9e80cbc8b8f8",
+  "data/cc14/refresh/2026-11-20/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55",
+  "data/cc14/refresh/2026-11-20/ticker_meta.csv": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c",
+  "data/cc14/refresh/2026-11-20/earnings_dates.csv": "b270508f5afdf11bb1596690269009b495b250d15f20313dd781bfb043906f18",
+  "data/cc14/refresh/2026-11-20/dividends.csv": "f96e5a175abf9bfeea1fb8643c5f485d5c43c69c3e9a80678286742d999387ac",
+  "data/cc14/refresh/2026-11-20/positions.csv": "3806fadbda4ca0aa300008cdd064774b0371010f4fc689829d166098207035fc",
+  "data/cc14/refresh/2026-11-20/dtb3_daily.csv": "92e3e3b7327f55dbe8ac2d1cfd0bf2934665c8c696c451889e8a3ddc0d72681b",
+  "research/cc14/facts/tick_classes.csv": "ac5d2ba66d26c3027620c68bfb28573bc86b7fbf99a2fd0bda348b7679d781a7",
+  "data/cc14/raw/web/cboe/cone_options_rpt_penny_tick_type_20260928.csv": "e92fbb4a4bf3b3167eb56c51bd84cf09a573ebf569981efddd5c6e0143101e22",
+  "research/cc14/sell/archive/2026-11-13/options/vol_forecast.csv": "77c5b32e913212c45af1f590a477e8be184506878cf7d991bce0ba7f11e15f92",
+  "research/cc14/sell/data/iv30_compare.csv": "80857fa36858a4f14954bc1d748d916780af3b4b55f6a60d8e571d6e93291dd9",
+  "research/cc14/vol/selection.json": "be7181f678bdaae63aed46d2f80a2ea001962e727c51b45b5efb361d581dca61",
+  "research/cc14/sell/SPEC.md": "45dfa6f1a26f1790efdb27d94aae64b264cdeb028a4d4a0afb76f84a68b339b0",
+  "research/cc14/sell/archive/2026-11-13/options/run_manifest.json": "589a1cc945284d1b8eb49e98097e577e0d29bd6395b1b02a01f8f2b4d41eda21",
+  "data/cc14/refresh/2026-11-13/prices_daily.csv": "c0c625aa859f4081919defb33f5954eaa36f5e3aa0dbe61d85ca09f00cd59844",
+  "data/cc14/refresh/2026-11-13/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55",
+  "data/cc14/refresh/2026-11-13/ticker_meta.csv": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c",
+  "data/cc14/refresh/2026-11-13/earnings_dates.csv": "825ac72edcd119f44582abf0610f80dda3db965984a7dd0c59e02d4df40aa345",
+  "data/cc14/raw/dolthub/volatility_history_FORM.csv": "fc39ed3eb60f1ac73a7ccc68bbf024709a1572593f58ee970ce23658d961a7e0",
+  "data/cc14/raw/dolthub/volatility_history_WDC.csv": "803d15c4be2bfe8bbaaddec24fab0e23edb18ad9732f598d0c6bd786d8d22985",
+  "data/cc14/raw/dolthub/volatility_history_ENTG.csv": "e8ebfe475139f8b5fc0ba9769d01f6cf4fb5077a2bd94015e3552135393c3b6c",
+  "data/options/iv_history/raw/dolthub/volatility_history_MRVL.csv": "5470c0706aa2217bf9e3ca15415f5be5a29d8b96904291316aa4061a4488ea5a",
+  "data/cc14/raw/dolthub/volatility_history_MXL.csv": "715e5e2b5d95bd8e0b7d7a36c06ea6f6febb64f10ac123885986f91dc9d4f927",
+  "data/options/iv_history/raw/dolthub/volatility_history_MU.csv": "cb937e2beba27e04de9b5dab0ac217d7236b83573efd710496ebc19bfe2c4a01",
+  "data/options/iv_history/raw/dolthub/volatility_history_INTC.csv": "545a2840c2ef173d8c5f6a72cef8964fa2e31e0afc28f6caf013f984f7cb5ef0",
+  "data/options/iv_history/raw/dolthub/volatility_history_LITE.csv": "ac03608b9589bdd9e37dba068642063f6b2a401b40731f13e251d792cc57ddcf",
+  "data/options/iv_history/raw/dolthub/volatility_history_NVDA.csv": "d5e1c5a0ae01ae15543342839f84645bdc890fef11c15853565e18e3af4ebbaf",
+  "data/options/iv_history/raw/dolthub/volatility_history_GOOGL.csv": "7cd5645bea3b366f06ca8ea00102f44b2cf2163091b18754fdccdc62f61189f3",
+  "data/options/iv_history/raw/dolthub/volatility_history_TSM.csv": "2cb6269e685796509e8c97b20ad8ae08ccb4754d17e08be3ad42e29c28bdcc48",
+  "data/options/iv_history/raw/dolthub/volatility_history_AMD.csv": "ac5ef898e8bfca2c59377b77e819e5dd325f5a6af9729cb60c55123e96e4bae6",
+  "data/options/iv_history/raw/dolthub/volatility_history_QCOM.csv": "74ad6be77c3316790a160a84c1cded6e5f5a056a1d8f046d68a537892dd99040",
+  "data/options/iv_history/raw/dolthub/volatility_history_TXN.csv": "c44a6d48448b5877c4a82a14c1c2fbbac88d1f62fd2542b7d6f3a15b642604ca",
+  "data/options/iv_history/raw/dolthub/volatility_history_AVGO.csv": "821293cf609b7247e16277ae7c61690c26ecddc15ab6a41f53350118f499edd4",
+  "data/options/iv_history/raw/dolthub/volatility_history_AMAT.csv": "c2a43382d0b2be8f77b53ca3780699c8ffc51dfd6d42ab0d92e32788d89f42ad",
+  "data/options/iv_history/raw/dolthub/volatility_history_LRCX.csv": "62c47fb34b108853e2dabbb3a124117ae7e4abdcf17b2543b794d9538866e22f",
+  "data/options/iv_history/raw/dolthub/volatility_history_KLAC.csv": "829112e535dc7bde8b8466f6475498211ea2cc7219d7fc45e7d8f0163318e21f",
+  "data/options/iv_history/raw/dolthub/volatility_history_ADI.csv": "ea7d8e6ddf5c398bc895baea2a16081e64f9cc5ad055a85fb623ac4d28c054be",
+  "data/options/iv_history/raw/dolthub/volatility_history_MCHP.csv": "fd9b2f942691304695d7c4e173f58016f26696f2bba66edcfed3e0f376df04d4",
+  "data/options/iv_history/raw/dolthub/volatility_history_ON.csv": "5cd600d9254bb7bb4f868795d8a314cffdba3c1628115f3b93b950ff85582155",
+  "data/options/iv_history/raw/dolthub/volatility_history_NXPI.csv": "6d35de60f9050cbe4cb3702978102c32abe97382e432ebc667443b06243328f3"
+ },
+ "code": {
+  "src/cc14/sell/options.py": "b8e754494cb4bba734bacfa224fcdc7826b78bf4d1f3f9f488af7991612a0836",
+  "src/cc14/sell/data.py": "5bf45fa21243a722692206047e4246716b70fd22b25906fad15197ce8049ced0",
+  "src/cc14/model/common.py": "b40dde7d34ff99bd3df9a0c8ccff76ea7706bb47ebcfe9ba99a037cb4ff18067",
+  "src/cc14/model/core.py": "035e7837461eff4c2ee23294bd55c6d4a9c9e47c18a2e1f568f2f4961cbec751",
+  "src/cc14/model/vol.py": "eb3c1489614ac160b46760db66e436757f5107e6088481218adbf841eacc54c5",
+  "src/cc14/model/jumps.py": "0afcbc55ff4c56677d67d6753df2c1dd0888c2dc86de4ed7acefad68eb6c4937"
+ },
+ "outputs": {
+  "research/cc14/sell/options/surface_BE.csv": "5fe74c2cc43a20202f7aa9bf250d7e80eb3e79cfb0c8a0f2880081ef3ee1dd51",
+  "research/cc14/sell/options/surface_TEM.csv": "9bb43a8c45ea484112bd93c4b7ddf121a76fe04198c9d5133c28ba1719212e65",
+  "research/cc14/sell/options/surface_AXTI.csv": "1dd8ec6962c763688926cadf8801f38c9f92e5a172022f2e2ec2063c0c775caa",
+  "research/cc14/sell/options/surface_FORM.csv": "96a81470b9002bc5f90a1946d61965fa75a8598ce695820b7874102b5e528e38",
+  "research/cc14/sell/options/surface_WDC.csv": "28cb83b5fefa5cd8bfb5c53a09c1a9f2c6db35b59f47688243bcc802a87cf070",
+  "research/cc14/sell/options/surface_ENTG.csv": "e5dba29f73ccbf3b609d3bff65ec53d9d7c9e620b730b60e8e250c091d26c815",
+  "research/cc14/sell/options/surface_MRVL.csv": "c1a50d8ea57ffcc1bd77e233ebabf7f51d55061563972a6056899ff038c19912",
+  "research/cc14/sell/options/surface_MXL.csv": "da6cb99c3256cc71e5e67bc2e30276e1cdbd7ea1b9db6145e7ae7b8565992781",
+  "research/cc14/sell/options/surface_MU.csv": "28e7cd8d448f841902d4197228f4902eaf762e7eafe4041177554358bde0e274",
+  "research/cc14/sell/options/surface_HBM.csv": "496c269e4fc05f59b5c2e004db277c3045688ba1b8126c8cad919dd6143f670b",
+  "research/cc14/sell/options/surface_INTC.csv": "0a707f4620de363b974c736462735a0eb9261748cdc88824edda3e115bbe0c33",
+  "research/cc14/sell/options/surface_NBIS.csv": "9e427c783f3e469cda32b5ef9f766605247cc4a8f48df8c792cfc98279394a98",
+  "research/cc14/sell/options/surface_LITE.csv": "ae736ef1d0647c747a67708e3db7a0754242298cc0327e18a820e08d1600c49f",
+  "research/cc14/sell/options/surface_CBRS.csv": "2c75916ca589f03466158876133e42aee7ca51151ffded740fc1ef9229d43049",
+  "research/cc14/sell/options/surface_TSM.csv": "296ea24657d18414029fa4114906c5f90a5a4bf3317e91712edc55ca3e5107a4",
+  "research/cc14/sell/options/surface_NVDA.csv": "73aa080718b23bb5f9bf0671d1bf73c1c6b0957d6a11666e0304e5e26038417f",
+  "research/cc14/sell/options/surface_GOOGL.csv": "43035d3d05050c0e75584757f33488547a3a0aaf7aa1eb970f177f5311c733c2",
+  "research/cc14/sell/options/surface_CRWV.csv": "9e9d75c0efaec3bf69ccd5203031ed0bbb53c53602c000b02d6debf2dd682fe8",
+  "research/cc14/sell/options/term_skew.csv": "eef34286aafa19073e1b1a51fd1c2036c4f2d598fbc3816e777bc86427c16d8d",
+  "research/cc14/sell/options/earnings_implied.csv": "67be92b859a7ee719f1ac18bd996725cbec9b02eacc4987ffec8f31a3a5ec5e0",
+  "research/cc14/sell/options/vol_forecast.csv": "efd2fd00ba1335617f7d0a0a024f1c649c08a5485bce4182d065600ea4c7235c",
+  "research/cc14/sell/options/liquidity.csv": "b589cae18d5c3cdae92975f1453c5fa202ef3e6fab4cea929f322a5f9ca9b7ac",
+  "research/cc14/sell/options/OPTIONS.md": "ea6738569b349e4ebdd712306211301f91d1b620233b866e0c083850406e464f"
+ },
+ "tickers": [
+  "BE",
+  "TEM",
+  "AXTI",
+  "FORM",
+  "WDC",
+  "ENTG",
+  "MRVL",
+  "MXL",
+  "MU",
+  "HBM",
+  "INTC",
+  "NBIS",
+  "LITE",
+  "CBRS",
+  "TSM",
+  "NVDA",
+  "GOOGL",
+  "CRWV"
+ ],
+ "per_name": {
+  "BE": {
+   "n_rows": 366,
+   "n_expiries": 8,
+   "n_iv_nan": 86,
+   "n_invalid_quote": 0
+  },
+  "TEM": {
+   "n_rows": 228,
+   "n_expiries": 8,
+   "n_iv_nan": 81,
+   "n_invalid_quote": 0
+  },
+  "AXTI": {
+   "n_rows": 330,
+   "n_expiries": 8,
+   "n_iv_nan": 182,
+   "n_invalid_quote": 4
+  },
+  "FORM": {
+   "n_rows": 49,
+   "n_expiries": 2,
+   "n_iv_nan": 27,
+   "n_invalid_quote": 0
+  },
+  "WDC": {
+   "n_rows": 451,
+   "n_expiries": 7,
+   "n_iv_nan": 248,
+   "n_invalid_quote": 4
+  },
+  "ENTG": {
+   "n_rows": 64,
+   "n_expiries": 3,
+   "n_iv_nan": 14,
+   "n_invalid_quote": 3
+  },
+  "MRVL": {
+   "n_rows": 382,
+   "n_expiries": 8,
+   "n_iv_nan": 109,
+   "n_invalid_quote": 0
+  },
+  "MXL": {
+   "n_rows": 68,
+   "n_expiries": 2,
+   "n_iv_nan": 41,
+   "n_invalid_quote": 0
+  },
+  "MU": {
+   "n_rows": 1534,
+   "n_expiries": 10,
+   "n_iv_nan": 297,
+   "n_invalid_quote": 3
+  },
+  "HBM": {
+   "n_rows": 14,
+   "n_expiries": 2,
+   "n_iv_nan": 9,
+   "n_invalid_quote": 0
+  },
+  "INTC": {
+   "n_rows": 442,
+   "n_expiries": 8,
+   "n_iv_nan": 214,
+   "n_invalid_quote": 1
+  },
+  "NBIS": {
+   "n_rows": 426,
+   "n_expiries": 8,
+   "n_iv_nan": 129,
+   "n_invalid_quote": 0
+  },
+  "LITE": {
+   "n_rows": 950,
+   "n_expiries": 8,
+   "n_iv_nan": 530,
+   "n_invalid_quote": 0
+  },
+  "CBRS": {
+   "n_rows": 242,
+   "n_expiries": 7,
+   "n_iv_nan": 84,
+   "n_invalid_quote": 0
+  },
+  "TSM": {
+   "n_rows": 410,
+   "n_expiries": 8,
+   "n_iv_nan": 124,
+   "n_invalid_quote": 0
+  },
+  "NVDA": {
+   "n_rows": 787,
+   "n_expiries": 10,
+   "n_iv_nan": 307,
+   "n_invalid_quote": 2
+  },
+  "GOOGL": {
+   "n_rows": 547,
+   "n_expiries": 10,
+   "n_iv_nan": 200,
+   "n_invalid_quote": 1
+  },
+  "CRWV": {
+   "n_rows": 430,
+   "n_expiries": 8,
+   "n_iv_nan": 162,
+   "n_invalid_quote": 0
+  }
+ },
+ "diagnostics": {
+  "repro_max_abs_diff_1113": 2.220446049250313e-16,
+  "current_vintage_backcast_max_abs_diff_1113": 0.0028157845705041318,
+  "prior_vintage_reproduction": {
+   "asof": "2026-11-13",
+   "input_dir": "data/cc14/refresh/2026-11-13",
+   "manifest": "research/cc14/sell/archive/2026-11-13/options/run_manifest.json",
+   "inputs": {
+    "data/cc14/refresh/2026-11-13/prices_daily.csv": "c0c625aa859f4081919defb33f5954eaa36f5e3aa0dbe61d85ca09f00cd59844",
+    "data/cc14/refresh/2026-11-13/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55",
+    "data/cc14/refresh/2026-11-13/ticker_meta.csv": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c",
+    "data/cc14/refresh/2026-11-13/earnings_dates.csv": "825ac72edcd119f44582abf0610f80dda3db965984a7dd0c59e02d4df40aa345"
+   },
+   "fit_dates": [
+    "2026-09-30",
+    "2026-10-30"
+   ]
+  },
+  "current_vintage_backcast": {
+   "asof": "2026-11-13",
+   "input_dir": "data/cc14/refresh/2026-11-20",
+   "fit_dates": [
+    "2026-09-30",
+    "2026-10-30"
+   ]
+  },
+  "f5_params": {
+   "2026-09-30_h21": {
+    "b_lv1": 0.08920004126785396,
+    "b_lv5": 0.19075907226382827,
+    "b_lv22": 0.3922898173520948,
+    "s2": 0.35861346933992994,
+    "smear": 1.236080435629995,
+    "n_rows": 55048.0,
+    "fe_median": -0.5369747226000863,
+    "fe_tau2": 0.05375696386680854,
+    "fe_k": 6.671014200661556
+   },
+   "2026-09-30_h42": {
+    "b_lv1": 0.07371851736717192,
+    "b_lv5": 0.18692669322431368,
+    "b_lv22": 0.29408543311208385,
+    "s2": 0.32416577731649104,
+    "smear": 1.222253653544063,
+    "n_rows": 54460.0,
+    "fe_median": -0.6721760180390843,
+    "fe_tau2": 0.09698712686866241,
+    "fe_k": 3.3423588035087213
+   },
+   "2026-10-30_h21": {
+    "b_lv1": 0.08868363767462581,
+    "b_lv5": 0.18846509462975283,
+    "b_lv22": 0.39693823581392074,
+    "s2": 0.35667848299013216,
+    "smear": 1.234415677635701,
+    "n_rows": 55664.0,
+    "fe_median": -0.5327576925104803,
+    "fe_tau2": 0.053114250433239744,
+    "fe_k": 6.715306722410547
+   },
+   "2026-10-30_h42": {
+    "b_lv1": 0.07421778057515967,
+    "b_lv5": 0.1859731375768495,
+    "b_lv22": 0.2905521432252735,
+    "s2": 0.32258544338051337,
+    "smear": 1.2208952528984753,
+    "n_rows": 55076.0,
+    "fe_median": -0.6830748533407709,
+    "fe_tau2": 0.09656091605351894,
+    "fe_k": 3.3407454751332333
+   }
+  }
+ },
+ "network": "无（只读本地文件）"
+}

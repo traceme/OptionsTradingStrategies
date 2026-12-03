@@ -1,0 +1,420 @@
+{
+  "asof": "2026-11-13",
+  "fetched_at_utc": "2026-11-13T23:27:10+00:00",
+  "fetched_at_et": "2026-11-13T18:27:10-05:00",
+  "source": "Cboe delayed quotes (cdn.cboe.com)",
+  "tickers": {
+    "BE": {
+      "status": "ok",
+      "rows": 2532,
+      "calls": 1266,
+      "roots_seen": {
+        "BE": 2532
+      },
+      "underlying_fields": {
+        "current_price": 187.13,
+        "close": 191.99,
+        "prev_day_close": 201.93,
+        "open": 200.28,
+        "high": 205.92,
+        "low": 183.89,
+        "iv30": 91.174,
+        "last_trade_time": "2026-11-13T15:59:59"
+      },
+      "expiries": 21,
+      "underlying_price": 191.99,
+      "quote_time": "2026-11-13 23:26:35"
+    },
+    "TEM": {
+      "status": "ok",
+      "rows": 1132,
+      "calls": 566,
+      "roots_seen": {
+        "TEM": 1132
+      },
+      "underlying_fields": {
+        "current_price": 70.5,
+        "close": 71.6,
+        "prev_day_close": 75.89,
+        "open": 75.8,
+        "high": 75.83,
+        "low": 68.48,
+        "iv30": 79.664,
+        "last_trade_time": "2026-11-13T15:59:59"
+      },
+      "expiries": 18,
+      "underlying_price": 71.6,
+      "quote_time": "2026-11-13 22:43:26"
+    },
+    "AXTI": {
+      "status": "ok",
+      "rows": 1484,
+      "calls": 742,
+      "roots_seen": {
+        "AXTI": 1484
+      },
+      "underlying_fields": {
+        "current_price": 41.04,
+        "close": 41.84,
+        "prev_day_close": 43.54,
+        "open": 43.385,
+        "high": 44.395,
+        "low": 38.9,
+        "iv30": 110.031,
+        "last_trade_time": "2026-11-13T15:59:59"
+      },
+      "expiries": 16,
+      "underlying_price": 41.84,
+      "quote_time": "2026-11-13 21:52:39"
+    },
+    "FORM": {
+      "status": "missing_current_quote",
+      "error": "ValueError(\"last_trade_time '2026-11-12T15:59:59' 不在 2026-11-13，close 字段不是 ASOF 收盘\")",
+      "executable": false,
+      "underlying_fields": {
+        "current_price": 93.8,
+        "close": 92.32,
+        "prev_day_close": 95.78,
+        "open": 90.75,
+        "high": 95.1965,
+        "low": 89.14,
+        "iv30": 79.11,
+        "last_trade_time": "2026-11-12T15:59:59"
+      },
+      "roots_seen": {
+        "FORM": 406
+      },
+      "unquoted_catalog": {
+        "source": "data/cc14/chains/2026-11-13/raw/FORM.json.gz",
+        "sha256": "a3db91adba37d4a108d656d1ddd0e6ec81c636be964cd56c1a33826d878e3662",
+        "source_session": "2026-11-12",
+        "reason": "前一交易日响应只用作合约目录，旧买卖价等行情全部清空；不供选约"
+      }
+    },
+    "WDC": {
+      "status": "ok",
+      "rows": 3436,
+      "calls": 1718,
+      "roots_seen": {
+        "WDC": 3436,
+        "WDC1": 106
+      },
+      "underlying_fields": {
+        "current_price": 294.0,
+        "close": 295.65,
+        "prev_day_close": 311.21,
+        "open": 304.81,
+        "high": 312.0,
+        "low": 286.5401,
+        "iv30": 74.582,
+        "last_trade_time": "2026-11-13T15:59:59"
+      },
+      "expiries": 18,
+      "underlying_price": 295.65,
+      "quote_time": "2026-11-13 21:26:58"
+    },
+    "ENTG": {
+      "status": "ok",
+      "rows": 710,
+      "calls": 355,
+      "roots_seen": {
+        "ENTG": 710
+      },
+      "underlying_fields": {
+        "current_price": 146.68,
+        "close": 147.41,
+        "prev_day_close": 153.21,
+        "open": 150.91,
+        "high": 153.4,
+        "low": 141.085,
+        "iv30": 72.363,
+        "last_trade_time": "2026-11-13T15:59:59"
+      },
+      "expiries": 9,
+      "underlying_price": 147.41,
+      "quote_time": "2026-11-13 21:15:42"
+    },
+    "MRVL": {
+      "status": "ok",
+      "rows": 2568,
+      "calls": 1284,
+      "roots_seen": {
+        "MRVL": 2568
+      },
+      "underlying_fields": {
+        "current_price": 153.33,
+        "close": 156.76,
+        "prev_day_close": 164.45,
+        "open": 161.6,
+        "high": 163.89,
+        "low": 149.17,
+        "iv30": 81.775,
+        "last_trade_time": "2026-11-13T15:59:59"
+      },
+      "expiries": 20,
+      "underlying_price": 156.76,
+      "quote_time": "2026-11-13 23:26:32"
+    },
+    "MXL": {
+      "status": "ok",
+      "rows": 626,
+      "calls": 313,
+      "roots_seen": {
+        "MXL": 626
+      },
+      "underlying_fields": {
+        "current_price": 54.51,
+        "close": 55.78,
+        "prev_day_close": 58.96,
+        "open": 57.65,
+        "high": 58.5,
+        "low": 51.65,
+        "iv30": 101.576,
+        "last_trade_time": "2026-11-13T15:59:59"
+      },
+      "expiries": 8,
+      "underlying_price": 55.78,
+      "quote_time": "2026-11-13 23:03:37"
+    },
+    "MU": {
+      "status": "ok",
+      "rows": 11846,
+      "calls": 5923,
+      "roots_seen": {
+        "MU": 11846
+      },
+      "underlying_fields": {
+        "current_price": 763.51,
+        "close": 778.31,
+        "prev_day_close": 798.44,
+        "open": 782.0,
+        "high": 796.18,
+        "low": 750.25,
+        "iv30": 68.059,
+        "last_trade_time": "2026-11-13T15:59:59"
+      },
+      "expiries": 26,
+      "underlying_price": 778.31,
+      "quote_time": "2026-11-13 23:26:31"
+    },
+    "HBM": {
+      "status": "missing_current_quote",
+      "error": "ValueError(\"last_trade_time '2026-11-12T15:59:59' 不在 2026-11-13，close 字段不是 ASOF 收盘\")",
+      "executable": false,
+      "underlying_fields": {
+        "current_price": 21.5,
+        "close": 21.62,
+        "prev_day_close": 21.94,
+        "open": 21.32,
+        "high": 22.145,
+        "low": 20.94,
+        "iv30": 60.795,
+        "last_trade_time": "2026-11-12T15:59:59"
+      },
+      "roots_seen": {
+        "HBM": 112
+      },
+      "unquoted_catalog": {
+        "source": "data/cc14/chains/2026-11-13/raw/HBM.json.gz",
+        "sha256": "0c325cb22e66f56e6142a9f01c47b186607b59e2d1799f9b44da76fc62fe8dd3",
+        "source_session": "2026-11-12",
+        "reason": "前一交易日响应只用作合约目录，旧买卖价等行情全部清空；不供选约"
+      }
+    },
+    "INTC": {
+      "status": "ok",
+      "rows": 2428,
+      "calls": 1214,
+      "roots_seen": {
+        "INTC": 2428
+      },
+      "underlying_fields": {
+        "current_price": 58.69,
+        "close": 59.66,
+        "prev_day_close": 61.2,
+        "open": 60.655,
+        "high": 61.3422,
+        "low": 57.0,
+        "iv30": 65.31,
+        "last_trade_time": "2026-11-13T15:59:59"
+      },
+      "expiries": 19,
+      "underlying_price": 59.66,
+      "quote_time": "2026-11-13 23:26:34"
+    },
+    "NBIS": {
+      "status": "ok",
+      "rows": 2480,
+      "calls": 1240,
+      "roots_seen": {
+        "NBIS": 2480
+      },
+      "underlying_fields": {
+        "current_price": 113.19,
+        "close": 115.88,
+        "prev_day_close": 128.64,
+        "open": 123.66,
+        "high": 123.97,
+        "low": 109.0,
+        "iv30": 99.843,
+        "last_trade_time": "2026-11-13T15:59:59"
+      },
+      "expiries": 22,
+      "underlying_price": 115.88,
+      "quote_time": "2026-11-13 23:26:35"
+    },
+    "LITE": {
+      "status": "ok",
+      "rows": 5864,
+      "calls": 2932,
+      "roots_seen": {
+        "LITE": 5864
+      },
+      "underlying_fields": {
+        "current_price": 591.7528,
+        "close": 596.62,
+        "prev_day_close": 624.65,
+        "open": 613.815,
+        "high": 623.9999,
+        "low": 569.0,
+        "iv30": 82.956,
+        "last_trade_time": "2026-11-13T15:59:59"
+      },
+      "expiries": 20,
+      "underlying_price": 596.62,
+      "quote_time": "2026-11-13 21:27:29"
+    },
+    "CBRS": {
+      "status": "ok",
+      "rows": 1810,
+      "calls": 905,
+      "roots_seen": {
+        "CBRS": 1810
+      },
+      "underlying_fields": {
+        "current_price": 106.56,
+        "close": 108.72,
+        "prev_day_close": 97.75,
+        "open": 108.91,
+        "high": 120.44,
+        "low": 101.18,
+        "iv30": 93.922,
+        "last_trade_time": "2026-11-13T16:00:00"
+      },
+      "expiries": 16,
+      "underlying_price": 108.72,
+      "quote_time": "2026-11-13 23:26:37"
+    },
+    "TSM": {
+      "status": "ok",
+      "rows": 2528,
+      "calls": 1264,
+      "roots_seen": {
+        "TSM": 2528
+      },
+      "underlying_fields": {
+        "current_price": 395.0,
+        "close": 398.73,
+        "prev_day_close": 405.49,
+        "open": 408.25,
+        "high": 408.085,
+        "low": 391.5,
+        "iv30": 40.585,
+        "last_trade_time": "2026-11-13T16:00:00"
+      },
+      "expiries": 19,
+      "underlying_price": 398.73,
+      "quote_time": "2026-11-13 23:26:29"
+    },
+    "NVDA": {
+      "status": "ok",
+      "rows": 4384,
+      "calls": 2192,
+      "roots_seen": {
+        "<unparsed>": 248,
+        "NVDA": 4384
+      },
+      "underlying_fields": {
+        "current_price": 161.0501,
+        "close": 162.85,
+        "prev_day_close": 166.19,
+        "open": 169.92,
+        "high": 170.0,
+        "low": 158.39,
+        "iv30": 59.138,
+        "last_trade_time": "2026-11-13T15:59:59"
+      },
+      "expiries": 25,
+      "underlying_price": 162.85,
+      "quote_time": "2026-11-13 23:26:33"
+    },
+    "GOOGL": {
+      "status": "ok",
+      "rows": 4866,
+      "calls": 2433,
+      "roots_seen": {
+        "GOOGL": 4866
+      },
+      "underlying_fields": {
+        "current_price": 294.0,
+        "close": 295.77,
+        "prev_day_close": 298.7,
+        "open": 303.0,
+        "high": 304.9699,
+        "low": 293.44,
+        "iv30": 32.337,
+        "last_trade_time": "2026-11-13T15:59:59"
+      },
+      "expiries": 24,
+      "underlying_price": 295.77,
+      "quote_time": "2026-11-13 23:26:31"
+    },
+    "CRWV": {
+      "status": "ok",
+      "rows": 2326,
+      "calls": 1163,
+      "roots_seen": {
+        "CRWV": 2326
+      },
+      "underlying_fields": {
+        "current_price": 51.9359,
+        "close": 53.13,
+        "prev_day_close": 56.6,
+        "open": 56.03,
+        "high": 56.36,
+        "low": 49.24,
+        "iv30": 96.012,
+        "last_trade_time": "2026-11-13T15:59:59"
+      },
+      "expiries": 20,
+      "underlying_price": 53.13,
+      "quote_time": "2026-11-13 23:26:35"
+    }
+  },
+  "later_batches": [
+    {
+      "retrieved_at_utc": "2026-11-13T23:42:31.333300+00:00",
+      "tickers": [
+        "FORM",
+        "HBM"
+      ],
+      "failed": [
+        "FORM",
+        "HBM"
+      ],
+      "archive": "data/cc14/chains/2026-11-13/retries/20261113T234227941762Z"
+    },
+    {
+      "retrieved_at_utc": "2026-11-13T23:53:12.227016+00:00",
+      "tickers": [
+        "FORM",
+        "HBM"
+      ],
+      "failed": [
+        "FORM",
+        "HBM"
+      ],
+      "archive": "data/cc14/chains/2026-11-13/retries/20261113T235309086493Z"
+    }
+  ]
+}

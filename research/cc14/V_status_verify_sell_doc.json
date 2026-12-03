@@ -1,0 +1,129 @@
+{
+ "status": "passed",
+ "script": "src/cc14/sell/verify_sell_doc.py",
+ "spec": "research/cc14/sell/SPEC.md v0.3 §4",
+ "doc": "research/CC14_SELL_PLAN.md",
+ "doc_sha256": "0300c85bdcdd7bbde852bf369090a45fa484dd7c847ea0474d134f1ae4e30e59",
+ "registry": "research/cc14/sell/doc_numbers.md",
+ "registry_sha256": "1aa7ee3f8d060f1b7f4b217154e4bd1aff8aa9fd7360531db99497a12fa9f2b8",
+ "sources_sha256": {
+  "CLAUDE.md": "882441bbba75337995117e27e19a5493caaf0b74eb357788b163c087c35b872d",
+  "data/cc14/refresh/2026-11-27/event_calendar.csv": "417e4eb5f6fb018ee93f7b7baf7776c314e00d0e907aa86aebf66e0e40e5c6e1",
+  "data/cc14/refresh/2026-11-27/positions.csv": "63c1d470ee035db61d8ac802c8b60655a0af79f2cd39e430338f4b8100a9c84a",
+  "data/cc14/refresh/2026-11-27/prices_daily.csv": "2df9653dd8d5ccdc339c5963158171b435e984eada429b023eadd99310d42ce2",
+  "data/cc14/refresh/2026-11-27/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55",
+  "data/cc14/valuation/snapshot.csv": "82bf9c51aef46986b2b021b6b273bd52a398d8c3ceba2c3ea080fd9b00616fe1",
+  "research/STRATEGY_CC14.md": "ef9e63da1c0c59d7c1f11a058697e676556e3c94352c88243a9e5e373b884064",
+  "research/cc14/facts/gates.csv": "7d135cd48b2a41b969915b66129cf445f15e265c9a7334f966e88ebf8e221f1d",
+  "research/cc14/screen/gates.csv": "99b14b1dfad15164577cf64084eff8a3e4a9513ed125a0d1d679fa6c27c65252",
+  "research/cc14/sell/SPEC.md": "45dfa6f1a26f1790efdb27d94aae64b264cdeb028a4d4a0afb76f84a68b339b0",
+  "research/cc14/sell/data/REFRESH.md": "911614b5328c0d17c0c17eb028fb92af7d9dfda937d733957cb2c329adb3afc5",
+  "research/cc14/sell/data/chain_qc.csv": "04d138f6ecc574b7a3e682a9d5c7983df86f03199066d85c61561bd888d067af",
+  "research/cc14/sell/data/changes_since_1120.csv": "510ccebe7cef74401c185460cfd2bb716c70c3b9f3f8e8fb5a03d6783963acf3",
+  "research/cc14/sell/data/events_since_1120.csv": "73a0a9a8de64448446d6863d26889a1c7dcf4fd2412c01d7be47c3c976ed6aa9",
+  "research/cc14/sell/data/next_earnings.csv": "337a5161db87f71af7b4e75db379bb606ffb61ffca24a9b3f551b1cef546d34d",
+  "research/cc14/sell/data/run_manifest.json": "33f8bd877330f4ebee764f5eda199103cac9229ae8bd0ca416b37309fb606583",
+  "research/cc14/sell/data/scheduled_company_events.csv": "4dc7cddb1b4ad6758114e41366634fdbeb34426d5643292f98bd39b7c60aa246",
+  "research/cc14/sell/fund/run_manifest.json": "f9b2117a3781130f4faebf89b76bbc8d7d9000a70d4e01c96f65f1357cf6e8e3",
+  "research/cc14/sell/options/OPTIONS.md": "6b6d8c72c05ae354bd8b540af741e14359271f1a3a54b8a990590b6c82ef5438",
+  "research/cc14/sell/options/run_manifest.json": "1d62dfad83a42be2db4cd3f92dfa333c63ac1dcf35ce63f63c43ba34ffc00fae",
+  "research/cc14/sell/options/surface_BE.csv": "78e1cd56f0345bc62a905eb63f020c53ecf8de041bcc6c95ee7c15aaf12b274e",
+  "research/cc14/sell/options/surface_INTC.csv": "553038f8e0c4d23aa7df3486609977296afe26a212293d35d91532cef8b42149",
+  "research/cc14/sell/options/surface_MRVL.csv": "fd9e945154c0926d8da0396f4133a9650dc2cb4edfe68492b9b6e9ade3add828",
+  "research/cc14/sell/options/vol_forecast.csv": "0a2566b46a73e5baf955a980f022174ad1fef2edeaf4695a28a6c144b456cb1c",
+  "research/cc14/sell/plan/PLAN.md": "5433036e351cbffb926751e8457e92da4bb83503d456367429c2ae0bcafc3da3",
+  "research/cc14/sell/plan/gates.csv": "04dbc3af5ec12af828220c91fb8fb56592bd0d56b12835d72dc29a1c6e012cc5",
+  "research/cc14/sell/plan/management.csv": "e4d065dae990fd91835e44cdca4a4017b42af5732e8e2c740f4a52694721f613",
+  "research/cc14/sell/plan/price_table.csv": "72f3d3b96c27ff4932109b5ccf9db9d752c751ee116ba348453fe9380808425b",
+  "research/cc14/sell/plan/principles.csv": "7502e0e17b669bcffce67e0eeb95a48502c0a9ce8b2105db3a722113cbf9487a",
+  "research/cc14/sell/plan/recheck_conditional.csv": "eadc0d1a165d415a7595fc3b045fc569527cc3f7688e63675aac17ff790ed324",
+  "research/cc14/sell/plan/recheck_rules.csv": "d54c5db513d6458967fac6b45648e69baaee87a63ed391428faa65a890b2f6b0",
+  "research/cc14/sell/plan/recommendations.csv": "367f2bee7923d11d7b87223ab12030642dcf3cf22f1fc4dae2f45132b4b1428c",
+  "research/cc14/sell/plan/reprice_examples.csv": "1920301cfc52d7e875a20aaa797172da2426d8615f33a9415b9dcd772840c9a7",
+  "research/cc14/sell/plan/rerun_triggers.csv": "67b483c4b06666ef533af3143c59005811d69d3fce7bacef2c66d4d8484d35f3",
+  "research/cc14/sell/plan/run_manifest.json": "330f7a7ded33e0414984535f4ba90c215d0694bf7dc2885fcd21e53c486d1d77",
+  "research/cc14/sell/plan/schedule.csv": "8c5342d2168fed374944b2135d098d0bdb9d7ced56265bc98f23f892d1468d6c",
+  "research/cc14/sell/plan/stress.csv": "0c5b68c4cf54e62dc4271e93f04e4a102185b852476f65a038a7e6472907bfdc",
+  "research/cc14/sell/recheck/RECHECK.md": "e23c98fdf8bcf5578ce03356b76a6442f9b44e6e9abf008ab5a76454dbcb19b3",
+  "research/cc14/sell/recheck/method/fair_value_families.csv": "8db148fadc270eeb41d929b600df601acd26d73bd831fd08c0fa55ffe940440b",
+  "research/cc14/sell/recheck/method/fair_values.csv": "a355e2da546f617660e3a34eadcf7694451580ecf9113a4e0f9fe3ea89ede5af",
+  "research/cc14/sell/recheck/method/user_band_mix.csv": "bd9ccafd494d28b860fd89b2f876e0584d8a34f3ad3e433c0340fb5420017cc2",
+  "research/cc14/sell/recheck/method/variants_verdicts.csv": "d0fe43b93f174cf5a796775cf5ae82753f69e107e5a931920239234c92735c74",
+  "research/cc14/sell/recheck/recheck.csv": "471ee0dd9e0295ab5c7cab3326c4e0ae400f6380fa1a197580d1c744f2c28db6",
+  "research/cc14/sell/recheck/recheck_v4_flips.csv": "4dc7c8b539082162f2ee42cb8026864df85afd3b8711ba250503a141a7430eb6",
+  "research/cc14/sell/special/2026-11-27/crwv_main.csv": "8828d1f9b4c2f7444f7f8d6a0522571b6b7fef2ac64dfe98b7939892a29d1893",
+  "research/cc14/sell/special/2026-11-27/nbis_scenarios.csv": "3f1b97f459009da83d902946935d1e31e31798949a3fd6699c454b881c8a84bf",
+  "research/cc14/sell/special/2026-11-27/summary.csv": "a37f6b953922918cf48eca37daf468fb4e1b823dcda33617127be56c249a37fe",
+  "research/cc14/sell/user_band/run_manifest.json": "7752511052680bb386916e3853d2ed53ca71fee817c7148905f7f1438383c4c6",
+  "research/cc14/sell/user_band/user_band.csv": "4db74693c6b32b173d3a0f710b2742d54a06ef0ccaac89001478d8626bbaa6c0",
+  "research/cc14/sell/valuation/VALUATION.md": "f13f22121221a4afa395ca943c2a02997401d918ef97a82e6efdda34772f0997",
+  "research/cc14/sell/valuation/composite.csv": "98b9d2596e0661d6fcdb74dda2bba0b843a8069f5327a96f3df7b2fc0748a29e",
+  "research/cc14/sell/valuation/lenses.csv": "c8e9a4b1b2e9d0ecad2fc05bb8db6ff9018bef716822cc02a477296fa026dee9",
+  "research/cc14/sell/valuation/peer_regression.csv": "5426ec39e171bc33c78e22fc9b91451f3177f909ee839bcd3dbafb1d40b3c32d",
+  "research/cc14/sell/valuation/peer_regression_coef.csv": "89c48c0fc2b6f56dc3a87db69b8f77d23b4883b3cdaf66f54d9501bf12ab4736",
+  "research/cc14/sell/valuation/reverse_dcf.csv": "efa908944e008f37d2cb317723b8e6f55e40160c325bea33e7793980717f19d8",
+  "research/cc14/sell/valuation/run_manifest.json": "6f7e95e18bae1d1b06576b7655485fe82f3d62d8f966e7538e4fb32238d6ebeb",
+  "research/cc14/sell/valuation/v1_history.csv": "b89523ac7f3727ca611408cf33b163eeee9c58c357d9a74871951a579cf6bb15",
+  "research/cc14/sell/valuation/v3_vs_other_session.csv": "94019eba7e8831a533312ad33b3a8c67ef3113d5dd7e072638abe028e6015ecd"
+ },
+ "n_registry_rows": 5316,
+ "n_tables": 27,
+ "n_checks": 16912,
+ "checks": [
+  {
+   "name": "来源复核",
+   "n": 5316,
+   "failed": 0
+  },
+  {
+   "name": "独立重算",
+   "n": 1240,
+   "failed": 0
+  },
+  {
+   "name": "位置查找：表格",
+   "n": 3574,
+   "failed": 0
+  },
+  {
+   "name": "位置查找：章节",
+   "n": 1934,
+   "failed": 0
+  },
+  {
+   "name": "未登记数字",
+   "n": 2733,
+   "failed": 0
+  },
+  {
+   "name": "结构",
+   "n": 11,
+   "failed": 0
+  },
+  {
+   "name": "反引号路径",
+   "n": 65,
+   "failed": 0
+  },
+  {
+   "name": "覆盖",
+   "n": 25,
+   "failed": 0
+  },
+  {
+   "name": "名单一致",
+   "n": 64,
+   "failed": 0
+  },
+  {
+   "name": "上游一致",
+   "n": 1950,
+   "failed": 0
+  }
+ ],
+ "n_failures": 0,
+ "failures": [],
+ "notes": [],
+ "caveat": "只证明文档中的数字与登记来源（CSV、JSON、原文）现场重算一致、没有未登记的数字、路径存在、覆盖全部 18 只、名单与上游输出一致；不证明上游数据或结论正确，也不预测未来收益。",
+ "generated_at": "2026-11-28T00:43:48+00:00"
+}

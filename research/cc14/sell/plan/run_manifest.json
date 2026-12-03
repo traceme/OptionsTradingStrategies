@@ -1,0 +1,895 @@
+{
+ "schema": "cc14-sell-plan-manifest/1",
+ "spec": {
+  "path": "research/cc14/sell/SPEC.md",
+  "sha256": "45dfa6f1a26f1790efdb27d94aae64b264cdeb028a4d4a0afb76f84a68b339b0",
+  "section": "§3.2–§3.3"
+ },
+ "run_at_utc": "2026-11-28T00:22:51+00:00",
+ "finished_at_utc": "2026-11-28T00:22:52+00:00",
+ "python": "3.12.0",
+ "numpy": "2.4.2",
+ "pandas": "2.3.3",
+ "command": "python3 -W ignore src/cc14/sell/plan.py",
+ "params": {
+  "asof": "2026-11-27",
+  "window": [
+   25,
+   70
+  ],
+  "tiers": [
+   {
+    "name": "近档",
+    "target": 0.3,
+    "lo": 0.25,
+    "hi": 0.35,
+    "closed_lo": false
+   },
+   {
+    "name": "中档",
+    "target": 0.2,
+    "lo": 0.15,
+    "hi": 0.25,
+    "closed_lo": false
+   },
+   {
+    "name": "远档",
+    "target": 0.1,
+    "lo": 0.05,
+    "hi": 0.15,
+    "closed_lo": true
+   }
+  ],
+  "cap_frac": 0.25,
+  "spread_max_cand": 0.5,
+  "spread_tight": 0.15,
+  "oi_tie_frac": 0.5,
+  "max_leg_share": 0.6,
+  "batch": [
+   10,
+   0.5
+  ],
+  "recycle": [
+   0.2,
+   10
+  ],
+  "shocks": [
+   -0.04,
+   -0.02,
+   0.0,
+   0.02,
+   0.04
+  ],
+  "n_days": 5,
+  "price_table_ext": {
+   "step": 0.02,
+   "top": 0.15,
+   "floor": -0.2,
+   "from": "max(估值停止价, 0.80 × 现价)；停止价在范围内才列停止格，低于下端用 --reprice"
+  },
+  "iv_tol_buf_vp": 5.0,
+  "floor_rule": "底价按实时现价：价格表夹住实时现价的两格取较高者或 --reprice；最低价 = max(实时 bid, 该底价)；IV 下降容忍度在 11-27 与顺延截止日全格 ≥ iv_tol_buf_vp（price_exempt）且停止价不随每天变的输入移动（stop_moves 为否；用户口径下恒为否）的腿，在价格表范围内免跑 --reprice；现价低于表的下端或分析师目标价有变时用 --reprice（加 --pt、--ptmed）",
+  "order_step_rule": "档距 = max(1 个价位, (mid − 底价)/4) 向上取整到起点所在价位档最小变动价位的整数倍；每个降价后的价格按其自身价位向上取整",
+  "schedule_rule": "逐腿：自己累计到下限后的次一交易日起到上限；DAY 单未成交部分顺延；底价高于 ask 的腿为有条件单，可成交覆盖记 0",
+  "valuation_stop_rule": "用户 ±10% 口径（CLAUDE.md 登记表 2026-10-04）：停止价 = user_band.csv 的合理中点 × (1 + 0.1) 以下的最高一分（rc_stop_at，与 band_stop_px 逐名核对）",
+  "spec_stop_rule_reference": "参考：V1–V5 全部逐价重算（口径同 valuation.py），0.01 美元网格二分；INTC、AXTI 的 1.4 × 200 日均线滚动规则（v5_rolling_stop.csv）不再决定停止价",
+  "stress": {
+   "d11_bp": 25.0,
+   "fund_13f_total": 1630355272.0,
+   "q": 0.995,
+   "r_own_start": "2018-01-01",
+   "p_used": "挂单最低价",
+   "layers": "positions.csv tier_prelim（18 只）；对照：cc14 十四只"
+  },
+  "step_minutes": 30,
+  "window_et": [
+   "10:00",
+   "15:45"
+  ],
+  "block_event_types": [
+   "investor_day",
+   "lockup_release"
+  ],
+  "fee": 0.01,
+  "r": 0.042329379100703356,
+  "cover_band": [
+   0.2,
+   0.3
+  ],
+  "contract_rounding": "下限 ⌈20%·股数 ÷ 100⌉，上限 ⌊30%·股数 ÷ 100⌋",
+  "expiry_crossing_rule": "主选跨财报且窗口内有不跨财报的候选到期时，按同规则在不跨财报的到期上另选；下限张数无容量缺口且按张数加权的相对公允不低于主选时改用"
+ },
+ "sell_list": [
+  "BE",
+  "MRVL",
+  "INTC"
+ ],
+ "no_sell": {
+  "TEM": "verdict",
+  "AXTI": "verdict",
+  "FORM": "verdict",
+  "WDC": "verdict",
+  "ENTG": "verdict",
+  "MXL": "verdict",
+  "MU": "verdict",
+  "HBM": "verdict",
+  "NBIS": "verdict",
+  "LITE": "verdict",
+  "CBRS": "verdict",
+  "TSM": "verdict",
+  "NVDA": "verdict",
+  "GOOGL": "verdict",
+  "CRWV": "verdict"
+ },
+ "sell_src": {
+  "BE": "用户口径偏贵",
+  "MRVL": "用户口径偏贵",
+  "INTC": "用户口径偏贵"
+ },
+ "sell_with_legs": [
+  "BE",
+  "MRVL",
+  "INTC"
+ ],
+ "execution_gates": {
+  "TEM": {
+   "ticker": "TEM",
+   "block_new_calls": true,
+   "vote_date": "2026-11-30",
+   "expected_close_start": "2026-12-01",
+   "expected_close_end": "2026-12-03",
+   "reason": "现金/股票对价、融资利息和奖励转换的交割桥尚未完整计价；跨表决/交割的合约须拦截，不能仅加一句提示后继续卖。"
+  }
+ },
+ "deferred_open": {},
+ "deferred_rule": "规则 13：卖出名字在 11-27 窗口内的每个到期都被到期前（含）的已排定未计价公司活动挡住，且活动后第一个交易日晚于该到期的顺延截止日 → 推迟开仓，不给 11-27 窗口的腿；参考腿按规则 12 的推算从可开仓日起选，写入 recheck_conditional.csv（status 推迟开仓参考）",
+ "recheck": {
+  "file": "research/cc14/sell/recheck/recheck.csv",
+  "band": 0.1,
+  "families": [
+   "fam_peer_fair",
+   "fam_analyst_fair",
+   "fam_mktdcf_fair",
+   "fam_hist_fair"
+  ],
+  "rc_sell": [],
+  "rule": "复核判为偏贵、13F 股数 > 0、本项综合不是偏贵的名字加入卖出名单；锚 = 复核 fair_high；停止价与所有卖出名字一样按用户 ±10% 口径（中点 = 复核主口径，--pt、--ptmed 只改分析师家族）",
+  "conditional": "复核结论不是偏贵、有持股、本期不卖的名字（recheck_conditional.csv，status 条件方案）：已排定活动之后第一个交易日起，按 11-27 曲面（收盘价不变；IV = iv_ex_trd 按可开仓日起的交易日数折成总方差，跨估计财报时加 σ_E²；远期扣除期间已知除息）重算 delta 与 mid，bid = mid − 11-27 半个价差；同一选约规则，锚 = 复核 fair_high；停止价 = recheck_grid.csv 只改一处、判高估的读法的中点 × (1 + band) 以下的最高一分。推迟开仓的名字（status 推迟开仓参考）用同一推算，锚 = 卖出用的合理价上沿，stop_main = 估值停止价",
+  "rules_recommended": [
+   "v1_avg",
+   "v2_group_median",
+   "v2_group_reg",
+   "v1_avg+v2_group_median",
+   "v1_avg+v2_group_reg",
+   "band_fam3"
+  ]
+ },
+ "valuation_stops": {
+  "BE": {
+   "lens_S": [
+    "偏贵"
+   ],
+   "fair_mid": 66.5958183075,
+   "stop_px": 73.25,
+   "stop_vs_S": -0.550668629615998,
+   "stop_lens": "用户 ±10% 口径",
+   "flips": {
+    "用户 ±10% 口径": 73.25
+   },
+   "changes": "用户 ±10% 口径 偏贵→合理"
+  },
+  "MRVL": {
+   "lens_S": [
+    "偏贵"
+   ],
+   "fair_mid": 104.427716635,
+   "stop_px": 114.86999999999999,
+   "stop_vs_S": -0.18265262558702156,
+   "stop_lens": "用户 ±10% 口径",
+   "flips": {
+    "用户 ±10% 口径": 114.86999999999999
+   },
+   "changes": "用户 ±10% 口径 偏贵→合理"
+  },
+  "INTC": {
+   "lens_S": [
+    "偏贵"
+   ],
+   "fair_mid": 43.17574441000001,
+   "stop_px": 47.49,
+   "stop_vs_S": -0.17264808362369333,
+   "stop_lens": "用户 ±10% 口径",
+   "flips": {
+    "用户 ±10% 口径": 47.49
+   },
+   "changes": "用户 ±10% 口径 偏贵→合理"
+  }
+ },
+ "user_band": {
+  "file": "research/cc14/sell/user_band/user_band.csv",
+  "band": 0.1,
+  "decision": "CLAUDE.md 登记表 2026-10-04：停卖与是否偏贵一律按 ±10% 口径",
+  "band_sell_names": [
+   "BE",
+   "MRVL",
+   "INTC"
+  ],
+  "sell_list_check": "卖出名单（含推迟开仓）= user_band.csv 偏贵且 13F 股数 > 0 的名字",
+  "fair_mid": {
+   "BE": 66.5958183075,
+   "MRVL": 104.427716635,
+   "INTC": 43.17574441
+  },
+  "band_stop_px": {
+   "BE": 73.25,
+   "MRVL": 114.87,
+   "INTC": 47.49
+  },
+  "pt_override": "--pt 替换平均目标价（F4，ENTG、FORM 为 recheck.csv 的 pt_mean），--ptmed 替换目标价中位数（F5），分析师家族 = 两者中位数"
+ },
+ "spec_reference": {
+  "stops": {
+   "BE": {
+    "verdict_S": "合理",
+    "stop_px": NaN,
+    "stop_vs_S": NaN,
+    "stop_lens": ""
+   },
+   "MRVL": {
+    "verdict_S": "合理",
+    "stop_px": NaN,
+    "stop_vs_S": NaN,
+    "stop_lens": ""
+   },
+   "INTC": {
+    "verdict_S": "合理",
+    "stop_px": NaN,
+    "stop_vs_S": NaN,
+    "stop_lens": ""
+   }
+  },
+  "off_dates": {
+   "BE": {
+    "date": "2026-11-27",
+    "verdict": "合理",
+    "note": "11-27 收盘价下规格综合已是合理（参考，不决定停卖）"
+   },
+   "MRVL": {
+    "date": "2026-11-27",
+    "verdict": "合理",
+    "note": "11-27 收盘价下规格综合已是合理（参考，不决定停卖）"
+   },
+   "INTC": {
+    "date": "2026-11-27",
+    "verdict": "合理",
+    "note": "11-27 收盘价下规格综合已是合理（参考，不决定停卖）"
+   }
+  },
+  "off_scan_sessions": 63,
+  "note": "规格综合与 1.4 × 200 日均线规则只作参考，不决定停卖与是否偏贵"
+ },
+ "user_scenario_anchor": {
+  "rule": "用户口径合理价区间上沿上界（09-25 价）：用户 09-28 口径合理区间 [0.85F, 1.15F]，高估 ⇒ 1.15F < 09-25 价；锚取上沿 1.15F 的上界",
+  "sensitivity_anchor_F": {
+   "NBIS": {
+    "anchor_P": 237.330002,
+    "anchor_F": 206.37,
+    "contracts_P": "无合格合约",
+    "n20_P": "0",
+    "n30_P": "0",
+    "choice_P": "主选",
+    "contracts_F": "无合格合约",
+    "n20_F": "0",
+    "n30_F": "0",
+    "choice_F": "主选",
+    "same": true
+   },
+   "LITE": {
+    "anchor_P": 941.650024,
+    "anchor_F": 818.83,
+    "contracts_P": "无合格合约",
+    "n20_P": "0",
+    "n30_P": "0",
+    "choice_P": "主选",
+    "contracts_F": "LITE 2027-01-15 C850",
+    "n20_F": "35",
+    "n30_F": "52",
+    "choice_F": "主选",
+    "same": false
+   },
+   "CBRS": {
+    "anchor_P": 206.75,
+    "anchor_F": 179.78,
+    "contracts_P": "无合格合约",
+    "n20_P": "0",
+    "n30_P": "0",
+    "choice_P": "主选",
+    "contracts_F": "无合格合约",
+    "n20_F": "0",
+    "n30_F": "0",
+    "choice_F": "主选",
+    "same": true
+   }
+  }
+ },
+ "expiry_review": {
+  "BE": {
+   "ticker": "BE",
+   "scenario": "本项估值（采用）",
+   "expiries": {
+    "all": {
+     "2026-12-24": false,
+     "2026-12-31": false,
+     "2027-01-15": false
+    },
+    "cand": {
+     "2026-12-24": {
+      "cross": false,
+      "n": 7,
+      "oi": 661.0,
+      "max_oi": 196.0,
+      "monthly": false,
+      "dte": 27
+     },
+     "2026-12-31": {
+      "cross": false,
+      "n": 8,
+      "oi": 818.0,
+      "max_oi": 399.0,
+      "monthly": false,
+      "dte": 34
+     },
+     "2027-01-15": {
+      "cross": false,
+      "n": 7,
+      "oi": 17973.0,
+      "max_oi": 4022.0,
+      "monthly": true,
+      "dte": 49
+     }
+    },
+    "nocross_all": [
+     "2026-12-24",
+     "2026-12-31",
+     "2027-01-15"
+    ],
+    "nocross_cand": [
+     "2026-12-24",
+     "2026-12-31",
+     "2027-01-15"
+    ]
+   },
+   "cover": {
+    "n_lo": 6,
+    "n_hi": 8,
+    "fits": true,
+    "cov_lo": 0.21428571428571427,
+    "cov_hi": 0.2857142857142857
+   },
+   "main": {
+    "n_legs": 3,
+    "expiries": [
+     "2027-01-15"
+    ],
+    "dte": [
+     49,
+     49,
+     49
+    ],
+    "contracts": [
+     "BE 2027-01-15 C210",
+     "BE 2027-01-15 C220",
+     "BE 2027-01-15 C280"
+    ],
+    "cross": false,
+    "cap_total": 1856,
+    "oi_total": 7429.0,
+    "gap20": 0,
+    "gap30": 0,
+    "rich_w": -48.21956269358639,
+    "ann_bid_w": 0.22877289233246026,
+    "eff_vs_hi": [
+     1.0012407277049693,
+     1.0716227838219985,
+     1.533311365772072
+    ],
+    "spread": [
+     0.0126582278481013,
+     0.0661157024793389,
+     0.1209964412811387
+    ],
+    "fill": [
+     "底价高于 ask，按 11-27 收盘报价不会成交",
+     "底价高于 ask，按 11-27 收盘报价不会成交",
+     "底价高于 ask，按 11-27 收盘报价不会成交"
+    ],
+    "jump_vs_S": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "jump_usd": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "choice": "主选",
+   "alt": null,
+   "tiers": [
+    {
+     "ticker": "BE",
+     "tier": "近档",
+     "delta_lo": 0.25,
+     "delta_hi": 0.35,
+     "n_window": 7,
+     "n_cand": 4,
+     "n_cap": 4,
+     "expiry_choice": "主选",
+     "contract": "BE 2027-01-15 C210",
+     "contracts_20": 2,
+     "contracts_30": 3,
+     "reason": ""
+    },
+    {
+     "ticker": "BE",
+     "tier": "中档",
+     "delta_lo": 0.15,
+     "delta_hi": 0.25,
+     "n_window": 11,
+     "n_cand": 8,
+     "n_cap": 8,
+     "expiry_choice": "主选",
+     "contract": "BE 2027-01-15 C220",
+     "contracts_20": 2,
+     "contracts_30": 3,
+     "reason": ""
+    },
+    {
+     "ticker": "BE",
+     "tier": "远档",
+     "delta_lo": 0.05,
+     "delta_hi": 0.15,
+     "n_window": 30,
+     "n_cand": 10,
+     "n_cap": 10,
+     "expiry_choice": "主选",
+     "contract": "BE 2027-01-15 C280",
+     "contracts_20": 2,
+     "contracts_30": 2,
+     "reason": ""
+    }
+   ]
+  },
+  "MRVL": {
+   "ticker": "MRVL",
+   "scenario": "本项估值（采用）",
+   "expiries": {
+    "all": {
+     "2026-12-24": true,
+     "2026-12-31": true,
+     "2027-01-15": true
+    },
+    "cand": {
+     "2026-12-24": {
+      "cross": true,
+      "n": 5,
+      "oi": 1357.0,
+      "max_oi": 458.0,
+      "monthly": false,
+      "dte": 27
+     },
+     "2026-12-31": {
+      "cross": true,
+      "n": 6,
+      "oi": 838.0,
+      "max_oi": 389.0,
+      "monthly": false,
+      "dte": 34
+     },
+     "2027-01-15": {
+      "cross": true,
+      "n": 7,
+      "oi": 40657.0,
+      "max_oi": 19672.0,
+      "monthly": true,
+      "dte": 49
+     }
+    },
+    "nocross_all": [],
+    "nocross_cand": []
+   },
+   "cover": {
+    "n_lo": 90,
+    "n_hi": 133,
+    "fits": true,
+    "cov_lo": 0.20215179353563487,
+    "cov_hi": 0.29873542822488264
+   },
+   "main": {
+    "n_legs": 3,
+    "expiries": [
+     "2027-01-15"
+    ],
+    "dte": [
+     49,
+     49,
+     49
+    ],
+    "contracts": [
+     "MRVL 2027-01-15 C170",
+     "MRVL 2027-01-15 C180",
+     "MRVL 2027-01-15 C220"
+    ],
+    "cross": true,
+    "cap_total": 6361,
+    "oi_total": 25446.0,
+    "gap20": 0,
+    "gap30": 0,
+    "rich_w": -34.13803624825859,
+    "ann_bid_w": 0.23321126964964078,
+    "eff_vs_hi": [
+     0.8429342689501822,
+     0.9206909476949294,
+     1.2670616075578955
+    ],
+    "spread": [
+     0.0484429065743945,
+     0.0396039603960396,
+     0.1467181467181466
+    ],
+    "fill": [
+     "底价高于 ask，按 11-27 收盘报价不会成交",
+     "底价高于 ask，按 11-27 收盘报价不会成交",
+     "底价高于 ask，按 11-27 收盘报价不会成交"
+    ],
+    "jump_vs_S": [
+     0.0013343737757386782,
+     0.0012682172729308017,
+     0.0009010775777150238
+    ],
+    "jump_usd": [
+     0.1875328811016974,
+     0.17823524666017398,
+     0.1266374364645264
+    ]
+   },
+   "choice": "主选",
+   "alt": null,
+   "tiers": [
+    {
+     "ticker": "MRVL",
+     "tier": "近档",
+     "delta_lo": 0.25,
+     "delta_hi": 0.35,
+     "n_window": 6,
+     "n_cand": 3,
+     "n_cap": 3,
+     "expiry_choice": "主选",
+     "contract": "MRVL 2027-01-15 C170",
+     "contracts_20": 30,
+     "contracts_30": 45,
+     "reason": ""
+    },
+    {
+     "ticker": "MRVL",
+     "tier": "中档",
+     "delta_lo": 0.15,
+     "delta_hi": 0.25,
+     "n_window": 11,
+     "n_cand": 8,
+     "n_cap": 8,
+     "expiry_choice": "主选",
+     "contract": "MRVL 2027-01-15 C180",
+     "contracts_20": 30,
+     "contracts_30": 44,
+     "reason": ""
+    },
+    {
+     "ticker": "MRVL",
+     "tier": "远档",
+     "delta_lo": 0.05,
+     "delta_hi": 0.15,
+     "n_window": 15,
+     "n_cand": 7,
+     "n_cap": 7,
+     "expiry_choice": "主选",
+     "contract": "MRVL 2027-01-15 C220",
+     "contracts_20": 30,
+     "contracts_30": 44,
+     "reason": ""
+    }
+   ]
+  },
+  "INTC": {
+   "ticker": "INTC",
+   "scenario": "本项估值（采用）",
+   "expiries": {
+    "all": {
+     "2026-12-24": false,
+     "2026-12-31": false,
+     "2027-01-15": false
+    },
+    "cand": {
+     "2026-12-24": {
+      "cross": false,
+      "n": 2,
+      "oi": 1463.0,
+      "max_oi": 1312.0,
+      "monthly": false,
+      "dte": 27
+     },
+     "2026-12-31": {
+      "cross": false,
+      "n": 6,
+      "oi": 15613.0,
+      "max_oi": 14148.0,
+      "monthly": false,
+      "dte": 34
+     },
+     "2027-01-15": {
+      "cross": false,
+      "n": 3,
+      "oi": 93705.0,
+      "max_oi": 44143.0,
+      "monthly": true,
+      "dte": 49
+     }
+    },
+    "nocross_all": [
+     "2026-12-24",
+     "2026-12-31",
+     "2027-01-15"
+    ],
+    "nocross_cand": [
+     "2026-12-24",
+     "2026-12-31",
+     "2027-01-15"
+    ]
+   },
+   "cover": {
+    "n_lo": 2722,
+    "n_hi": 4082,
+    "fits": true,
+    "cov_lo": 0.20000617212287228,
+    "cov_hi": 0.29993578053106706
+   },
+   "main": {
+    "n_legs": 3,
+    "expiries": [
+     "2026-12-31",
+     "2027-01-15"
+    ],
+    "dte": [
+     49,
+     34,
+     49
+    ],
+    "contracts": [
+     "INTC 2027-01-15 C70",
+     "INTC 2026-12-31 C70",
+     "INTC 2027-01-15 C85"
+    ],
+    "cross": false,
+    "cap_total": 18483,
+    "oi_total": 73938.0,
+    "gap20": 0,
+    "gap30": 0,
+    "rich_w": -3.2495720650901814,
+    "ann_bid_w": 0.20831524088785558,
+    "eff_vs_hi": [
+     0.055801577329258834,
+     0.049682677612433945,
+     0.24854691840923815
+    ],
+    "spread": [
+     0.0940170940170941,
+     0.3529411764705882,
+     0.1785714285714285
+    ],
+    "fill": [
+     "底价高于 ask，按 11-27 收盘报价不会成交",
+     "底价高于 ask，按 11-27 收盘报价不会成交",
+     "底价高于 ask，按 11-27 收盘报价不会成交"
+    ],
+    "jump_vs_S": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "jump_usd": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "choice": "主选",
+   "alt": null,
+   "tiers": [
+    {
+     "ticker": "INTC",
+     "tier": "近档",
+     "delta_lo": 0.25,
+     "delta_hi": 0.35,
+     "n_window": 10,
+     "n_cand": 2,
+     "n_cap": 2,
+     "expiry_choice": "主选",
+     "contract": "INTC 2027-01-15 C70",
+     "contracts_20": 1542,
+     "contracts_30": 2448,
+     "reason": ""
+    },
+    {
+     "ticker": "INTC",
+     "tier": "中档",
+     "delta_lo": 0.15,
+     "delta_hi": 0.25,
+     "n_window": 12,
+     "n_cand": 6,
+     "n_cap": 6,
+     "expiry_choice": "主选",
+     "contract": "INTC 2026-12-31 C70",
+     "contracts_20": 273,
+     "contracts_30": 273,
+     "reason": ""
+    },
+    {
+     "ticker": "INTC",
+     "tier": "远档",
+     "delta_lo": 0.05,
+     "delta_hi": 0.15,
+     "n_window": 12,
+     "n_cand": 3,
+     "n_cap": 3,
+     "expiry_choice": "主选",
+     "contract": "INTC 2027-01-15 C85",
+     "contracts_20": 907,
+     "contracts_30": 1361,
+     "reason": ""
+    }
+   ]
+  }
+ },
+ "fair_range_check": {
+  "fair_range_sha_opt": "98b9d2596e0661d6fcdb74dda2bba0b843a8069f5327a96f3df7b2fc0748a29e",
+  "fair_range_sha_now": "98b9d2596e0661d6fcdb74dda2bba0b843a8069f5327a96f3df7b2fc0748a29e",
+  "fair_hi_match": "是",
+  "user_anchor_sens": {
+   "NBIS": {
+    "anchor_P": 237.330002,
+    "anchor_F": 206.37,
+    "contracts_P": "无合格合约",
+    "n20_P": "0",
+    "n30_P": "0",
+    "choice_P": "主选",
+    "contracts_F": "无合格合约",
+    "n20_F": "0",
+    "n30_F": "0",
+    "choice_F": "主选",
+    "same": true
+   },
+   "LITE": {
+    "anchor_P": 941.650024,
+    "anchor_F": 818.83,
+    "contracts_P": "无合格合约",
+    "n20_P": "0",
+    "n30_P": "0",
+    "choice_P": "主选",
+    "contracts_F": "LITE 2027-01-15 C850",
+    "n20_F": "35",
+    "n30_F": "52",
+    "choice_F": "主选",
+    "same": false
+   },
+   "CBRS": {
+    "anchor_P": 206.75,
+    "anchor_F": 179.78,
+    "contracts_P": "无合格合约",
+    "n20_P": "0",
+    "n30_P": "0",
+    "choice_P": "主选",
+    "contracts_F": "无合格合约",
+    "n20_F": "0",
+    "n30_F": "0",
+    "choice_F": "主选",
+    "same": true
+   }
+  }
+ },
+ "runtime_pointer": "cc14.sell.data.use_refresh()：只在重算价格表的定价器时临时指向刷新目录，退出恢复；不改 cc14 文件",
+ "inputs": {
+  "research/cc14/sell/valuation/composite.csv": "98b9d2596e0661d6fcdb74dda2bba0b843a8069f5327a96f3df7b2fc0748a29e",
+  "research/cc14/sell/valuation/lenses.csv": "c8e9a4b1b2e9d0ecad2fc05bb8db6ff9018bef716822cc02a477296fa026dee9",
+  "research/cc14/sell/options/earnings_implied.csv": "32338a44e879b96eccce9547364a5fe1508e3d805bc715896812e343d2f12ce0",
+  "research/cc14/sell/options/run_manifest.json": "1d62dfad83a42be2db4cd3f92dfa333c63ac1dcf35ce63f63c43ba34ffc00fae",
+  "research/cc14/sell/data/next_earnings.csv": "337a5161db87f71af7b4e75db379bb606ffb61ffca24a9b3f551b1cef546d34d",
+  "research/cc14/sell/data/cbrs_lockup_schedule.csv": "efd42cf6b0e901c89e626735d5b8a31ce0fe06d5bcb4ada7f1b10e3615662fd5",
+  "research/cc14/sell/data/iv30_compare.csv": "5a6c90e5b6a92528ff753a786dae347c7bf7a7c3719758649e00627d625d6d2c",
+  "research/cc14/sell/SPEC.md": "45dfa6f1a26f1790efdb27d94aae64b264cdeb028a4d4a0afb76f84a68b339b0",
+  "research/cc14/sell/options/surface_BE.csv": "78e1cd56f0345bc62a905eb63f020c53ecf8de041bcc6c95ee7c15aaf12b274e",
+  "research/cc14/sell/options/surface_TEM.csv": "d9bbded8c99cdb3fe1cdac36d7888dc10f53e5c2b62464ac8c1b013057e2d4a4",
+  "research/cc14/sell/options/surface_AXTI.csv": "3cc4241474ece63e08640594c614138dab1494a9e122d955bd0b67e9749c8c33",
+  "research/cc14/sell/options/surface_FORM.csv": "c3a7322f7c139ecc540e283f63f70922245efb8d111fbc66f29c81a3fac3737e",
+  "research/cc14/sell/options/surface_WDC.csv": "00b5d5b3ff6a5b2be51262eedc4b187a72fa5d148359edd025c02f386e09aced",
+  "research/cc14/sell/options/surface_ENTG.csv": "2de26fa929509b4876b42ee2d1017380a9984e9a93c60726d923aceefe9edd2d",
+  "research/cc14/sell/options/surface_MRVL.csv": "fd9e945154c0926d8da0396f4133a9650dc2cb4edfe68492b9b6e9ade3add828",
+  "research/cc14/sell/options/surface_MXL.csv": "b1c60027f52ea14856e626bdb013b033b12aecaa0905b290a4090396a50cd8d1",
+  "research/cc14/sell/options/surface_MU.csv": "30b039d5e7e49204161503a4768eb5f35a2f968f3e15d04cdfa981a17ef4a636",
+  "research/cc14/sell/options/surface_HBM.csv": "84528838293b1b20a030dfebab10e9bcdf321c73ad1788a85f5c75d8f1594dab",
+  "research/cc14/sell/options/surface_INTC.csv": "553038f8e0c4d23aa7df3486609977296afe26a212293d35d91532cef8b42149",
+  "research/cc14/sell/options/surface_NBIS.csv": "34ab96162fe138e1a12a6c54ada6da362644f1b0de74ffe5232529a1d540e334",
+  "research/cc14/sell/options/surface_LITE.csv": "245c85c1d58242af13fa536451903ba3bb2715ce770a1ba96df216f5ee422207",
+  "research/cc14/sell/options/surface_CBRS.csv": "1ce15568f6ea646f151669309c24290530baff9b661f1130a4baddde3f6d342f",
+  "research/cc14/sell/options/surface_TSM.csv": "bcc478705780fbe8f1d684da008756798ec47d0aea523b9313932f6934e29d13",
+  "research/cc14/sell/options/surface_NVDA.csv": "de726c17b58e17c55bd06a3f618b505b407de7a3b1815225342082e74f36f5de",
+  "research/cc14/sell/options/surface_GOOGL.csv": "f1a117e401ec89bfd7100f67e19c84ce9903d0868090093fb7b4ab6580b83596",
+  "research/cc14/sell/options/surface_CRWV.csv": "14881ad3c4ec6d6b08f5e53409293bee3ec40865a511d862be103fcbaad7ed48",
+  "data/cc14/refresh/2026-11-27/positions.csv": "63c1d470ee035db61d8ac802c8b60655a0af79f2cd39e430338f4b8100a9c84a",
+  "data/cc14/refresh/2026-11-27/dividends.csv": "d30c99f9c0536a72ce87c60dd104858080098dc27ae0f2ccb99510d5c1ac0f6a",
+  "data/cc14/refresh/2026-11-27/event_calendar.csv": "417e4eb5f6fb018ee93f7b7baf7776c314e00d0e907aa86aebf66e0e40e5c6e1",
+  "data/cc14/refresh/2026-11-27/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55",
+  "data/cc14/refresh/2026-11-27/prices_daily.csv": "2df9653dd8d5ccdc339c5963158171b435e984eada429b023eadd99310d42ce2",
+  "data/cc14/refresh/2026-11-27/earnings_dates.csv": "833f607ce442793ca00b3aa340a49187267340a5006828993315326d37c1c6f5",
+  "data/cc14/refresh/2026-11-27/dtb3_daily.csv": "814b9dd1969d06e86be6e1a5f25a06fa8d7f44816c9a71e5009ed5fb2322f83b",
+  "data/cc14/refresh/2026-11-27/ticker_meta.csv": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c",
+  "research/cc14/rich/study/a1_cells.csv": "a44e284d2e230aa4a374e028416a7591e198d6c269f1fe8c3e3b81e039b2eaae",
+  "research/cc14/rich/study/a1_tercile.csv": "afd36ff055bee028eaafadbf51d26c627d78ed63d466825121e473e5aafcc7d8",
+  "research/cc14/rich/study/a4_bins.csv": "2d9ebf700d62885c75fb5f3e21d1706e97fafe3ec29a9fbf505630e68ceedb4e",
+  "research/cc14/rich/study/a4_paired.csv": "aba0cd411def9cb81ce8b8c9211b6d17b396f6b3c885d11e7262fe26ccd4ee72",
+  "research/cc14/rich/study/a5_tenor.csv": "0e701472bd7bb72a5b23ee63ba1b6a81a4d28f6159907edf0b6ed2d42b792bc7",
+  "research/cc14/rich/model/a3_r2.csv": "c6e2cfd4d2d7b9b0f782b09a5bc8ee8653df7ce974bb02f0d5eb341a1f8fa659",
+  "research/strategy/T_trim_exec.csv": "dd72d17277c5c124ba2c0a33276c54e8f6a9dd6d3d67b89745c9598a380e7393",
+  "research/strategy/T_trim_summary.csv": "1f38c5512218681319320882f98b21764d2ef80dc839a084e0effd3f8e8c22bc",
+  "data/cc14/valuation/snapshot.csv": "82bf9c51aef46986b2b021b6b273bd52a398d8c3ceba2c3ea080fd9b00616fe1",
+  "research/cc14/sell/valuation/reverse_dcf.csv": "efa908944e008f37d2cb317723b8e6f55e40160c325bea33e7793980717f19d8",
+  "research/cc14/sell/valuation/v1_history.csv": "b89523ac7f3727ca611408cf33b163eeee9c58c357d9a74871951a579cf6bb15",
+  "research/cc14/sell/valuation/peer_regression_coef.csv": "89c48c0fc2b6f56dc3a87db69b8f77d23b4883b3cdaf66f54d9501bf12ab4736",
+  "research/cc14/sell/valuation/run_manifest.json": "6f7e95e18bae1d1b06576b7655485fe82f3d62d8f966e7538e4fb32238d6ebeb",
+  "data/cc14/model/xi_pool.parquet": "8b3f1d03a4941eca96d86ac4db7d72b065070f58adf5be2c2c1acaf8311d6c6c",
+  "research/cc14/screen/gates.csv": "99b14b1dfad15164577cf64084eff8a3e4a9513ed125a0d1d679fa6c27c65252",
+  "research/cc14/facts/gates.csv": "7d135cd48b2a41b969915b66129cf445f15e265c9a7334f966e88ebf8e221f1d",
+  "research/cc14/sell/options/liquidity.csv": "9a08777f798e8ae2dc68d642a28c9cc6ab469874d85b14039b89ffbc8585d897",
+  "research/cc14/sell/recheck/recheck.csv": "471ee0dd9e0295ab5c7cab3326c4e0ae400f6380fa1a197580d1c744f2c28db6",
+  "research/cc14/sell/recheck/RECHECK.md": "e23c98fdf8bcf5578ce03356b76a6442f9b44e6e9abf008ab5a76454dbcb19b3",
+  "research/cc14/sell/recheck/method/variants_verdicts.csv": "d0fe43b93f174cf5a796775cf5ae82753f69e107e5a931920239234c92735c74",
+  "research/cc14/sell/recheck/method/variants_catalog.csv": "fcc17df4e3581852b98ef97fc21cd3c4b303f77313e29b53c41a9c6db90e2aaa",
+  "research/cc14/sell/recheck/method/factorial.csv": "e6a141ff0dcc409bfa35ae771df7c6e5833e3517ba4885533524e3eeb01fc24f",
+  "research/cc14/sell/recheck/method/user_band_mix.csv": "bd9ccafd494d28b860fd89b2f876e0584d8a34f3ad3e433c0340fb5420017cc2",
+  "research/cc14/sell/recheck/recheck_grid.csv": "ba01b8e3b4dd8f5d64272d7d42d3bc2169801f28e704b20fd87c7e7919a007b8",
+  "research/cc14/sell/user_band/user_band.csv": "4db74693c6b32b173d3a0f710b2742d54a06ef0ccaac89001478d8626bbaa6c0",
+  "research/cc14/sell/user_band/run_manifest.json": "7752511052680bb386916e3853d2ed53ca71fee817c7148905f7f1438383c4c6",
+  "research/cc14/sell/recheck/method/fair_values.csv": "a355e2da546f617660e3a34eadcf7694451580ecf9113a4e0f9fe3ea89ede5af",
+  "data/cc14/chains/2026-11-27/ENTG.parquet": "e8e48a554de04a225106530bd7dfe8861d07d0fb96f2e45951b0317b393ca185",
+  "data/cc14/chains/2026-11-27/FORM.parquet": "7de398f64ab4ac442775e4de48f35d7763b2847b1d8016d3a2a05b2fbb00e59d",
+  "research/valuation/six_weekly_2026-11-27/transaction_disclosure_review.json": "1b23592fe12405a4fc281d9ef676964dd66c8a5c23af7cfc603f00e699e4a653"
+ },
+ "code": {
+  "src/cc14/sell/plan.py": "da75706abb2e65783bf8a942c9fdd75f3eb13d7e51f5651bce2248f54d7537fd",
+  "src/cc14/sell/data.py": "d11425c0d933414204256b0fcbaaceb0a44dd9ceac8d61f1e59d636688cc0736",
+  "src/cc14/sell/valuation.py": "b03822299907cdf32b168e3560351bd2fdf91ec36f38eefe30961fda61898662",
+  "src/cc14/sell/fundamentals.py": "20af5fcf6b3d9068aa8d228f38109ee3b1f475a5f50acd742dad0355966c020e",
+  "src/cc14/model/common.py": "b40dde7d34ff99bd3df9a0c8ccff76ea7706bb47ebcfe9ba99a037cb4ff18067",
+  "src/cc14/model/core.py": "035e7837461eff4c2ee23294bd55c6d4a9c9e47c18a2e1f568f2f4961cbec751",
+  "src/cc14/model/jumps.py": "0afcbc55ff4c56677d67d6753df2c1dd0888c2dc86de4ed7acefad68eb6c4937",
+  "src/cc14/sell/user_band.py": "a382bfafa3e723bda4a91a87f6bc443aa8f051ba78180289607dba2c2b886e7a"
+ },
+ "outputs": {
+  "research/cc14/sell/plan/recommendations.csv": "367f2bee7923d11d7b87223ab12030642dcf3cf22f1fc4dae2f45132b4b1428c",
+  "research/cc14/sell/plan/management.csv": "e4d065dae990fd91835e44cdca4a4017b42af5732e8e2c740f4a52694721f613",
+  "research/cc14/sell/plan/principles.csv": "7502e0e17b669bcffce67e0eeb95a48502c0a9ce8b2105db3a722113cbf9487a",
+  "research/cc14/sell/plan/schedule.csv": "8c5342d2168fed374944b2135d098d0bdb9d7ced56265bc98f23f892d1468d6c",
+  "research/cc14/sell/plan/price_table.csv": "72f3d3b96c27ff4932109b5ccf9db9d752c751ee116ba348453fe9380808425b",
+  "research/cc14/sell/plan/rerun_triggers.csv": "67b483c4b06666ef533af3143c59005811d69d3fce7bacef2c66d4d8484d35f3",
+  "research/cc14/sell/plan/v5_rolling_stop.csv": "6825f5658b8336d52c9d075eb718cc7bf923ba01fb3b849b382cc571d467b84d",
+  "research/cc14/sell/plan/reprice_examples.csv": "1920301cfc52d7e875a20aaa797172da2426d8615f33a9415b9dcd772840c9a7",
+  "research/cc14/sell/plan/stress.csv": "0c5b68c4cf54e62dc4271e93f04e4a102185b852476f65a038a7e6472907bfdc",
+  "research/cc14/sell/plan/gates.csv": "04dbc3af5ec12af828220c91fb8fb56592bd0d56b12835d72dc29a1c6e012cc5",
+  "research/cc14/sell/plan/tier_review.csv": "722b6b6ccc6fae62b6e97f1888270cc28986c5449151a019dfa5637140520887",
+  "research/cc14/sell/plan/recheck_names.csv": "c0937746e97eb096807c0965531b7da2cecc6f859d8486e3bc8b85ad06952511",
+  "research/cc14/sell/plan/recheck_rules.csv": "d54c5db513d6458967fac6b45648e69baaee87a63ed391428faa65a890b2f6b0",
+  "research/cc14/sell/plan/recheck_conditional.csv": "eadc0d1a165d415a7595fc3b045fc569527cc3f7688e63675aac17ff790ed324",
+  "research/cc14/sell/plan/PLAN.md": "5433036e351cbffb926751e8457e92da4bb83503d456367429c2ae0bcafc3da3"
+ },
+ "network": "无（只读本地文件）"
+}

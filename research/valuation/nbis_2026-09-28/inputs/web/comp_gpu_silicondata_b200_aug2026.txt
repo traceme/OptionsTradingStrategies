@@ -1,0 +1,147 @@
+https://www.silicondata.com/blog/b200-rental-price-august-2026-update | published 2026-09-24 (datePublished; text says updated 2026-09-03, term structure as of 2026-09-07) | retrieved 2026-09-28T06:52:38Z
+Silicon Data Raises $30.5M Series A — Bringing Transparency to the Compute EconomyRead the announcement
+Products
+Indices
+All Silicon IndicesEvery GPU, token & memory index at a glance
+H100 IndexNeocloud & Hyperscaler · SDH100RT
+H200 IndexDaily H200 rental price index
+A100 IndexNeocloud & Hyperscaler · SDA100RT
+B200 IndexDaily B200 rental price index · SDB200RT
+B300 IndexDaily B300 rental price index
+MI300X IndexDaily MI300X rental price index
+RAM IndexDaily GDDR6 price updates
+LLM Token IndexDaily blended LLM inference token prices
+Web Tools
+SiliconMark™Instant, accurate GPU performance benchmarking
+SiliconSiteIQ™Underwrite any AI data center’s deployable GPU capacity
+SiliconPriceIQ™Predictive intelligence for GPU pricing
+SiliconCarbon™Carbon insights for compute
+Datasets
+GPU Pricing DatasetInstance & country-level GPU rental pricing
+Token Market PulseDaily updates of model pricing, usage and trending
+Token PricebookFinancial standard for AI model economics
+Index & Curve DatasetsIndex, forward & residual value series
+Implied Forward CurveSee where GPU rental prices are heading
+GPU Residual ValueMarket-calibrated GPU resale value
+Pricing
+Company
+About usWho we are and what we're building.
+CareersOpen roles — help build the price layer for compute.
+Data PartnershipsContribute data and power the GPU economy's price layer.
+MediaPress releases, coverage, videos & brand kit.
+Resources
+BlogPerspectives from inside the GPU economy.
+Use CasesOur customers best practises
+EventsVisit our exhibitions
+Market ResearchDeep research on the GPU economy
+Access PortalGetting Started
+Blog›B200 Rental Price Update, August 2026: The Quietest Month Yet
+B200 Rental Price Update, August 2026: The Quietest Month Yet
+B200 rental index at 5.62 entering September, up 27.6% YTD: the quietest month yet, a term curve below spot, and B200 futures listing in October.
+Written by Silicon Data
+Editorial
+# IndustrySep 24, 20265 Mins Read
+Summarize with AI
+You’re reading
+B200 Rental Price Update, August 2026: The Quietest Month Yet
+Table of Content
+What the index measures
+Three months of settling
+What it costs to lock B200 in
+The generational spread
+What October adds
+What three months do and do not establish
+Track B200 pricing daily with Silicon Data
+Updated September 3, 2026. Term-structure values as of September 7, 2026.
+The SDB200RT index, our daily benchmark of B200 rental rates quoted by neocloud providers, entered September at 5.62 dollars per GPU-hour, up 27.6% year to date. August was the quietest month in the series so far: every daily value sat between 5.58 and 5.69, a spread of 2.0%, with no day moving more than 1.2% and the month's mean and median both at 5.63.
+SDB200RT daily index values, June 1 to September 1, 2026, in dollars per GPU-hour
+What the index measures
+SDB200RT is Silicon Data's daily benchmark for renting NVIDIA's Blackwell-generation B200 on the neocloud tier, expressed as a rental price per GPU-hour. It is built from provider quotes standardized for term, configuration, and contract type, so that a change in the index reflects a change in the market rather than a change in which configurations happened to be quoted that day. It is a benchmark, not a traded price: the number to compare an invoice against, and from October the number that B200 futures settle against.
+Three months of settling
+Since July 1 the index has not been below 5.58. June ran between 5.26 and 5.45 and ended the month at 5.36; July stepped up and ran a wider range, 5.62 to 6.01, with a mean of 5.72; August narrowed to the 5.58 to 5.69 band and ended at 5.62. Over the three months to September 1 the index is up 3.7%. | Month | Start | End | Low | High | Change | Jun | 5.42 | 5.36 | 5.26 | 5.45 | -1.1% | Jul | 5.63 | 5.67 | 5.62 | 6.01 | +0.8% | Aug | 5.67 | 5.62 | 5.58 | 5.69 | -0.9%
+Source: Silicon Data SDB200RT daily index values. September 1 value: 5.62.
+Measured as annualized volatility from daily log changes on a calendar-day basis, August ran at 7.1%, the lowest month of 2026 and roughly a quarter of July's. A rate agreed at the start of August was within about 2% of any rate available that month.
+What it costs to lock B200 in
+The spot index is the price of a B200-hour today. The term structure is the price of committing to one for longer, and on September 7 it sat below spot at every tenor: 5.73 dollars per hour for a 3-month term, 5.64 for 6 months, and 5.39 for 12 months, against a spot index of 5.69 that day. The term-implied forward rate, the market's price for a B200-hour at a future date rather than a contract running to it, was 5.68 three months out, 5.41 at six months, and 5.03 at twelve.
+A curve shaped like that is described as backwardated: committing for a year costs about 5% less per hour than renting today, and the forward rate a year out sits about 12% below spot. For a buyer with a known multi-month workload, the term structure is quoting a discount for commitment; for a provider, it is the market's current price for a year of capacity. It is what the market transacts at today, not a forecast of next summer.
+The generational spread
+The B200 rate has held a stable relationship to the chips below it. On July 27, the most recent date with both series in hand for this review, the B200 index stood at 5.66 against an H100 Neo-Cloud rate of 2.75, a premium of roughly 106%. On September 7 the portal showed B200 at 5.69 against H200 at 3.29 and H100 at 2.63, which puts the B200 at about 1.7 times the H200 and 2.2 times the H100 on that day.
+A newer generation renting at about twice the prior one, and holding that ratio through the summer, is consistent with the market pricing the generational gap as a structural spread rather than a launch premium that decays. The H200's smaller premium over the H100, reviewed in our H200 vs H100 comparison, sits one rung down. A price ladder is not a performance ratio; how evenly the rungs are spaced depends on the workload.
+What October adds
+As currently announced, and pending CFTC review, NYMEX lists B200 rental index futures for trading from October 5 under the code GPU2, alongside the H100 contract. Each contract covers 730 GPU-hours, one B200 for one average month, and is financially settled against this index; no hardware changes hands. That makes SDB200RT the settlement benchmark for an exchange-listed contract on Blackwell-generation compute.
+August is a useful month to picture what the contract is for. The index's daily moves are the size of the risk it transfers: in August a few cents a day, in July tens of cents. From October, that is what the contract is designed to carry: the difference between the index and a level agreed in advance, independent of any one provider's terms. The practitioner's guide to the contracts walks through that arithmetic step by step.
+What three months do and do not establish
+The daily series establishes the level and the shape: the index has held above 5.58 since July 1, August was the narrowest full month in the series since it began in August 2025, the term structure sits below spot at every tenor, and the spread to the H100 stayed near 2x. Those are measured.
+What it does not establish is whether August's calm is a resting level or a pause. B200 is a young index in a market where capacity arrives in lumps and quotes can move together when it does, and three quiet months are not a trend. Nor does a backwardated curve establish that rates will fall; it establishes what commitment costs today. The daily series will record which it turns out to be.
+Track B200 pricing daily with Silicon Data
+This update is built on Silicon Data's platform, updated daily: the GPU Pricing Dataset for spot, on-demand, and reserved quotes across GPU chipsets, SiliconIndex for benchmarks such as SDB200RT, the term-implied forward curve for what commitment costs, and SiliconPriceIQ for forward price scenarios by chip, region, configuration, and term, all available via API.
+Source: Silicon Data. SDB200RT daily index values, June 1 to September 1, 2026, in dollars per GPU-hour; term and forward rates as published on September 7, 2026. Volatility computed from daily log changes within each month and annualized on a calendar-day basis, consistent with the convention in our cash-settled compute futures research. Futures contract terms as announced by CME Group, subject to regulatory review. Nothing in this update is a recommendation to trade.
+Explore the B200 Rental Price Index
+Written by Silicon Data
+Editorial
+Share this story
+Subscribe to our Newsletter
+Subscribe
+Articles you may like
+Silicon Data • Sep 15, 2026
+A Compute Provider's Guide to Arbitrage: When Reserve Contracts and GPU Futures Disagree (Part 2)
+How to read a GPU reserve contract against the compute futures strip: the implied forward rate, the size of a gap, and why the two markets differ.
+Silicon Data • Sep 14, 2026
+The Practitioner's Guide to the Compute Future: How to Hedge, Step by Step (Part 1)
+How buyers and providers can lock in H100 rental costs with the new NYMEX compute futures: contract facts, a worked 50-GPU hedge, daily cash flows, basis risk.
+Yuhua Yu and Steve Hou • Aug 24, 2026
+Cash-Settled Compute Futures
+Physical delivery or cash settlement? Why cash settlement is the right first design for the institutional hedging tool the AI economy needs.
+Carmen Li • Aug 4, 2026
+H200 vs H100 Rental Prices, May to July 2026: The Premium That Doubled
+Twelve weeks of daily data on the H200 and H100 Neo-Cloud indices: the H200 rose 14.4%, the H100 7.0%, and the premium between them ran from 5% to 0.4% to a 16.2% peak.
+Yang Gao • Jul 31, 2026
+H100 Rental Prices by Region (Q3 2026): The Hyperscaler Premium Has Halved
+Hyperscaler H100 rates fell 26 to 54% by region since Q1 2025 while non-hyperscaler rates recovered, compressing the hyperscaler premium from roughly 250% to about 120% across the seven regions we track.
+Carmen Li • Jul 17, 2026
+GPU Futures: How Compute Is Becoming a Tradable Commodity
+Exchange-traded GPU futures are coming: contract design, what the live forward curves price in, and how both sides of the market can hedge.
+Make better compute decisions today
+The data intelligence platform delivering systematic visibility and institutional benchmarks across the AI economy.
+Getting StartedTalk to Sales
+Products
+H100 Index
+H200 Index
+A100 Index
+B200 Index
+B300 Index
+MI300X Index
+SiliconMark™
+SiliconSiteIQ™
+SiliconPriceIQ™
+SiliconCarbon™
+GPU Pricing Dataset
+Token Market Pulse
+Token Pricebook
+Index & Curve Datasets
+GPU Forward Curve
+GPU Residual Value
+Indices
+GPU Rental Price Indices
+H100 Index
+H200 Index
+A100 Index
+B200 Index
+B300 Index
+MI300X Index
+RAM Index
+LLM Token Index
+Company
+About us
+Media
+Pricing
+Contact Us
+Resources
+Blog
+Use Cases
+Events
+Market Research
+Documentation
+Terms of UseCalifornia Privacy NoticePrivacy NoticeReport a ConcernResources
+© 2026 Silicon Data® is a registered trademark of Silicon Data Inc. All rights reserved.
+Ask AI for a summary of Silicon Data

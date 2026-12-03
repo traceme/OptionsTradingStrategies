@@ -1,0 +1,127 @@
+{
+  "ticker": "CRWV",
+  "name": "CoreWeave",
+  "config_version": "2026-09-28 初始配置（基础设施搭建者按 E 报告 §2 生成；情景参数为占位〔假设〕，待个股分析师复核）",
+  "valuation_date": "2026-09-25",
+  "price_source": "data/prices_close.csv",
+  "adr_ratio": 1,
+  "shares": {
+    "basic": "yf_implied",
+    "items": []
+  },
+  "bridge": {
+    "auto_from_yf": true,
+    "exclude_auto": [
+      "total_debt",
+      "cash_and_st_investments"
+    ],
+    "items": [
+      {
+        "name": "debt_recourse_and_nonrecourse",
+        "value": 35068000000,
+        "currency": "USD",
+        "ev_sign": 1,
+        "kind": "debt",
+        "include": true,
+        "category": "事实",
+        "source": "research/phaseA/E_fact_checks.csv：CRWV 2026-06-30 债务（有追索 + 无追索，流动 + 非流动）6,235+1,278+25,170+2,385 百万美元（CX work/raw/fundamentals_1.txt 第 154–165 行）"
+      },
+      {
+        "name": "operating_lease_liabilities",
+        "value": 16319000000,
+        "currency": "USD",
+        "ev_sign": 1,
+        "kind": "lease",
+        "include": true,
+        "category": "事实",
+        "source": "research/phaseA/E_fact_checks.csv：经营租赁 584+15,735 百万美元",
+        "note": "E 报告：租赁单列、注明是否计入；此处计入"
+      },
+      {
+        "name": "finance_lease_liabilities",
+        "value": 221000000,
+        "currency": "USD",
+        "ev_sign": 1,
+        "kind": "lease",
+        "include": true,
+        "category": "事实",
+        "source": "research/phaseA/E_fact_checks.csv：融资租赁 7+214 百万美元"
+      },
+      {
+        "name": "cash_and_marketable_securities",
+        "value": 5539000000,
+        "currency": "USD",
+        "ev_sign": -1,
+        "kind": "cash",
+        "include": true,
+        "category": "事实",
+        "source": "research/phaseA/E_fact_checks.csv：现金及等价物 + 有价证券（不含受限现金 13.8 亿）"
+      }
+    ]
+  },
+  "lens_a": {
+    "metric": "ev_sales",
+    "window_days": 126,
+    "min_denominator": 0.0,
+    "history_start": null,
+    "notes": "E 报告：W = 126 滚动 z（research/phaseA/E_valuation_methods.md §2）；上市约 18 个月，有效历史不足 3 年，按协议 N/A"
+  },
+  "lens_b": {
+    "metric": "ev_sales_fwd",
+    "period": "ntm",
+    "growth_source": "revenue",
+    "growth": "fy2_over_fy1",
+    "method": "regression",
+    "peers": [
+      "NBIS",
+      "IREN",
+      "APLD",
+      "WULF",
+      "CIFR"
+    ],
+    "peers_reference": [
+      "EQIX",
+      "DLR"
+    ],
+    "notes": "E 报告同业 NBIS/IREN/APLD/WULF/CIFR；EQIX/DLR 只作终局锚，不进回归"
+  },
+  "lens_c": {
+    "reverse_driver": "revenue",
+    "fcf_margin_start": "ttm",
+    "margin_ramp_years": 6,
+    "tax_rate": 0.21,
+    "fy3_growth": null,
+    "industry_max_growth": null,
+    "scenarios": {
+      "bear": {
+        "growth_scale": 0.5,
+        "fcf_margin_target": 0.08,
+        "decay_to_perp_by_year": 4
+      },
+      "base": {
+        "growth_scale": 1.0,
+        "fcf_margin_target": 0.18,
+        "decay_to_perp_by_year": 5
+      },
+      "bull": {
+        "growth_scale": 1.1,
+        "fcf_margin_target": 0.25,
+        "decay_to_perp_by_year": 6
+      }
+    },
+    "notes": "情景参数为占位〔假设〕；TTM FCF 率约 −180%（建设期 capex），6 年线性走到目标；初始规则（基础设施搭建者）：FY2 一致预期营收增速 > 100% 的名字（CRWV、NBIS、CBRS），按协议字面在第 10 年才衰减到永续会使 FY10 营收达到 FY2 的 18–316 倍；基准改为第 5 年衰减到永续，熊 0.5 倍增速、第 4 年到永续，牛 1.1 倍增速、第 6 年到永续。待分析师按合同/产能/backlog 复核"
+  },
+  "vetoes": {
+    "events": [],
+    "revision_basis": "ntm",
+    "revision_basis_reason": null,
+    "revision_manual": null
+  },
+  "key_assumptions": [],
+  "adjustment_notes": [
+    "EV 桥用 2026-06-30 一手数字（E_fact_checks），替代 yfinance 自动总债务与现金，避免租赁口径不明",
+    "含全部租赁时 市值/EV ≈ 0.51（E 报告），EV 类倍数对股价弹性低"
+  ],
+  "sources": [],
+  "analyst_notes": ""
+}

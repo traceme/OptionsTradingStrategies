@@ -1,0 +1,87 @@
+{
+  "ticker": "TSM",
+  "name": "Taiwan Semiconductor (ADR)",
+  "config_version": "2026-09-28 初始配置（基础设施搭建者按 E 报告 §2 生成；情景参数为占位〔假设〕，待个股分析师复核）",
+  "valuation_date": "2026-09-25",
+  "price_source": "data/prices_close.csv",
+  "adr_ratio": 5,
+  "shares": {
+    "basic": "yf_implied",
+    "items": []
+  },
+  "bridge": {
+    "auto_from_yf": true,
+    "exclude_auto": [],
+    "items": []
+  },
+  "lens_a": {
+    "metric": "pe",
+    "window_days": 756,
+    "min_denominator": 0.0,
+    "history_start": null,
+    "notes": "E 报告主指标 2330.TW 本地价 / NTM EPS（TWD），W = 756（research/phaseA/E_valuation_methods.md §2）；退到 ADR 价 / TTM 调整后 EPS（美元/ADR），ADR 溢价混在其中"
+  },
+  "lens_b": {
+    "metric": "pe_fwd",
+    "period": "ntm",
+    "growth_source": "eps",
+    "growth": "fy2_over_fy1",
+    "method": "regression",
+    "peers": [
+      "NVDA",
+      "AVGO",
+      "ASML",
+      "AMD",
+      "QCOM",
+      "TXN",
+      "AMAT",
+      "LRCX",
+      "KLAC",
+      "ADI",
+      "MRVL"
+    ],
+    "peers_reference": [
+      "NXPI",
+      "MCHP",
+      "ON",
+      "2330.TW"
+    ],
+    "notes": "E 报告主判据是 NTM P/E ÷ SOX NTM P/E；yfinance 取不到指数一致预期，用 SOX 主要成分股截面代替；辅助组 NVDA/AVGO/ASML 保留；按 E 报告剔除 UMC/GFS/SMIC/Samsung"
+  },
+  "lens_c": {
+    "reverse_driver": "revenue",
+    "fcf_margin_start": "ttm",
+    "margin_ramp_years": 5,
+    "tax_rate": 0.2,
+    "fy3_growth": null,
+    "industry_max_growth": null,
+    "scenarios": {
+      "bear": {
+        "growth_scale": 0.5,
+        "fcf_margin_target": 0.25
+      },
+      "base": {
+        "growth_scale": 1.0,
+        "fcf_margin_target": 0.32
+      },
+      "bull": {
+        "growth_scale": 1.3,
+        "fcf_margin_target": 0.38
+      }
+    },
+    "notes": "情景参数为占位〔假设〕；营收一致预期为新台币，按估值日汇率折美元；税率 20% 为台湾营所税率"
+  },
+  "vetoes": {
+    "events": [],
+    "revision_basis": "ntm",
+    "revision_basis_reason": null,
+    "revision_manual": null
+  },
+  "key_assumptions": [],
+  "adjustment_notes": [
+    "1 ADR = 5 股普通股；EPS 一致预期为美元/ADR，营收与报表为新台币",
+    "shares 用 yfinance marketCap/价格（ADR 当量）"
+  ],
+  "sources": [],
+  "analyst_notes": ""
+}

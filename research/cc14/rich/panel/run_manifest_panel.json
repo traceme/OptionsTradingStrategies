@@ -1,0 +1,363 @@
+{
+ "script": "src/cc14/rich/panel.py",
+ "spec": "research/cc14/rich/SPEC.md v0.2 §1–§3",
+ "run_utc": "2026-09-29T09:31:16+00:00",
+ "runtime_sec": 194.8,
+ "debug_run": false,
+ "inputs_sha256": {
+  "data/cc14/prices_daily.csv": "5e12830acb6658db5f22c1cd8eadcc611473db1ca6a8999518411ce98e10bfc5",
+  "data/cc14/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55",
+  "data/cc14/ticker_meta.csv": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c",
+  "data/cc14/earnings_dates.csv": "7e05bc71fae7cc3f31566b7cee09ed6464862f3bfd8c0273ba796f4c81fe0ae3",
+  "data/cc14/dividends.csv": "851d66fc029d295128ea3121f8277ee251324b94f470e8a09a227e6121808089",
+  "data/aux/dtb3_daily.csv": "1f156b45bfe9ff1279542015b82ce016ff3e6cc9bdc8570c17a5410e1e7d210f",
+  "data/cc14/model/vol_forecasts.parquet": "9bec5fa4cfd7ffcc4c2150b7f57a69ffba1c100f13f6b1f5bab2df8118d85fb4",
+  "research/cc14/vol/selection.json": "be7181f678bdaae63aed46d2f80a2ea001962e727c51b45b5efb361d581dca61",
+  "data/options/iv_history/cboe_indices_iv_daily.csv": "aaf8041e9dae3eaf49f9632fa9c370ed94b4a78514f4c3e66e6d7fa985a4c62f",
+  "data/cc14/backtest/stamps.parquet": "18e4de68171b0a2d6a7007c038011a25043f361668ca57fe33acaf6cdf8f7c21",
+  "research/strategy/T_trim_detail.csv": "d8560c1956d00e3a0e340dce7f9eb35a15417c7017e2301fe62208473f3d0dee",
+  "data/prices_ohlcv.parquet": "901ed2980ea7e9854a149805bd474f31e198eecc7c8c45660c86f92b86d96f28",
+  "data/cc14/raw/events/_run_build_events.json": "ecea863a799836e98fa982c3e047109c3eba24fad509767e4c350635e43e7eac"
+ },
+ "code_sha256": {
+  "src/cc14/rich/panel.py": "0c83e5e921849f2be140f7ca018980f3c8a3a438bc39400d1fd0a2f2f645f597",
+  "src/cc14/rich/signals.py": "ce68625d0730e6244a004231af3442321f8a7a5b7af09b5623b7c50aab301d00",
+  "src/cc14/backtest/panel.py": "2b00fc9ccfe678f12b8806744c592dcef6920f877450eaedc857959c1ba5accd",
+  "src/cc14/model/common.py": "b40dde7d34ff99bd3df9a0c8ccff76ea7706bb47ebcfe9ba99a037cb4ff18067",
+  "src/cc14/model/vol.py": "eb3c1489614ac160b46760db66e436757f5107e6088481218adbf841eacc54c5",
+  "src/cc14/model/jumps.py": "0afcbc55ff4c56677d67d6753df2c1dd0888c2dc86de4ed7acefad68eb6c4937",
+  "src/cc14/model/core.py": "035e7837461eff4c2ee23294bd55c6d4a9c9e47c18a2e1f568f2f4961cbec751"
+ },
+ "chain_files": {
+  "n": 15864,
+  "listing": "data/cc14/rich/input_files.csv",
+  "listing_digest_sha256": "8911f2ea64a4bcdc2d58a1a71ed7a374d0d66d3dd26c22b48ca4cb95037ed04e"
+ },
+ "parameters": {
+  "dte": [
+   7,
+   52
+  ],
+  "otm": [
+   0.0,
+   0.4
+  ],
+  "min_bid": 0.05,
+  "max_spread": 0.5,
+  "vega_S_min": 0.0001,
+  "iv_valid": [
+   0.01,
+   5.0
+  ],
+  "fee": 0.01,
+  "parity_max_dev": 0.02,
+  "ref_window_days": 730,
+  "ref_min_obs": 120,
+  "ref_min_span_days": 365,
+  "skew_x": 0.1,
+  "sigma_p_h": 21,
+  "sigma_p_method": "F5",
+  "listing_min_rows": 252,
+  "qc_trim_tol": 0.01,
+  "tie_rel": 1e-06,
+  "est_pad_days_W": 6,
+  "otm_bins": [
+   "[0,5%)",
+   "[5,10%)",
+   "[10,15%)",
+   "[15,25%)",
+   "[25,40%]"
+  ],
+  "dte_bins": [
+   "7–20",
+   "21–35",
+   "36–52"
+  ],
+  "periods": {
+   "P1": [
+    "1900-01-01",
+    "2022-12-31"
+   ],
+   "P2": [
+    "2023-01-01",
+    "2024-12-31"
+   ],
+   "P3": [
+    "2025-01-01",
+    "2026-12-31"
+   ]
+  },
+  "names": {
+   "持仓组": [
+    "MU",
+    "INTC",
+    "LITE",
+    "FORM",
+    "WDC",
+    "ENTG"
+   ],
+   "只列出": [
+    "MRVL"
+   ],
+   "对照组": [
+    "MXL",
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AVGO",
+    "KLAC",
+    "LRCX",
+    "MCHP",
+    "NXPI",
+    "ON",
+    "QCOM",
+    "TXN",
+    "NVDA",
+    "GOOGL",
+    "TSM"
+   ],
+   "无历史链": [
+    "BE",
+    "TEM",
+    "AXTI",
+    "HBM",
+    "NBIS",
+    "CBRS"
+   ]
+  },
+  "own_history_years": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "earn_lead": {
+   "L": 22,
+   "rule": "快照：未确认最小提前量 − 1",
+   "snapshot": "2026-09-28",
+   "snapshot_src": "_run_build_events.json TODAY",
+   "max_confirmed_lead": 17,
+   "min_unconfirmed_lead": 23,
+   "n_confirmed": 2,
+   "n_unconfirmed": 27
+  },
+  "earn_lead_alt": 28,
+  "earn_asof_center": {
+   "same_q_days": 364,
+   "same_q_tol": 45,
+   "recent_q_days": 91
+  }
+ },
+ "deviations": [
+  "σ_K 反解、Δ_k、vega_S 用扣除股息现值的 BS（S − PV(D)）；无股息时与规格的 BS 相同。σ_K 优先取链上 IV（0.01–5 之间视为有效）。",
+  "T1 的计息终点与对冲终点取 e_session（≤ 到期日的最后一个交易日）；T = (e_session − t)/365；剩余年期按到期日计。",
+  "T3 与 T 研究相同，不计期权费用 f；LMT 在成交日（含）之前的除息都计入（成交日为除息日时，前一日收盘持有人得息）。",
+  "合并 T1_vol 用 Σ(T1/S_t)/Σvega_S（与 ΣT1/Σ(vega_S·S_t) 在同一（名字, 戳）内相同），避免跨戳按股价水平加权。",
+  "G4、G6 的名字内分位以参照日内全部合约（到期）值为参照，观测数按不同日子计；日层信号以合格链文件日为参照。",
+  "G6 的 IV 用 Black（远期取 vol.atm_term 的逐到期远期）由 mid 反解，与平值 IV 同法；K/S = 1.10 线性插值。",
+  "G7 三态：估计日（status ≠ reported 且未确认）的区间 = 点估计与 source 中另一估计的包络，包络宽度为 0 时取点估计 ± W，W = 各估计行里非零估计差的绝对值中位数（现场计算，见运行清单）。G7_state 用实际公布日，历史上不会出现“不确定”；时点一致版 G7_state_asof 见 §9。",
+  "G8、G9 在上市不足 252 个交易日时置空（CBRS 即落入此规则）。G7_evratio 只在期限结构能分离事件方差时给值。",
+  "有本股期权历史（b）“在打分年之前至少 1 年进入 A3 训练”取为：Y−1 年初重估时已有已实现训练行（t < Y−1 年初，e ≤ Y−1 年前最后一个交易日）；（c）取 Y 年第一个交易日 G1 的分位条件。",
+  "(t, e] 跨拆股/分拆的候选从 alldays 与 panel 删除（只计数）；到期晚于 2026-09-25 与路径缺价的候选保留，realised = False。",
+  "G7_state、G1_ex、G7_evratio 与 G4 的 cross_J/n_ex 用实际公布日（历史前视）；另存时点一致版 G7_state_asof（L = 22，W = 6）。panel 已实现 106,669 张中，实际 d1 距到期 ≤ W 日且公布日距 t 超过 L 的 8,531 张（8.0%）；两版三态不一致 9,038 张（8.5%）。见 PANEL.md §9。"
+ ],
+ "counts": {
+  "chain_days": 15864,
+  "qualifying": 15446,
+  "decision_days": 6882,
+  "alldays_rows": 258575,
+  "panel_rows": 108526,
+  "panel_realised": 106669,
+  "compare_backtest_decisions": {
+   "n_both": 6882,
+   "n_same": 6882,
+   "only_rich": 0,
+   "only_bt": 0
+  },
+  "qc_vs_T_trim": {
+   "n": 18721,
+   "n_decision": 5205,
+   "re_max_abs": 7.197785536983137e-06,
+   "state_diff": 166,
+   "state_diff_fix": 40,
+   "n_big": 187,
+   "n_big_fix": 53,
+   "big_state_diff": 77
+  },
+  "earn_asof": {
+   "lead": {
+    "L": 22,
+    "rule": "快照：未确认最小提前量 − 1",
+    "snapshot": "2026-09-28",
+    "snapshot_src": "_run_build_events.json TODAY",
+    "max_confirmed_lead": 17,
+    "min_unconfirmed_lead": 23,
+    "n_confirmed": 2,
+    "n_unconfirmed": 27
+   },
+   "W": 6,
+   "n_rows": 106669,
+   "estimator": {
+    "n_events": 771,
+    "by_src": {
+     "去年同季+364": 683,
+     "最近一次+91": 66,
+     "实际日（无先前事件）": 22
+    },
+    "n_same_q": 683,
+    "within_W": 548,
+    "max_abs_err": 22,
+    "gt_L": 0
+   },
+   "near_e_L": {
+    "n": 8531,
+    "share": 0.07997637551678557,
+    "by_state": {
+     "跨": 4497,
+     "不跨": 4034,
+     "不确定": 0
+    }
+   },
+   "near_e_alt": {
+    "n": 6012,
+    "share": 0.056361267097282244,
+    "by_state": {
+     "跨": 2243,
+     "不跨": 3769,
+     "不确定": 0
+    }
+   },
+   "crosstab": {
+    "跨": {
+     "跨": 32314,
+     "不跨": 102,
+     "不确定": 3595
+    },
+    "不跨": {
+     "跨": 71,
+     "不跨": 65317,
+     "不确定": 5270
+    },
+    "不确定": {
+     "跨": 0,
+     "不跨": 0,
+     "不确定": 0
+    }
+   },
+   "crosstab_rc": {
+    "跨": {
+     "跨": 31514,
+     "不跨": 0,
+     "不确定": 4497
+    },
+    "不跨": {
+     "跨": 0,
+     "不跨": 66633,
+     "不确定": 4025
+    },
+    "不确定": {
+     "跨": 0,
+     "不跨": 0,
+     "不确定": 0
+    }
+   },
+   "n_late": 0,
+   "crossJ_vs_asof": {
+    "asof_uncertain": 8865,
+    "asof_cross_not_J": 71,
+    "asof_none_but_J": 102,
+    "state_ne_J": 0
+   },
+   "sens_lead": {
+    "17": {
+     "跨": 31698,
+     "不跨": 64985,
+     "不确定": 9986
+    },
+    "22": {
+     "跨": 32385,
+     "不跨": 65419,
+     "不确定": 8865
+    },
+    "28": {
+     "跨": 34113,
+     "不跨": 65841,
+     "不确定": 6715
+    }
+   },
+   "t1_by_state": {
+    "G7_state|跨": {
+     "n": 36011,
+     "n_names": 22,
+     "mid_ew": -0.4557080232168993,
+     "bid_ew": -3.1503315081229526
+    },
+    "G7_state|不跨": {
+     "n": 70658,
+     "n_names": 22,
+     "mid_ew": -3.109821875358234,
+     "bid_ew": -5.418486609231116
+    },
+    "G7_state|不确定": {
+     "n": 0,
+     "n_names": 0,
+     "mid_ew": NaN,
+     "bid_ew": NaN
+    },
+    "G7_state_asof|跨": {
+     "n": 32385,
+     "n_names": 22,
+     "mid_ew": -0.20864765213298375,
+     "bid_ew": -2.8716356782258803
+    },
+    "G7_state_asof|不跨": {
+     "n": 65419,
+     "n_names": 22,
+     "mid_ew": -3.0976835033715187,
+     "bid_ew": -5.384010877061779
+    },
+    "G7_state_asof|不确定": {
+     "n": 8865,
+     "n_names": 21,
+     "mid_ew": -1.2943797710770373,
+     "bid_ew": -3.863701672696767
+    }
+   },
+   "chainday_days_to": {
+    "1–5": {
+     "n": 1224,
+     "est_asof": 0
+    },
+    "6–15": {
+     "n": 2494,
+     "est_asof": 27
+    },
+    "16–25": {
+     "n": 2481,
+     "est_asof": 2390
+    },
+    "26+": {
+     "n": 9122,
+     "est_asof": 9122
+    }
+   }
+  }
+ },
+ "outputs": {
+  "data/cc14/rich/chainday.parquet": "87e7c983d5508a56c6f2492e79706d797951cffc0df460e290773dd9e56f87f4",
+  "data/cc14/rich/alldays.parquet": "9c80f12552304dfc3a658c9f1a829a50355d17f8db1f50e5dc461da7a0b4f28d",
+  "data/cc14/rich/panel.parquet": "87efdcfdd578d481c8f1066a0be948e8c442bc6fb5f4cdd28a342942198d4c25",
+  "data/cc14/rich/own_history.csv": "c90019dfcb82042b1af67cadd081b69a495dbb3f1b48d49069b362e98a3ccafb",
+  "data/cc14/rich/input_files.csv": "73fc88a57ccc1805b962599fd22a73a8b3b0e37019cd5e4583e63f290d77e190",
+  "data/cc14/rich/columns.csv": "04f381ad7c78a659020950cd53c433103836d110c6ecbc72fa264f772aed0a54",
+  "research/cc14/rich/panel/qc_by_name.csv": "5bcd5d90942bff1f75e44345a462f9a0b495ba48a02381047a9b521008173470",
+  "research/cc14/rich/panel/counts_by_name_period.csv": "6214c01b212e402907bbfc6daf3c7e175a513f49420788394c0f878f2276fab5",
+  "research/cc14/rich/panel/t1_sanity.csv": "521584920b4af52ec2108586c63d4da91f7e3522f6e699b1f803efb30d1d6f81",
+  "research/cc14/rich/panel/qc_vs_T_trim.csv": "0dd68c4cedf2f1b176efd87bcdba1f7052002d2bc24341cbf0f4a7a5e551d8b6",
+  "research/cc14/rich/panel/PANEL.md": "af671568ac74bcd0715cdc91631fb14015421ce9a4ada5449f76594a77ea47e3"
+ }
+}

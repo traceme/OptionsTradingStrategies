@@ -1,0 +1,89 @@
+{
+  "ticker": "GOOGL",
+  "name": "Alphabet",
+  "config_version": "2026-09-28 初始配置（基础设施搭建者按 E 报告 §2 生成；情景参数为占位〔假设〕，待个股分析师复核）",
+  "valuation_date": "2026-09-25",
+  "price_source": "data/prices_close.csv",
+  "adr_ratio": 1,
+  "shares": {
+    "basic": "yf_implied",
+    "items": []
+  },
+  "bridge": {
+    "auto_from_yf": true,
+    "exclude_auto": [
+      "preferred_stock_book"
+    ],
+    "items": [
+      {
+        "name": "mandatory_convertible_preferred_6.25pct",
+        "value": 19000000000,
+        "currency": "USD",
+        "ev_sign": 1,
+        "kind": "preferred",
+        "include": true,
+        "category": "事实",
+        "source": "research/phaseA/E_fact_checks.csv：GOOGL 6.25% 强制可转换优先股 1,900 万股 × 清算价 1,000 美元（2026Q2 财报新闻稿，CX work/raw/fundamentals_0.txt 第 183 行）",
+        "note": "按清算价计一次；排除 yfinance 优先股账面值以免重复"
+      }
+    ]
+  },
+  "lens_a": {
+    "metric": "ev_ebit",
+    "window_days": 756,
+    "min_denominator": 0.0,
+    "history_start": "2023-09-01",
+    "notes": "E 报告主指标 EV/NTM EBIT，W = 756，从 2023-09 起算排除旧体制（research/phaseA/E_valuation_methods.md §2）；退到 EV/TTM 经营利润（Operating Income，不含 OI&E 股权收益）"
+  },
+  "lens_b": {
+    "metric": "pe_fwd",
+    "period": "fy2",
+    "growth_source": "revenue",
+    "growth": "fy2_over_fy1",
+    "method": "regression",
+    "peers": [
+      "META",
+      "MSFT",
+      "AMZN",
+      "AAPL"
+    ],
+    "peers_reference": [],
+    "notes": "E 报告同业 META/MSFT/AMZN/AAPL；yfinance 无远期 EBIT，改用 FY2 P/E（FY1 EPS 含 2026H1 1,357 亿美元其他收益，不能用），增速用营收（EPS 增速被 FY1 非经营收益扭曲）。同业只有 4 家，回归会自动退到 PEG"
+  },
+  "lens_c": {
+    "reverse_driver": "revenue",
+    "fcf_margin_start": "ttm",
+    "margin_ramp_years": 5,
+    "tax_rate": 0.21,
+    "fy3_growth": null,
+    "industry_max_growth": null,
+    "scenarios": {
+      "bear": {
+        "growth_scale": 0.5,
+        "fcf_margin_target": 0.15
+      },
+      "base": {
+        "growth_scale": 1.0,
+        "fcf_margin_target": 0.22
+      },
+      "bull": {
+        "growth_scale": 1.3,
+        "fcf_margin_target": 0.27
+      }
+    },
+    "notes": "情景参数为占位〔假设〕；TTM FCF 率被 2026 年 capex 压低"
+  },
+  "vetoes": {
+    "events": [],
+    "revision_basis": "fy2",
+    "revision_basis_reason": "FY1（2026）EPS 一致预期含 2026H1 1,357 亿美元其他收益（主要是股权投资未实现收益，E 报告 §2、§6.2），其上修反映非经营收益而非分母上修；按协议'NTM（或 FY1/FY2）'改用 FY2",
+    "revision_manual": null
+  },
+  "key_assumptions": [],
+  "adjustment_notes": [
+    "EV 不含非流动股权投资（E 报告 §2）：自动现金项只取流动的现金及短投",
+    "shares 用 yfinance marketCap/价格（A+B+C 合计）"
+  ],
+  "sources": [],
+  "analyst_notes": ""
+}

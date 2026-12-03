@@ -1,0 +1,56 @@
+ticker,source,archive,n_items,earliest_et,latest_et,covers_window_start
+BE,IR,data/cc14/refresh/2026-10-14/raw/web/ir/ir_BE_news.json,20,2026-01-20 07:00:00-05:00,2026-10-12 06:00:00-04:00,True
+BE,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_BE.xml,19,2026-10-12 16:35:00-04:00,2026-10-15 03:31:01-04:00,False
+BE,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_BE.xml,15,2026-10-05 09:40:08-04:00,2026-10-14 10:20:00-04:00,True
+TEM,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_TEM.xml,18,2026-09-21 20:02:02-04:00,2026-10-13 06:00:00-04:00,True
+TEM,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_TEM.xml,15,2026-09-15 11:11:00-04:00,2026-10-13 08:47:10-04:00,True
+TEM,IR,,0,,,False
+AXTI,IR,data/cc14/refresh/2026-10-14/raw/web/ir/ir_AXTI_news.json,20,2025-12-02 16:05:00-05:00,2026-10-01 16:05:00-04:00,True
+AXTI,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_AXTI.xml,20,2026-09-10 10:45:20-04:00,2026-10-13 11:08:00-04:00,True
+AXTI,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_AXTI.xml,15,2026-09-01 12:00:01-04:00,2026-10-13 11:08:00-04:00,True
+FORM,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_FORM.xml,19,2026-10-02 17:34:03-04:00,2026-10-14 16:17:27-04:00,True
+FORM,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_FORM.xml,15,2026-09-14 12:31:00-04:00,2026-10-13 00:53:35-04:00,True
+FORM,IR,,0,,,False
+WDC,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_WDC.xml,18,2026-10-13 04:56:57-04:00,2026-10-14 15:52:01-04:00,False
+WDC,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_WDC.xml,15,2026-10-12 19:15:35-04:00,2026-10-14 23:47:41-04:00,False
+WDC,IR,,0,,,False
+ENTG,IR,data/cc14/refresh/2026-10-14/raw/web/ir/ir_ENTG_news.json,20,2025-10-16 18:00:00-04:00,2026-10-14 07:00:00-04:00,True
+ENTG,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_ENTG.xml,20,2026-09-09 16:26:38-04:00,2026-10-14 09:39:49-04:00,True
+ENTG,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_ENTG.xml,15,2026-08-13 13:42:00-04:00,2026-10-08 09:02:32-04:00,True
+MRVL,IR,data/cc14/refresh/2026-10-14/raw/web/ir/ir_MRVL_news.xml,10,2026-08-04 09:00:00-04:00,2026-10-13 09:05:00-04:00,True
+MRVL,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_MRVL.xml,16,2026-10-14 10:50:00-04:00,2026-10-14 19:55:00-04:00,False
+MRVL,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_MRVL.xml,15,2026-10-13 19:03:33-04:00,2026-10-14 23:47:41-04:00,False
+MXL,IR,data/cc14/refresh/2026-10-14/raw/web/ir/ir_MXL_news.xml,20,2026-05-05 08:35:00-04:00,2026-10-13 02:35:00-04:00,True
+MXL,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_MXL.xml,19,2026-08-17 16:30:00-04:00,2026-10-13 14:17:11-04:00,True
+MXL,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_MXL.xml,15,2026-08-27 11:30:18-04:00,2026-10-13 10:49:06-04:00,True
+MU,IR,data/cc14/refresh/2026-10-14/raw/web/ir/ir_MU_news.json,20,2026-06-01 18:00:00-04:00,2026-09-30 16:01:00-04:00,True
+MU,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_MU.xml,16,2026-10-14 11:29:21-04:00,2026-10-15 01:18:10-04:00,False
+MU,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_MU.xml,15,2026-10-13 19:03:33-04:00,2026-10-15 00:00:19-04:00,False
+HBM,IR,data/cc14/refresh/2026-10-14/raw/web/ir/ir_HBM_news.json,20,2026-03-02 06:00:00-05:00,2026-09-28 06:00:00-04:00,True
+HBM,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_HBM.xml,19,2026-08-27 07:30:00-04:00,2026-10-07 06:30:00-04:00,True
+HBM,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_HBM.xml,15,2026-07-29 07:30:05-04:00,2026-10-06 17:15:03-04:00,True
+INTC,IR,data/cc14/refresh/2026-10-14/raw/web/ir/ir_INTC_news.xml,12,2026-06-16 17:00:00-04:00,2026-10-12 15:32:00-04:00,True
+INTC,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_INTC.xml,18,2026-10-14 11:47:00-04:00,2026-10-14 23:00:00-04:00,False
+INTC,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_INTC.xml,15,2026-10-14 01:03:01-04:00,2026-10-14 23:47:41-04:00,False
+NBIS,IR,data/cc14/refresh/2026-10-14/raw/web/ir/ir_NBIS_newsroom.html,20,2026-05-28 00:00:00-04:00,2026-10-01 00:00:00-04:00,True
+NBIS,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_NBIS.xml,15,2026-10-13 08:45:43-04:00,2026-10-14 22:20:22-04:00,False
+NBIS,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_NBIS.xml,15,2026-10-07 10:50:00-04:00,2026-10-14 16:31:00-04:00,True
+LITE,IR,data/cc14/refresh/2026-10-14/raw/web/ir/ir_LITE_news.json,20,2026-03-10 08:00:00-04:00,2026-10-12 06:00:00-04:00,True
+LITE,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_LITE.xml,20,2026-10-12 06:00:00-04:00,2026-10-14 14:45:45-04:00,False
+LITE,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_LITE.xml,15,2026-10-12 14:39:51-04:00,2026-10-14 23:47:41-04:00,False
+CBRS,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_CBRS.xml,18,2026-10-07 02:12:54-04:00,2026-10-14 08:00:00-04:00,True
+CBRS,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_CBRS.xml,15,2026-10-02 14:11:00-04:00,2026-10-14 12:25:01-04:00,True
+CBRS,IR,,0,,,False
+TSM,IR,data/cc14/refresh/2026-10-14/raw/web/ir/ir_TSM_news.html,9,2026-07-13 00:00:00-04:00,2026-10-15 00:00:00-04:00,True
+TSM,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_TSM.xml,17,2026-10-14 12:32:13-04:00,2026-10-15 03:17:42-04:00,False
+TSM,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_TSM.xml,15,2026-10-12 13:07:00-04:00,2026-10-14 16:00:02-04:00,False
+NVDA,IR,data/cc14/refresh/2026-10-14/raw/web/ir/ir_NVDA_news.json,20,2026-07-26 20:45:00-04:00,2026-10-14 12:10:00-04:00,True
+NVDA,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_NVDA.xml,19,2026-10-14 21:31:00-04:00,2026-10-15 03:31:01-04:00,False
+NVDA,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_NVDA.xml,15,2026-10-14 10:49:16-04:00,2026-10-15 02:25:00-04:00,False
+GOOGL,IR,data/cc14/refresh/2026-10-14/raw/web/ir/ir_GOOGL_news.json,20,2025-12-22 08:00:00-05:00,2026-10-12 12:00:00-04:00,True
+GOOGL,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_GOOGL.xml,16,2026-10-14 16:31:00-04:00,2026-10-15 02:25:00-04:00,False
+GOOGL,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_GOOGL.xml,15,2026-10-14 01:50:00-04:00,2026-10-15 02:25:00-04:00,False
+CRWV,IR,data/cc14/refresh/2026-10-14/raw/web/ir/ir_CRWV_news.json,20,2026-08-11 16:10:00-04:00,2026-10-07 08:00:00-04:00,True
+CRWV,IR,data/cc14/refresh/2026-10-14/raw/web/ir/ir_CRWV_p2_news.json,20,2026-05-22 16:05:00-04:00,2026-08-10 16:05:00-04:00,True
+CRWV,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/yahoo_CRWV.xml,19,2026-10-14 16:21:00-04:00,2026-10-14 23:10:01-04:00,False
+CRWV,feed,data/cc14/refresh/2026-10-14/raw/web/feeds/nasdaq_CRWV.xml,15,2026-10-07 10:58:00-04:00,2026-10-14 17:50:00-04:00,True

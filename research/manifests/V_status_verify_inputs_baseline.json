@@ -1,0 +1,17 @@
+{
+ "status": "passed",
+ "manifest": "research/manifests/inputs_2026-09-28.json",
+ "manifest_sha256": "e90be723299b37f8333ddd263e714a67c6087223cc3594a485f3a5831c356575",
+ "root": "/Users/mac/projects/InvestmentAround/OptionsTradingStrategies",
+ "n_checked": 13727,
+ "n_failures": 0,
+ "n_warnings": 0,
+ "expected_drift": [
+  "data/options/iv_history/iv30_daily_all_sources.csv",
+  "data/options/iv_history/iv30_daily_master.csv"
+ ],
+ "n_expected_drift_seen": 2,
+ "failures": [],
+ "warnings": [],
+ "caveat": "只证明输入字节与冻结时一致；不证明数据正确，也不证明策略结论成立。"
+}

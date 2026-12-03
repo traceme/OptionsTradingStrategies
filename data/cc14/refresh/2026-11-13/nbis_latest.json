@@ -1,0 +1,16 @@
+{
+  "period_end": "2026-09-30",
+  "filed": "2026-11-12",
+  "shares": 292902405,
+  "shares_date": "2026-09-30",
+  "classes": {
+    "A": 259597352,
+    "B": 33305053
+  },
+  "source": "research/valuation/neocloud_2026-11-12/raw/nbis_sec_results/source.txt",
+  "sha256": "4748ed80a45c1071414280d310082942ef9c113db413a3a0a9413e04c373cb6e",
+  "shares_excerpt": "total number of shares issued and outstanding as of September 30, 2026 was 292,902,405, including 259,597,352 Class A shares and 33,305,053 Class B shares",
+  "prior_source": "research/valuation/nbis_2026-09-28/outputs/fin_quarterly.csv",
+  "prior_sha256": "fe05b803f43ec5b41a826c7d7ba19a6fa983ebdb60f3948919536b8a6be1fdf1",
+  "disclosure_note": "复用同一份最新官方季报原文；本期还须用新SEC submissions核对没有更新的重大披露。不是重新抓取日期。"
+}

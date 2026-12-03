@@ -1,0 +1,71 @@
+{
+ "script": "src/cc14/rich/score_quotes.py",
+ "spec": "research/cc14/rich/SPEC.md v0.3 §5（PR6）",
+ "run_utc": "2026-09-29T12:33:13+00:00",
+ "argv": [
+  "research/cc14/rich/current/quotes_example.csv"
+ ],
+ "parameters": {
+  "open": [
+   9,
+   30
+  ],
+  "close": [
+   16,
+   0
+  ],
+  "early_close": [
+   13,
+   0
+  ],
+  "spot_tol": 0.02,
+  "snapshot": "2026-09-25",
+  "list_dte": [
+   25,
+   70
+  ],
+  "score_dte": [
+   25,
+   52
+  ]
+ },
+ "inputs_sha256": {
+  "data/aux/dtb3_daily.csv": "1f156b45bfe9ff1279542015b82ce016ff3e6cc9bdc8570c17a5410e1e7d210f",
+  "data/cc14/dividends.csv": "851d66fc029d295128ea3121f8277ee251324b94f470e8a09a227e6121808089",
+  "data/cc14/earnings_dates.csv": "7e05bc71fae7cc3f31566b7cee09ed6464862f3bfd8c0273ba796f4c81fe0ae3",
+  "data/cc14/positions.csv": "a93a92b34b877d2ea2bb145a88720382e0f6f7e8586e96ec6fc22d1988114ce1",
+  "data/cc14/prices_daily.csv": "5e12830acb6658db5f22c1cd8eadcc611473db1ca6a8999518411ce98e10bfc5",
+  "data/cc14/rich/alldays.parquet": "9c80f12552304dfc3a658c9f1a829a50355d17f8db1f50e5dc461da7a0b4f28d",
+  "data/cc14/rich/chainday.parquet": "87e7c983d5508a56c6f2492e79706d797951cffc0df460e290773dd9e56f87f4",
+  "data/cc14/rich/models/a6_selection.parquet": "e62cd822d5b71d96c0593057e9cd95fcfea227d180407bcba4af58ef12601806",
+  "data/cc14/rich/models/fit_own.json": "fea3455270f904a6941df6c6a5865b2a26dceead7a4b38858c6e1969ada53bcc",
+  "data/cc14/rich/models/fit_pooled.json": "4c47c9f50bb33d07b99d6d39a69f1a6c662b5838cbe7f1ee549c544d5767b58a",
+  "data/cc14/rich/models/predictions.parquet": "ee0d78865f2b934e1658eac5fb48d9682e75fb8a4faa2da1a608d08fdedcf447",
+  "data/cc14/rich/own_history.csv": "c90019dfcb82042b1af67cadd081b69a495dbb3f1b48d49069b362e98a3ccafb",
+  "data/cc14/rich/panel.parquet": "87efdcfdd578d481c8f1066a0be948e8c442bc6fb5f4cdd28a342942198d4c25",
+  "data/cc14/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55",
+  "research/cc14/rich/current/day_signals.csv": "c91580ed5ac7dbee04477e008c769495e7e8d57ff009a317e754d902760bd8a8",
+  "research/cc14/rich/current/expiry_signals.csv": "c29da93ffa0c3fa44695ad56d335247718ca301a2c421d27ea765a3e61bd32c1",
+  "research/cc14/rich/current/quotes_example.csv": "f15d7a750c969f49b598861b5920cf0530979d284004124389998270d70b6e15",
+  "research/cc14/rich/current/run_manifest_current.json": "405622e4453094eaa50898dfde113323664cc51adc00960b6e797658427e1b10",
+  "research/cc14/rich/model/t3_matrix.csv": "ef25e7466a45899289c992e26c26d69282a57dfc2ba452dfa6b7f71803aab2b0"
+ },
+ "code_sha256": {
+  "src/cc14/rich/score_quotes.py": "89c53f218435c2bd6cefc899d3e3d64d5254c1bf134472bb43e6e145cd6a26e9",
+  "src/cc14/rich/current.py": "cebc073773e81d19319191a9091ff1eb035e0f7675f3e30a9b04eceedc833971",
+  "src/cc14/rich/signals.py": "ce68625d0730e6244a004231af3442321f8a7a5b7af09b5623b7c50aab301d00",
+  "src/cc14/model/common.py": "b40dde7d34ff99bd3df9a0c8ccff76ea7706bb47ebcfe9ba99a037cb4ff18067"
+ },
+ "counts": {
+  "rows": 40,
+  "by_decision": {
+   "不操作": 20,
+   "超出期权回测期限": 13,
+   "拒绝评分": 6,
+   "不适用备兑": 1
+  }
+ },
+ "outputs": {
+  "research/cc14/rich/current/quotes_example_scored.csv": "80cf44d86362aa4984255aaede27e353427ecced32c4394a0c67228df2c3a9dc"
+ }
+}

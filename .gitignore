@@ -1,0 +1,35 @@
+# DoltHub 原始采集树（约 2.1 GB）。字节由 research/manifests/inputs_*.json 逐文件记 sha256，可按清单复核。
+data/options/iv_history/raw/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+
+# 本地联系方式（SEC EDGAR User-Agent 用），不进仓库
+config/*.local
+
+# SEC EDGAR 原始存档（cc14-sell 基本面，约 650 MB）。逐文件 sha256 记在 data/cc14/valuation/raw/sec_files_sha256.csv，可按清单从 EDGAR 重新取回核对。
+data/cc14/valuation/raw/sec/*
+!data/cc14/valuation/raw/sec/_manifest*
+
+# ENTG/FORM 复核的 SEC EDGAR 原始存档（约 79 MB）。逐文件 sha256 记在 data/cc14/valuation/recheck/raw/sec_files_sha256.csv。
+data/cc14/valuation/recheck/raw/*/sec/*
+!data/cc14/valuation/recheck/raw/*/sec/_manifest*
+
+# 私有远端发布边界：所有层级的工具配置、工具对照文件和本地状态
+*[cC][lL][aA][uU][dD][eE]*
+*[cC][oO][dD][eE][xX]*
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]
+.agents/
+.agent/
+.mcp.json
+browser-act-skill-forge-memories/
+.env
+.env.*
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+auth.json

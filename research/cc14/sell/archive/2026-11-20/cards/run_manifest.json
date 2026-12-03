@@ -1,0 +1,53 @@
+{
+ "script": "src/cc14/sell/cards.py",
+ "script_sha256": "18cee180ce106636589f34603984df9c1d985f15d3d395234807d7a9508e9e21",
+ "asof": "2026-11-20",
+ "generated_utc": "2026-11-21T11:30:35+00:00",
+ "inputs": {
+  "rec": {
+   "path": "research/cc14/sell/plan/recommendations.csv",
+   "sha256": "687c7aaafacbaa1dfaaf971db3b17dac62ec5fcf5d5f93ebe8afdbd62fe78fb5"
+  },
+  "man": {
+   "path": "research/cc14/sell/plan/management.csv",
+   "sha256": "c7cbff0a52d1ae5b4c36ecf553f9ad29203d09b87295d3a8dda738f226225693"
+  },
+  "vol": {
+   "path": "research/cc14/sell/options/vol_forecast.csv",
+   "sha256": "efd2fd00ba1335617f7d0a0a024f1c649c08a5485bce4182d065600ea4c7235c"
+  },
+  "cmp": {
+   "path": "research/cc14/sell/valuation/composite.csv",
+   "sha256": "a31e07ece8d1f82725bedc61dc52e56b02b0330054bba39fb6910231eb909654"
+  },
+  "rck": {
+   "path": "research/cc14/sell/recheck/recheck.csv",
+   "sha256": "c4809c2cf7e45d9167af74cfd9dde64ec979f9f5a8014d5b1f22bf4cf65e6a45"
+  },
+  "pos": {
+   "path": "data/cc14/refresh/2026-11-20/positions.csv",
+   "sha256": "3806fadbda4ca0aa300008cdd064774b0371010f4fc689829d166098207035fc"
+  },
+  "upd": {
+   "path": "research/cc14/sell/cards/holdings_update.csv",
+   "sha256": "1367bee498c229503f17bb3fbb98bfcfd6d91a14290315b3ebc8174493b09a19"
+  },
+  "rcc": {
+   "path": "research/cc14/sell/plan/recheck_conditional.csv",
+   "sha256": "096b88fee9159a8b72ae54be8fa877117bad955d3646bf72808b4f8c872b8e77"
+  },
+  "roll": {
+   "path": "research/cc14/sell/plan/v5_rolling_stop.csv",
+   "sha256": "6825f5658b8336d52c9d075eb718cc7bf923ba01fb3b849b382cc571d467b84d"
+  },
+  "band": {
+   "path": "research/cc14/sell/user_band/user_band.csv",
+   "sha256": "bf6671f03d8a99661fd0140c204ca505beea89d2f23e6b7334340fe3b43f9648"
+  }
+ },
+ "outputs": [
+  "research/cc14/sell/cards/cards.html",
+  "research/cc14/sell/cards/cards_data.csv",
+  "research/cc14/sell/cards/cards_2026-11-20.png"
+ ]
+}

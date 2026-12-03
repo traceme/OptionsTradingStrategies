@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>CBRS Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic CBRS</description>
+  <language>en</language>
+  <item>
+   <title>Stock Indexes Settle Mostly Lower as Chipmakers Slide</title>
+   <link>https://www.nasdaq.com/articles/stock-indexes-settle-mostly-lower-chipmakers-slide</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -0.40% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.10%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.22%.  December E-mini S&amp;P futures (ESZ26 ) fell -0.46%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 23:29:03 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-indexes-settle-mostly-lower-chipmakers-slide?time=1794612543</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>BLSH,MSTR,ANET,HRL,SNDK,STE,ADI,GLXY,CRCL,KHC,ADM,LITE,COIN,CRWV,STX,WDC,AMD,SPY,MU,ORCL,HSY,QQQ,IREN,GIS,ARM,HOOD,MRVL,AMAT,MDLZ,CSCO,NU,TXN,NHI,BMNR,QCOM,SJM,LRCX,DIA,KLAC,MARA,MOD,MKC,INTC,APLD,SOXX,NBIS,RIOT,FND,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Pressured by Rising Bond Yields</title>
+   <link>https://www.nasdaq.com/articles/stocks-pressured-rising-bond-yields-2</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.22% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.07%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.77%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.24%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 23:24:05 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-pressured-rising-bond-yields-2?time=1794612245</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,BLSH,ANET,CSCO,SNDK,STE,GLXY,NU,LITE,BMNR,CRWV,WDC,AMD,SPY,DIA,KLAC,MARA,NVDA,MOD,NXPI,MU,ORCL,QQQ,IREN,LOW,INTC,APLD,NBIS,RIOT,ARM,HOOD,FND,MRVL,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Retreat as Chipmakers Sink and Bond Yields Rise</title>
+   <link>https://www.nasdaq.com/articles/stocks-retreat-chipmakers-sink-and-bond-yields-rise</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.93% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.17%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -2.06%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.92%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 23:19:03 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-retreat-chipmakers-sink-and-bond-yields-rise?time=1794611943</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>BLSH,MSTR,ANET,SNDK,STE,GLXY,LITE,COIN,CRWV,STX,WDC,AMD,SPY,MU,ORCL,QQQ,IREN,MCHP,ARM,HOOD,MRVL,AMAT,AVGO,CSCO,NU,TXN,NHI,BMNR,QCOM,LRCX,DIA,KLAC,MARA,MOD,NXPI,INTC,APLD,SOXX,NBIS,RIOT,FND,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stock Market Today, Nov. 13: Cerebras Surges Over 11% on Record Q3 Revenue and Raised 2026 Guidance</title>
+   <link>https://www.nasdaq.com/articles/stock-market-today-nov-13-cerebras-surges-over-11-record-q3-revenue-and-raised-2026</link>
+   <description>
+        Cerebras Systems (NASDAQ:CBRS), a rack-scale AI compute systems and cloud inference services provider, closed at $108.72, up 11.22%. Friday's gain followed record third-quarter revenue and raised 2026 guidance.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 22:30:28 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-market-today-nov-13-cerebras-surges-over-11-record-q3-revenue-and-raised-2026?time=1794609028</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CBRS,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Friday's ETF with Unusual Volume: TTEQ  </title>
+   <link>https://www.nasdaq.com/articles/fridays-etf-unusual-volume-tteq</link>
+   <description>
+        The T Rowe Price Technology ETF is seeing unusually high volume in afternoon trading Friday, with over 718,000 shares traded versus three month average volume of about 131,000.  Shares of TTEQ were off about 2.4% on the day.
+
+Components of that ETF with the highest volume on Fri
+    </description>
+   <pubDate>Fri, 13 Nov 2026 18:29:49 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/fridays-etf-unusual-volume-tteq?time=1794594589</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,ETFs</category>
+   <nasdaq:tickers>TTEQ,TTEQ,NVDA,NU,CBRS,AMD</nasdaq:tickers>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/cheaper-stocks-than-insiders/">10 Bargains You Can Buy Cheaper Than Insiders Did</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-stocks-below-book/">10 Stocks Crossing Below Book Value</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-oversold-stocks/">10 Oversold Stocks You Need To Know About</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Cerebras Systems: 3 Key Takeaways for Long-Term Investors</title>
+   <link>https://www.nasdaq.com/articles/cerebras-systems-3-key-takeaways-long-term-investors</link>
+   <description>
+        Key PointsCerebras Systems expects to triple its core revenue in 2027.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 15:29:26 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/cerebras-systems-3-key-takeaways-long-term-investors?time=1794583766</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CBRS,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Cerebras (CBRS) Q3 2026 Earnings Call Transcript</title>
+   <link>https://www.nasdaq.com/articles/cerebras-cbrs-q3-2026-earnings-call-transcript</link>
+   <description>
+        @media (max-width: 768px) {
+                .image-container {
+                    width: 100% !important;
+                    float: none !important;
+                    margin: 0 0 1rem 0 !important;
+                }
+            }
+        
+
+
+
+Image source: The Mo
+    </description>
+   <pubDate>Fri, 13 Nov 2026 15:03:50 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/cerebras-cbrs-q3-2026-earnings-call-transcript?time=1794582230</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CBRS,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>CBRS Q3 Earnings Beat Estimates, Revenues Rise on Strong Cloud Growth</title>
+   <link>https://www.nasdaq.com/articles/cbrs-q3-earnings-beat-estimates-revenues-rise-strong-cloud-growth</link>
+   <description>
+        Cerebras beats Q3 earnings estimates as revenues surge 70% on robust AI cloud demand, while hyperscaler deals and capacity expansion fuel its growth outlook.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 14:43:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/cbrs-q3-earnings-beat-estimates-revenues-rise-strong-cloud-growth?time=1794580980</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>CBRS,TER,VRT,U</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Compared to Estimates, Cerebras (CBRS) Q3 Earnings: A Look at Key Metrics</title>
+   <link>https://www.nasdaq.com/articles/compared-estimates-cerebras-cbrs-q3-earnings-look-key-metrics</link>
+   <description>
+        While the top- and bottom-line numbers for Cerebras (CBRS) give a sense of how the business performed in the quarter ended September 2026, it could be worth looking at how some of its key metrics compare to Wall Street estimates and year-ago values.
+    </description>
+   <pubDate>Thu, 12 Nov 2026 22:00:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/compared-estimates-cerebras-cbrs-q3-earnings-look-key-metrics?time=1794520802</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Should You Buy, Sell, or Hold Cerebras Systems Stock Before Q3 Earnings?</title>
+   <link>https://www.nasdaq.com/articles/should-you-buy-sell-or-hold-cerebras-systems-stock-q3-earnings</link>
+   <description>
+        CBRS Q3 results are likely to reflect strong AI inference demand and growing cloud adoption, but margin pressure, persistent losses, and valuation risks remain.
+
+    </description>
+   <pubDate>Tue, 10 Nov 2026 19:33:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/should-you-buy-sell-or-hold-cerebras-systems-stock-q3-earnings?time=1794339180</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>CBRS,AMD,NVDA,AVGO</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Cerebras Systems vs. Nebius: Which Artificial Intelligence Stock Is a Better Buy Going into 2027?</title>
+   <link>https://www.nasdaq.com/articles/cerebras-systems-vs-nebius-which-artificial-intelligence-stock-better-buy-going-2027</link>
+   <description>
+        Key PointsCerebras Systems designs massive wafer-scale chips to accelerate high-end artificial intelligence model training.
+    </description>
+   <pubDate>Sat, 07 Nov 2026 01:40:14 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/cerebras-systems-vs-nebius-which-artificial-intelligence-stock-better-buy-going-2027?time=1794015614</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CBRS,CBRS,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Cerebras Systems vs. Innodata: Which Tech Stock Is the Better Buy for 2027?</title>
+   <link>https://www.nasdaq.com/articles/cerebras-systems-vs-innodata-which-tech-stock-better-buy-2027</link>
+   <description>
+        Key PointsCerebras&amp;rsquo; trailing-12-month revenue rose 91%, but it posted a $512 million net loss.
+    </description>
+   <pubDate>Wed, 04 Nov 2026 14:04:01 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/cerebras-systems-vs-innodata-which-tech-stock-better-buy-2027?time=1793801041</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CBRS,CBRS,INOD</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Why Cerebras Systems Stock Is Plummeting Today</title>
+   <link>https://www.nasdaq.com/articles/why-cerebras-systems-stock-plummeting-today</link>
+   <description>
+        Key PointsUBS revisited its price target on Cerebras stock.
+    </description>
+   <pubDate>Mon, 02 Nov 2026 18:43:56 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/why-cerebras-systems-stock-plummeting-today?time=1793645036</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CBRS,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Oracle's AI Spending Peak Is in Sight—Can the Stock Recover?</title>
+   <link>https://www.nasdaq.com/articles/oracles-ai-spending-peak-sight-can-stock-recover</link>
+   <description>
+        Oracle (NYSE: ORCL) has quietly led the AI market for years, representing the existential shift from legacy technology to a next-gen AI-critical operator. Until recently, the narrative centered on unrestricted capital expenditure (CapEx), a bottomless hole of expenses, rising de
+    </description>
+   <pubDate>Sun, 01 Nov 2026 14:55:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/oracles-ai-spending-peak-sight-can-stock-recover?time=1793544900</guid>
+   <dc:creator>MarketBeat</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ORCL,ORCL,NVDA,AMD,GOOGL,CBRS</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.marketbeat.com/">Stock Market News from MarketBeat</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.earlybirdpublishing.com/">MarketBeat's Pre-Market Newsletter</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.dividendstocks.com/">Dividend Investing Tools</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Oversold Conditions For Cerebras Systems (CBRS)</title>
+   <link>https://www.nasdaq.com/articles/oversold-conditions-cerebras-systems-cbrs</link>
+   <description>
+        Legendary investor Warren Buffett advises to be fearful when others are greedy, and be greedy when others are fearful.  One way we can try to measure the level of fear in a given stock is through a technical analysis indicator called the Relative Strength Index, or RSI, which me
+    </description>
+   <pubDate>Fri, 30 Oct 2026 20:44:50 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/oversold-conditions-cerebras-systems-cbrs?time=1793393090</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks</category>
+   <nasdaq:tickers>CBRS</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.stockoptionschannel.com/symbol/cbrs/">CBRS Options Chain</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.topdividends.com/cbrs-stock-predictions/">CBRS Stock Predictions</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.holdingschannel.com/louis-bacon-stock-picks/">Louis Bacon Stock Picks</nasdaq:partnerlink>
+  </item>
+ </channel>
+</rss>

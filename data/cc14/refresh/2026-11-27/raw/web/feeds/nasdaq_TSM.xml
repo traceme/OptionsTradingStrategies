@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>TSM Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic TSM</description>
+  <language>en</language>
+  <item>
+   <title>SMH, TSM, ASML, QCOM: Large Inflows Detected at ETF</title>
+   <link>https://www.nasdaq.com/articles/smh-tsm-asml-qcom-large-inflows-detected-etf</link>
+   <description>
+        Looking today at week-over-week shares outstanding changes among the universe of ETFs covered at ETF Channel, one standout is the VanEck Semiconductor ETF (Symbol: SMH) where we have detected an approximate $739.3 million dollar inflow -- that's a 1.3% increase week over week in
+    </description>
+   <pubDate>Fri, 27 Nov 2026 17:15:24 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/smh-tsm-asml-qcom-large-inflows-detected-etf?time=1795799724</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,ETFs</category>
+   <nasdaq:tickers>SMH,SMH,TSM,ASML,QCOM</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.sharesoutstandinghistory.com/smh/">SMH shares outstanding history</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.holdingschannel.com/institutional/holders-of-smh/">Institutional Holders of SMH</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.holdingschannel.com/top/stocks-held-by-john-paulson/">Top Stocks Held By John Paulson</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Is TSMC (TSM) a Buy as Wall Street Analysts Look Optimistic?</title>
+   <link>https://www.nasdaq.com/articles/tsmc-tsm-buy-wall-street-analysts-look-optimistic</link>
+   <description>
+        According to the average brokerage recommendation (ABR), one should invest in TSMC (TSM). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?
+    </description>
+   <pubDate>Fri, 27 Nov 2026 13:30:04 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/tsmc-tsm-buy-wall-street-analysts-look-optimistic?time=1795786204</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>TSM</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor Stock Through 2030, This Would Be It.</title>
+   <link>https://www.nasdaq.com/articles/not-nvidia-not-micron-if-i-could-buy-and-hold-only-1-artificial-intelligence-ai</link>
+   <description>
+        Key PointsNvidia and Micron face rising competition in their respective pockets of the chip ecosystem.
+    </description>
+   <pubDate>Thu, 26 Nov 2026 23:14:44 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/not-nvidia-not-micron-if-i-could-buy-and-hold-only-1-artificial-intelligence-ai?time=1795734884</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>TSM,TSM</nasdaq:tickers>
+  </item>
+  <item>
+   <title>3 Top Stocks to Buy Before 2027 as Quantum Enters AI Data Centers</title>
+   <link>https://www.nasdaq.com/articles/3-top-stocks-buy-2027-quantum-enters-ai-data-centers</link>
+   <description>
+        IQM's 54-qubit system marks a new chapter in quantum-AI infrastructure, putting MKS, Taiwan Semiconductor and RTX in focus ahead of 2027.
+    </description>
+   <pubDate>Thu, 26 Nov 2026 19:00:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/3-top-stocks-buy-2027-quantum-enters-ai-data-centers?time=1795719600</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MKSI,TSM,RTX,IQMX</nasdaq:tickers>
+  </item>
+  <item>
+   <title>TSMC (TSM) Upgraded to Strong Buy: Here's Why</title>
+   <link>https://www.nasdaq.com/articles/tsmc-tsm-upgraded-strong-buy-heres-why</link>
+   <description>
+        TSMC (TSM) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #1 (Strong Buy).
+    </description>
+   <pubDate>Thu, 26 Nov 2026 16:00:04 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/tsmc-tsm-upgraded-strong-buy-heres-why?time=1795708804</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>TSM</nasdaq:tickers>
+  </item>
+  <item>
+   <title>3 Glorious AI Stocks to Buy Hand Over Fist If the Stock Market Crashes</title>
+   <link>https://www.nasdaq.com/articles/3-glorious-ai-stocks-buy-hand-over-fist-if-stock-market-crashes</link>
+   <description>
+        Key PointsMarket crashes are a good time to buy essential, profitable companies with the cash to keep investing through a downturn.
+    </description>
+   <pubDate>Wed, 25 Nov 2026 20:02:01 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/3-glorious-ai-stocks-buy-hand-over-fist-if-stock-market-crashes?time=1795636921</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>GOOGL,GOOGL,TSM,AMZN,GOOG</nasdaq:tickers>
+  </item>
+  <item>
+   <title>The Jensen Huang Premium Is Gone. 3 AI Stocks down 25% to 33% I'd Confidently Buy Right Now</title>
+   <link>https://www.nasdaq.com/articles/jensen-huang-premium-gone-3-ai-stocks-down-25-33-id-confidently-buy-right-now</link>
+   <description>
+        Key PointsAfter surging on news of Jensen Huang's return to Nvidia, tech stocks have lost nearly all of those gains.
+    </description>
+   <pubDate>Wed, 25 Nov 2026 17:25:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/jensen-huang-premium-gone-3-ai-stocks-down-25-33-id-confidently-buy-right-now?time=1795627502</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>TSM,META,ANT</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Billionaire Stanley Druckenmiller Sold 94% of His TSMC Stake and All of His Alphabet Shares in Q3. Here’s the Brilliant Stock He Added.</title>
+   <link>https://www.nasdaq.com/articles/billionaire-stanley-druckenmiller-sold-94-his-tsmc-stake-and-all-his-alphabet-shares-q3</link>
+   <description>
+        Key PointsDruckenmiller sold TSMC and Alphabet last quarter, but he could be buying them back right now.
+    </description>
+   <pubDate>Wed, 25 Nov 2026 16:37:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/billionaire-stanley-druckenmiller-sold-94-his-tsmc-stake-and-all-his-alphabet-shares-q3?time=1795624622</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>GOOG,GOOG,GOOGL,TSM,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Huang Is Back as NVDA CEO: Quantum ETFs to Buy Before the Next AI Surge</title>
+   <link>https://www.nasdaq.com/articles/huang-back-nvda-ceo-quantum-etfs-buy-next-ai-surge</link>
+   <description>
+        Huang's return as NVDA CEO sparks a quantum stock rally, putting ETFs in focus as investors seek exposure to the next AI-driven computing surge.
+    </description>
+   <pubDate>Wed, 25 Nov 2026 13:27:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/huang-back-nvda-ceo-quantum-etfs-buy-next-ai-surge?time=1795613220</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>IBM,NVDA,TSM,QTUM,IONQ,RGTI,QBTS,CHPX,WQTM</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Taiwan Semiconductor Manufacturing Is Down Nearly 30% From Its High. Is It a Bargain Buy?</title>
+   <link>https://www.nasdaq.com/articles/taiwan-semiconductor-manufacturing-down-nearly-30-its-high-it-bargain-buy</link>
+   <description>
+        Key PointsTaiwan Semiconductor's business will be fine as long as the AI build-out continues.
+    </description>
+   <pubDate>Wed, 25 Nov 2026 13:00:01 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/taiwan-semiconductor-manufacturing-down-nearly-30-its-high-it-bargain-buy?time=1795611601</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>TSM,TSM</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Taiwan Semiconductor Manufacturing Company Limited Reports Monthly Operational Activities for October 2026</title>
+   <link>https://www.nasdaq.com/articles/taiwan-semiconductor-manufacturing-company-limited-reports-monthly-operational-activities</link>
+   <description>
+        Taiwan Semiconductor Manufacturing Company Limited issued a report detailing corporate updates for the month of October 2026. The disclosures covered executive shareholdings, asset acquisitions, and related operational metrics.
+    </description>
+   <pubDate>Wed, 25 Nov 2026 12:18:50 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/taiwan-semiconductor-manufacturing-company-limited-reports-monthly-operational-activities?time=1795609130</guid>
+   <dc:creator>Fintel</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>TSM</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://fintel.io/n/us/tsm">Check out our Unique Analysis of Insider Sentiment for Taiwan Semiconductor Manufacturing Company Limited - Depositary Receipt (Common Stock)</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://fintel.io/sopt/us/tsm">Find out what the Options Markets think of Taiwan Semiconductor Manufacturing Company Limited - Depositary Receipt (Common Stock)</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://fintel.io/seps/us/tsm">See our take on Taiwan Semiconductor Manufacturing Company Limited - Depositary Receipt (Common Stock) Upcoming Earnings</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Taiwan Semiconductor Manufacturing Company Limited Announces Adjustment to Cash Dividend Per Share</title>
+   <link>https://www.nasdaq.com/articles/taiwan-semiconductor-manufacturing-company-limited-announces-adjustment-cash-dividend</link>
+   <description>
+        Taiwan Semiconductor Manufacturing Company Limited announced an adjustment to its previously approved cash dividend for the second quarter of 2026. On August 11, 2026, the company board approved distributing NT$181,526,590,469 as a cash dividend, translating to NT$7.0 per common
+    </description>
+   <pubDate>Wed, 25 Nov 2026 11:39:07 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/taiwan-semiconductor-manufacturing-company-limited-announces-adjustment-cash-dividend?time=1795606747</guid>
+   <dc:creator>Fintel</dc:creator>
+   <category>Dividends</category>
+   <nasdaq:tickers>TSM</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://fintel.io/n/us/tsm">Check out our Unique Analysis of Insider Sentiment for Taiwan Semiconductor Manufacturing Company Limited - Depositary Receipt (Common Stock)</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://fintel.io/sopt/us/tsm">Find out what the Options Markets think of Taiwan Semiconductor Manufacturing Company Limited - Depositary Receipt (Common Stock)</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://fintel.io/seps/us/tsm">See our take on Taiwan Semiconductor Manufacturing Company Limited - Depositary Receipt (Common Stock) Upcoming Earnings</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>The Semiconductor ETF Kept Falling After Nvidia Raised Its Forecast. Time to Buy?</title>
+   <link>https://www.nasdaq.com/articles/semiconductor-etf-kept-falling-after-nvidia-raised-its-forecast-time-buy</link>
+   <description>
+        Key PointsThe VanEck Semiconductor ETF's Nov. 24 fall put it around 37% under its June 22 peak.
+    </description>
+   <pubDate>Wed, 25 Nov 2026 04:57:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/semiconductor-etf-kept-falling-after-nvidia-raised-its-forecast-time-buy?time=1795582622</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>SMH,SMH,NVDA,TSM</nasdaq:tickers>
+  </item>
+  <item>
+   <title>SK hynix vs. TSMC: One Chipmaker's Revenue Is Exploding, but Is It the Better Buy for 2027?</title>
+   <link>https://www.nasdaq.com/articles/sk-hynix-vs-tsmc-one-chipmakers-revenue-exploding-it-better-buy-2027</link>
+   <description>
+        Key PointsSK hynix is benefiting from surging demand for advanced memory chips used in AI data centers.
+    </description>
+   <pubDate>Tue, 24 Nov 2026 17:35:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/sk-hynix-vs-tsmc-one-chipmakers-revenue-exploding-it-better-buy-2027?time=1795541702</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>TSM</nasdaq:tickers>
+  </item>
+  <item>
+   <title>TSMC (TSM) is a Top-Ranked Growth Stock: Should You Buy?</title>
+   <link>https://www.nasdaq.com/articles/tsmc-tsm-top-ranked-growth-stock-should-you-buy</link>
+   <description>
+        The Zacks Style Scores offers investors a way to easily find top-rated stocks based on their investing style. Here's why you should take advantage.
+    </description>
+   <pubDate>Tue, 24 Nov 2026 13:45:03 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/tsmc-tsm-top-ranked-growth-stock-should-you-buy?time=1795527903</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>TSM</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

@@ -1,0 +1,157 @@
+https://www.silicondata.com/products/silicon-index/h200 | published live index page, as of 2026-09-27 | retrieved 2026-09-28T06:52:38Z
+Silicon Data Raises $30.5M Series A — Bringing Transparency to the Compute EconomyRead the announcement
+Products
+Indices
+All Silicon IndicesEvery GPU, token & memory index at a glance
+H100 IndexNeocloud & Hyperscaler · SDH100RT
+H200 IndexDaily H200 rental price index
+A100 IndexNeocloud & Hyperscaler · SDA100RT
+B200 IndexDaily B200 rental price index · SDB200RT
+B300 IndexDaily B300 rental price index
+MI300X IndexDaily MI300X rental price index
+RAM IndexDaily GDDR6 price updates
+LLM Token IndexDaily blended LLM inference token prices
+Web Tools
+SiliconMark™Instant, accurate GPU performance benchmarking
+SiliconSiteIQ™Underwrite any AI data center’s deployable GPU capacity
+SiliconPriceIQ™Predictive intelligence for GPU pricing
+SiliconCarbon™Carbon insights for compute
+Datasets
+GPU Pricing DatasetInstance & country-level GPU rental pricing
+Token Market PulseDaily updates of model pricing, usage and trending
+Token PricebookFinancial standard for AI model economics
+Index & Curve DatasetsIndex, forward & residual value series
+Implied Forward CurveSee where GPU rental prices are heading
+GPU Residual ValueMarket-calibrated GPU resale value
+Pricing
+Company
+About usWho we are and what we're building.
+CareersOpen roles — help build the price layer for compute.
+Data PartnershipsContribute data and power the GPU economy's price layer.
+MediaPress releases, coverage, videos & brand kit.
+Resources
+BlogPerspectives from inside the GPU economy.
+Use CasesOur customers best practises
+EventsVisit our exhibitions
+Market ResearchDeep research on the GPU economy
+Access PortalGetting Started
+GPU Indices/H200
+H200 Rental Price Index
+Silicon Data H200 Rental Price Index
+Daily benchmark for NVIDIA H200 hourly rental pricing — a single standardized reading across the GPU rental market. Published every day.
+Getting StartedTalk to sales
+Neo-Cloud
+As of Sep 27, 2026
+3.33
+USD / GPU-hour
+1.8% (7D)
+Rental price trends of H200
+We are constantly updating our indices. For announcements, please visit Index announcements.
+H200 rental price trend
+Daily readings — Silicon Data's benchmark for H200 GPU hourly rental prices.
+H200 rental price trend, neo-cloud segment, 7-day view. Source: Silicon Data, updated Sep 27, 2026.
+ABOUT THIS INDEX
+What the H200 Silicon Index tracks
+The H200 Rental Price Index is the Silicon Data benchmark for NVIDIA H200 GPU rental pricing. It is published daily as a standardized, like-for-like hourly rate expressed in USD per GPU-hour, drawn from observations across neo-cloud providers, hyperscalers, colocation markets, and private rental platforms. The H200 pairs the Hopper compute of the H100 with 141GB of HBM3e memory and substantially higher bandwidth, making it the preferred choice for memory-bound inference and long-context serving.
+The index blends neo-cloud, hyperscaler, colocation, and private-market observations into a single standardized reading. Every observation entering the calculation is standardized for rental term length, cluster scale, and interconnect — the index reflects the underlying compute cost, not the headline rate on any single provider's website.
+Investors and operators planning H200 deployments pair index access with SiteIQ — the Silicon Data data center capacity-planning platform — to feed live H200 prices into deployable-power, climate-adjusted PUE, and GPU payback models before committing capex.
+95%
+Neo-cloud GPU providers tracked
+100%
+Major hyperscalers covered
+H200 shares the Hopper platform with H100, so provider coverage tracks closely as data centers upgrade memory-bound fleets.
+PRICE DRIVERS
+What drives H200 rental prices
+H200 rental prices sit between H100 and B200 and move with the value of memory capacity and bandwidth. Its 141GB of HBM3e makes it the preferred choice for memory-bound inference and long-context serving, sustaining a premium over H100 wherever model size or KV-cache is the binding constraint. As Blackwell supply broadens, some frontier training demand migrates past H200 to B200, while inference demand keeps a durable floor under H200 rates. Because the index reports a standardized hourly rate, these forces show up as movements in a like-for-like benchmark rather than in any single provider's list price.
+Methodology
+How the H200 index is calculated
+The H200 Silicon Index is calculated daily from observations across cloud providers, colocation markets, brokered cluster sales, and private rental platforms. Observations are standardized for machine specs, rental terms, platform performance, and geolocation, then filtered for outliers and independently validated before publication.
+Read the full Silicon Data methodology
+RELATED INDICES
+Other Silicon Indices
+H100
+Bloomberg ticker: SDH100RT
+View
+$2.703.8% (7D)
+A100
+Bloomberg ticker: SDA100RT
+View
+$1.570.0% (7D)
+B200
+Bloomberg ticker: SDB200RT
+View
+$5.872.3% (7D)
+B300
+Bloomberg ticker: --
+View
+$6.802.2% (7D)
+MI300X
+Bloomberg ticker: --
+View
+$2.620.0% (7D)
+LLM Token Expenditure
+Bloomberg ticker: SDLLMTK
+View
+$0.990.4% (7D)
+Frequently Asked Questions (FAQ)
+What is the current H200 rental price?
+The current H200 rental price is $3.10 per GPU-hour, based on the Silicon Data H200 Rental Price Index. The reading is a standardized, like-for-like rate across neo-cloud and hyperscaler providers.
+What drives H200 rental price changes?
+New cluster availability and provider capacity additions, substitution pressure as other accelerators come online, and contract length (on-demand vs reserved). Every observation is standardized before it enters the index.
+What does the H200 Silicon Index track?
+The realized, standardized hourly rental price of NVIDIA H200 capacity in USD per GPU-hour, drawn from neo-cloud providers, hyperscalers, colocation markets, and private rental platforms.
+How does H200 pricing compare to H100 and B200?
+H200 typically rents at a premium to H100 and below B200, reflecting its larger 141GB HBM3e memory and higher bandwidth on the same Hopper compute. The spread over H100 is widest for memory-bound inference and long-context workloads, while B200 commands more where raw training throughput is the priority. All indices are published on the same standardized, like-for-like basis, so the differences reflect real market pricing rather than methodology.
+Get access to Silicon Data
+Full access to every Silicon Index, the complete portal, and historical pricing — distributed via web and API.
+Silicon Data Portal Access
+7-day trial →
+Daily GPU and LLM market intelligence, built for institutional use.
+Silicon Index™ Dashboard — GPU, RAM & Token indices, full history
+GPU Residual Value — market-calibrated hardware valuation
+Forward Curve — 36 months forward
+PriceIQ predictive modeling — unlimited
+NeoCloud vs Hyperscaler comparison
+SiliconMark™ Dashboard & SiliconCarbon™
+Getting StartedTalk to sales
+Products
+H100 Index
+H200 Index
+A100 Index
+B200 Index
+B300 Index
+MI300X Index
+SiliconMark™
+SiliconSiteIQ™
+SiliconPriceIQ™
+SiliconCarbon™
+GPU Pricing Dataset
+Token Market Pulse
+Token Pricebook
+Index & Curve Datasets
+GPU Forward Curve
+GPU Residual Value
+Indices
+GPU Rental Price Indices
+H100 Index
+H200 Index
+A100 Index
+B200 Index
+B300 Index
+MI300X Index
+RAM Index
+LLM Token Index
+Company
+About us
+Media
+Pricing
+Contact Us
+Resources
+Blog
+Use Cases
+Events
+Market Research
+Documentation
+Terms of UseCalifornia Privacy NoticePrivacy NoticeReport a ConcernResources
+© 2026 Silicon Data® is a registered trademark of Silicon Data Inc. All rights reserved.
+Ask AI for a summary of Silicon Data

@@ -1,0 +1,13 @@
+ticker,n_days,n_real,n_nonproxy,n_proxy_only,real_from,real_to,primary_sources_2018plus
+NVDA,2195,1236,1642,553,2019-02-08,2026-09-25,proxy/dolthub
+GOOGL,2195,1234,2193,2,2019-02-08,2026-09-25,cboe_indices/dolthub
+TSM,2195,172,963,1232,2019-05-10,2020-12-02,proxy/dolthub/hf_gauss314
+MU,2195,1231,1641,554,2019-02-08,2026-09-25,proxy/dolthub
+INTC,2195,1236,1644,551,2019-02-08,2026-09-25,proxy/dolthub
+LITE,2195,1220,1625,570,2019-05-24,2026-09-25,proxy/dolthub
+CRWV,316,0,0,316,,,proxy
+NBIS,424,0,0,424,,,proxy
+CBRS,33,0,0,33,,,proxy
+SOXX,2195,0,1197,998,,,proxy/hf_gauss314/cboe_indices
+SMH,2195,0,1197,998,,,proxy/hf_gauss314/cboe_indices
+QQQ,2195,1996,2195,0,2018-01-02,2025-12-15,github_sks/cboe_indices

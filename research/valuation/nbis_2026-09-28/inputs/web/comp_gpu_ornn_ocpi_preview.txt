@@ -1,0 +1,33 @@
+https://data.ornn.com/preview | published live page, updated 2026-09-27 20:00 UTC | retrieved 2026-09-28T06:52:38Z
+New Ornn Research: The Economics of Open-Weight Inference↗
+Compute Price IndexSettled $/hr index across tracked GPU typesForward CurvesPublished forward marks by tenorMemory IndexDRAM, flash, and module spot pricesToken Price IndexSettled $/token by labCoding Activity IndexPR, commit, and merge share by coding toolDatacenter SitesNeocloud GPU datacenter locations and capacity
+HomeHomeAnalyticsAnalyticsMapMapNewsNewsDocumentationDocumentationGet Full AccessGet Access
+H100 SXM price index
+Updated September 27, 2026 at 20:00 UTC
+$2.49
+per H100 hour
+ComputeTokens
+H100 SXM
+1W1M3M1YALL
+Compare with
+Save CSVNo chart data available
+Loading chart…
+Daily Settled GPU Prices
+USD per GPU-hour from executed compute trades.
+H100 SXM$2.49
+September 27, 2026OCPI-H100
+H200$4.62
+September 27, 2026OCPI-H200
+B200$8.08
+September 27, 2026OCPI-B200
+A100 SXM4$0.91
+September 27, 2026OCPI-A100
+Latest settled Ornn Compute Price Index values by GPU, USD per GPU-hour | GPU | Price ($/GPU-hr) | Settled | Detail | H100 SXM | $2.49 | September 27, 2026 | OCPI-H100 | H200 | $4.62 | September 27, 2026 | OCPI-H200 | B200 | $8.08 | September 27, 2026 | OCPI-B200 | A100 SXM4 | $0.91 | September 27, 2026 | OCPI-A100
+What does it cost to rent an H100 right now?
+The H100 SXM settles at $2.49 per GPU-hour on the Ornn Compute Price Index, as of September 27, 2026. That is $59.76 per GPU-day and roughly $1792.80 per GPU-month at current levels. The value settles once per trading day at 4:00 PM ET.
+How is the Ornn Compute Price Index calculated?
+Each OCPI value is a volume-weighted, winsorized average of transacted GPU rental prices. It settles once per trading day and is listed on Bloomberg. The universe, calculation, governance and revision policy are published in full in the OCPI methodology.
+What GPU price data is free without an API key?
+The latest settled value and three months of daily history for 4 GPUs (H100 SXM, H200, B200, A100 SXM4), plus four OTPI token labs. No account and no key are required for any of it. Full history back to inception, hourly grain, CSV exports, neocloud map, and more require a subscription.
+Full methodology is published at the OCPI methodology, every tracked market is listed on the markets hub, and the free API is documented in the quickstart.
+MarketsMethodologyGlossaryPlansFAQRegulatoryPrivacy PolicyTerms of UsePremium Data Use AddendumRisk Disclosure StatementAbout OrnnDocumentation

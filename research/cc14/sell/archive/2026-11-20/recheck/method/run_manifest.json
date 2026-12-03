@@ -1,0 +1,100 @@
+{
+ "schema": "cc14-sell-recheck-method/1",
+ "script": "src/cc14/sell/recheck/method.py",
+ "asof": "2026-11-20",
+ "started_at_utc": "2026-11-21T11:12:00+00:00",
+ "finished_at_utc": "2026-11-21T11:12:01+00:00",
+ "python": "3.12.0",
+ "pandas": "2.3.3",
+ "numpy": "2.4.2",
+ "params": {
+  "band": 0.15,
+  "boot_reps": 2000,
+  "boot_seed": 20261002,
+  "blume_w": [
+   0.67,
+   0.33
+  ],
+  "v5_alt": [
+   1.35,
+   1.3
+  ],
+  "v2_thr": 0.3,
+  "ebitda_min_margin": 0.1,
+  "ebitda_margin_main": 0.15,
+  "ebitda_margin_sweep": [
+   0.1,
+   0.12,
+   0.15,
+   0.2
+  ],
+  "group_rule": {
+   "industry_field": "industry",
+   "currency": "USD",
+   "min_mktcap": 1000000000.0,
+   "min_group_n": 5
+  },
+  "extra_candidates": [
+   "TER",
+   "ONTO",
+   "NVMI",
+   "CAMT",
+   "MKSI",
+   "AEIS",
+   "UCTT",
+   "ICHR",
+   "ACMR",
+   "COHU",
+   "PLAB",
+   "KLIC",
+   "VECO",
+   "AEHR",
+   "ACLS",
+   "AMKR",
+   "ASML",
+   "AMBA"
+  ]
+ },
+ "code_sha256": {
+  "src/cc14/sell/recheck/method.py": "447d5e671b387bec5c585aa74bd7efce1fb64a0b1607bc7678813f7e24b1e107",
+  "src/cc14/sell/recheck/tests/test_method.py": "58e6caa869d17d12a9ae757d8931aebc2449c817fbf942233e88bea28e83b599",
+  "src/cc14/sell/valuation.py": "b03822299907cdf32b168e3560351bd2fdf91ec36f38eefe30961fda61898662",
+  "src/cc14/sell/fundamentals.py": "b218e33d79af60621a62a05cf990e97ffcb2da4c5aae154672bda768c149b7e3"
+ },
+ "inputs_sha256": {
+  "research/cc14/sell/valuation/lenses.csv": "d4e24f9ee455c2a4dcc6a4cc13a51176774b516b9c37b5c1def7022f53564f09",
+  "research/cc14/sell/valuation/composite.csv": "a31e07ece8d1f82725bedc61dc52e56b02b0330054bba39fb6910231eb909654",
+  "research/cc14/sell/valuation/reverse_dcf.csv": "af89f09ae1f6de4bca498d1251b43892138a1fd9e0c7ebf9fbd6845a2ed5d34b",
+  "research/cc14/sell/valuation/peer_regression.csv": "389e49fa0e9105969d472e210c0e8a777c8c8a5e95b76cfd1984dd9f3371fc1a",
+  "data/cc14/valuation/snapshot.csv": "95bdeca1de2c6e6eafa82593ec0091d6b89dc72131038197da8592ea54f19310",
+  "data/cc14/valuation/fundamentals_long.csv": "5cfcb9878959a9b1649f7c83e6b51d2bfa8847eef5c425f8169006bf9aeb1e58"
+ },
+ "yf_archive_pool": "data/cc14/valuation/raw/yf/20261121T104506Z",
+ "yf_archive_extra": "data/cc14/valuation/recheck/raw/method/yf/20261121T105708Z",
+ "yf_extra_manifest_sha256": "79f3d116c2dfc106bc9ceca37294ff299a86f7e4f8d4c4efa9986bda2b5da9a6",
+ "outputs_sha256": {
+  "research/cc14/sell/recheck/method/variants_verdicts.csv": "bfa7e32b3665f019bbe945dbf05d9d7d9bebb0679474ec4102adcbdd0c2d38b4",
+  "research/cc14/sell/recheck/method/variants_catalog.csv": "fcc17df4e3581852b98ef97fc21cd3c4b303f77313e29b53c41a9c6db90e2aaa",
+  "research/cc14/sell/recheck/method/factorial.csv": "4daacf5c254522e0958728405140fe16eca3a81255ffcef7b39191e21ac2ceec",
+  "research/cc14/sell/recheck/method/factorial_summary.csv": "45561ba61c6e3b578ab980af305b3ffc8d8b2314e1d48c68bb2452d5a4a290a2",
+  "research/cc14/sell/recheck/method/v1_readings.csv": "6d53115194bc6c27cb321ebe4d97baa6dba4060e9a0132f9f0b59a008def6b4c",
+  "research/cc14/sell/recheck/method/v2_info.csv": "c37b4102ca6eecdeae106b438b362fa86ecb701291b36a338e795c995ea238b7",
+  "research/cc14/sell/recheck/method/v2_bootstrap.csv": "fb19b149edd16ee98cacbbd2b6df269ac73c0b1a2796d5623e97ccf62267651c",
+  "research/cc14/sell/recheck/method/v2_variants.csv": "c24d1f77a64f9ad662d9aa83c4f5cf082b0596b7d37794c4fd3314bb78c31c49",
+  "research/cc14/sell/recheck/method/v2_ebitda_regression.csv": "9fc2aaa533087ee1313ab09f46b6fb5415f4cf826cad49b12d1442af09171c4e",
+  "research/cc14/sell/recheck/method/group_peers.csv": "c7956f1baa8ad6ae015751e06ce30fd6baff8958f98bea8a213434c9d7dea741",
+  "research/cc14/sell/recheck/method/group_compare.csv": "4b73d86236a73e22dadb78f695a80ceca88392f30f8c279cbd2e30e9960273a8",
+  "research/cc14/sell/recheck/method/group_extra_candidates.csv": "31a39149b57a3626c0aa094979ede4064a75d95a40ead8a5a9bf69f97215e78b",
+  "research/cc14/sell/recheck/method/group_source_check.csv": "6ee7afa8e447ea65a98c0ca2b5a7bd0965eca4ed6580f50dff701a03deaa499e",
+  "research/cc14/sell/recheck/method/v3_beta.csv": "04f6a019f95b8e4b7889e553e78a221abd50759c0041cdfcb3d167a7def21617",
+  "research/cc14/sell/recheck/method/v4_v5.csv": "51fa5576a76d5f5ce556b9e8f212065d91593c53f294fcf5014d1d4cc29d92e1",
+  "research/cc14/sell/recheck/method/fair_values.csv": "40b5a8238cb6b75ae05ccebf8ab6b79c7b403d6b77b509aabcf42c28a5f2bf11",
+  "research/cc14/sell/recheck/method/user_band.csv": "15ffed42ec6f6c62151663e9b56ba6974d7f51174f805f271e280e6effca258b",
+  "research/cc14/sell/recheck/method/lens_base_rates.csv": "13d619f6ca0ced77dfc916f42540f76e1cbda06299b288aa6abb2ee50ba4841a",
+  "research/cc14/sell/recheck/method/fair_value_families.csv": "cbf88033e10fbefb80577e28a9f7ac343c7b4112623a36b66633b4892f701ff5",
+  "research/cc14/sell/recheck/method/user_band_mix.csv": "6937dcd138a398849ff259147ff817b7d68cd3a74286670bfc86ea81479a3146",
+  "research/cc14/sell/recheck/method/v2_ebitda_sweep.csv": "eb4b23ecbfb5e12035f7a02ffa75783d7dcabd6cb36281ba2e4ac4c51df014d9",
+  "research/cc14/sell/recheck/method/factorial_by_level.csv": "c5877aefc247779a8233fc269e25ccd617595a288758178371eb7063ddd25a69",
+  "research/cc14/sell/recheck/method/REPORT.md": "7de271a2e4bb4ed41d9d82029f4a76ea5bb9bb9599d5aa6466182e9eed25059d"
+ }
+}

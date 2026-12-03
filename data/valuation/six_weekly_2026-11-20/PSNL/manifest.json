@@ -1,0 +1,31 @@
+{
+ "schema": "cc_overvalued-sec-raw/1",
+ "user_agent": "OptionsTradingStrategies research <email from config/sec_contact.local, redacted>",
+ "rate_limit": "min interval 0.25s between requests (<= 4 req/s)",
+ "files": {
+  "submissions.json": {
+   "url": "https://data.sec.gov/submissions/CIK0001527753.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-11-21T10:58:37+00:00",
+   "bytes": 89588,
+   "sha256": "85fdf211b4ee0f3c334da15f8a50dff1e051a79a446bd3c23fca06e1776fe194"
+  },
+  "0001193125-26-463441/d171473d425.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1527753/000119312526463441/d171473d425.htm",
+   "http_status": 200,
+   "content_type": "text/html",
+   "retrieved_at_utc": "2026-11-21T10:58:38+00:00",
+   "bytes": 15383,
+   "sha256": "173c6c446bef307b1465b2f0edab3f4534fd09d78e6eac22b000f019badc4638"
+  },
+  "0001193125-26-462584/primary_doc.xml": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1527753/000119312526462584/primary_doc.xml",
+   "http_status": 200,
+   "content_type": "text/xml",
+   "retrieved_at_utc": "2026-11-21T10:58:38+00:00",
+   "bytes": 6532,
+   "sha256": "b2344781f7d6689e509ad3dcf7391885cf197cfad182255417c170c5c684307a"
+  }
+ }
+}

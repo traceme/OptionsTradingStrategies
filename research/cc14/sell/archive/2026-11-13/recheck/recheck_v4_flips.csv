@@ -1,0 +1,433 @@
+v4_level,V1,V2,variant,ticker,lenses,verdict,base_same_v4,orig_rule,changed_vs_same_v4
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,AXTI,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,FORM,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,ENTG,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,MRVL,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,MXL,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,INTC,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,base,原规则（V1 两项都满足、V2 29 只回归）,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,avg,base,V1 两项平均,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+mean,avg,base,V1 两项平均,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,base,V1 两项平均,AXTI,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,base,V1 两项平均,FORM,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,avg,base,V1 两项平均,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,base,V1 两项平均,ENTG,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,avg,base,V1 两项平均,MRVL,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+mean,avg,base,V1 两项平均,MXL,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,base,V1 两项平均,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,avg,base,V1 两项平均,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,avg,base,V1 两项平均,INTC,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,base,V1 两项平均,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+mean,avg,base,V1 两项平均,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,avg,base,V1 两项平均,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+mean,avg,base,V1 两项平均,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,base,V1 两项平均,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,base,V1 两项平均,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,base,V1 两项平均,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,both,group_median,V2 同行业中位数,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+mean,both,group_median,V2 同行业中位数,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_median,V2 同行业中位数,AXTI,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_median,V2 同行业中位数,FORM,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,both,group_median,V2 同行业中位数,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_median,V2 同行业中位数,ENTG,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,both,group_median,V2 同行业中位数,MRVL,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,both,group_median,V2 同行业中位数,MXL,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_median,V2 同行业中位数,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,both,group_median,V2 同行业中位数,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,both,group_median,V2 同行业中位数,INTC,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_median,V2 同行业中位数,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+mean,both,group_median,V2 同行业中位数,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,both,group_median,V2 同行业中位数,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+mean,both,group_median,V2 同行业中位数,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_median,V2 同行业中位数,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_median,V2 同行业中位数,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_median,V2 同行业中位数,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,both,group_reg,V2 同行业组内回归,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+mean,both,group_reg,V2 同行业组内回归,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_reg,V2 同行业组内回归,AXTI,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_reg,V2 同行业组内回归,FORM,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+mean,both,group_reg,V2 同行业组内回归,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_reg,V2 同行业组内回归,ENTG,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+mean,both,group_reg,V2 同行业组内回归,MRVL,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,both,group_reg,V2 同行业组内回归,MXL,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_reg,V2 同行业组内回归,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,both,group_reg,V2 同行业组内回归,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,both,group_reg,V2 同行业组内回归,INTC,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_reg,V2 同行业组内回归,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+mean,both,group_reg,V2 同行业组内回归,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,both,group_reg,V2 同行业组内回归,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+mean,both,group_reg,V2 同行业组内回归,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_reg,V2 同行业组内回归,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_reg,V2 同行业组内回归,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,both,group_reg,V2 同行业组内回归,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,AXTI,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,FORM,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,ENTG,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,MRVL,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,MXL,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,INTC,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_median,V1 两项平均 + V2 同行业中位数,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,AXTI,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,FORM,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,ENTG,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,MRVL,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,MXL,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,INTC,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+mean,avg,group_reg,V1 两项平均 + V2 同行业组内回归,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,AXTI,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,FORM,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,ENTG,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,MRVL,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,MXL,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,INTC,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,base,原规则（V1 两项都满足、V2 29 只回归）,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,avg,base,V1 两项平均,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+median,avg,base,V1 两项平均,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,base,V1 两项平均,AXTI,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,base,V1 两项平均,FORM,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+median,avg,base,V1 两项平均,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,base,V1 两项平均,ENTG,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+median,avg,base,V1 两项平均,MRVL,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+median,avg,base,V1 两项平均,MXL,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,base,V1 两项平均,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,avg,base,V1 两项平均,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,avg,base,V1 两项平均,INTC,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,base,V1 两项平均,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+median,avg,base,V1 两项平均,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+median,avg,base,V1 两项平均,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+median,avg,base,V1 两项平均,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,base,V1 两项平均,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,base,V1 两项平均,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,base,V1 两项平均,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,both,group_median,V2 同行业中位数,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+median,both,group_median,V2 同行业中位数,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_median,V2 同行业中位数,AXTI,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_median,V2 同行业中位数,FORM,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+median,both,group_median,V2 同行业中位数,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_median,V2 同行业中位数,ENTG,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+median,both,group_median,V2 同行业中位数,MRVL,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+median,both,group_median,V2 同行业中位数,MXL,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_median,V2 同行业中位数,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,both,group_median,V2 同行业中位数,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,both,group_median,V2 同行业中位数,INTC,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_median,V2 同行业中位数,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+median,both,group_median,V2 同行业中位数,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+median,both,group_median,V2 同行业中位数,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+median,both,group_median,V2 同行业中位数,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_median,V2 同行业中位数,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_median,V2 同行业中位数,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_median,V2 同行业中位数,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,both,group_reg,V2 同行业组内回归,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+median,both,group_reg,V2 同行业组内回归,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_reg,V2 同行业组内回归,AXTI,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_reg,V2 同行业组内回归,FORM,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+median,both,group_reg,V2 同行业组内回归,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_reg,V2 同行业组内回归,ENTG,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+median,both,group_reg,V2 同行业组内回归,MRVL,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+median,both,group_reg,V2 同行业组内回归,MXL,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_reg,V2 同行业组内回归,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,both,group_reg,V2 同行业组内回归,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,both,group_reg,V2 同行业组内回归,INTC,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_reg,V2 同行业组内回归,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+median,both,group_reg,V2 同行业组内回归,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+median,both,group_reg,V2 同行业组内回归,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+median,both,group_reg,V2 同行业组内回归,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_reg,V2 同行业组内回归,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_reg,V2 同行业组内回归,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,both,group_reg,V2 同行业组内回归,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,AXTI,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,FORM,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,ENTG,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,MRVL,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,MXL,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,INTC,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_median,V1 两项平均 + V2 同行业中位数,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,AXTI,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,FORM,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,ENTG,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,MRVL,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,MXL,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,INTC,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+median,avg,group_reg,V1 两项平均 + V2 同行业组内回归,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,AXTI,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,FORM,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,ENTG,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,MRVL,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,MXL,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,INTC,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,base,原规则（V1 两项都满足、V2 29 只回归）,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,avg,base,V1 两项平均,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+le183,avg,base,V1 两项平均,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,base,V1 两项平均,AXTI,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,base,V1 两项平均,FORM,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,avg,base,V1 两项平均,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,base,V1 两项平均,ENTG,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,avg,base,V1 两项平均,MRVL,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+le183,avg,base,V1 两项平均,MXL,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,base,V1 两项平均,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,avg,base,V1 两项平均,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,avg,base,V1 两项平均,INTC,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,base,V1 两项平均,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+le183,avg,base,V1 两项平均,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,avg,base,V1 两项平均,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+le183,avg,base,V1 两项平均,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,base,V1 两项平均,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,base,V1 两项平均,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,base,V1 两项平均,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,both,group_median,V2 同行业中位数,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+le183,both,group_median,V2 同行业中位数,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_median,V2 同行业中位数,AXTI,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_median,V2 同行业中位数,FORM,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,both,group_median,V2 同行业中位数,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_median,V2 同行业中位数,ENTG,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,both,group_median,V2 同行业中位数,MRVL,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,both,group_median,V2 同行业中位数,MXL,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_median,V2 同行业中位数,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,both,group_median,V2 同行业中位数,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,both,group_median,V2 同行业中位数,INTC,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_median,V2 同行业中位数,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+le183,both,group_median,V2 同行业中位数,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,both,group_median,V2 同行业中位数,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+le183,both,group_median,V2 同行业中位数,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_median,V2 同行业中位数,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_median,V2 同行业中位数,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_median,V2 同行业中位数,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,both,group_reg,V2 同行业组内回归,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+le183,both,group_reg,V2 同行业组内回归,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_reg,V2 同行业组内回归,AXTI,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_reg,V2 同行业组内回归,FORM,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+le183,both,group_reg,V2 同行业组内回归,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_reg,V2 同行业组内回归,ENTG,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+le183,both,group_reg,V2 同行业组内回归,MRVL,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,both,group_reg,V2 同行业组内回归,MXL,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_reg,V2 同行业组内回归,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,both,group_reg,V2 同行业组内回归,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,both,group_reg,V2 同行业组内回归,INTC,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_reg,V2 同行业组内回归,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+le183,both,group_reg,V2 同行业组内回归,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,both,group_reg,V2 同行业组内回归,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+le183,both,group_reg,V2 同行业组内回归,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_reg,V2 同行业组内回归,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_reg,V2 同行业组内回归,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,both,group_reg,V2 同行业组内回归,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,AXTI,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,FORM,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,ENTG,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,MRVL,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,MXL,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,INTC,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_median,V1 两项平均 + V2 同行业中位数,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,BE,贵/贵/贵/便宜/不成立,偏贵,偏贵,偏贵,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,TEM,无/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,AXTI,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,FORM,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,WDC,无/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,ENTG,中性/贵/贵/便宜/不成立,合理,合理,合理,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,MRVL,中性/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,MXL,贵/便宜/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,MU,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,HBM,中性/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,INTC,贵/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,NBIS,无/便宜/贵/便宜/不成立,合理,合理,合理,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,LITE,贵/中性/贵/便宜/不成立,合理,合理,合理,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,CBRS,无/中性/贵/便宜/无,合理,合理,合理,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,TSM,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,NVDA,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,GOOGL,中性/中性/中性/便宜/不成立,合理,合理,合理,False
+le183,avg,group_reg,V1 两项平均 + V2 同行业组内回归,CRWV,无/便宜/中性/便宜/不成立,偏便宜,偏便宜,偏便宜,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,BE,贵/贵/贵/无/不成立,偏贵,偏贵,偏贵,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,TEM,无/中性/中性/无/不成立,合理,合理,合理,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,AXTI,贵/中性/中性/无/不成立,合理,合理,合理,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,FORM,中性/中性/贵/无/不成立,合理,合理,合理,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,WDC,无/中性/中性/无/不成立,合理,合理,合理,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,ENTG,中性/中性/贵/无/不成立,合理,合理,合理,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,MRVL,中性/贵/贵/无/不成立,合理,合理,合理,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,MXL,贵/中性/中性/无/不成立,合理,合理,合理,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,MU,中性/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,HBM,中性/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,INTC,贵/中性/中性/无/不成立,合理,合理,合理,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,NBIS,无/便宜/贵/无/不成立,合理,合理,合理,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,LITE,贵/中性/贵/无/不成立,合理,合理,合理,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,CBRS,无/中性/贵/无/无,合理,合理,合理,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,TSM,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,NVDA,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,GOOGL,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,both,base,原规则（V1 两项都满足、V2 29 只回归）,CRWV,无/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,avg,base,V1 两项平均,BE,贵/贵/贵/无/不成立,偏贵,偏贵,偏贵,False
+none,avg,base,V1 两项平均,TEM,无/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,base,V1 两项平均,AXTI,贵/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,base,V1 两项平均,FORM,中性/中性/贵/无/不成立,合理,合理,合理,False
+none,avg,base,V1 两项平均,WDC,无/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,base,V1 两项平均,ENTG,中性/中性/贵/无/不成立,合理,合理,合理,False
+none,avg,base,V1 两项平均,MRVL,中性/贵/贵/无/不成立,合理,合理,合理,False
+none,avg,base,V1 两项平均,MXL,贵/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,base,V1 两项平均,MU,中性/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,avg,base,V1 两项平均,HBM,中性/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,avg,base,V1 两项平均,INTC,贵/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,base,V1 两项平均,NBIS,无/便宜/贵/无/不成立,合理,合理,合理,False
+none,avg,base,V1 两项平均,LITE,贵/中性/贵/无/不成立,合理,合理,合理,False
+none,avg,base,V1 两项平均,CBRS,无/中性/贵/无/无,合理,合理,合理,False
+none,avg,base,V1 两项平均,TSM,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,base,V1 两项平均,NVDA,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,base,V1 两项平均,GOOGL,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,base,V1 两项平均,CRWV,无/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,both,group_median,V2 同行业中位数,BE,贵/贵/贵/无/不成立,偏贵,偏贵,偏贵,False
+none,both,group_median,V2 同行业中位数,TEM,无/中性/中性/无/不成立,合理,合理,合理,False
+none,both,group_median,V2 同行业中位数,AXTI,贵/中性/中性/无/不成立,合理,合理,合理,False
+none,both,group_median,V2 同行业中位数,FORM,中性/中性/贵/无/不成立,合理,合理,合理,False
+none,both,group_median,V2 同行业中位数,WDC,无/中性/中性/无/不成立,合理,合理,合理,False
+none,both,group_median,V2 同行业中位数,ENTG,中性/中性/贵/无/不成立,合理,合理,合理,False
+none,both,group_median,V2 同行业中位数,MRVL,中性/中性/贵/无/不成立,合理,合理,合理,False
+none,both,group_median,V2 同行业中位数,MXL,贵/便宜/中性/无/不成立,合理,合理,合理,False
+none,both,group_median,V2 同行业中位数,MU,中性/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,both,group_median,V2 同行业中位数,HBM,中性/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,both,group_median,V2 同行业中位数,INTC,贵/便宜/中性/无/不成立,合理,合理,合理,False
+none,both,group_median,V2 同行业中位数,NBIS,无/便宜/贵/无/不成立,合理,合理,合理,False
+none,both,group_median,V2 同行业中位数,LITE,贵/中性/贵/无/不成立,合理,合理,合理,False
+none,both,group_median,V2 同行业中位数,CBRS,无/中性/贵/无/无,合理,合理,合理,False
+none,both,group_median,V2 同行业中位数,TSM,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,both,group_median,V2 同行业中位数,NVDA,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,both,group_median,V2 同行业中位数,GOOGL,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,both,group_median,V2 同行业中位数,CRWV,无/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,both,group_reg,V2 同行业组内回归,BE,贵/贵/贵/无/不成立,偏贵,偏贵,偏贵,False
+none,both,group_reg,V2 同行业组内回归,TEM,无/中性/中性/无/不成立,合理,合理,合理,False
+none,both,group_reg,V2 同行业组内回归,AXTI,贵/便宜/中性/无/不成立,合理,合理,合理,False
+none,both,group_reg,V2 同行业组内回归,FORM,中性/贵/贵/无/不成立,合理,合理,合理,False
+none,both,group_reg,V2 同行业组内回归,WDC,无/中性/中性/无/不成立,合理,合理,合理,False
+none,both,group_reg,V2 同行业组内回归,ENTG,中性/贵/贵/无/不成立,合理,合理,合理,False
+none,both,group_reg,V2 同行业组内回归,MRVL,中性/中性/贵/无/不成立,合理,合理,合理,False
+none,both,group_reg,V2 同行业组内回归,MXL,贵/便宜/中性/无/不成立,合理,合理,合理,False
+none,both,group_reg,V2 同行业组内回归,MU,中性/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,both,group_reg,V2 同行业组内回归,HBM,中性/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,both,group_reg,V2 同行业组内回归,INTC,贵/中性/中性/无/不成立,合理,合理,合理,False
+none,both,group_reg,V2 同行业组内回归,NBIS,无/便宜/贵/无/不成立,合理,合理,合理,False
+none,both,group_reg,V2 同行业组内回归,LITE,贵/中性/贵/无/不成立,合理,合理,合理,False
+none,both,group_reg,V2 同行业组内回归,CBRS,无/中性/贵/无/无,合理,合理,合理,False
+none,both,group_reg,V2 同行业组内回归,TSM,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,both,group_reg,V2 同行业组内回归,NVDA,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,both,group_reg,V2 同行业组内回归,GOOGL,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,both,group_reg,V2 同行业组内回归,CRWV,无/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,BE,贵/贵/贵/无/不成立,偏贵,偏贵,偏贵,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,TEM,无/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,AXTI,贵/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,FORM,中性/中性/贵/无/不成立,合理,合理,合理,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,WDC,无/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,ENTG,中性/中性/贵/无/不成立,合理,合理,合理,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,MRVL,中性/中性/贵/无/不成立,合理,合理,合理,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,MXL,贵/便宜/中性/无/不成立,合理,合理,合理,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,MU,中性/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,HBM,中性/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,INTC,贵/便宜/中性/无/不成立,合理,合理,合理,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,NBIS,无/便宜/贵/无/不成立,合理,合理,合理,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,LITE,贵/中性/贵/无/不成立,合理,合理,合理,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,CBRS,无/中性/贵/无/无,合理,合理,合理,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,TSM,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,NVDA,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,GOOGL,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,group_median,V1 两项平均 + V2 同行业中位数,CRWV,无/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,BE,贵/贵/贵/无/不成立,偏贵,偏贵,偏贵,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,TEM,无/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,AXTI,贵/便宜/中性/无/不成立,合理,合理,合理,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,FORM,中性/贵/贵/无/不成立,合理,合理,合理,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,WDC,无/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,ENTG,中性/贵/贵/无/不成立,合理,合理,合理,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,MRVL,中性/中性/贵/无/不成立,合理,合理,合理,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,MXL,贵/便宜/中性/无/不成立,合理,合理,合理,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,MU,中性/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,HBM,中性/便宜/中性/无/不成立,合理,合理,偏便宜,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,INTC,贵/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,NBIS,无/便宜/贵/无/不成立,合理,合理,合理,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,LITE,贵/中性/贵/无/不成立,合理,合理,合理,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,CBRS,无/中性/贵/无/无,合理,合理,合理,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,TSM,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,NVDA,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,GOOGL,中性/中性/中性/无/不成立,合理,合理,合理,False
+none,avg,group_reg,V1 两项平均 + V2 同行业组内回归,CRWV,无/便宜/中性/无/不成立,合理,合理,偏便宜,False

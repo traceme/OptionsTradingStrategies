@@ -1,0 +1,204 @@
+{
+ "chain": "B 链以外的完整消费链如下。\n1. build_iv_master（只在 switch 副本运行）写出主表、长表、F_level_adj_factors、F_coverage_matrix、F_crossval_pairs、F_latest_vs_snapshot、F_iv_rv_ratio、F_iv_rv_outliers、F_earnings_lift、F_earnings_events 和 F_master_summary.json。\n2. compare_iv_master 只读两版主表；--out 写到 scratchpad。\n3. verify_iv_master 读主表、长表、F_level_adj_factors、F_latest_vs_snapshot、F_coverage_matrix、F_master_summary.json，以及手写的 F_iv_history_sources.md；写 F_verify_report.json 和 V_status_verify_iv_master.json。\n4. capacity_snapshot 只在 L218–220、L273–281 读主表（real_last 与 iv30_pct），另读 research/phaseB/signals_daily.csv；写 K_capacity_by_strike、K_capacity_bucket、K_capacity_summary、K_snapshot_activity、K_state_snapshot。\n5. snapshot_windows 读 K_state_snapshot 的 atm_iv30、rv63、next_earnings、earnings_*；写 snapshot_windows_2026-09-25.csv。\n6. verify_strategy_evidence 读主表（K5 只断言 DoltHub 五只）和 K_*；写 V_verify_log.txt 和 V_status。\n\ngrep 另找到三个消费方，已在两个副本里补跑：verify_doc_numbers（S12.1 锚点读 K_state_snapshot.iv30_pct 与 snapshot_windows）、verify_v5_doc_edits（读 K_state_snapshot 与 snapshot_windows）、verify_inputs（读清单）。\n\n除此之外 src/ 里没有别的脚本读主表、长表或 F_*。F_iv_history_sources.md 和 F_coverage_2018plus_post_exclusion.csv 都没有生成脚本。B 链经 signals_daily 反过来影响 K，见 caveats。",
+ "clones": [
+  "/private/tmp/claude-501/-Users-mac-projects-InvestmentAround-OptionsTradingStrategies/72047cfe-9e33-4343-b234-8904f00d5522/scratchpad/impact_K_ctrl",
+  "/private/tmp/claude-501/-Users-mac-projects-InvestmentAround-OptionsTradingStrategies/72047cfe-9e33-4343-b234-8904f00d5522/scratchpad/impact_K_switch",
+  "/private/tmp/claude-501/-Users-mac-projects-InvestmentAround-OptionsTradingStrategies/72047cfe-9e33-4343-b234-8904f00d5522/scratchpad/impact_K_switchfix（额外：switch 副本加百分位修复）",
+  "/private/tmp/claude-501/-Users-mac-projects-InvestmentAround-OptionsTradingStrategies/72047cfe-9e33-4343-b234-8904f00d5522/scratchpad/impact_K_ctrlfix（额外：ctrl 副本加百分位修复）",
+  "/private/tmp/claude-501/-Users-mac-projects-InvestmentAround-OptionsTradingStrategies/72047cfe-9e33-4343-b234-8904f00d5522/scratchpad/impact_K_ctrl_nosnap_out（额外：--no-snapshot 重建的输出目录）",
+  "notes: /private/tmp/claude-501/-Users-mac-projects-InvestmentAround-OptionsTradingStrategies/72047cfe-9e33-4343-b234-8904f00d5522/scratchpad/impact_K_notes.md；logs: .../scratchpad/impact_K_logs/"
+ ],
+ "main_head": "e728d5571d0809b6708df48dbd3aad9fa5c392b9（开始时 status --porcelain 为空；副本 11:35:40 建成后，另一个代理改了 MAIN 的 src/verify_inputs.py、src/freeze_inputs.py、src/strategy/verify_doc_numbers.py、STRATEGY、RF、src/data_providers/README.md，并新增 research/BRIEFING.md；data/ 与 research/phaseA|phaseB|phaseB2|strategy 下的 CSV 经 sha256 复核没有变化）",
+ "master_diff_ok": true,
+ "master_diff_note": "switch 对 MAIN 的主表：24,376 行对 24,376 行，只有 2026-09-25 的 12 行变化，共 125 格。compare_iv_master rc=0；输出与 MAIN 的 F_cboe_snapshot_preference_diff.csv 逐字节一致。\n\niv30 改了 7 行：\n- CBRS 0.7508→0.708944\n- CRWV 0.71962→0.686888\n- NBIS 0.79246→0.754025\n- TSM 0.3494→0.319143\n- QQQ 0.2087→0.183175\n- SMH 0.3722→0.332647\n- SOXX 0.3722→0.386196\n\n这 7 行的 source_used、method 改为 cboe_snapshot，source_category 改为 chain_computed，rank 由 7 或 5 改为 3。\n\niv60 改了 12 行，iv60_source 全部 proxy→cboe_snapshot（例：NVDA 0.40672→0.358489，INTC 0.66556→0.709413）。\n\nREADME 没写的差异：\n- 这 7 行的 iv_call_25d、iv_put_25d 原为空，现填入快照值；\n- 12 行的 n_sources_available、n_real_sources 各加 1；\n- level_adj_factor：QQQ 0.912→1.0，TSM 0.9493→1.0；\n- iv30_adj 7 格随之变化；\n- level_adj_ref 5 格 none→cboe_snapshot。\n\n长表新增 12 行（52,541→52,553）。另有 37,904 行 priority 序号后移，这是 SOURCES 多了一项造成的，--no-snapshot 重建也会出现，与切换无关。",
+ "scripts_run": [
+  {
+   "script": "src/data_providers/build_iv_master.py --exclude alphaquery --force",
+   "switch_rc": 0,
+   "seconds": 1.79,
+   "note": "只在 switch 运行。ctrl 另跑了 --no-snapshot --out-dir scratchpad/impact_K_ctrl_nosnap_out（rc 0，2.17 s）：主表和 8 个 F_*.csv 与冻结版逐字节一致，只有长表 priority 序号和 F_master_summary.json 元数据不同"
+  },
+  {
+   "script": "src/data_providers/compare_iv_master.py --old MAIN主表 --new 副本主表 --expect-date 2026-09-25 --out scratchpad",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 0.45,
+   "note": "ctrl 0 行变化；switch 12 行，全在 2026-09-25"
+  },
+  {
+   "script": "src/data_providers/verify_iv_master.py",
+   "ctrl_rc": 0,
+   "switch_rc": 1,
+   "seconds": 2.1,
+   "note": "switch 22/23，失败项是 6.coverage.report_table0_matches_master。在 switch 里改完 F_iv_history_sources.md §0 表后重跑 rc 0，23/23（2.28 s）"
+  },
+  {
+   "script": "src/strategy/capacity_snapshot.py",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 0.5,
+   "note": "switch 中 K_state_snapshot.iv30_pct 有 7 格变化；其余 K_* 逐字节一致"
+  },
+  {
+   "script": "src/strategy/snapshot_windows.py",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 0.37,
+   "note": "输出逐字节一致"
+  },
+  {
+   "script": "src/strategy/verify_strategy_evidence.py",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 10.6,
+   "note": "42/42；V_verify_log 只有 K5 真实 IV 最后日期这一行不同"
+  },
+  {
+   "script": "src/strategy/verify_v5_doc_edits.py（补跑：读 K_state_snapshot 与 snapshot_windows）",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 0.4,
+   "note": "只差 generated_at"
+  },
+  {
+   "script": "src/strategy/verify_doc_numbers.py（补跑：S12.1 读 K_state_snapshot.iv30_pct）",
+   "ctrl_rc": 1,
+   "switch_rc": 1,
+   "seconds": 1.7,
+   "note": "两个副本都有 paths-STRATEGY 失败，原因是副本所在位置（STRATEGY 第 1254 行的 codex 路径在 scratchpad 旁不存在），与切换无关。switch 另外 S12.1 为 76/80：TSM、NBIS、CRWV、CBRS 文档写'无历史'，CSV 为 66/100/100/100。加百分位修复后 S12.1 为 80/80"
+  },
+  {
+   "script": "src/verify_inputs.py（默认清单 inputs_2026-09-28）",
+   "ctrl_rc": 0,
+   "switch_rc": 1,
+   "seconds": 3.7,
+   "note": "switch 有 2 项内容漂移：iv30_daily_master.csv、iv30_daily_all_sources.csv，符合预期"
+  },
+  {
+   "script": "capacity_snapshot 百分位修复测试（impact_K_switchfix、impact_K_ctrlfix）",
+   "ctrl_rc": 0,
+   "switch_rc": 0,
+   "seconds": 0.6,
+   "note": "加修复后两个副本的 K_state_snapshot 都与 v4 逐字节一致。模拟 B 链重建后的 signals（多出 TSM 2026-09-25 行、pct 38.95）：原代码输出 '39（2026-09-25…）'，修复后仍为 '无历史（真实IV止于 2020-12-02）'"
+  }
+ ],
+ "rerun_reproducible": true,
+ "ctrl_vs_main": [
+  "K_capacity_by_strike、K_capacity_bucket、K_capacity_summary、K_snapshot_activity、K_state_snapshot、snapshot_windows_2026-09-25.csv、V_verify_log.txt、F_verify_report.json：与 MAIN 逐字节一致",
+  "主表和 F_* 在 ctrl 里没有重跑，与 MAIN 一致。--no-snapshot 重建到 scratchpad 后，主表和 F_coverage_matrix、F_crossval_pairs、F_latest_vs_snapshot、F_iv_rv_ratio、F_iv_rv_outliers、F_earnings_lift、F_earnings_events、F_level_adj_factors 逐字节一致",
+  "--no-snapshot 重建与冻结版的差异都来自代码，不是随机性：长表 37,904 行 priority 序号 +1（SOURCES 新增 cboe_snapshot 一项）；F_master_summary.json 的 as_of 2026-09-27→2026-09-25，并新增 snapshot、snapshot_rows、source_file_overrides、prices 四个键，路径是绝对路径",
+  "V_status_verify_iv_master.json、V_status_verify_strategy_evidence.json、V_v5_doc_edits.json：只差 generated_at 时间戳",
+  "V_doc_numbers.csv、V_status_verify_doc_numbers.json 不同，原因有两个：(1) MAIN 的 verify_doc_numbers.py 在 11:39 被另一个代理修改（新增 RF4.2.4 锚点、扩写 RF2-7），副本里是旧版；(2) paths-STRATEGY 在副本里因位置失败。都与切换无关"
+ ],
+ "switch_effects": [
+  {
+   "file": "data/options/iv_history/iv30_daily_master.csv",
+   "change": "2026-09-25 的 12 行、125 格变化：iv30 7 格；iv60 12 格；25Δ 新增 7 行；n_sources、n_real 各加 1（12 行）；QQQ、TSM 的 level_adj_factor 改为 1.0；iv30_adj 7 格（明细见 master_diff_note）",
+   "cited_in": [
+    "HANDOFF.md §1 已知遗留第 1 条（'NBIS、TSM、CRWV、CBRS 的 iv30 仍是代理值…还没切换'）",
+    "research/manifests/README.md '主表\"真实快照优先\"与正式切换' 一节",
+    "research/codex_review/PLAN.md L123/L279（OPT-04 记录，不需改）"
+   ]
+  },
+  {
+   "file": "data/options/iv_history/iv30_daily_all_sources.csv",
+   "change": "新增 12 行 cboe_snapshot，52,541→52,553。priority 序号后移（37,904 行）是代码原因，没有下游读这一列",
+   "cited_in": [
+    "research/phaseA/F_iv_history_sources.md §4.3（'53,297 行来源数据'）、§7（'53,297 行'；这个数在切换前就已过时）"
+   ]
+  },
+  {
+   "file": "research/phaseA/F_coverage_matrix.csv",
+   "change": "2026 年的 TSM/CRWV/NBIS/CBRS/QQQ/SMH/SOXX 共 7 行：n_days_real30 0→1；TSM/CRWV/NBIS/CBRS 的 n_days_nonproxy 0→1、n_days_proxy_only 减 1（184→183，CBRS 33→32）；primary_share 1.0→0.995（CBRS 0.97）；sources 追加 cboe_snapshot:1；n_25d 0→1。primary_source 不变，所以 F md §2 矩阵照样通过",
+   "cited_in": [
+    "F_iv_history_sources.md §0 表（verify_iv_master 逐格核对）与页首表",
+    "RESEARCH_FINDINGS §8.3 覆盖表（数字来自 F_coverage_2018plus_post_exclusion.csv；该文件没有生成脚本，切换后不会更新，会过时）"
+   ]
+  },
+  {
+   "file": "research/phaseA/F_level_adj_factors.csv",
+   "change": "新增 12 行 cboe_snapshot，因子 1.0。CBRS/CRWV/NBIS 的 proxy、SMH/SOXX 的 cboe_indices 与 proxy，n_overlap 0→1。重叠少于 20 日，因子值不变",
+   "cited_in": [
+    "无（F md §1 引用的因子值没有变化）"
+   ]
+  },
+  {
+   "file": "research/phaseA/F_iv_rv_ratio.csv",
+   "change": "新增 12 行 cboe_snapshot（n=1，IV/RV63 0.567–0.973）；原 48 行不变",
+   "cited_in": [
+    "无（F md §4.3 表不含 cboe_snapshot）"
+   ]
+  },
+  {
+   "file": "research/phaseA/F_master_summary.json",
+   "change": "7 只的 n_real30 +1、real30_to 改为 2026-09-25；TSM/CRWV/NBIS/CBRS 的 n_proxy_only 减 1；master_by_source：proxy 6231→6227，cboe_indices 5518→5515，cboe_snapshot 7；snapshot_rows 12。另有代码原因的元数据变化（as_of，prices 和 snapshot 文件的绝对路径）",
+   "cited_in": [
+    "只由 verify_iv_master 读取，正本不直接引用"
+   ]
+  },
+  {
+   "file": "research/phaseA/F_verify_report.json、V_status_verify_iv_master.json",
+   "change": "改 F md 前 22/23（report_table0 失败），改后 23/23。检查 5 的非代理来源由 14 个变为 26 个（新增 12 个 cboe_snapshot，都与自身比较，差 0）。随机抽查 GOOGL 2020-01-07→2020-01-02：cboe_indices 抽样池少了 3 行，同一个 rng 下标落到另一行；两版都通过",
+   "cited_in": [
+    "F_iv_history_sources.md §7（'23 项检查'，改后仍成立）",
+    "research/manifests/README.md（'其余 22 项通过'）"
+   ]
+  },
+  {
+   "file": "research/strategy/K_state_snapshot.csv",
+   "change": "只有 iv30_pct 7 格变化：TSM '无历史（真实IV止于 2020-12-02）'→'66（2020-12-02，近252个真实观测）'；NBIS、CRWV、CBRS、SMH、SOXX '无历史'→'100（主表近252个真实观测）'；QQQ '无历史（真实IV止于 2025-12-15）'→'43（主表近252个真实观测）'。这些数字都会误导：66 取自 2020 年的 signals 行；100 是只有 1 个观测时的百分位；43 把 2024-12 至 2025-12 的链数据和今天拼在一起。只有重跑 capacity_snapshot 才会写出这些值；加百分位门槛修复后与 v4 逐字节一致",
+   "cited_in": [
+    "STRATEGY §12.1 '期权贵不贵' 表第 8 列：TSM、NBIS、CRWV、CBRS（verify_doc_numbers S12.1 锚点，切换后 76/80）",
+    "research/strategy/K_capacity_state.md L173 与状态表 L180/L184/L185/L188/L190/L191/L192"
+   ]
+  },
+  {
+   "file": "research/strategy/V_verify_log.txt",
+   "change": "只有第 78 行 'K5 真实 IV 最后日期' 不同：12 只都是 2026-09-25；原来是 7 只，其中 TSM 2020-12-02、QQQ 2025-12-15。42 项断言全部通过",
+   "cited_in": [
+    "无"
+   ]
+  },
+  {
+   "file": "research/strategy/V_doc_numbers.csv、V_status_verify_doc_numbers.json",
+   "change": "S12.1 失败（76/80）",
+   "cited_in": [
+    "STRATEGY §12.1"
+   ]
+  },
+  {
+   "file": "未变化：F_crossval_pairs、F_latest_vs_snapshot、F_earnings_lift、F_earnings_events、F_iv_rv_outliers、K_capacity_by_strike、K_capacity_bucket、K_capacity_summary、K_snapshot_activity、snapshot_windows_2026-09-25.csv",
+   "change": "逐字节一致",
+   "cited_in": [
+    "STRATEGY §12.1 的 IV30、RV、IV/RV、含财报等各列与 §6.5 容量表都不受影响"
+   ]
+  }
+ ],
+ "doc_edits_needed": [
+  "【代码，先改，改后 STRATEGY §12.1 不用动】src/strategy/capacity_snapshot.py L272–281 的百分位块，替换为 scratchpad/impact_K_logs/capacity_snapshot_pct_fix.diff 的内容。补丁计算 rt = real[real.ticker==t]，prior = rt[rt.date < ASOF]，has_hist = real_last 在 10 天内 且 ASOF 之前一年内真实观测 ≥ 60（与 build_signals 的 PCT_MIN_OBS 一致），signals 分支和回退分支都受 has_hist 约束；否则写 '无历史' + （'（真实IV止于 {prior.date.max().date()}）'，如果 prior 非空）。已验证：切换后的主表加这个补丁，K_state_snapshot 与 v4 逐字节一致，S12.1 为 80/80；v4 主表加这个补丁，输出也不变；B 链重建后 signals 出现 TSM 9/25 行，补丁版仍给出'无历史'。改完要在 STRATEGY 附录 E 或 PLAN 记一行。不采用这个修复时，STRATEGY §12.1 第 8 列就得写 TSM 66、NBIS/CRWV/CBRS 100，这些数不应写进文档",
+  "【必改】research/phaseA/F_iv_history_sources.md §0 表的 7 行（旧→新见 f_sources_md_edit）；页首'排除后 2018+ 覆盖'表同步改 7 行",
+  "F_iv_history_sources.md 第 3 行，旧：'排除后 CRWV/NBIS/CBRS 没有任何真实 IV，SOXX/SMH 只有 VXSMH 指数代理（2025-09 起）与 hf 非恒定期限值。'；新：原句后追加 '〔已修订 2026-09-28：主表切换为\"真实快照优先\"后，2026-09-25 一天改用 Cboe 快照（cboe_snapshot，chain_computed），这 5 只各有 1 天真实值；同日 TSM、QQQ 也改为快照值，12 只的 iv60 由 proxy 改为快照值。〕'",
+  "F_iv_history_sources.md §1 优先级表 rank 3 行（L65），旧：'| 3 | `wayback_cboe` `github_sks` `dolthub_chain` | chain_computed | NVDA/MU 各 1 点；QQQ 2018-01→2025-12；dolthub 6 只（只在直接值缺失的 89 天顶上） | …'；新：来源列加 `cboe_snapshot`，覆盖列追加 '；cboe_snapshot：12 只 2026-09-25（`iv_summary_2026-09-27.csv`，Cboe 延迟报价快照；iv30 只替换 TSM/CRWV/NBIS/CBRS/QQQ/SMH/SOXX 的代理值，iv60 替换 12 只的 proxy，25Δ 补 7 只）'。这一行也就是 verify_iv_master 的 DOCUMENTED_PRIORITY 所说的 §1 表；代码里早已有 cboe_snapshot，文档一直缺这一项",
+  "F_iv_history_sources.md §2 第二条（L97），旧：'TSM proxy-only：2018、2019 大部分、2023-08 → 2026-06-26 共 ~730 天（dolthub 2020-12 移出 ADR 之后再无真实来源，直到 AlphaQuery 窗口）。'；新：'TSM proxy-only：2018、2019 大部分、2023-08 → 2026-09-24 共 791 天（dolthub 2020-12 移出 ADR 之后再无真实来源；AlphaQuery 已排除；2026-09-25 为 Cboe 快照）。'",
+  "F_iv_history_sources.md §5 第 1 条（L206），旧：'TSM 2019-05→2020-12、12 只 2026-06-29→09-25。'；新：'TSM 2019-05→2020-12、12 只 2026-09-25（Cboe 快照 1 天；AlphaQuery 的 2026-06-29→09-25 已排除）。'",
+  "F_iv_history_sources.md §5 第 5 条（L212），旧：'只有 dolthub（6 只，2019→；iv60 仅 15% 天）与 QQQ 链（100%）有真实值'；新：原句后加 '，另有 2026-09-25 的 Cboe 快照（12 只 iv60、7 只 25Δ）'。同一句的旧文 '主表 `iv60` 的 16,840 行来自 proxy' 改为 '17,501 行'（切换前为 17,513，16,840 在切换前就已过时）",
+  "F_iv_history_sources.md §6 表（L224、L226），旧：'| **TSM 2020-12-03 → 2026-06-26** |'；新：'| **TSM 2020-12-03 → 2026-09-24** |'。旧：'| **CRWV（2025-03 上市）/ NBIS / CBRS（2026-05 上市）除最近 63 天外** |'；新：'| **CRWV（2025-03 上市）/ NBIS / CBRS（2026-05 上市）除 2026-09-25 快照 1 天外** |'",
+  "F_iv_history_sources.md §4.3（L166）旧 '**53,297 行来源数据中 0 行' 改为 '**52,553 行来源数据中 0 行'；§7（L237）旧 '（24,406 行 × 20 列）、`iv30_daily_all_sources.csv`（53,297 行）' 改为 '（24,376 行 × 20 列）、`iv30_daily_all_sources.csv`（52,553 行）'。这两处行数在切换前就已过时；切换本身只让长表 +12 行",
+  "HANDOFF.md §1 '已知遗留' 第 1 条（L19），旧：'IV 主表最后一日（2026-09-25）NBIS、TSM、CRWV、CBRS 的 iv30 仍是代理值。\"真实快照优先\"的重建已经验证，但还没切换，因为切换会改写冻结文件，须用户决定（`research/manifests/README.md`）。§12 用的已经是 Cboe 值。'；新：'IV 主表已于 <切换日> 切换为\"真实快照优先\"：2026-09-25 的 12 行改用 Cboe 快照（iv30 改 7 只：NBIS、TSM、CRWV、CBRS、QQQ、SMH、SOXX；iv60 改 12 只；25Δ 补 7 只）。现行清单为 `research/manifests/inputs_<切换日>.json`，`inputs_2026-09-28.json` 保留为 v4 记录。§12 用的一直是 Cboe 值，结论不变。'（这一条移出'已知遗留'）",
+  "RESEARCH_FINDINGS §8.3 覆盖表下（L429 '| CRWV / NBIS / CBRS | 0 | — | 0 | 全部 |' 之后）追加一行，保留原表：'〔已修订 2026-09-28：主表切换为\"真实快照优先\"后，2026-09-25 一天改用 Cboe 快照（chain_computed）。2018 年以来：TSM 真实 173、非代理 964、仅 proxy 1231；QQQ 真实 1997（另含 2026-09-25）；SOXX、SMH 真实 1；CRWV/NBIS/CBRS 真实 1、非代理 1、仅 proxy 315/423/32。历史段与结论不变（`F_coverage_matrix.csv`、`F_master_summary.json`）。〕'。F_coverage_2018plus_post_exclusion.csv 没有生成脚本：要么在 RF 里注明它是 v4 排除 AlphaQuery 时的记录，要么补一个由 F_coverage_matrix 汇总的脚本再生成，不要手改",
+  "research/manifests/README.md L69，旧：'`verify_iv_master.py` 的 `6.coverage.report_table0_matches_master` 会失败，直到 `F_iv_history_sources.md` §0 表中 7 只标的的 n_real 各加 1。其余 22 项通过。'；新：'… §0 表中 TSM、CRWV、NBIS、CBRS、SOXX、SMH、QQQ 的 n_real 各加 1，其中 TSM、CRWV、NBIS、CBRS 的 n_nonproxy 也各加 1（解析器同时核对 n_days、n_real、n_nonproxy）。其余 22 项通过。'。切换后把该节标题或正文改为'已切换（<日期>）'",
+  "可选：STRATEGY §12.1 TSM 格 '无历史（真实 IV 止于 2020-12）' 在修复后仍成立（锚点只查前缀'无历史'）；如想说明快照，可写 '无历史（真实 IV 历史止于 2020-12；09-25 仅快照）'。STRATEGY L162/L605、RF L340/L353 说的是'没有历史 IV'，只多一天快照，仍然成立，不必改"
+ ],
+ "mechanism": "切换只影响 2026-09-25 这一天，因为 cboe_snapshot 只有这一天有数据。下游变不变，取决于各脚本是否用到这一天、是否把 chain_computed 当作真实 IV。\n\n主表与 F_*：\n- build_iv_master.py L92 把 cboe_snapshot 定为 chain_computed、rank 3。L213 逐字段按优先级取第一个非空值。所以 9/25 当天，代理值（proxy 7、cboe_indices 5）被替换；DoltHub 直接值（rank 1）不被替换，五只 iv30 不变。9/25 的 iv60 只有 proxy，所以 12 只全部被替换。7 只原本没有 25Δ，现在补上。\n- F_latest_vs_snapshot 不变：L333 显式排除 SNAPSHOT_SRC。\n- F_crossval_pairs 不变：快照与其他来源只重叠 1 天，低于 min_n=10（L299、L310）。\n- F_earnings_* 不变：L382 只取 confirmed 且 ≤09-25 的财报；L398 要求同一来源在财报前后都有观测，1 天凑不出事件。\n- F_iv_rv_outliers 不变：新增比值 0.567–0.973，没有落到 >3 或 <0.3（L372）。\n- level_adjust：快照只重叠 1 天，低于 20，因子仍为 1，只有 n_overlap 0→1（L260）。\n\nK 链：\n- 9/25 是 ASOF，K 直接使用，不需要前瞻窗口，所以没有被丢弃。\n- 容量类输出不变：capacity_snapshot 的 L117–214 只读链快照、iv_summary、价格和 13F。\n- iv30_pct 变化来自 L219–220 与 L273–281：7 只的 real_last 变成 2026-09-25，全部进入'有历史'分支。\n  - TSM 取了 signals_daily 的最后一行，是 2020-12-02，pct 66.08。\n  - NBIS、CRWV、CBRS、SMH、SOXX 走主表回退，只有 1 个观测，`(rr.iv30 <= last).mean()` 恒为 100。\n  - QQQ 回退用 251 个 github_sks（至 2025-12-15）加 9/25，得到 43。\n- snapshot_windows 只读 K_state 的 atm_iv30、rv63、财报列（L73–156），不读 iv30_pct，所以不变。\n- verify_strategy_evidence 的百分位断言只针对 DoltHub 五只（L397–405），所以通过。\n\nverify_iv_master：L324–345 解析 §0 表的 n_days、n_real、n_nonproxy，L366–367 用主表重新计算。TSM、CRWV、NBIS、CBRS 的 9/25 由 proxy_model 变为 chain_computed，所以 n_real 和 n_nonproxy 都加 1；QQQ、SMH、SOXX 原是 index_proxy，只有 n_real 加 1。\n\nMAIN 切换本身不重写 K_*，run_all_verify 也不重跑 capacity_snapshot。K 的变化是潜在的，下次重跑 capacity_snapshot 时才会出现。",
+ "f_sources_md_edit": "F_iv_history_sources.md 是手写文件：src/ 里没有写它的脚本，只有 verify_iv_master.py L44 的 REPORT_MD 读取它。\n\nREADME 说'7 只的 n_real 各加 1'，不完整：解析器（verify_iv_master L337、L366–367）同时核对 n_nonproxy，所以 TSM、CRWV、NBIS、CBRS 的 n_nonproxy 也要加 1。\n\n以下修改已在 switch 副本里完成，重跑 verify_iv_master rc 0，23/23。diff 在 scratchpad/impact_K_logs/F_iv_history_sources_table_edit.diff。\n\n§0 表（必改，旧 → 新）：\n- L33 TSM：`| TSM | 2195 | 172 (8%) | 963 (44%) | 2019-05-10（止 2020-12-02） | proxy 1232 / hf 782 / dolt 172 / wayback_yahoo 10 |` → `| TSM | 2195 | 173 (8%) | 964 (44%) | 2019-05-10（止 2020-12-02；另 2026-09-25 Cboe 快照 1 天） | proxy 1231 / hf 782 / dolt 172 / wayback_yahoo 10 / cboe_snapshot 1 |`\n- L36 CRWV：`| CRWV | 316（2025-06-25 起） | 0 (0%) | 0 (0%) | —（无真实 IV） | proxy 316 |` → `| CRWV | 316（2025-06-25 起） | 1 (0%) | 1 (0%) | 2026-09-25（仅 Cboe 快照 1 天） | proxy 315 / cboe_snapshot 1 |`\n- L37 NBIS：`| NBIS | 424（2025-01-17 起） | 0 (0%) | 0 (0%) | —（无真实 IV） | proxy 424 |` → `| NBIS | 424（2025-01-17 起） | 1 (0%) | 1 (0%) | 2026-09-25（仅 Cboe 快照 1 天） | proxy 423 / cboe_snapshot 1 |`\n- L39 CBRS：`| CBRS | 33（2026-08-11 起） | 0 (0%) | 0 (0%) | —（无真实 IV） | proxy 33 |` → `| CBRS | 33（2026-08-11 起） | 1 (3%) | 1 (3%) | 2026-09-25（仅 Cboe 快照 1 天） | proxy 32 / cboe_snapshot 1 |`\n- L40 SOXX：`| SOXX | 2195 | 0 (0%) | 1197 (55%) | —（无真实 IV） | proxy 998 / hf 935 / VXSMH 259 / wayback_yahoo 3 |` → `| SOXX | 2195 | 1 (0%) | 1197 (55%) | 2026-09-25（仅 Cboe 快照 1 天） | proxy 998 / hf 935 / VXSMH 258 / wayback_yahoo 3 / cboe_snapshot 1 |`\n- L41 SMH：`| SMH | 2195 | 0 (0%) | 1197 (55%) | —（无真实 IV） | proxy 998 / hf 937 / VXSMH 259 / wayback_yahoo 1 |` → `| SMH | 2195 | 1 (0%) | 1197 (55%) | 2026-09-25（仅 Cboe 快照 1 天） | proxy 998 / hf 937 / VXSMH 258 / wayback_yahoo 1 / cboe_snapshot 1 |`\n- L42 QQQ：`| QQQ | 2195 | 1996 (91%) | 2195 (100%) | 2018-01-02 | VXN 2289 / sks 1996 |` → `| QQQ | 2195 | 1997 (91%) | 2195 (100%) | 2018-01-02（链止 2025-12-15；另 2026-09-25 Cboe 快照 1 天） | VXN 2288 / sks 1996 / cboe_snapshot 1 |`\n\n页首'排除后 2018+ 覆盖'表（脚本不解析，同口径同步）：\n- L9 TSM：`172 | 963 | 1232 | 2019-05-10 → 2020-12-02` → `173 | 964 | 1231 | 2019-05-10 → 2020-12-02；2026-09-25（Cboe 快照）`\n- L13–15 CRWV/NBIS/CBRS：`0 | 0 | 316/424/33 | — → —` → `1 | 1 | 315/423/32 | 2026-09-25（Cboe 快照，1 天）`\n- L16–17 SOXX/SMH：`0 | 1197 | 998 | — → —` → `1 | 1197 | 998 | 2026-09-25（Cboe 快照，1 天）`\n- L18 QQQ：`1996 | 2195 | 0 | 2018-01-02 → 2025-12-15` → `1997 | 2195 | 0 | 2018-01-02 → 2025-12-15；2026-09-25（Cboe 快照）`\n\n§2 覆盖矩阵不用改：年度天数和主来源不变。",
+ "caveats": [
+  "B 链没有重跑。capacity_snapshot 读的是 v4 的 research/phaseB/signals_daily.csv。B 链重建后，build_signals（L94–95 按 chain_computed 取数，TSM 在 TICKERS 里，PCT_MIN_OBS=60 被 2019–2020 年的 172 个观测满足）会给 TSM 生成 2026-09-25 行，pct≈38.95。原代码随后会把 TSM 写成 '39（2026-09-25…）'（已模拟验证）。百分位修复两种情况都能覆盖",
+  "MAIN 在副本建成（11:35:40）后被其他代理修改：verify_inputs.py、freeze_inputs.py（新增 --expect-drift 与 CURRENT）、verify_doc_numbers.py、STRATEGY、RF、src/data_providers/README.md、research/BRIEFING.md。副本里是修改前的版本；doc_edits 的行号对应 MAIN 约 11:45 的状态。data/ 和阶段 CSV 已用 sha256 复核，没有变化",
+  "verify_doc_numbers 在所有副本里都有 paths-STRATEGY 失败，原因是副本所在位置（../OptionsTradingStrategies-codex 在 scratchpad 旁不存在），与切换无关",
+  "长表的 priority 重编号，以及 F_master_summary.json 的新元数据键（as_of、snapshot、prices，含 /Users/... 绝对路径），任何一次用现行代码重建都会出现，与是否含快照无关。切换后新冻结的清单会带上这些差异",
+  "F_iv_history_sources.md 里有几处在切换前就已过时，原因是排除 AlphaQuery：24,406 行、53,297 行、16,840 个 iv60 proxy、'最近 63 天'、'直到 AlphaQuery 窗口'，§1 的 VXSMH 因子 ×0.918/×1.037 现在也已是 1.0。与切换改动落在同一句的已并入 doc_edits；VXSMH 因子这一处没有列入",
+  "切换后的 verify_iv_master 检查 5 把 12 个 cboe_snapshot 与自身比较（差 0），这部分是同义反复，但不会造成误判",
+  "额外建了 impact_K_switchfix、impact_K_ctrlfix、impact_K_ctrl_nosnap_out 三个目录，需要一并清理",
+  "在 MAIN 执行切换后，只要不重跑 capacity_snapshot，K_* 就不会变。但 CLAUDE.md 禁止在 MAIN 原地重跑主分析脚本，所以百分位修复要按惯例在副本里验证：修复后输出与 v4 逐字节一致，MAIN 里的 K_* 不需要重写"
+ ]
+}

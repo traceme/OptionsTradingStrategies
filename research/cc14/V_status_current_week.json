@@ -1,0 +1,14 @@
+{
+ "status": "passed",
+ "script": "current_week",
+ "n_checks": 3030,
+ "n_failures": 0,
+ "failures": [],
+ "caveat": "只证明所列核查项与当前输入、输出文件一致（算术、口径、独立复算）；不证明策略有效，也不预测未来收益。核验时点、转录、门禁与来源哈希；不证明估值假设或未来收益正确。",
+ "inputs_manifest": "research/manifests/inputs_2026-09-28_snapshot-first.json",
+ "inputs_manifest_sha256": "8ef275120f35322450777df2d4f696b32927ddd50f5374887ea783175eaf309b",
+ "generated_at": "2026-11-28T08:43:49+08:00",
+ "outputs": [
+  "research/cc14/V_current_week_checks.csv"
+ ]
+}

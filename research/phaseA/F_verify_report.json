@@ -1,0 +1,595 @@
+{
+ "as_of": "2026-09-27",
+ "master_rows": 24376,
+ "n_checks": 23,
+ "n_fail": 0,
+ "checks": [
+  {
+   "check": "1.units.range(0.01,3]",
+   "ok": true,
+   "result": "out-of-range values: none; master iv30 min/max = 0.0921/1.6376",
+   "severity": "PASS"
+  },
+  {
+   "check": "1.units.per_source_median",
+   "ok": true,
+   "result": "median iv30 by source: cboe_indices=0.241, cboe_snapshot=0.496, dolthub=0.427, dolthub_chain=0.426, github_sks=0.200, hf_gauss314=0.353, proxy=0.369, wayback_cboe=0.753, wayback_yahoo=0.414",
+   "severity": "PASS"
+  },
+  {
+   "check": "1.units.raw_percent_to_decimal",
+   "ok": true,
+   "result": "hf raw/std ratio min..max 100.000000..100.000000 (n=9356); VXN raw/std 100.000000..100.000000 (n=4287)",
+   "severity": "PASS"
+  },
+  {
+   "check": "2.dates.format_dups_weekend_future",
+   "ok": true,
+   "result": "format_ok=True dup(master)=0 dup(long)=0 weekend=0 >today=0 >2026-09-25=0; range 2009-09-14..2026-09-25",
+   "severity": "PASS"
+  },
+  {
+   "check": "2.dates.on_trading_calendar",
+   "ok": true,
+   "result": "rows off prices_close.csv calendar (>= 2015-01-02): master 0, long 0; pre-calendar rows (cboe_indices only, kept as-is): 2337",
+   "severity": "PASS"
+  },
+  {
+   "check": "2.dates.dolthub_stamp_mapping",
+   "ok": true,
+   "result": "raw rows 6563 -> 6330 trading days (stamp-shift days: {0: 6018, 1: 367, 2: 10, 3: 168}); collapsed groups with differing iv_current=0; unmatched vs dolthub_iv_daily.csv=0; max|iv30-iv_current|=0.0e+00, max|hv30-hv_current|=0.0e+00",
+   "severity": "PASS"
+  },
+  {
+   "check": "2.dates.alphaquery_timestamps",
+   "ok": true,
+   "result": "756 points, 0 not midnight-UTC/on-calendar",
+   "severity": "PASS"
+  },
+  {
+   "check": "2.dates.github_2020_dates_match",
+   "ok": true,
+   "result": "2020 parquet 252 quote dates, all in standardized file: True, all on calendar: True",
+   "severity": "PASS"
+  },
+  {
+   "check": "3.priority.SOURCES_matches_documentation",
+   "ok": true,
+   "result": "code order: dolthub(1) > alphaquery(2) > wayback_cboe(3) > github_sks(3) > dolthub_chain(3) > cboe_snapshot(3) > wayback_yahoo(4) > cboe_indices(5) > hf_gauss314(6) > proxy(7)",
+   "severity": "PASS"
+  },
+  {
+   "check": "3.priority.first_nonnull_by_field",
+   "ok": true,
+   "result": "rows where chosen source != highest-priority non-null source: {'iv30': 0, 'iv60': 0, 'iv_call_25d': 0, 'iv_put_25d': 0, 'hv30': 0}",
+   "severity": "PASS"
+  },
+  {
+   "check": "3.priority.rank_category_columns",
+   "ok": true,
+   "result": "rank mismatches=0, category mismatches=0",
+   "severity": "PASS"
+  },
+  {
+   "check": "3.priority.level_adjust",
+   "ok": true,
+   "result": "real-source rows with factor!=1: 0; max|iv30*f - iv30_adj|=1.1e-16; factors with <20-day overlap: 0; QQQ refs: cboe_indices->github_sks(n=1996,f=0.912), hf_gauss314->github_sks(n=933,f=0.952), proxy->github_sks(n=1996,f=1.0331)",
+   "severity": "PASS"
+  },
+  {
+   "check": "3.priority.wayback_yahoo_not_counted_as_real",
+   "ok": true,
+   "result": "31 wayback_yahoo rows in master, category=['chain_anchor']",
+   "severity": "PASS"
+  },
+  {
+   "check": "4.spot_checks",
+   "ok": true,
+   "result": "10/10 (ticker,date) recomputed from raw match master iv30 within 1e-6; NVDA 2019-02-08 dolthub Δ=0.0; GOOGL 2015-06-10 cboe_indices Δ=0.0; QQQ 2020-03-16 github_sks Δ=0.0; TSM 2022-05-10 hf_gauss314 Δ=0.0; MU 2026-09-25 dolthub Δ=0.0; LITE 2025-07-03 dolthub_chain Δ=0.0; QQQ 2018-10-09 github_sks Δ=0.0; LITE 2020-07-06 dolthub Δ=0.0; GOOGL 2020-01-02 cboe_indices Δ=0.0; MU 2022-01-06 hf_gauss314 Δ=0.0",
+   "severity": "PASS"
+  },
+  {
+   "check": "5.latest_vs_snapshot.nonproxy_within_5pt",
+   "ok": true,
+   "result": "26 (ticker,src) current on 2026-09-25; worst non-proxy SMH/cboe_indices +3.96 pt; sources ≥5 pt: [('INTC', 'proxy', -5.96), ('LITE', 'proxy', 7.17), ('SOXX', 'proxy', 5.3)]",
+   "severity": "PASS"
+  },
+  {
+   "check": "5.latest_vs_snapshot.file_matches",
+   "ok": true,
+   "result": "F_latest_vs_snapshot.csv agrees on 26 rows",
+   "severity": "PASS"
+  },
+  {
+   "check": "6.coverage.F_coverage_matrix_matches_master",
+   "ok": true,
+   "result": "103 (ticker,year) cells; mismatches {'n_days': 0, 'n_days_real30': 0, 'n_days_nonproxy': 0, 'n_days_proxy_only': 0, 'primary_source': 0}",
+   "severity": "PASS"
+  },
+  {
+   "check": "6.coverage.F_master_summary_matches_master",
+   "ok": true,
+   "result": "master_rows 24376 vs 24376; per-ticker and by-source counts match",
+   "severity": "PASS"
+  },
+  {
+   "check": "6.coverage.report_table0_matches_master",
+   "ok": true,
+   "result": "12 tickers checked (2018+); mismatches: none",
+   "severity": "PASS"
+  },
+  {
+   "check": "6.coverage.report_table2_matches_master",
+   "ok": true,
+   "result": "86 cells checked; mismatches: none",
+   "severity": "PASS"
+  },
+  {
+   "check": "7.compliance.no_cookie_ua_referer_secret_in_iv_providers",
+   "ok": true,
+   "result": "IV-pipeline files with cookie/UA-imitation/Referer/XHR/secret patterns: none; other files: [('stooq_provider.py', {'browser_ua_imitation': 1})]",
+   "severity": "PASS"
+  },
+  {
+   "check": "7.compliance.provider_headers_source_terms_date",
+   "ok": true,
+   "result": "17 files checked; incomplete headers: none",
+   "severity": "PASS"
+  },
+  {
+   "check": "7.compliance.alphaquery_tos_gate",
+   "ok": true,
+   "result": "Provider() without acknowledge_terms raises PermissionError: True; honest UA / no Referer: True. NOTE: the 756 cached rows were fetched 2026-09-27 by an earlier research line despite ToS clause (d) — kept in master, flagged; `build_iv_master.py --exclude alphaquery` removes them",
+   "severity": "PASS"
+  }
+ ],
+ "spot_checks": [
+  {
+   "ticker": "NVDA",
+   "date": "2019-02-08",
+   "source": "dolthub",
+   "master_iv30": 0.5205,
+   "recomputed_iv30": 0.5205,
+   "abs_diff": 0.0,
+   "other_field_abs_diffs": {
+    "hv30": 0.0,
+    "hv30_vs_prices_close_recompute": 0.0
+   },
+   "ok": true,
+   "note": "raw stamp 2019-02-09 -> 2019-02-08; iv_current"
+  },
+  {
+   "ticker": "GOOGL",
+   "date": "2015-06-10",
+   "source": "cboe_indices",
+   "master_iv30": 0.2092,
+   "recomputed_iv30": 0.2092,
+   "abs_diff": 0.0,
+   "other_field_abs_diffs": {},
+   "ok": true,
+   "note": "VXGOG_History.csv CLOSE=20.92"
+  },
+  {
+   "ticker": "QQQ",
+   "date": "2020-03-16",
+   "source": "github_sks",
+   "master_iv30": 0.820796,
+   "recomputed_iv30": 0.820796,
+   "abs_diff": 0.0,
+   "other_field_abs_diffs": {
+    "iv60": 0.0,
+    "iv_call_25d": 0.0,
+    "iv_put_25d": 0.0,
+    "hv30": 0.0
+   },
+   "ok": true,
+   "note": "recomputed from 4609 contracts, spot=169.3, ref_expiry=2020-04-17 (32d), extrapolated30=False"
+  },
+  {
+   "ticker": "TSM",
+   "date": "2022-05-10",
+   "source": "hf_gauss314",
+   "master_iv30": 0.3998,
+   "recomputed_iv30": 0.3998,
+   "abs_diff": 0.0,
+   "other_field_abs_diffs": {},
+   "ok": true,
+   "note": "ATM_IV=39.98 (percent)"
+  },
+  {
+   "ticker": "MU",
+   "date": "2026-09-25",
+   "source": "dolthub",
+   "master_iv30": 0.6025,
+   "recomputed_iv30": 0.6025,
+   "abs_diff": 0.0,
+   "other_field_abs_diffs": {
+    "hv30": 0.0,
+    "hv30_vs_prices_close_recompute": 0.0
+   },
+   "ok": true,
+   "note": "raw stamp 2026-09-25 -> 2026-09-25; iv_current"
+  },
+  {
+   "ticker": "LITE",
+   "date": "2025-07-03",
+   "source": "dolthub_chain",
+   "master_iv30": 0.515214,
+   "recomputed_iv30": 0.515214,
+   "abs_diff": 0.0,
+   "other_field_abs_diffs": {
+    "iv_call_25d": 0.0,
+    "iv_put_25d": 0.0
+   },
+   "ok": true,
+   "note": "raw chain 2025-07-04.csv (64 contracts), parity spot=92.80, ref_expiry=2025-08-15"
+  },
+  {
+   "ticker": "QQQ",
+   "date": "2018-10-09",
+   "source": "github_sks",
+   "master_iv30": 0.20024,
+   "recomputed_iv30": 0.20024,
+   "abs_diff": 0.0,
+   "other_field_abs_diffs": {
+    "iv60": 0.0,
+    "iv_call_25d": 0.0,
+    "iv_put_25d": 0.0,
+    "hv30": 0.0
+   },
+   "ok": true,
+   "note": "recomputed from 2895 contracts, spot=179.63, ref_expiry=2018-11-09 (31d), extrapolated30=False"
+  },
+  {
+   "ticker": "LITE",
+   "date": "2020-07-06",
+   "source": "dolthub",
+   "master_iv30": 0.5406,
+   "recomputed_iv30": 0.5406,
+   "abs_diff": 0.0,
+   "other_field_abs_diffs": {
+    "hv30": 0.0,
+    "hv30_vs_prices_close_recompute": 0.0
+   },
+   "ok": true,
+   "note": "raw stamp 2020-07-06 -> 2020-07-06; iv_current"
+  },
+  {
+   "ticker": "GOOGL",
+   "date": "2020-01-02",
+   "source": "cboe_indices",
+   "master_iv30": 0.209,
+   "recomputed_iv30": 0.209,
+   "abs_diff": 0.0,
+   "other_field_abs_diffs": {},
+   "ok": true,
+   "note": "VXGOG_History.csv CLOSE=20.9"
+  },
+  {
+   "ticker": "MU",
+   "date": "2022-01-06",
+   "source": "hf_gauss314",
+   "master_iv30": 0.4093,
+   "recomputed_iv30": 0.4093,
+   "abs_diff": 0.0,
+   "other_field_abs_diffs": {},
+   "ok": true,
+   "note": "ATM_IV=40.93 (percent)"
+  }
+ ],
+ "latest_vs_snapshot": [
+  {
+   "ticker": "SOXX",
+   "src": "cboe_indices",
+   "date": "2026-09-25",
+   "iv30": 0.3722,
+   "snap": 0.3862,
+   "diff_pts": -1.3996
+  },
+  {
+   "ticker": "CBRS",
+   "src": "proxy",
+   "date": "2026-09-25",
+   "iv30": 0.7508,
+   "snap": 0.7089,
+   "diff_pts": 4.1856
+  },
+  {
+   "ticker": "MU",
+   "src": "cboe_snapshot",
+   "date": "2026-09-25",
+   "iv30": 0.6051,
+   "snap": 0.6051,
+   "diff_pts": 0.0
+  },
+  {
+   "ticker": "MU",
+   "src": "proxy",
+   "date": "2026-09-25",
+   "iv30": 0.6517,
+   "snap": 0.6051,
+   "diff_pts": 4.6626
+  },
+  {
+   "ticker": "NBIS",
+   "src": "cboe_snapshot",
+   "date": "2026-09-25",
+   "iv30": 0.754,
+   "snap": 0.754,
+   "diff_pts": 0.0
+  },
+  {
+   "ticker": "NBIS",
+   "src": "proxy",
+   "date": "2026-09-25",
+   "iv30": 0.7925,
+   "snap": 0.754,
+   "diff_pts": 3.8435
+  },
+  {
+   "ticker": "NVDA",
+   "src": "dolthub",
+   "date": "2026-09-25",
+   "iv30": 0.2999,
+   "snap": 0.3036,
+   "diff_pts": -0.3732
+  },
+  {
+   "ticker": "NVDA",
+   "src": "dolthub_chain",
+   "date": "2026-09-25",
+   "iv30": 0.3066,
+   "snap": 0.3036,
+   "diff_pts": 0.3
+  },
+  {
+   "ticker": "NVDA",
+   "src": "cboe_snapshot",
+   "date": "2026-09-25",
+   "iv30": 0.3036,
+   "snap": 0.3036,
+   "diff_pts": 0.0
+  },
+  {
+   "ticker": "NVDA",
+   "src": "proxy",
+   "date": "2026-09-25",
+   "iv30": 0.3239,
+   "snap": 0.3036,
+   "diff_pts": 2.0238
+  },
+  {
+   "ticker": "QQQ",
+   "src": "cboe_snapshot",
+   "date": "2026-09-25",
+   "iv30": 0.1832,
+   "snap": 0.1832,
+   "diff_pts": 0.0
+  },
+  {
+   "ticker": "QQQ",
+   "src": "cboe_indices",
+   "date": "2026-09-25",
+   "iv30": 0.2087,
+   "snap": 0.1832,
+   "diff_pts": 2.5525
+  },
+  {
+   "ticker": "QQQ",
+   "src": "proxy",
+   "date": "2026-09-25",
+   "iv30": 0.1714,
+   "snap": 0.1832,
+   "diff_pts": -1.1795
+  },
+  {
+   "ticker": "SMH",
+   "src": "cboe_snapshot",
+   "date": "2026-09-25",
+   "iv30": 0.3326,
+   "snap": 0.3326,
+   "diff_pts": 0.0
+  },
+  {
+   "ticker": "SMH",
+   "src": "cboe_indices",
+   "date": "2026-09-25",
+   "iv30": 0.3722,
+   "snap": 0.3326,
+   "diff_pts": 3.9553
+  },
+  {
+   "ticker": "SMH",
+   "src": "proxy",
+   "date": "2026-09-25",
+   "iv30": 0.3671,
+   "snap": 0.3326,
+   "diff_pts": 3.4503
+  },
+  {
+   "ticker": "SOXX",
+   "src": "cboe_snapshot",
+   "date": "2026-09-25",
+   "iv30": 0.3862,
+   "snap": 0.3862,
+   "diff_pts": 0.0
+  },
+  {
+   "ticker": "MU",
+   "src": "dolthub_chain",
+   "date": "2026-09-25",
+   "iv30": 0.6176,
+   "snap": 0.6051,
+   "diff_pts": 1.2579
+  },
+  {
+   "ticker": "CBRS",
+   "src": "cboe_snapshot",
+   "date": "2026-09-25",
+   "iv30": 0.7089,
+   "snap": 0.7089,
+   "diff_pts": 0.0
+  },
+  {
+   "ticker": "MU",
+   "src": "dolthub",
+   "date": "2026-09-25",
+   "iv30": 0.6025,
+   "snap": 0.6051,
+   "diff_pts": -0.2554
+  },
+  {
+   "ticker": "TSM",
+   "src": "cboe_snapshot",
+   "date": "2026-09-25",
+   "iv30": 0.3191,
+   "snap": 0.3191,
+   "diff_pts": 0.0
+  },
+  {
+   "ticker": "CRWV",
+   "src": "cboe_snapshot",
+   "date": "2026-09-25",
+   "iv30": 0.6869,
+   "snap": 0.6869,
+   "diff_pts": 0.0
+  },
+  {
+   "ticker": "CRWV",
+   "src": "proxy",
+   "date": "2026-09-25",
+   "iv30": 0.7196,
+   "snap": 0.6869,
+   "diff_pts": 3.2732
+  },
+  {
+   "ticker": "GOOGL",
+   "src": "dolthub",
+   "date": "2026-09-25",
+   "iv30": 0.3128,
+   "snap": 0.3296,
+   "diff_pts": -1.6815
+  },
+  {
+   "ticker": "GOOGL",
+   "src": "dolthub_chain",
+   "date": "2026-09-25",
+   "iv30": 0.3226,
+   "snap": 0.3296,
+   "diff_pts": -0.7008
+  },
+  {
+   "ticker": "GOOGL",
+   "src": "cboe_snapshot",
+   "date": "2026-09-25",
+   "iv30": 0.3296,
+   "snap": 0.3296,
+   "diff_pts": 0.0
+  },
+  {
+   "ticker": "GOOGL",
+   "src": "cboe_indices",
+   "date": "2026-09-25",
+   "iv30": 0.3362,
+   "snap": 0.3296,
+   "diff_pts": 0.6585
+  },
+  {
+   "ticker": "GOOGL",
+   "src": "proxy",
+   "date": "2026-09-25",
+   "iv30": 0.3056,
+   "snap": 0.3296,
+   "diff_pts": -2.3965
+  },
+  {
+   "ticker": "INTC",
+   "src": "dolthub",
+   "date": "2026-09-25",
+   "iv30": 0.7279,
+   "snap": 0.7334,
+   "diff_pts": -0.5481
+  },
+  {
+   "ticker": "INTC",
+   "src": "dolthub_chain",
+   "date": "2026-09-25",
+   "iv30": 0.7294,
+   "snap": 0.7334,
+   "diff_pts": -0.3963
+  },
+  {
+   "ticker": "INTC",
+   "src": "cboe_snapshot",
+   "date": "2026-09-25",
+   "iv30": 0.7334,
+   "snap": 0.7334,
+   "diff_pts": 0.0
+  },
+  {
+   "ticker": "INTC",
+   "src": "proxy",
+   "date": "2026-09-25",
+   "iv30": 0.6738,
+   "snap": 0.7334,
+   "diff_pts": -5.9581
+  },
+  {
+   "ticker": "LITE",
+   "src": "dolthub",
+   "date": "2026-09-25",
+   "iv30": 0.6816,
+   "snap": 0.6842,
+   "diff_pts": -0.2635
+  },
+  {
+   "ticker": "LITE",
+   "src": "dolthub_chain",
+   "date": "2026-09-25",
+   "iv30": 0.6959,
+   "snap": 0.6842,
+   "diff_pts": 1.1615
+  },
+  {
+   "ticker": "LITE",
+   "src": "cboe_snapshot",
+   "date": "2026-09-25",
+   "iv30": 0.6842,
+   "snap": 0.6842,
+   "diff_pts": 0.0
+  },
+  {
+   "ticker": "LITE",
+   "src": "proxy",
+   "date": "2026-09-25",
+   "iv30": 0.756,
+   "snap": 0.6842,
+   "diff_pts": 7.1725
+  },
+  {
+   "ticker": "SOXX",
+   "src": "proxy",
+   "date": "2026-09-25",
+   "iv30": 0.4392,
+   "snap": 0.3862,
+   "diff_pts": 5.2964
+  },
+  {
+   "ticker": "TSM",
+   "src": "proxy",
+   "date": "2026-09-25",
+   "iv30": 0.3494,
+   "snap": 0.3191,
+   "diff_pts": 3.0257
+  }
+ ],
+ "compliance_findings": [
+  {
+   "file": "stooq_provider.py",
+   "hits": {
+    "browser_ua_imitation": 1
+   },
+   "in_iv_pipeline": false
+  }
+ ]
+}

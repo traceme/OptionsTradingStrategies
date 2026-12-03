@@ -1,0 +1,29 @@
+{
+ "asof": "2026-11-20",
+ "releases": {
+  "ENTG": {
+   "file": "ENTG_0001101302-26-000159_entgq32026ex991.htm",
+   "accession": "0001101302-26-000159",
+   "filed": "2026-10-29",
+   "period_end": "2026-09-26",
+   "sha256": "b046f8f0f9d334d8b4652443af79f75db9cdf88ec24456183156427a7ecec8bb",
+   "periodic_accession": "0001101302-26-000162",
+   "instance": "ENTG_0001101302-26-000162_entg-20260926_htm.xml",
+   "instance_sha256": "68c4496d3e0f52c96cd2c667075a61b56cf4c88216b0d57e8b6f8b5d734bbdbe",
+   "fiscal_year_start": "2026-01-01",
+   "fiscal_year_end": "2026-12-31"
+  },
+  "FORM": {
+   "file": "FORM_0001039399-26-000040_ex9901-earningsreleasexq326.htm",
+   "accession": "0001039399-26-000040",
+   "filed": "2026-10-28",
+   "period_end": "2026-09-26",
+   "sha256": "5475b7e127007fb9b2a17a30a2329bee725ec10370be0dd0410e746e79f20779",
+   "periodic_accession": "0001039399-26-000043",
+   "instance": "FORM_0001039399-26-000043_form-20260926_htm.xml",
+   "instance_sha256": "5c6a62fbbc22576831754732948354059ae9100fd0dde05d5c57f258b04c1440",
+   "fiscal_year_start": "2025-12-28",
+   "fiscal_year_end": "2026-12-26"
+  }
+ }
+}

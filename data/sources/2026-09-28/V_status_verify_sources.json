@@ -1,0 +1,27 @@
+{
+ "status": "passed",
+ "script": "verify_sources",
+ "n_checks": 6,
+ "n_failures": 0,
+ "failures": [],
+ "caveat": "只证明所列核查项与当前输入、输出文件一致（算术、口径、独立复算）；不证明策略有效，也不预测未来收益。范围：§12.4 已确认/招股书事件的原文存档是否在、哈希是否不变、原文里是否有支持该事件的句子；被拦截未存档的来源（424B4、TSMC 日历）只登记，不计为失败。",
+ "inputs_manifest": "research/manifests/inputs_2026-09-28_snapshot-first.json",
+ "inputs_manifest_sha256": "8ef275120f35322450777df2d4f696b32927ddd50f5374887ea783175eaf309b",
+ "generated_at": "2026-10-10T16:08:17+08:00",
+ "outputs": [
+  "data/sources/2026-09-28/index.json"
+ ],
+ "extra": {
+  "summary": {
+   "n_sources": 6,
+   "archived_here": 2,
+   "codex_archive": 2,
+   "not_archived": 2,
+   "events_without_archived_primary_support": [
+    "2026-09-30 / 10-14 / 10-28 CBRS 三批提前解禁（各约 1,940 万股）与 11-10 剩余锁定股解禁 — §12.4 状态：招股书",
+    "2026-10-15 TSM 财报（美东盘前）— §12.4 状态：已确认",
+    "2026-11-17 NVDA 财报 — §12.4 状态：已确认；K_state_snapshot.csv 与 earnings_dates.csv 记出处为\"nvidianews.nvidia.com 8/26 公告电话会 11-17\""
+   ]
+  }
+ }
+}

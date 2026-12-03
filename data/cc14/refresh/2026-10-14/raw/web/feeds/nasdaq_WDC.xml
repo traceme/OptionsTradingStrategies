@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>WDC Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic WDC</description>
+  <language>en</language>
+  <item>
+   <title>Stocks Sharply Lower on Inflation Woes and Slumping Chipmakers</title>
+   <link>https://www.nasdaq.com/articles/stocks-sharply-lower-inflation-woes-and-slumping-chipmakers</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down by -1.11% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down by -0.09%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -2.02%.  December E-mini S&amp;P futures (ESZ26 ) fell -1.16%, and December E-mini...
+    </description>
+   <pubDate>Thu, 15 Oct 2026 03:47:41 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-sharply-lower-inflation-woes-and-slumping-chipmakers?time=1792036061</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,GOOGL,AAPL,SNDK,GLXY,LITE,AMGN,COIN,PFE,STT,TSLA,STX,WDC,AMD,SPY,META,UHS,HCA,CAH,QQQ,IREN,FTNT,ZS,CNC,MCHP,PGR,HPE,HOOD,MRVL,AMAT,CVS,MRK,UNH,MSFT,BMNR,NTAP,S,LRCX,LLY,DIA,DELL,PANW,MARA,NVDA,HUM,LQDA,CRWD,BAC,CI,VRTX,OKTA,INTC,SOXX,RIOT,GILD,NET,REGN,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks and Bonds Fall on a Strong CPI Report</title>
+   <link>https://www.nasdaq.com/articles/stocks-and-bonds-fall-strong-cpi-report</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -0.75% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down by -0.14%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.11%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.80%, and December E-mini...
+    </description>
+   <pubDate>Wed, 14 Oct 2026 23:04:21 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-and-bonds-fall-strong-cpi-report?time=1792019061</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,SNDK,GLXY,LITE,AMGN,COIN,PFE,STT,JAZZ,WDC,AMD,SPY,QQQ,TOL,IREN,GEN,FTNT,ZS,MCHP,PGR,HPE,HOOD,MRVL,BLK,AMAT,DHI,BLDR,MRK,IONS,KBH,BMNR,NTAP,S,PHM,LRCX,LLY,DIA,DELL,PANW,MARA,NVDA,LQDA,CRWD,BAC,NXPI,VRTX,OKTA,ACN,LEN,INTC,ALB,RIOT,GILD,NET,REGN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Finish Lower Ahead of Wednesday’s CPI Report</title>
+   <link>https://www.nasdaq.com/articles/stocks-finish-lower-ahead-wednesdays-cpi-report</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down by -0.02% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down by -0.35%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.31%.  December E-mini S&amp;P futures (ESZ26 ) fell -0.02%, and December E-mini...
+    </description>
+   <pubDate>Wed, 14 Oct 2026 17:48:27 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-finish-lower-ahead-wednesdays-cpi-report?time=1792000107</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AMAT,MPC,RARE,CVX,VZ,MRK,JNJ,IONS,SNDX,AMGN,ASML,DPZ,S,FANG,T,JAZZ,WDC,LRCX,LLY,VLO,SPY,DIA,KLAC,META,COP,MU,VRTX,ALNY,ASTS,QQQ,TMUS,APA,AS,CMCSA,PSX,XOM,GILD,REGN,CHTR,DVN,OLLI</nasdaq:tickers>
+  </item>
+  <item>
+   <title>As AI Devours Memory Chips, the Companies That Make Them Hold the Pricing Power</title>
+   <link>https://www.nasdaq.com/articles/ai-devours-memory-chips-companies-make-them-hold-pricing-power</link>
+   <description>
+        Key PointsMicron, Sandisk, and SK Hynix are capturing huge margins from a genuine memory shortage.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 16:05:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/ai-devours-memory-chips-companies-make-them-hold-pricing-power?time=1791993900</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>MU,MU,AAPL,NVDA,SMCI,WDC,SNDK</nasdaq:tickers>
+  </item>
+  <item>
+   <title>AI Memory Chip Selloff Looks Overblown: 2 Stocks to Buy on the Dip  </title>
+   <link>https://www.nasdaq.com/articles/ai-memory-chip-selloff-looks-overblown-2-stocks-buy-dip</link>
+   <description>
+        Micron and Sandisk emerge as attractive buy-the-dip opportunities despite the memory stock sell-off, backed by strong AI demand and long-term growth prospects.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 14:09:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/ai-memory-chip-selloff-looks-overblown-2-stocks-buy-dip?time=1791986940</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MU,SNDK,WDC,STX</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Should You Buy Sandisk Stock Before Oct. 29?</title>
+   <link>https://www.nasdaq.com/articles/should-you-buy-sandisk-stock-oct-29-0</link>
+   <description>
+        Key PointsSandisk's revenues continue to grow quickly, and management is guiding for a 346% year-over-year sales increase in its fiscal first quarter.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 13:01:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/should-you-buy-sandisk-stock-oct-29-0?time=1791982860</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>SNDK,SNDK,WDC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Is Trending Stock Western Digital Corporation (WDC) a Buy Now?</title>
+   <link>https://www.nasdaq.com/articles/trending-stock-western-digital-corporation-wdc-buy-now</link>
+   <description>
+        Western Digital (WDC) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 12:00:03 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/trending-stock-western-digital-corporation-wdc-buy-now?time=1791979203</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>WDC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Decline as Chipmakers Retreat</title>
+   <link>https://www.nasdaq.com/articles/stocks-decline-chipmakers-retreat</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -0.13% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down by -0.12%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.59%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.19%, and December E-mini...
+    </description>
+   <pubDate>Tue, 13 Oct 2026 23:03:33 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-decline-chipmakers-retreat?time=1791932613</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AMAT,SNDK,INTU,JNJ,SNDX,LITE,ASML,MSFT,S,IBM,STX,WDC,LRCX,SPY,DIA,KLAC,META,MU,YETI,ORCL,ASTS,QQQ,NOW,SOXX,TEAM,ARM,MRVL,CRM,OLLI</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Mixed on Lower Crude Prices and Weakness in Chipmakers</title>
+   <link>https://www.nasdaq.com/articles/stocks-mixed-lower-crude-prices-and-weakness-chipmakers</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up by +0.04% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up by +0.39%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.37%.  December E-mini S&amp;P futures (ESZ26 ) are up +0.04%, and December E-mini...
+    </description>
+   <pubDate>Tue, 13 Oct 2026 23:03:33 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-mixed-lower-crude-prices-and-weakness-chipmakers?time=1791932613</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AMAT,SNDK,INTU,DDOG,JNJ,SNDX,TRI,LITE,MSFT,VFC,S,IBM,STX,WDC,AMD,LRCX,SPY,DIA,KLAC,META,MU,ORCL,GS,ASTS,QQQ,NOW,ADBE,SOXX,TEAM,ARM,MRVL,CRM,OLLI</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Settle Lower as Crude Prices Jump and Chipmakers Fall</title>
+   <link>https://www.nasdaq.com/articles/stocks-settle-lower-crude-prices-jump-and-chipmakers-fall</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down by -0.06% on Monday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up by +0.38%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.71%.  December E-mini S&amp;P futures (ESZ26 ) fell -0.04%, and December E-mini...
+    </description>
+   <pubDate>Tue, 13 Oct 2026 18:37:57 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-settle-lower-crude-prices-jump-and-chipmakers-fall?time=1791916677</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ALK,UAL,SNDK,CVX,IONQ,LITE,OXY,TRAX,FANG,STX,WDC,AMD,LRCX,CMG,SPY,DIA,KLAC,META,VYLR,JBLU,COP,MU,LUV,AAL,DAL,QQQ,APA,PSX,INTC,XOM,ADBE,MCHP,ARM,DVN,MRVL,BIIB</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Should You Buy Sandisk Stock Before Oct. 29?</title>
+   <link>https://www.nasdaq.com/articles/should-you-buy-sandisk-stock-oct-29</link>
+   <description>
+        Key PointsWall Street is calling for Sandisk to report explosive revenue and profit growth for the first quarter of fiscal 2027.
+    </description>
+   <pubDate>Tue, 13 Oct 2026 17:35:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/should-you-buy-sandisk-stock-oct-29?time=1791912900</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>SNDK,SNDK,WDC,MU</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Nasdaq 100 Movers: WDC, HONIV  </title>
+   <link>https://www.nasdaq.com/articles/nasdaq-100-movers-wdc-honiv-1</link>
+   <description>
+        In early trading on Tuesday, shares of Honeywell International topped the list of the day's best performing components of the Nasdaq 100 index, trading up 7.5%.  Year to date, Honeywell International registers a 42.2% gain.
+
+And the worst performing Nasdaq 100 component thus far
+    </description>
+   <pubDate>Tue, 13 Oct 2026 14:28:22 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nasdaq-100-movers-wdc-honiv-1?time=1791901702</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks</category>
+   <nasdaq:tickers>WDC,WDC,STX,FTNT</nasdaq:tickers>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/cheaper-stocks-than-insiders/">10 Bargains You Can Buy Cheaper Than Insiders Did</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-stocks-below-book/">10 Stocks Crossing Below Book Value</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-oversold-stocks/">10 Oversold Stocks You Need To Know About</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>S&amp;P 500 Movers: WDC, HONIV  </title>
+   <link>https://www.nasdaq.com/articles/sp-500-movers-wdc-honiv</link>
+   <description>
+        In early trading on Tuesday, shares of Honeywell International topped the list of the day's best performing components of the S&amp;amp;P 500 index, trading up 7.5%.  Year to date, Honeywell International registers a 42.2% gain.
+
+And the worst performing S&amp;amp;P 500 component thus f
+    </description>
+   <pubDate>Tue, 13 Oct 2026 14:24:45 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/sp-500-movers-wdc-honiv?time=1791901485</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks</category>
+   <nasdaq:tickers>WDC,WDC,STX,VEEV</nasdaq:tickers>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/cheaper-stocks-than-insiders/">10 Bargains You Can Buy Cheaper Than Insiders Did</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-stocks-below-book/">10 Stocks Crossing Below Book Value</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-oversold-stocks/">10 Oversold Stocks You Need To Know About</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Stocks Mixed Ahead of Q3 Earnings Season</title>
+   <link>https://www.nasdaq.com/articles/stocks-mixed-ahead-q3-earnings-season</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up by +0.09% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up by +0.32%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.35%.  December E-mini S&amp;P futures (ESZ26 ) are up +0.07%, and December E-mini...
+    </description>
+   <pubDate>Mon, 12 Oct 2026 23:21:21 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-mixed-ahead-q3-earnings-season?time=1791847281</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MPC,SNDK,ADI,SLB,TRI,LITE,OXY,TRAX,FANG,WDC,AMD,SPY,MU,ASTS,QQQ,PSX,NOW,XOM,ADBE,MCHP,ARM,MRVL,CRM,BIIB,AMAT,INTU,CVX,TXN,IONQ,MSFT,QCOM,LRCX,VLO,DIA,KLAC,COP,NXPI,WDAY,APA,HAL,INTC,TEAM,DVN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Pressured by Rising Crude Prices and Chipmaker Weakness</title>
+   <link>https://www.nasdaq.com/articles/stocks-pressured-rising-crude-prices-and-chipmaker-weakness</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -0.07% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up by +0.42%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.69%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.05%, and December E-mini...
+    </description>
+   <pubDate>Mon, 12 Oct 2026 23:15:35 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-pressured-rising-crude-prices-and-chipmaker-weakness?time=1791846935</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AMAT,AVGO,SNDK,INTU,CVX,IONQ,LITE,MSFT,OXY,TRAX,FANG,QCOM,STX,WDC,AMD,LRCX,CMG,SPY,DIA,KLAC,COP,MU,WDAY,ASTS,QQQ,APA,INTC,NOW,XOM,ADBE,MCHP,ARM,DVN,MRVL,CRM,BIIB</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

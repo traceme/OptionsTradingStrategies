@@ -1,0 +1,186 @@
+{
+ "schema": "cc14-sell-valuation-manifest/2",
+ "script": "src/cc14/sell/valuation.py",
+ "spec": "research/cc14/sell/SPEC.md v0.2 §2",
+ "asof": "2026-10-14",
+ "started_at_utc": "2026-10-15T08:16:13+00:00",
+ "finished_at_utc": "2026-10-15T08:16:18+00:00",
+ "python": "3.12.0",
+ "pandas": "2.3.3",
+ "numpy": "2.4.2",
+ "targets": [
+  "BE",
+  "TEM",
+  "AXTI",
+  "FORM",
+  "WDC",
+  "ENTG",
+  "MRVL",
+  "MXL",
+  "MU",
+  "HBM",
+  "INTC",
+  "NBIS",
+  "LITE",
+  "CBRS",
+  "TSM",
+  "NVDA",
+  "GOOGL",
+  "CRWV"
+ ],
+ "peers": [
+  "AMD",
+  "QCOM",
+  "TXN",
+  "AVGO",
+  "AMAT",
+  "LRCX",
+  "KLAC",
+  "ADI",
+  "MCHP",
+  "ON",
+  "NXPI"
+ ],
+ "pool_n": 29,
+ "parameters": {
+  "v1_years": 5,
+  "v1_pct_hi": 80.0,
+  "v1_over_median": 0.5,
+  "v1_freq": "W-FRI",
+  "v1_min_points": 104,
+  "v1_stale_q_days": 200,
+  "v1_stale_fy_days": 460,
+  "v1_pe_min_pos_share": 0.5,
+  "v2_hi": 0.3,
+  "v2_lo": -0.3,
+  "v2_growth_transform": "ln(1+g)",
+  "v2_margin_candidates": [
+   "op_margin_ttm",
+   "gross_margin_ttm"
+  ],
+  "v2_weak_adj_r2": 0.1,
+  "near_v1_pct": 2.0,
+  "near_v1_vs": 0.05,
+  "near_v2": 0.02,
+  "near_v3_abs": 0.01,
+  "near_v3_mult": 0.05,
+  "near_v4_rel": 0.03,
+  "near_v5_ratio": 0.03,
+  "near_v5_ret": 0.1,
+  "v3_years": 10,
+  "v3_gT": 0.03,
+  "v3_erp": 0.05,
+  "v3_wacc_floor": 0.09,
+  "v3_g_abs": 0.25,
+  "v3_g_mult": 1.5,
+  "v3_peer_pct": 75.0,
+  "v3_fade_half_life": 1.0,
+  "v3_fade_step": 0.019230769230769232,
+  "v3_g_bounds": [
+   -0.5,
+   5.0
+  ],
+  "v3_grid_wacc_pp": [
+   -0.02,
+   -0.01,
+   0.0,
+   0.01,
+   0.02
+  ],
+  "v3_grid_gT": [
+   0.02,
+   0.03,
+   0.04
+  ],
+  "v3_grid_margin_mult": [
+   0.75,
+   1.0,
+   1.25
+  ],
+  "v3_grid_half_life": [
+   0.5,
+   1.0,
+   2.0
+  ],
+  "v4_cheap": 0.85,
+  "v5_sma": 200,
+  "v5_mult": 1.4,
+  "v5_ret_sessions": 252,
+  "v5_ret": 1.0,
+  "beta_weeks": 104,
+  "beta_min_weeks": 52,
+  "beta_clip": [
+   0.8,
+   2.0
+  ],
+  "beta_peers": [
+   "NBIS",
+   "CRWV",
+   "TEM"
+  ]
+ },
+ "rate": {
+  "r": 0.05190000057220459,
+  "date": "2026-10-14",
+  "source": "yfinance ^TNX 收盘（research/cc14/sell/valuation/raw/yf_TNX/20261015T075844Z/TNX.csv）",
+  "archive": "research/cc14/sell/valuation/raw/yf_TNX/20261015T075844Z",
+  "fred_overlap_days": 30,
+  "fred_max_abs_diff_pp": 0.01799982070922823,
+  "fred_last_overlap": "2026-09-24"
+ },
+ "v2_primary": "gross_margin_ttm",
+ "user_0928": {
+  "INTC": "高估",
+  "NBIS": "高估",
+  "LITE": "高估",
+  "CBRS": "高估",
+  "TSM": "合理",
+  "GOOGL": "合理",
+  "MU": "合理",
+  "HBM": "合理",
+  "NVDA": "低估",
+  "CRWV": "低估"
+ },
+ "user_0928_source": "CLAUDE.md 用户决定登记表（2026-09-28）；research/STRATEGY_CC_OVERVALUED.md §2.1",
+ "user_band": 0.15,
+ "local_price_tickers": [
+  "TSM"
+ ],
+ "code": {
+  "src/cc14/sell/valuation.py": "b03822299907cdf32b168e3560351bd2fdf91ec36f38eefe30961fda61898662",
+  "src/cc14/sell/data.py": "94afc1482f150027214f17789dd2ce216378628fb4e87c91aa1923032b2d7f7a",
+  "src/cc14/sell/fundamentals.py": "5b596bf2f409dba134dc3e39bdb4e120d3c769d0f01ff0cc788911f525a114f0",
+  "src/cc14/model/common.py": "b40dde7d34ff99bd3df9a0c8ccff76ea7706bb47ebcfe9ba99a037cb4ff18067",
+  "src/cc14/calc.py": "d6d5350b132a645da8ee4b397c9bbc32cc7aaa8e95e3c2120d486999ee50fbe9"
+ },
+ "inputs": {
+  "data/cc14/valuation/snapshot.csv": "992dd402885fa2d60ea467c2131e284ce3ff9b35ae087f420f0d2fb9b6213b87",
+  "data/cc14/valuation/fundamentals_long.csv": "cc3b8f73ba540cfe5d0ee94fa4ce9ca29b842568da754ebb1d4a7c2d56e543d7",
+  "data/cc14/valuation/tsm_local_daily.csv": "215077983a3d834d7ebab7e6e8375d487827dcf0704658f7fc6c91790902b91a",
+  "data/cc14/valuation/splits.csv": "70106d8dbaf982c55df63257af28ba788f7246ca43a10d1a06f50651a3b3c1d5",
+  "data/cc14/refresh/2026-10-14/prices_daily.csv": "9c67f82dc216703bc9471d4fdd525bfbed8afa25561bc7d775f4c7da8d51a56c",
+  "data/cc14/refresh/2026-10-14/ticker_meta.csv": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c",
+  "data/cc14/refresh/2026-10-14/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55",
+  "research/valuation/nbis_2026-09-28/inputs/macro/FRED_DGS10.csv": "9d251ade04c19b3cf7589a24eaa1ea6a3aef9213c551f4a20be28ac38bace2a2",
+  "research/valuation/nbis_2026-09-28/outputs/valuation_summary.json": "70700f13a2f660fe9a4807273ea89618e46e23ec7b473beec7709931549612de",
+  "research/valuation/NBIS_估值分析_2026-09-28.md": "4233ac56e6b76659df13536a427f200a56c1e5f26e23770489e913e30a462649",
+  "research/valuation/nvda_2026-09-28/outputs/valuation_summary.json": "889d11e8766fc81f35ae9bf541ba3b7d1e95a1242e83c5e45ecd54207336fecb",
+  "research/valuation/NVDA_估值分析_2026-09-28.md": "36305dcd66ad16c22b03ab0651c8da6b0a8d4e3e9ad49ac42ad548b6b8177486",
+  "research/cc14/sell/valuation/raw/yf_TNX/20261015T075844Z/TNX.csv": "ea9579c9fc33e2a0d318208c2212c626ea80400fd9e30d8d813752933806c421",
+  "research/cc14/sell/valuation/raw/yf_TNX/20261015T075844Z/_manifest.json": "0f9f08d3bdf859f574811a2317a350e89416c5718af2097af39b0906cfecc894"
+ },
+ "outputs": {
+  "research/cc14/sell/valuation/lenses.csv": "43573602d7bf8d76eaf9f6c056d5cea5d5d96e3ecb6a59a6c708cc16bdaaa147",
+  "research/cc14/sell/valuation/composite.csv": "5be7ea4882f3f3a7becd5473bc40855ab0325dd92773471b50332f368c4a9a17",
+  "research/cc14/sell/valuation/peer_regression.csv": "9995cd002e3337bfcdedb439654325f9baa198508d5431e1da25fc41b3ea42d0",
+  "research/cc14/sell/valuation/peer_regression_coef.csv": "3e57e6185a687f1a5a0d2218f769447db8b6cd96109fa23fa61ce2e254323260",
+  "research/cc14/sell/valuation/reverse_dcf.csv": "2e67ddd267ed18aa19ca4f99c8257d07bb2a6c9afb1411f56a0816703bcdc185",
+  "research/cc14/sell/valuation/reverse_dcf_sensitivity.csv": "58ea8e475e6888f43844581f09cd770bdc2a524115b94cf1ed0fd5cee0511e4d",
+  "research/cc14/sell/valuation/v1_history.csv": "2938a9dc42d10c16023f381320fbe9491f502196d435bf9f100aa902dbd461f2",
+  "research/cc14/sell/valuation/near_threshold.csv": "f2a46762cb4390d4b54554ffad0b99adbfb8a103d8cbb96e153d09157f9dac60",
+  "research/cc14/sell/valuation/reverse_dcf_tornado.csv": "01d9048d8b4ef213040f1bd4ef6cac57e308d5304f92f49da12fda2c65f99869",
+  "research/cc14/sell/valuation/v3_vs_other_session.csv": "fdad1af1bf38bd632f4b4b525a100aa5c3e72800646d9576da9d5ac0a0aba663",
+  "research/cc14/sell/valuation/VALUATION.md": "d583c6ae27d9082c9c843e790883d18db4f81d4fb94067f1d611abec3228ffd0"
+ },
+ "yf_http_note": "yfinance 库默认会话：yfinance 1.x 用 curl_cffi 以 Chrome 浏览器指纹（impersonate='chrome'）访问 Yahoo 非官方接口，本项目没有另设 User-Agent，与 src/cc14/data/fetch_prices.py、src/cc14/sell/refresh.py 的既有用法相同；是否符合数据源规定待法务确认"
+}

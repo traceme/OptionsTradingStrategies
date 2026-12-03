@@ -1,0 +1,195 @@
+{
+ "schema": "cc14-recheck-intrinsic-raw/1",
+ "user_agent_sec": "OptionsTradingStrategies research <email from config/sec_contact.local, redacted>",
+ "files": {
+  "sec/2026-11-20/ENTG_0001101302-26-000159_index.json": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000159/index.json",
+   "purpose": "最新业绩 8-K 附件目录",
+   "retrieved_at_utc": "2026-11-21T10:52:38+00:00",
+   "http_status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 3941,
+   "sha256": "c3b4c97a9e6cbb49b4002a3ac16a94127944ce7fb5d875800290c10d0bb1b02b"
+  },
+  "sec/2026-11-20/ENTG_0001101302-26-000159_entgq32026ex991.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000159/entgq32026ex991.htm",
+   "purpose": "本期最新实际业绩与下一季指引",
+   "retrieved_at_utc": "2026-11-21T10:52:39+00:00",
+   "http_status": 200,
+   "content_type": "text/html",
+   "bytes": 322545,
+   "sha256": "b046f8f0f9d334d8b4652443af79f75db9cdf88ec24456183156427a7ecec8bb"
+  },
+  "sec/2026-11-20/ENTG_0001101302-26-000162_index.json": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000162/index.json",
+   "purpose": "最新定期报告：财年边界与累计期间",
+   "retrieved_at_utc": "2026-11-21T10:52:40+00:00",
+   "http_status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 6755,
+   "sha256": "c28ace3fc302e8931a1ce8679d1b8a993e4d7e35dbfdf505a5c6c65c5a46366c"
+  },
+  "sec/2026-11-20/ENTG_0001101302-26-000162_entg-20260926_htm.xml": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000162/entg-20260926_htm.xml",
+   "purpose": "最新定期报告 XBRL：实际财年边界",
+   "retrieved_at_utc": "2026-11-21T10:52:40+00:00",
+   "http_status": 200,
+   "content_type": "text/xml",
+   "bytes": 1308468,
+   "sha256": "68c4496d3e0f52c96cd2c667075a61b56cf4c88216b0d57e8b6f8b5d734bbdbe"
+  },
+  "sec/2026-11-20/FORM_0001039399-26-000040_index.json": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000040/index.json",
+   "purpose": "最新业绩 8-K 附件目录",
+   "retrieved_at_utc": "2026-11-21T10:52:41+00:00",
+   "http_status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 1798,
+   "sha256": "c97b8912f9349cd601aa040f73cfda9eed2c7e6e2e98d1e1510c770e67fba90c"
+  },
+  "sec/2026-11-20/FORM_0001039399-26-000040_ex9901-earningsreleasexq326.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000040/ex9901-earningsreleasexq326.htm",
+   "purpose": "本期最新实际业绩与下一季指引",
+   "retrieved_at_utc": "2026-11-21T10:52:42+00:00",
+   "http_status": 200,
+   "content_type": "text/html",
+   "bytes": 331934,
+   "sha256": "5475b7e127007fb9b2a17a30a2329bee725ec10370be0dd0410e746e79f20779"
+  },
+  "sec/2026-11-20/FORM_0001039399-26-000043_index.json": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/index.json",
+   "purpose": "最新定期报告：财年边界与累计期间",
+   "retrieved_at_utc": "2026-11-21T10:52:42+00:00",
+   "http_status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 9041,
+   "sha256": "fe5f7891a2852563872a5b6fbf445f24fa1c5170a3c4917113af436f6541cb1e"
+  },
+  "sec/2026-11-20/FORM_0001039399-26-000043_form-20260926_htm.xml": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/form-20260926_htm.xml",
+   "purpose": "最新定期报告 XBRL：实际财年边界",
+   "retrieved_at_utc": "2026-11-21T10:52:43+00:00",
+   "http_status": 200,
+   "content_type": "text/xml",
+   "bytes": 1733235,
+   "sha256": "5c6a62fbbc22576831754732948354059ae9100fd0dde05d5c57f258b04c1440"
+  },
+  "sec/2026-11-20/FTS_FORM_target_financial_model.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22target%20financial%20model%22&ciks=0001039399&dateRange=custom&startdt=2019-01-01&enddt=2026-11-21",
+   "purpose": "EDGAR 全文检索：寻找已申报的目标模型数字",
+   "retrieved_at_utc": "2026-11-21T10:52:44+00:00",
+   "http_status": 200,
+   "content_type": "application/json",
+   "bytes": 9418,
+   "sha256": "8cf55daf35cc133da550c248f159307eb82976c1dfe253ef55e2e0dc53bacc2f"
+  },
+  "sec/2026-11-20/FTS_FORM_target_model.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22target%20model%22&ciks=0001039399&dateRange=custom&startdt=2019-01-01&enddt=2026-11-21",
+   "purpose": "EDGAR 全文检索：寻找已申报的目标模型数字",
+   "retrieved_at_utc": "2026-11-21T10:52:45+00:00",
+   "http_status": 200,
+   "content_type": "application/json",
+   "bytes": 3952,
+   "sha256": "fbb8910fa9b93740c36a3f50c2e07c03f4b85f1e869c460caa6c0a8648371dc3"
+  },
+  "sec/2026-11-20/FTS_FORM_investor_day.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22investor%20day%22&ciks=0001039399&dateRange=custom&startdt=2019-01-01&enddt=2026-11-21",
+   "purpose": "EDGAR 全文检索：寻找已申报的目标模型数字",
+   "retrieved_at_utc": "2026-11-21T10:52:46+00:00",
+   "http_status": 200,
+   "content_type": "application/json",
+   "bytes": 1053,
+   "sha256": "f469a5ff756208023c35e6da2b9dded231d0e44f74406451a83b6c65b5a5a1ad"
+  },
+  "sec/2026-11-20/FTS_ENTG_target_model.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22target%20model%22&ciks=0001101302&dateRange=custom&startdt=2019-01-01&enddt=2026-11-21",
+   "purpose": "EDGAR 全文检索：寻找已申报的目标模型数字",
+   "retrieved_at_utc": "2026-11-21T10:52:47+00:00",
+   "http_status": 200,
+   "content_type": "application/json",
+   "bytes": 9040,
+   "sha256": "52f0290cba8bbc1da451abda0b2f10c035b73251b578b6f2c51a922d93fba4af"
+  },
+  "sec/2026-11-20/FTS_ENTG_investor_day.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22investor%20day%22&ciks=0001101302&dateRange=custom&startdt=2019-01-01&enddt=2026-11-21",
+   "purpose": "EDGAR 全文检索：寻找已申报的目标模型数字",
+   "retrieved_at_utc": "2026-11-21T10:52:48+00:00",
+   "http_status": 200,
+   "content_type": "application/json",
+   "bytes": 1053,
+   "sha256": "445958a97a77ef0929793fae1fbed31785ac9ff4dbccfb5b747dc6d48aac72b0"
+  },
+  "sec/2026-11-20/FTS_ENTG_long_term_targets.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22long-term%20targets%22&ciks=0001101302&dateRange=custom&startdt=2019-01-01&enddt=2026-11-21",
+   "purpose": "EDGAR 全文检索：寻找已申报的目标模型数字",
+   "retrieved_at_utc": "2026-11-21T10:52:48+00:00",
+   "http_status": 200,
+   "content_type": "application/json",
+   "bytes": 1058,
+   "sha256": "e123a5bc90e59605d1ab9c436fc9a20a18c83ebd54dc67901449a10fcaad19d6"
+  },
+  "web/2026-11-20/WSTS_recent_news_release.html": {
+   "url": "https://www.wsts.org/76/Recent-News-Release",
+   "purpose": "WSTS 2026 春季预测新闻稿",
+   "retrieved_at_utc": "2026-11-21T10:52:49+00:00",
+   "http_status": 200,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 17224,
+   "sha256": "d35062888ac0c294930b5e40e97f73c3cd5d0efa87413c9226f43977e7f3121b"
+  },
+  "web/2026-11-20/ENTG_IR_events.json": {
+   "url": "https://investor.entegris.com/feed/Event.svc/GetEventList?LanguageId=1&pageSize=50&pageNumber=0&includeTags=true&year=-1&bodyType=0&excludeSelection=1&tagList=&sortOperator=1",
+   "purpose": "ENTG IR 活动列表（查找投资者日）",
+   "retrieved_at_utc": "2026-11-21T10:52:51+00:00",
+   "http_status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 55241,
+   "sha256": "09f77a22cbd1f95a0c98fd69ed659db4cc3125b40d57e726c4132c1fa0273f43"
+  },
+  "web/2026-11-20/Damodaran_ERPbymonth.xlsx": {
+   "url": "https://pages.stern.nyu.edu/~adamodar/pc/implprem/ERPbymonth.xlsx",
+   "purpose": "Damodaran 月度隐含股权风险溢价",
+   "retrieved_at_utc": "2026-11-21T10:52:53+00:00",
+   "http_status": 200,
+   "content_type": "application/vnd.openxmlformats",
+   "bytes": 47651,
+   "sha256": "dbada71c8bcd309c8199c49540d17c9d943cf238e29a7effb7aef508829b6288"
+  },
+  "web/2026-11-20/Damodaran_histimpl.xls": {
+   "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/histimpl.xls",
+   "purpose": "Damodaran 年度隐含股权风险溢价",
+   "retrieved_at_utc": "2026-11-21T10:52:57+00:00",
+   "http_status": 200,
+   "content_type": "application/vnd.ms-excel",
+   "bytes": 113152,
+   "sha256": "bb4d8da0a371a00af06172ec41dcef35a9ae30d6ab9c03d58ab5d2187e1e406f"
+  },
+  "web/2026-11-20/Damodaran_Betas_US.html": {
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html",
+   "purpose": "Damodaran 美国行业 β",
+   "retrieved_at_utc": "2026-11-21T10:53:01+00:00",
+   "http_status": 200,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 464334,
+   "sha256": "10993bab71504e2449ccdd9e3d67fa4da983bed380b2f4486e5200a7b258616b"
+  },
+  "web/2026-11-20/FORM_IR_events.probe": {
+   "url": "https://investors.formfactor.com/events-and-presentations",
+   "purpose": "公司 IR 页面（投资者日材料）",
+   "retrieved_at_utc": "2026-11-21T10:53:15+00:00",
+   "http_status": 403,
+   "bytes": 410
+  },
+  "web/2026-11-20/ENTG_IR_home.probe": {
+   "url": "https://investor.entegris.com/",
+   "purpose": "公司 IR 页面（投资者日材料）",
+   "retrieved_at_utc": "2026-11-21T10:53:16+00:00",
+   "http_status": 200,
+   "bytes": 92883
+  },
+  "yf/20261121T105316Z/_complete.json": {
+   "retrieved_at_utc": "2026-11-21T10:53:49+00:00",
+   "n_files": 32
+  }
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "schema": "sources-index/1",
+ "created_by": "src/sources/build_source_index.py",
+ "scope": "research/STRATEGY_OPTION_SELLING.md §12.4 状态为\"已确认\"或\"招股书\"的事件；其余状态（IR 日历、估算、规则、yfinance 已列）不收",
+ "policy": "Codex 已存档的原文只引用路径与 sha256，不重新抓取；其余如实声明 UA 取回一次，被拦截的只登记不绕过",
+ "sources": [
+  {
+   "id": "mu_fq4_fy26_call_date",
+   "kind": "codex",
+   "events": [
+    "2026-09-30 MU 财报（盘后）— §12.4 状态：已确认"
+   ],
+   "path": "../OptionsTradingStrategies-codex/work/raw/batch2_0.txt",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-Fourth-Quarter-Results-on-September-30-2026/default.aspx",
+   "note": "Codex 存的是网页检索结果中该新闻稿的正文摘录（发布日 2026-08-26），不是 IR 页面整页。2:30 p.m. MT = 美东 16:30，即盘后。本脚本直接取 IR 页面返回 403（Q4 平台的反自动化拦截），未重取。",
+   "bytes": 14879,
+   "sha256": "2b7a070ecc1240941dec1c16471e0075ee9349214ba4c79a9d6afe076c8925f1",
+   "codex_recorded_sha256": "2b7a070ecc1240941dec1c16471e0075ee9349214ba4c79a9d6afe076c8925f1",
+   "codex_manifest": "work/migration/transfer_manifest.json",
+   "sha256_matches_codex_manifest": true,
+   "file_mtime": "2026-09-27T14:53:43+08:00",
+   "evidence": [
+    {
+     "pattern": "announced today that it will hold its fiscal fourth quarter earnings conference call on Wednesday, Sep\\. 30, 2026, at 2:30 p\\.m\\. Mountain time",
+     "found": true,
+     "quote": "announced today that it will hold its fiscal fourth quarter earnings conference call on Wednesday, Sep. 30, 2026, at 2:30 p.m. Mountain time",
+     "line": 38
+    }
+   ],
+   "status": "codex_archive",
+   "supports_event": true
+  },
+  {
+   "id": "cbrs_10q_2026q2",
+   "kind": "codex",
+   "events": [
+    "CBRS 解禁比例的分母：2026-08-05 10-Q 封面 A、B、N 三类合计 237,564,041 股（§12.4 09-30 行）",
+    "锁定期定义：Q3 财报后第 2 个交易日与招股书日 + 180 天较早者；锁定期内提前解禁合计最多约 1.711 亿股（佐证 11-10 行）"
+   ],
+   "path": "../OptionsTradingStrategies-codex/work/raw/2026-09-27-intc-followup/CBRS-10q.txt",
+   "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026056357/cbrs-20260630.htm",
+   "note": "10-Q 不含 09-30、10-14、10-28 三批各约 1,940 万股的具体日期，这三批只见于 424B4（下一条）。",
+   "bytes": 443737,
+   "sha256": "7508cd04b1c3b9a646ac8bbd6947a66325e922d7f34df6c18587c51df2a4bf59",
+   "codex_recorded_sha256": "7508cd04b1c3b9a646ac8bbd6947a66325e922d7f34df6c18587c51df2a4bf59",
+   "codex_manifest": "work/data/2026-09-27-intc-followup/source_index.json",
+   "sha256_matches_codex_manifest": true,
+   "file_mtime": "2026-09-27T16:52:55+08:00",
+   "evidence": [
+    {
+     "pattern": "112,247,109 shares of Class A common stock.{0,120}111,601,424 shares of Class B common stock.{0,120}13,715,508 shares of Class N",
+     "found": true,
+     "quote": "112,247,109 shares of Class A common stock, 111,601,424 shares of Class B common stock, and 13,715,508 shares of Class N",
+     "line": 96
+    },
+    {
+     "pattern": "for a period ending on the earlier of \\(i\\) 6:00 a\\.m\\. Eastern Time on the second trading day following our release of earnings for the quarter ending September 30, 2026 or \\(ii\\) 180 days after the date of the Prospectus",
+     "found": true,
+     "quote": "for a period ending on the earlier of (i) 6:00 a.m. Eastern Time on the second trading day following our release of earnings for the quarter ending September 30, 2026 or (ii) 180 days after the date of the Prospectus",
+     "line": 2527
+    },
+    {
+     "pattern": "we estimate an aggregate of up to approximately 171\\.1 million shares will be released from lock-up agreements",
+     "found": true,
+     "quote": "we estimate an aggregate of up to approximately 171.1 million shares will be released from lock-up agreements",
+     "line": 2527
+    }
+   ],
+   "status": "codex_archive",
+   "supports_event": true
+  },
+  {
+   "id": "cbrs_424b4_prospectus",
+   "kind": "blocked",
+   "events": [
+    "2026-09-30 / 10-14 / 10-28 CBRS 三批提前解禁（各约 1,940 万股）与 11-10 剩余锁定股解禁 — §12.4 状态：招股书"
+   ],
+   "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/",
+   "accession": "0001628280-26-035214（424B4，2026-05-14）",
+   "note": "未存档。SEC EDGAR 要求 User-Agent 带联系邮箱，本脚本如实声明的 UA 返回 403（Undeclared Automated Tool）；没有使用用户邮箱，也没有伪装浏览器。Codex 未存档这份文件。批次日期目前只有 D_events.md（2026-09-27 WebFetch 读取）这一处二手记录。补救：由人工用浏览器下载 424B4 的 Shares Eligible for Future Sale 一节存入本目录，并补 sha256。",
+   "status": "not_archived",
+   "supports_event": null
+  },
+  {
+   "id": "tsmc_financial_calendar",
+   "kind": "blocked",
+   "events": [
+    "2026-10-15 TSM 财报（美东盘前）— §12.4 状态：已确认"
+   ],
+   "url": "https://investor.tsmc.com/english/financial-calendar",
+   "webfetch_observation": "2026-09-28 用 WebFetch 读取（经模型转写，非逐字原文）：\"October 15, 2026 (Thursday) - TSMC 3Q'26 Results - Earnings Conference and Conference Call at 14:00-15:30\"；同页另列 10-08、11-10 月营收。",
+   "note": "未存档原文：直接取回返回 403（Cloudflare 挑战页）。Codex 未存档该页（2026-09-28-tsm 目录中没有日历页）。14:00 台北 = 美东 02:00，即盘前。",
+   "status": "not_archived",
+   "supports_event": null
+  },
+  {
+   "id": "fomc_calendars",
+   "kind": "fetch",
+   "events": [
+    "2026-10-27~28 FOMC — §12.4 状态：已确认"
+   ],
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "file": "federalreserve_fomccalendars.htm",
+   "note": "美联储官网原页。",
+   "path": "data/sources/2026-09-28/federalreserve_fomccalendars.htm",
+   "http_status": 200,
+   "content_type": "text/html",
+   "retrieved_at_utc": "2026-09-28T02:25:24+00:00",
+   "user_agent": "OptionsTradingStrategies-research-archive/1.0 (python-urllib; one-off archival of public event pages; no contact)",
+   "bytes": 167565,
+   "sha256": "49039bb2fd5275e47e95afdae985ad0da0d9980484b914c749f85e8a9ee71053",
+   "evidence": [
+    {
+     "pattern": "2026 FOMC Meetings.{0,1500}?October\\s+27-28",
+     "found": true,
+     "quote": "2026 FOMC Meetings January 27-28 Statement: PDF | HTML Implementation Note Press Conference Statement on Longer-Run Goal … mentation Note Press Conference Minutes: PDF | HTML (Released August 19, 2026) September 15-16* Statement: PDF | HTML Implementation Note Press Conference Projection Materials PDF | HTML October 27-28",
+     "line": null
+    }
+   ],
+   "also_found": [
+    {
+     "pattern": "2026 FOMC Meetings.{0,2000}?December\\s+8-9\\*",
+     "found": true,
+     "quote": "2026 FOMC Meetings January 27-28 Statement: PDF | HTML Implementation Note Press Conference Statement on Longer-Run Goal …  Press Conference Minutes: PDF | HTML (Released August 19, 2026) September 15-16* Statement: PDF | HTML Implementation Note Press Conference Projection Materials PDF | HTML October 27-28 December 8-9*",
+     "line": null,
+     "note": "同页列出 2026-12-08~09 会议；§12.4 该行状态写\"须核对\"，据此可改为已确认（本任务未改文档）"
+    }
+   ],
+   "status": "archived",
+   "supports_event": true
+  },
+  {
+   "id": "nvda_q2fy27_release",
+   "kind": "fetch",
+   "events": [
+    "2026-11-17 NVDA 财报 — §12.4 状态：已确认；K_state_snapshot.csv 与 earnings_dates.csv 记出处为\"nvidianews.nvidia.com 8/26 公告电话会 11-17\""
+   ],
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027",
+   "file": "nvidianews_q2fy27_results_2026-08-26.html",
+   "note": "8/26 新闻稿原文不含 11-17：只写\"replay until NVIDIA's conference call to discuss its financial results for its third quarter of fiscal 2027\"。investor.nvidia.com 活动页直接取回 403，WebFetch（2026-09-28）读到的页面没有活动列表（由脚本渲染）。因此\"11-17 已确认\"目前没有存档的一手依据，下单前须人工在 IR 活动页核对。",
+   "path": "data/sources/2026-09-28/nvidianews_q2fy27_results_2026-08-26.html",
+   "http_status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "retrieved_at_utc": "2026-09-28T02:25:26+00:00",
+   "user_agent": "OptionsTradingStrategies-research-archive/1.0 (python-urllib; one-off archival of public event pages; no contact)",
+   "bytes": 370603,
+   "sha256": "282f517583f249b35d4e497b64c8370439b42034e31fc0f31481753740e73c70",
+   "evidence": [
+    {
+     "pattern": "November\\s+17,\\s+2026|Nov\\.\\s+17,\\s+2026|11/17/2026",
+     "found": false
+    }
+   ],
+   "context": [
+    {
+     "pattern": "available for replay until NVIDIA.{1,3}s conference call to discuss its financial results for its third quarter of fiscal 2027",
+     "found": true,
+     "quote": "available for replay until NVIDIA’s conference call to discuss its financial results for its third quarter of fiscal 2027",
+     "line": null
+    }
+   ],
+   "status": "archived",
+   "supports_event": false
+  }
+ ],
+ "summary": {
+  "n_sources": 6,
+  "archived_here": 2,
+  "codex_archive": 2,
+  "not_archived": 2,
+  "events_without_archived_primary_support": [
+   "2026-09-30 / 10-14 / 10-28 CBRS 三批提前解禁（各约 1,940 万股）与 11-10 剩余锁定股解禁 — §12.4 状态：招股书",
+   "2026-10-15 TSM 财报（美东盘前）— §12.4 状态：已确认",
+   "2026-11-17 NVDA 财报 — §12.4 状态：已确认；K_state_snapshot.csv 与 earnings_dates.csv 记出处为\"nvidianews.nvidia.com 8/26 公告电话会 11-17\""
+  ]
+ },
+ "written_at": "2026-09-28T10:25:26+08:00"
+}

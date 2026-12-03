@@ -1,0 +1,18 @@
+{"stamp": "20260928_224926", "quick": 1, "steps": [
+  {"name": "verify_inputs", "rc": 0, "seconds": 4},
+  {"name": "verify_inputs_baseline", "rc": 0, "seconds": 3},
+  {"name": "phaseA_verify", "rc": 0, "seconds": 1},
+  {"name": "phaseA_B2_verify", "rc": 0, "seconds": 4},
+  {"name": "verify_iv_master", "rc": 0, "seconds": 2},
+  {"name": "verify_phaseB1", "rc": 0, "seconds": 1},
+  {"name": "verify_seqsim", "rc": 0, "seconds": 6},
+  {"name": "verify_strategy_evidence", "rc": 0, "seconds": 8},
+  {"name": "phaseA_B_censoring_check", "rc": 0, "seconds": 1},
+  {"name": "verify_e_report_numbers", "rc": 0, "seconds": 0},
+  {"name": "verify_v5_doc_edits", "rc": 0, "seconds": 0},
+  {"name": "verify_sources", "rc": 0, "seconds": 0},
+  {"name": "no_absolute_paths", "rc": 0, "seconds": 0},
+  {"name": "verify_doc_numbers", "rc": 0, "seconds": 2},
+  {"name": "verify_cc_doc", "rc": 0, "seconds": 1},
+  {"name": "write_guard", "rc": 0, "seconds": 1}
+], "status": "passed"}

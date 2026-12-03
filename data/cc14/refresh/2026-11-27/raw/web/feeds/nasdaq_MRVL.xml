@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>MRVL Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic MRVL</description>
+  <language>en</language>
+  <item>
+   <title>Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound</title>
+   <link>https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed up +1.60% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.18%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +2.61%.  December E-mini S&amp;P futures (ESZ26 ) rose +1.57%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 27 Nov 2026 23:01:31 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound?time=1795820491</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MPC,ANET,SNDK,HL,CDE,SLB,LITE,CRWV,FANG,STX,WDC,AMD,SCCO,SPY,MU,BKR,ORCL,QQQ,AU,PSX,FTNT,XOM,ZS,MCHP,FCX,ARM,MRVL,AMAT,B,AVGO,CVX,TXN,S,QCOM,LRCX,VLO,DIA,PANW,KLAC,CRWD,COP,NXPI,VRTX,OKTA,HAL,APA,INTC,NEM,APLD,SOXX,NBIS,NET,DVN,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Supported by a Recovery in the AI Trade</title>
+   <link>https://www.nasdaq.com/articles/stocks-supported-recovery-ai-trade</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.77% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.75%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.90%.  December E-mini S&amp;P futures (ESZ26 ) are up +0.70%, and December E-mini Nasdaq 2futures...
+    </description>
+   <pubDate>Fri, 27 Nov 2026 22:34:39 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-supported-recovery-ai-trade?time=1795818879</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,MPC,AAPL,SNDK,HL,CDE,ADI,SLB,OXY,TSLA,FANG,STX,WDC,SCCO,SPY,META,MO,MU,BKR,QQQ,AU,PSX,XOM,FCX,MRVL,B,AVGO,CVX,MSFT,QCOM,VLO,DIA,PANW,NVDA,COP,NXPI,VRTX,APA,HAL,INTC,NEM,SOXX,DVN,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Rally as a Rebound in the AI Trade Gathers Pace</title>
+   <link>https://www.nasdaq.com/articles/stocks-rally-rebound-ai-trade-gathers-pace</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up +1.14% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.97%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +1.71%.  December E-mini S&amp;P futures (ESZ26 ) are up +1.20%, and December E-mini Nasdaq 2futures...
+    </description>
+   <pubDate>Fri, 27 Nov 2026 22:18:03 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-rally-rebound-ai-trade-gathers-pace?time=1795817883</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MPC,SNDK,HL,CDE,SLB,FANG,STX,WDC,AMD,SCCO,SPY,MU,BKR,QQQ,GEN,AU,PSX,FTNT,XOM,ZS,MCHP,FCX,ARM,MRVL,B,AVGO,CVX,TXN,S,QCOM,VLO,DIA,NVDA,CRWD,COP,NXPI,VRTX,OKTA,APA,HAL,INTC,NEM,SOXX,NET,DVN,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>MRVL to Post Q3 Earnings: Time to Buy, Sell or Hold the Stock?</title>
+   <link>https://www.nasdaq.com/articles/mrvl-post-q3-earnings-time-buy-sell-or-hold-stock</link>
+   <description>
+        Marvell heads into Q3 earnings with strong AI infrastructure demand and expanding hyperscaler opportunities, but competition and premium valuation support a Hold stance.
+    </description>
+   <pubDate>Fri, 27 Nov 2026 14:27:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/mrvl-post-q3-earnings-time-buy-sell-or-hold-stock?time=1795789620</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MRVL,AMD,AVGO,ALAB</nasdaq:tickers>
+  </item>
+  <item>
+   <title>MaxLinear's 3.2T Push: Can it Unlock a New Growth Opportunity?</title>
+   <link>https://www.nasdaq.com/articles/maxlinears-32t-push-can-it-unlock-new-growth-opportunity</link>
+   <description>
+        MXL's Big Sky platform targets 3.2T connectivity, opening a potential growth opportunity as AI data centers transition toward higher-speed networks.
+    </description>
+   <pubDate>Fri, 27 Nov 2026 12:49:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/maxlinears-32t-push-can-it-unlock-new-growth-opportunity?time=1795783740</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MXL,MRVL,MTSI</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Lumentum Surges 55% in a Year: Should You Buy, Sell, or Hold the Stock?</title>
+   <link>https://www.nasdaq.com/articles/lumentum-surges-55-year-should-you-buy-sell-or-hold-stock</link>
+   <description>
+        LITE stock soars 55% in a year on strong AI-driven optical networking demand, but rising costs, premium valuation, and acquisition uncertainty cloud its outlook.
+
+    </description>
+   <pubDate>Thu, 26 Nov 2026 16:20:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/lumentum-surges-55-year-should-you-buy-sell-or-hold-stock?time=1795710000</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>LITE,MRVL,COHR,AAOI</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Credo Technology Ahead of Q2 Earnings: How to Approach the Stock Now?</title>
+   <link>https://www.nasdaq.com/articles/credo-technology-ahead-q2-earnings-how-approach-stock-now</link>
+   <description>
+        CRDO heads into Q2 earnings with strong AEC demand and growing optical opportunities, but premium valuation and execution risks warrant caution.
+    </description>
+   <pubDate>Thu, 26 Nov 2026 14:30:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/credo-technology-ahead-q2-earnings-how-approach-stock-now?time=1795703400</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>CRDO,MRVL,AVGO,ALAB</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Marvell Technology, Inc. (MRVL) is Attracting Investor Attention: Here is What You Should Know  </title>
+   <link>https://www.nasdaq.com/articles/marvell-technology-inc-mrvl-attracting-investor-attention-here-what-you-should-know-3</link>
+   <description>
+        Recently, Zacks.com users have been paying close attention to Marvell (MRVL). This makes it worthwhile to examine what the stock has in store.
+    </description>
+   <pubDate>Thu, 26 Nov 2026 13:00:06 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/marvell-technology-inc-mrvl-attracting-investor-attention-here-what-you-should-know-3?time=1795698006</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Sharply Lower on AI Angst</title>
+   <link>https://www.nasdaq.com/articles/stocks-sharply-lower-ai-angst</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -2.54% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -1.48%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -4.16%.  December E-mini S&amp;P futures (ESZ26 ) are down -2.68%, and December E-mini Nasdaq...
+    </description>
+   <pubDate>Wed, 25 Nov 2026 23:52:42 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-sharply-lower-ai-angst?time=1795650762</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,GOOGL,AAPL,ANET,SNDK,GLXY,KHC,ADM,LITE,COIN,URBN,CRWV,TSLA,STX,WDC,AMD,SPY,META,ADSK,MU,ORCL,HSY,QQQ,IREN,GIS,NOW,ARM,HOOD,MRVL,AMAT,MDLZ,AVGO,INTU,DDOG,HPQ,ASML,MSFT,BMNR,LRCX,DIA,PLTR,KLAC,MARA,NVDA,MKC,WDAY,INTC,APLD,CDNS,SOXX,NBIS,RIOT,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Slump as Tech Selloff Deepens</title>
+   <link>https://www.nasdaq.com/articles/stocks-slump-tech-selloff-deepens</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -2.88% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -2.04%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -4.29%.  December E-mini S&amp;P futures (ESZ26 ) are down -2.26%, and December E-mini Nasdaq...
+    </description>
+   <pubDate>Wed, 25 Nov 2026 22:44:33 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-slump-tech-selloff-deepens?time=1795646673</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,GOOGL,AAPL,ANET,SNDK,GLXY,KHC,ADM,LITE,COIN,URBN,CRWV,TSLA,STX,WDC,AMD,SPY,META,ADSK,MU,ORCL,HSY,QQQ,IREN,GIS,NOW,ARM,HOOD,MRVL,CRM,INTU,DDOG,HPQ,ASML,MSFT,BMNR,LRCX,DIA,PLTR,KLAC,MARA,NVDA,MKC,WDAY,INTC,APLD,SOXX,TEAM,NBIS,RIOT,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Not Micron. Not Broadcom. This Is My Top Oversold Artificial Intelligence (AI) Stock to Buy in December</title>
+   <link>https://www.nasdaq.com/articles/not-micron-not-broadcom-my-top-oversold-artificial-intelligence-ai-stock-buy-december</link>
+   <description>
+        Key PointsMarvell Technology has seen a big slide in its stock price over the past three months, which is why it trades at an attractive valuation.
+    </description>
+   <pubDate>Wed, 25 Nov 2026 21:51:01 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/not-micron-not-broadcom-my-top-oversold-artificial-intelligence-ai-stock-buy-december?time=1795643461</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>MRVL,MRVL,LITE</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Settle Mostly Lower on a Rout in Chipmakers and AI Stocks</title>
+   <link>https://www.nasdaq.com/articles/stocks-settle-mostly-lower-rout-chipmakers-and-ai-stocks</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down by -0.50% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.85%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.99%.  December E-mini S&amp;P futures (ESZ26 ) fell -0.52%, and December E-mini Nasdaq...
+    </description>
+   <pubDate>Wed, 25 Nov 2026 18:57:57 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-settle-mostly-lower-rout-chipmakers-and-ai-stocks?time=1795633077</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,ANET,SNDK,RARE,ADI,GLXY,LITE,AMGN,COIN,PFE,CRWV,JAZZ,AMD,SPY,INSM,DLTR,MU,ALNY,ORCL,NKE,DKS,QQQ,IREN,ARM,HPE,HOOD,MRVL,BIIB,MRK,IONS,TXN,BMNR,LLY,DIA,KLAC,MARA,NVDA,VRTX,KSS,SMTC,INTC,APLD,SOXX,NBIS,RIOT,GILD,REGN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Notable ETF Inflow Detected - BAI, SNOW, MRVL, WDC</title>
+   <link>https://www.nasdaq.com/articles/notable-etf-inflow-detected-bai-snow-mrvl-wdc</link>
+   <description>
+        Looking today at week-over-week shares outstanding changes among the universe of ETFs covered at ETF Channel, one standout is the iShares AI Innovation and Tech Active ETF (Symbol: BAI) where we have detected an approximate $485.3 million dollar inflow -- that's a 4.8% increase
+    </description>
+   <pubDate>Wed, 25 Nov 2026 15:51:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/notable-etf-inflow-detected-bai-snow-mrvl-wdc?time=1795621862</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,ETFs</category>
+   <nasdaq:tickers>BAI,BAI,SNOW,MRVL,WDC</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.stockoptionschannel.com/symbol/bai/">BAI Options Chain</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.holdingschannel.com/hedge-funds/holding-bai/">Top Ten Hedge Funds Holding BAI</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.preferredstockchannel.com/convertible-preferred-stocks/">Convertible Preferred Stocks</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Can MXL's AI Data Center Business Sustain Its Strong Growth Momentum?</title>
+   <link>https://www.nasdaq.com/articles/can-mxls-ai-data-center-business-sustain-its-strong-growth-momentum</link>
+   <description>
+        MaxLinear's AI data center business is gaining momentum on strong optical demand, expanding customer engagements and new products despite supply constraints.
+    </description>
+   <pubDate>Wed, 25 Nov 2026 11:47:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/can-mxls-ai-data-center-business-sustain-its-strong-growth-momentum?time=1795607220</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MXL,MRVL,AVGO</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Weakness in Tech Stocks Weighs on the Broader Market</title>
+   <link>https://www.nasdaq.com/articles/weakness-tech-stocks-weighs-broader-market</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -1.05% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.05%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -2.56%.  December E-mini S&amp;P futures (ESZ26 ) are down -1.10%, and December E-mini Nasdaq...
+    </description>
+   <pubDate>Wed, 25 Nov 2026 00:38:59 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/weakness-tech-stocks-weighs-broader-market?time=1795567139</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,ANET,SNDK,RARE,ADI,GLXY,TRI,LITE,AMGN,COIN,PFE,CRWV,JAZZ,WDC,AMD,SPY,INSM,ADSK,DLTR,MU,ALNY,ORCL,DKS,QQQ,IREN,ADBE,MCHP,ARM,HPE,HOOD,MRVL,CRM,BIIB,AMAT,INTU,IONS,TXN,BMNR,LLY,DIA,KLAC,MARA,NVDA,VRTX,KSS,WDAY,SMTC,INTC,APLD,SOXX,NBIS,RIOT,TEAM,GILD,REGN</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

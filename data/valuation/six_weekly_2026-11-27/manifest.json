@@ -1,0 +1,47 @@
+{
+ "schema": "cc_overvalued-sec-raw/1",
+ "user_agent": "OptionsTradingStrategies research <email from config/sec_contact.local, redacted>",
+ "rate_limit": "min interval 2.0s between requests (<= 4 req/s)",
+ "files": {
+  "TEM_0002024169-26-000027/form4-11272026_041101.xml": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1717115/000202416926000027/form4-11272026_041101.xml",
+   "http_status": 200,
+   "content_type": "text/xml",
+   "retrieved_at_utc": "2026-11-28T00:04:17+00:00",
+   "bytes": 3472,
+   "sha256": "bcbd590ae580906a7542988d3ac1f6f2801be9bf1087420e8d068d0a466d7f56"
+  },
+  "TEM_0001114357-26-000050/form4-11232026_091138.xml": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1717115/000111435726000050/form4-11232026_091138.xml",
+   "http_status": 200,
+   "content_type": "text/xml",
+   "retrieved_at_utc": "2026-11-28T00:04:20+00:00",
+   "bytes": 4647,
+   "sha256": "8433fd35e9769f4e321e18d6181c045bc08a984b413dd350a880fac6eb2be5b0"
+  },
+  "TEM_0001114357-26-000048/form4-11232026_091158.xml": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1717115/000111435726000048/form4-11232026_091158.xml",
+   "http_status": 200,
+   "content_type": "text/xml",
+   "retrieved_at_utc": "2026-11-28T00:04:22+00:00",
+   "bytes": 52700,
+   "sha256": "d0a46866314e869dff58da899316322408f97c3e4e9338789b69bd620099674d"
+  },
+  "MRVL_0001628280-26-075833/wk-form4_1795563420.xml": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026075833/wk-form4_1795563420.xml",
+   "http_status": 200,
+   "content_type": "text/xml",
+   "retrieved_at_utc": "2026-11-28T00:04:25+00:00",
+   "bytes": 4160,
+   "sha256": "fa84b56b810a3d9b696a0fe609ccc95728d9259083dd9b0aecb07b08e4e315e2"
+  },
+  "LITE_0001489550-26-000018/form4-11252026_111157.xml": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1633978/000148955026000018/form4-11252026_111157.xml",
+   "http_status": 200,
+   "content_type": "text/xml",
+   "retrieved_at_utc": "2026-11-28T00:04:27+00:00",
+   "bytes": 6497,
+   "sha256": "3e53b94b100a685501c320f7e613250adfa5a7fe9101ced34c562170894221cb"
+  }
+ }
+}

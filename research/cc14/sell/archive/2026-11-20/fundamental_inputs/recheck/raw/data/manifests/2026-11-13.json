@@ -1,0 +1,648 @@
+{
+ "files": {
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000068_entg-20250716.htm": {
+   "bytes": 29004,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:54+00:00",
+   "sha256": "f18c9169acf5721d182ae253b324012d0186940085cd1d34491f10dff51dc76e",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130225000068/entg-20250716.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000068_index.json": {
+   "bytes": 1894,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:53+00:00",
+   "sha256": "cad60adac3db4ee6844ad74e30063adad609b69fdd810b450887dfbe7fd4559f",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130225000068/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000070_entg-20250716.htm": {
+   "bytes": 30152,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:53+00:00",
+   "sha256": "7e1cf9b796862800f6b6b754f52ce7a6e22a8b697c040735c75f134f33eb974a",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130225000070/entg-20250716.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000070_index.json": {
+   "bytes": 1894,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:52+00:00",
+   "sha256": "8fa2e8c53a65550db61de07772bc315fa768967f9f8d7cd0b478fa82d6f5107a",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130225000070/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000095_entg-20251015.htm": {
+   "bytes": 29028,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:51+00:00",
+   "sha256": "f6543934238759e52376ee125ae608d79c36b11998002c96cdfe75054ac64315",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130225000095/entg-20251015.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-25-000095_index.json": {
+   "bytes": 1895,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:51+00:00",
+   "sha256": "340e13c0a95ec6def904df7f7c7fe1e13bc559fd4a134a3397c7071e821fd614",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130225000095/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000003_entg-20260114.htm": {
+   "bytes": 29026,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:50+00:00",
+   "sha256": "0197be5d9ceac392bb25a2d14543339b96fb0f08c956636c6107d1e1b72c094b",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000003/entg-20260114.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000003_index.json": {
+   "bytes": 1894,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:50+00:00",
+   "sha256": "6d865b75fb4f9cc887cddc5d1dc86a00dc2119fe19273462dbe58d75df48e498",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000003/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000095_entg-20260415.htm": {
+   "bytes": 29016,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:43+00:00",
+   "sha256": "a91b7da25fdd37ddbfd911176dcc47924c8c9d2827717389aaffbb13a8aa70da",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000095/entg-20260415.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000095_index.json": {
+   "bytes": 1894,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:42+00:00",
+   "sha256": "682ef1069b676cf2675cc7e3c317f9a7a4edd78d71525681bb4b8ae40092d163",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000095/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000116_entg-20260509.htm": {
+   "bytes": 30784,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:35+00:00",
+   "sha256": "e528f2655c267e04ade5ef7db6615373f6139073f98d9dc85e4ce7c4ba7b84cd",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000116/entg-20260509.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000116_index.json": {
+   "bytes": 1790,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:35+00:00",
+   "sha256": "973af6178f90eb90649a315a70238783fc3f49b07a78691987744e771164b432",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000116/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000159_entg-20261029.htm": {
+   "bytes": 30154,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:33+00:00",
+   "sha256": "da5bac7bcad2348f3b813b773e368971bd2f7c8aaf4a012e64cc93108d18b9de",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000159/entg-20261029.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000159_entgq32026ex991.htm": {
+   "bytes": 322552,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:34+00:00",
+   "sha256": "ae838efd4b2d71fa7d5b5ddcece624e8fcc9d2c5df334ce91cc42845e705b72b",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000159/entgq32026ex991.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000159_entgq32026ex992.htm": {
+   "bytes": 29432,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:34+00:00",
+   "sha256": "98fde791f4150f62d864fe9b3ed5b6f8df1705e4ef7182cc45ac9322798cd38f",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000159/entgq32026ex992.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000159_index.json": {
+   "bytes": 3941,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:32+00:00",
+   "sha256": "c3b4c97a9e6cbb49b4002a3ac16a94127944ce7fb5d875800290c10d0bb1b02b",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000159/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000162_entg-20260926.htm": {
+   "bytes": 1656409,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:31+00:00",
+   "sha256": "c6a54b4eed1098438c6123fa7bdc98c60155b7feb0ce0b56d856fc577854b724",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000162/entg-20260926.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000162_entg-20260926_htm_xml": {
+   "bytes": 1308468,
+   "content_type": "text/xml",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:32+00:00",
+   "sha256": "68c4496d3e0f52c96cd2c667075a61b56cf4c88216b0d57e8b6f8b5d734bbdbe",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000162/entg-20260926_htm.xml"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001101302-26-000162_index.json": {
+   "bytes": 6755,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:30+00:00",
+   "sha256": "c28ace3fc302e8931a1ce8679d1b8a993e4d7e35dbfdf505a5c6c65c5a46366c",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000162/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001104659-26-051610_index.json": {
+   "bytes": 1791,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:40+00:00",
+   "sha256": "a5fb931d8ea50b9763b06e9fe737bc08ed7d4d373c7de96df6f055048f16a4df",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110465926051610/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001104659-26-051610_tm2613045d1_8k.htm": {
+   "bytes": 34489,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:41+00:00",
+   "sha256": "be7cc8742fbfd9a24b75e9f9326044c78b83643c2a176d9fb9ea31406f4ed5f8",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110465926051610/tm2613045d1_8k.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001140361-26-001577_ef20063411_ex99-1.htm": {
+   "bytes": 11256,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:49+00:00",
+   "sha256": "08f44365c63229b03c67519bc66b2ee04ea28657fa2ad82364dee8c1d400f02a",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126001577/ef20063411_ex99-1.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001140361-26-001577_ef20063411_form8k.htm": {
+   "bytes": 32517,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:49+00:00",
+   "sha256": "080d072fd283d8a40783861bef49aae2f9b6668f42137137c7191ed50b1f15ba",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126001577/ef20063411_form8k.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001140361-26-001577_index.json": {
+   "bytes": 1882,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:48+00:00",
+   "sha256": "79ec4117827bcd56d05da3c7d624001ded783d4d85c9c75656271c95b1dd8a19",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126001577/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001140361-26-018008_ef20071714_8k.htm": {
+   "bytes": 34864,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:39+00:00",
+   "sha256": "b3eebca948d46d51281fdb53224bf8cf81d11181bf057e131f2861c9dd8b6dc9",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126018008/ef20071714_8k.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001140361-26-018008_ef20071714_ex99-1.htm": {
+   "bytes": 7022,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:40+00:00",
+   "sha256": "46a45ffa271a9b467b036bafcb2733b225d315dc0d5120ebef7130e26d156311",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126018008/ef20071714_ex99-1.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001140361-26-018008_index.json": {
+   "bytes": 1773,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:39+00:00",
+   "sha256": "3f409ecf7ef0a14d0ea19fba98e8f9caf2a4d7389ce50eb340cd74441b935977",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126018008/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001140361-26-020041_ef20072733_8k.htm": {
+   "bytes": 65539,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:38+00:00",
+   "sha256": "095424951d097dcffab7a234264d92b22df41bb31d210cd23456f1064096b97b",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126020041/ef20072733_8k.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001140361-26-020041_index.json": {
+   "bytes": 1878,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:38+00:00",
+   "sha256": "6ec6827dceb50eda3125edca65fe5bfeb5b1efd995b30f8b708d3c2783e45476",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126020041/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001140361-26-042892_ef20085135_8k.htm": {
+   "bytes": 33063,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:28+00:00",
+   "sha256": "846f0b8abf07cde5fe6a2bfb9cd25522322972a4b6f8b50f37073842eca8eea5",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126042892/ef20085135_8k.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001140361-26-042892_ef20085135_ex99-1.htm": {
+   "bytes": 23808,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:29+00:00",
+   "sha256": "9ab3ca6f0c3e2646d2ef13248e82a1de6fdbbf131937f352a7f8ec769e9eff6c",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126042892/ef20085135_ex99-1.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001140361-26-042892_ef20085135_ex99-2.htm": {
+   "bytes": 139262,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:29+00:00",
+   "sha256": "d13c046a80197480d596a3a3c961a279e442a37f1f596dab7d553039b4af14b8",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126042892/ef20085135_ex99-2.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/ENTG_0001140361-26-042892_index.json": {
+   "bytes": 11143,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:28+00:00",
+   "sha256": "af59b8fc464586c1e76cfd135dfa73aa9f88acb1ef040a3dbda9c659338cf21b",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126042892/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000002_form-20260105.htm": {
+   "bytes": 28719,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:08:02+00:00",
+   "sha256": "20e518e8a700de6fbe551e82e37d9378cfe5735d49d8a3bd50cc670d0fe076f2",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000002/form-20260105.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000002_index.json": {
+   "bytes": 1569,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:08:02+00:00",
+   "sha256": "0b0cdf2cad1456cb9ac3d9289aef1b49ca97a8dbd0db0e05008fcc7885dfa5de",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000002/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000007_ex991boardchanges-brewer.htm": {
+   "bytes": 9406,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:08:01+00:00",
+   "sha256": "73f3ffdb3b0d33697ce4d93900bb75b1e8769ba73f4e380554b904b85979477f",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000007/ex991boardchanges-brewer.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000007_form-20260213.htm": {
+   "bytes": 30166,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:08:00+00:00",
+   "sha256": "4cabae590f6561ac4c9323bb3997f4bc53a6c84d9e68bf571e7a4fb4af280dc1",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000007/form-20260213.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000007_index.json": {
+   "bytes": 1778,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:08:00+00:00",
+   "sha256": "7c3d9fe37b084fa750cd6264ec0f74c4bc54596c72131c62fa7d0712c96aab3e",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000007/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000025_form-20260515.htm": {
+   "bytes": 64004,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:59+00:00",
+   "sha256": "19fc87293949683fc7414c7887833aaa97ac4fa5bcdd79dd6e1b0fcabac68d46",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000025/form-20260515.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000025_index.json": {
+   "bytes": 1799,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:59+00:00",
+   "sha256": "7eda4d2fca706ec3d57a18acfadf6281a30bcbfab0806c4450435d30dfebfec2",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000025/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000040_ex9901-earningsreleasexq326.htm": {
+   "bytes": 331941,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:58+00:00",
+   "sha256": "057244c14eafccc22b56c145d0b5c5a17e693e645c536c44f53f60c59a8f8e06",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000040/ex9901-earningsreleasexq326.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000040_form-20261028.htm": {
+   "bytes": 30206,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:58+00:00",
+   "sha256": "2b251e97ddf176f8344a35bf98bada8a5788da607a52e748ec59e04d58278c88",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000040/form-20261028.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000040_index.json": {
+   "bytes": 1798,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:57+00:00",
+   "sha256": "c97b8912f9349cd601aa040f73cfda9eed2c7e6e2e98d1e1510c770e67fba90c",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000040/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000043_form-20260926.htm": {
+   "bytes": 1820685,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:56+00:00",
+   "sha256": "f6170441f3062f07a1718f6d938aa0cda707e4fab9b51bd65162f9e2f2fc05d0",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/form-20260926.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000043_form-20260926_htm_xml": {
+   "bytes": 1733235,
+   "content_type": "text/xml",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:57+00:00",
+   "sha256": "5c6a62fbbc22576831754732948354059ae9100fd0dde05d5c57f258b04c1440",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/form-20260926_htm.xml"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001039399-26-000043_index.json": {
+   "bytes": 9041,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:56+00:00",
+   "sha256": "fe5f7891a2852563872a5b6fbf445f24fa1c5170a3c4917113af436f6541cb1e",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001104659-25-076856_index.json": {
+   "bytes": 1792,
+   "content_type": "application/json; charset=utf-8",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:08:03+00:00",
+   "sha256": "4069d1638fad7ac3a05169bad0d8266f40e3b42f7c86005a32ddb32c446c02dc",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000110465925076856/index.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001104659-25-076856_tm2523206d1_8k.htm": {
+   "bytes": 32836,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:08:03+00:00",
+   "sha256": "a6b8df62433eb9db8e1456168d269b0c77e04eba530e6441fcc72c877cf00ab9",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000110465925076856/tm2523206d1_8k.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/filings/FORM_0001104659-25-076856_tm2523206d1_ex99-01.htm": {
+   "bytes": 10307,
+   "content_type": "text/html",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:08:04+00:00",
+   "sha256": "1d87a5318f9c4a7f60cecfe398af656f1505e7ab52c64d1382e64eedd3f40c09",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000110465925076856/tm2523206d1_ex99-01.htm"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/snap/2026-11-13/ENTG_companyfacts_20261114T000724Z.json": {
+   "bytes": 3719270,
+   "content_type": "application/json",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:27+00:00",
+   "sha256": "68f4e00450f6b5c2988009b493649978afc5388ca2d9cfa85fff996a95deb068",
+   "source": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001101302.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/snap/2026-11-13/ENTG_submissions_20261114T000724Z.json": {
+   "bytes": 160918,
+   "content_type": "application/json",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:25+00:00",
+   "sha256": "fcdbde63349577cad8b480d4ec3020ee4c53e2f722ee93abac61174f1ce2e0fa",
+   "source": "SEC EDGAR",
+   "url": "https://data.sec.gov/submissions/CIK0001101302.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/snap/2026-11-13/FORM_companyfacts_20261114T000724Z.json": {
+   "bytes": 3621823,
+   "content_type": "application/json",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:55+00:00",
+   "sha256": "fd39f674324c89b97da488ac1e992b5f4fd8c70448a158183032c7608974fe97",
+   "source": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001039399.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/snap/2026-11-13/FORM_submissions_20261114T000724Z.json": {
+   "bytes": 162827,
+   "content_type": "application/json",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-11-14T00:07:54+00:00",
+   "sha256": "a86c43c07d40264fd8bfc6ff01aa6cd736d01e58065cdb95b00f6be9894a96a4",
+   "source": "SEC EDGAR",
+   "url": "https://data.sec.gov/submissions/CIK0001039399.json"
+  },
+  "data/cc14/valuation/recheck/raw/data/sec/snap/2026-11-13/filings_fetched_20261114T000804Z.csv": {
+   "bytes": 4306,
+   "derived_from": "SEC submissions JSON（同目录）",
+   "note": "本次取回的申报清单",
+   "sha256": "bd056623e564b3e36ef8f600afbf09c6cc71470811b3d4eb3907530de04c3a97",
+   "written_at_utc": "2026-11-14T00:08:04+00:00"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/ENTG_analyst_price_targets.json": {
+   "bytes": 90,
+   "retrieved_at_utc": "2026-11-14T00:08:07+00:00",
+   "sha256": "f96399a4b4e02252c802233eb023df8dbdd3f0de3069ad2fde48001f3e584c0c",
+   "source": "yfinance 1.2.0 Ticker('ENTG').analyst_price_targets"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/ENTG_earnings_estimate.csv": {
+   "bytes": 210,
+   "retrieved_at_utc": "2026-11-14T00:08:08+00:00",
+   "sha256": "6bd53ce748211080619db83543077d26a26f8820a303d091f5deb2c0344e67f6",
+   "source": "yfinance 1.2.0 Ticker('ENTG').earnings_estimate"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/ENTG_eps_revisions.csv": {
+   "bytes": 111,
+   "retrieved_at_utc": "2026-11-14T00:08:08+00:00",
+   "sha256": "20747619f94ec7b40f2a0be4fa7a3b3bf6da9c47c76f65282f0d5e2343c31ec0",
+   "source": "yfinance 1.2.0 Ticker('ENTG').eps_revisions"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/ENTG_eps_trend.csv": {
+   "bytes": 224,
+   "retrieved_at_utc": "2026-11-14T00:08:08+00:00",
+   "sha256": "2ecf7e137be6f2427e62cfb42da556d2cb67984cf92df5d632fd5342b3cc1702",
+   "source": "yfinance 1.2.0 Ticker('ENTG').eps_trend"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/ENTG_growth_estimates.csv": {
+   "bytes": 110,
+   "retrieved_at_utc": "2026-11-14T00:08:08+00:00",
+   "sha256": "0db746c738122789515055253e7f4ee30396a0ca7803b7bceb8518e21fa71344",
+   "source": "yfinance 1.2.0 Ticker('ENTG').growth_estimates"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/ENTG_history.csv": {
+   "bytes": 94291,
+   "retrieved_at_utc": "2026-11-14T00:08:09+00:00",
+   "sha256": "0e40a127173d928409663e0c1bd236a41f0b2cd01ae56b773967832061cc6437",
+   "source": "yfinance 1.2.0 Ticker('ENTG').history"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/ENTG_info.json": {
+   "bytes": 9317,
+   "retrieved_at_utc": "2026-11-14T00:08:07+00:00",
+   "sha256": "7afa2c645a030b29ce2b6d2c6a0083e71b9b4fd51e59cbf0580eaeb0d1477a17",
+   "source": "yfinance 1.2.0 Ticker('ENTG').info"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/ENTG_quarterly_balance_sheet.csv": {
+   "bytes": 5981,
+   "retrieved_at_utc": "2026-11-14T00:08:11+00:00",
+   "sha256": "abc6fd1cc67c84d6f8a4abe93442327ecbf63f19a7da6d235c82055dc67b0d02",
+   "source": "yfinance 1.2.0 Ticker('ENTG').quarterly_balance_sheet"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/ENTG_quarterly_cashflow.csv": {
+   "bytes": 4211,
+   "retrieved_at_utc": "2026-11-14T00:08:10+00:00",
+   "sha256": "ebc3aa6f1a0783ebacf5fe0973941e7db4a82242f24d56b591b771165104cd69",
+   "source": "yfinance 1.2.0 Ticker('ENTG').quarterly_cashflow"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/ENTG_quarterly_income_stmt.csv": {
+   "bytes": 4519,
+   "retrieved_at_utc": "2026-11-14T00:08:10+00:00",
+   "sha256": "4051968a92d92c2277ebd853d2bf36c3a213e77583eac46b73fb96e33e66b8f9",
+   "source": "yfinance 1.2.0 Ticker('ENTG').quarterly_income_stmt"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/ENTG_recommendations.csv": {
+   "bytes": 108,
+   "retrieved_at_utc": "2026-11-14T00:08:08+00:00",
+   "sha256": "6bff08ca439bec77f4067cf569213a62a607aadcc32a59d0f54309b23c519682",
+   "source": "yfinance 1.2.0 Ticker('ENTG').recommendations"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/ENTG_revenue_estimate.csv": {
+   "bytes": 287,
+   "retrieved_at_utc": "2026-11-14T00:08:08+00:00",
+   "sha256": "11592a0e0116dd470de4a829cd1db87ff0ac4f25d462663ee0c043d793e41094",
+   "source": "yfinance 1.2.0 Ticker('ENTG').revenue_estimate"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/ENTG_upgrades_downgrades.csv": {
+   "bytes": 11658,
+   "retrieved_at_utc": "2026-11-14T00:08:09+00:00",
+   "sha256": "5945e12e33d1282573ab3680874032da06112b36c71a141b81b3b4d0695a93e4",
+   "source": "yfinance 1.2.0 Ticker('ENTG').upgrades_downgrades"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/FORM_analyst_price_targets.json": {
+   "bytes": 86,
+   "retrieved_at_utc": "2026-11-14T00:08:12+00:00",
+   "sha256": "aaffe6203e1121a80ca9d4fb649340f3fa7ed91a5c20d23c5c99cc4ebad54b85",
+   "source": "yfinance 1.2.0 Ticker('FORM').analyst_price_targets"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/FORM_earnings_estimate.csv": {
+   "bytes": 198,
+   "retrieved_at_utc": "2026-11-14T00:08:13+00:00",
+   "sha256": "8ecba2271e8f4ccb61cfbea0ff68e2ef41c008bed1a311d4c95b74efe6345ba8",
+   "source": "yfinance 1.2.0 Ticker('FORM').earnings_estimate"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/FORM_eps_revisions.csv": {
+   "bytes": 107,
+   "retrieved_at_utc": "2026-11-14T00:08:13+00:00",
+   "sha256": "4f8cc2a062e9d04a755a36ebec7daaebfc9a41a465faf21c6c46155eaba95b45",
+   "source": "yfinance 1.2.0 Ticker('FORM').eps_revisions"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/FORM_eps_trend.csv": {
+   "bytes": 217,
+   "retrieved_at_utc": "2026-11-14T00:08:13+00:00",
+   "sha256": "eb4d57cc0b8e69e4ad11ad244ec6439e1c75762e63c1df375a9ed924e5c4d4fb",
+   "source": "yfinance 1.2.0 Ticker('FORM').eps_trend"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/FORM_growth_estimates.csv": {
+   "bytes": 110,
+   "retrieved_at_utc": "2026-11-14T00:08:13+00:00",
+   "sha256": "52ea21e7e39640e86db3a68da8ed8fbab886b697d51015549a8c38185ba2d365",
+   "source": "yfinance 1.2.0 Ticker('FORM').growth_estimates"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/FORM_history.csv": {
+   "bytes": 92965,
+   "retrieved_at_utc": "2026-11-14T00:08:14+00:00",
+   "sha256": "cd275cc9eda5a03183455a1790f7c0ef0bafa0a8db6df3371edf414bf50d3b6b",
+   "source": "yfinance 1.2.0 Ticker('FORM').history"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/FORM_info.json": {
+   "bytes": 9350,
+   "retrieved_at_utc": "2026-11-14T00:08:12+00:00",
+   "sha256": "63d42c9d5c2adc56af7db02f92c1e564fb11d38f4009c717b8485643fcbf6927",
+   "source": "yfinance 1.2.0 Ticker('FORM').info"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/FORM_quarterly_balance_sheet.csv": {
+   "bytes": 6108,
+   "retrieved_at_utc": "2026-11-14T00:08:16+00:00",
+   "sha256": "78053fb439a80ceaca18ab952f33754d7f286bf5ad62d0282cf76a765890d6dd",
+   "source": "yfinance 1.2.0 Ticker('FORM').quarterly_balance_sheet"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/FORM_quarterly_cashflow.csv": {
+   "bytes": 4645,
+   "retrieved_at_utc": "2026-11-14T00:08:15+00:00",
+   "sha256": "d0683a14a09502a09c9f07d37315c025775aa17719ebe5197fbfbf67fd4b933d",
+   "source": "yfinance 1.2.0 Ticker('FORM').quarterly_cashflow"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/FORM_quarterly_income_stmt.csv": {
+   "bytes": 3565,
+   "retrieved_at_utc": "2026-11-14T00:08:15+00:00",
+   "sha256": "04e7f1381e9ce3dd6fabb5da0631d5f9c536e54a85d78f9c1fd13f20d3148d98",
+   "source": "yfinance 1.2.0 Ticker('FORM').quarterly_income_stmt"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/FORM_recommendations.csv": {
+   "bytes": 106,
+   "retrieved_at_utc": "2026-11-14T00:08:13+00:00",
+   "sha256": "b3c119474d6a1dd197902f63bc4d1ffd64685da8a236bd8ac4dccb369b1906ba",
+   "source": "yfinance 1.2.0 Ticker('FORM').recommendations"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/FORM_revenue_estimate.csv": {
+   "bytes": 283,
+   "retrieved_at_utc": "2026-11-14T00:08:13+00:00",
+   "sha256": "16836bb8098706a6b30504f6dd82811c045428ecfdea1f6f365437125031e42b",
+   "source": "yfinance 1.2.0 Ticker('FORM').revenue_estimate"
+  },
+  "data/cc14/valuation/recheck/raw/data/yf/2026-11-13/20261114T000804Z/FORM_upgrades_downgrades.csv": {
+   "bytes": 9377,
+   "retrieved_at_utc": "2026-11-14T00:08:14+00:00",
+   "sha256": "34f4c9db383fcb5c911476356d2a516e8045fa38915ba878d415eeaf891bbf98",
+   "source": "yfinance 1.2.0 Ticker('FORM').upgrades_downgrades"
+  }
+ },
+ "rate_limit": "SEC：两次请求间隔 >= 0.25s（<= 4 次/秒）",
+ "schema": "cc14-recheck-data-raw/1",
+ "user_agent": "OptionsTradingStrategies research <email from config/sec_contact.local, redacted>",
+ "yf_note": "yfinance 1.x 用 curl_cffi 以 Chrome 浏览器指纹访问 Yahoo 非官方接口（与项目既有用法相同）；数值为抓取时点的版本。"
+}

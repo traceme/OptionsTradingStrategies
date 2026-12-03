@@ -1,0 +1,213 @@
+{
+ "schema": "cc_overvalued-sec-raw/1",
+ "user_agent": "OptionsTradingStrategies research <email from config/sec_contact.local, redacted>",
+ "rate_limit": "min interval 0.25s between requests (<= 4 req/s)",
+ "files": {
+  "CBRS_424B4_cerebras-424b4.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm",
+   "http_status": 200,
+   "content_type": "text/html",
+   "retrieved_at_utc": "2026-09-28T07:07:41+00:00",
+   "bytes": 8534199,
+   "sha256": "78f717d0ed48af0cd9ee991628221ee1f9af0b2dc13f30590f4dbf97fb0dee0d",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "CBRS_424B4_index.json": {
+   "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/index.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-09-28T07:07:42+00:00",
+   "bytes": 3468,
+   "sha256": "a9f3ec80acfbb4c11fbca6702f1b7879861a55e2c99dee3a8c65db831c7a72b1",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "CBRS_submissions.json": {
+   "url": "https://data.sec.gov/submissions/CIK0002021728.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-09-28T07:07:43+00:00",
+   "bytes": 19653,
+   "sha256": "aadd85e06ab347ad85b8650e64fcaf026287991fee15adf07ce2f0466ed830e4",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "INTC_fts_suspend_dividend_2024.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22suspending%20the%20dividend%22&ciks=0000050863&forms=8-K&dateRange=custom&startdt=2024-07-01&enddt=2024-12-31",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-09-28T07:08:52+00:00",
+   "bytes": 1787,
+   "sha256": "d9797663c258b4d20682e69980dc8a379fc661c97dbf0eda96dbae35444c6cd3",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "INTC_8-K_2024-08-01_ex99-1.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000122/q224_earningsrelease.htm",
+   "http_status": 200,
+   "content_type": "text/html",
+   "retrieved_at_utc": "2026-09-28T07:09:00+00:00",
+   "bytes": 447523,
+   "sha256": "aaf9392866b556dd4ad997df63da57c07c4bf343e417859f8736cd7dceacbee0",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "INTC_companyfacts.json": {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-09-28T07:09:12+00:00",
+   "bytes": 4311809,
+   "sha256": "70056711b8b04d3a27e4a42b6d86e26f85ddaa3d59e480039d66ccfb353eb0b8",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "LITE_companyfacts.json": {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001633978.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-09-28T07:09:12+00:00",
+   "bytes": 3233495,
+   "sha256": "6caa124f2d400c96538bae012202703358330eb2ee8b692c069d8916c49bec6a",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "NBIS_companyfacts.json": {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001513845.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-09-28T07:09:13+00:00",
+   "bytes": 1568737,
+   "sha256": "7e21951ecf0fed0fb2a26b5e2464c7b15d69bcdd1928d8cda52a875a29ca04f7",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "CBRS_companyfacts.json": {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002021728.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-09-28T07:09:13+00:00",
+   "bytes": 149839,
+   "sha256": "23e69d648e7317ce4beebc3c32167fcd7e9b20e86c06be4fe87ac8ecbfd4c459",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "LITE_fts_dividend_2026.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22never%20declared%20or%20paid%22&ciks=0001633978&forms=10-K,10-Q&dateRange=custom&startdt=2026-01-01&enddt=2026-09-28",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-09-28T07:09:47+00:00",
+   "bytes": 1105,
+   "sha256": "1444cd7b588e3486261e5298f9ecd7ea02a60088832e5a60cf84d4b774099293"
+  },
+  "NBIS_fts_dividend_2026.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22dividends%22&ciks=0001513845&forms=10-K,10-Q&dateRange=custom&startdt=2026-01-01&enddt=2026-09-28",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-09-28T07:09:49+00:00",
+   "bytes": 1093,
+   "sha256": "44666d77d8a846f5f4aeb6c43cefa7c958573b72cbbdf322e5290afdcf77c24f"
+  },
+  "INTC_fts_dividend_2026.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22dividend%22&ciks=0000050863&forms=10-K,10-Q&dateRange=custom&startdt=2026-01-01&enddt=2026-09-28",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-09-28T07:09:50+00:00",
+   "bytes": 3383,
+   "sha256": "066308acc744656b75b4ba87c9114c0cb1d978f8b6ab17c80fedf77d3da26abe"
+  },
+  "INTC_10-K_FY2025_intc-20251227.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+   "http_status": 200,
+   "content_type": "text/html",
+   "retrieved_at_utc": "2026-09-28T07:10:06+00:00",
+   "bytes": 3320830,
+   "sha256": "e9e37632e05c59f413cc6dce9e4376f6f6820f66992f9268e1be40a8a8b40622",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "LITE_submissions.json": {
+   "url": "https://data.sec.gov/submissions/CIK0001633978.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-09-28T07:10:07+00:00",
+   "bytes": 158889,
+   "sha256": "4ac3597b4ce8b31762c02ee424da8a7433034013357a7c6c2320ad6d84aa18cb",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "NBIS_submissions.json": {
+   "url": "https://data.sec.gov/submissions/CIK0001513845.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-09-28T07:10:07+00:00",
+   "bytes": 80695,
+   "sha256": "95b055faba021d37054af95853a7190195a5f4649e82da05370deefabf595a69",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "LITE_10-K_FY2026_lite-20260627.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm",
+   "http_status": 200,
+   "content_type": "text/html",
+   "retrieved_at_utc": "2026-09-28T07:10:18+00:00",
+   "bytes": 3332182,
+   "sha256": "209318519f5e870a5d3ea03c7b9c0cd65bd90ea7ec5643a2ea6874bc5d73f1e2",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "NBIS_20-F_FY2025_nbis-20251231x20f.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm",
+   "http_status": 200,
+   "content_type": "text/html",
+   "retrieved_at_utc": "2026-09-28T07:10:19+00:00",
+   "bytes": 4251766,
+   "sha256": "118f67587b8ac819b6b17817d4ea9f5a3d0d56eb3460d9e2121acfb907e88c63",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "CBRS_10-Q_2026Q2_cbrs-20260630.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026056357/cbrs-20260630.htm",
+   "http_status": 200,
+   "content_type": "text/html",
+   "retrieved_at_utc": "2026-09-28T07:10:38+00:00",
+   "bytes": 2051941,
+   "sha256": "b6478fb5249b5053368ba85806052332f4fcebe908b90c69ed51309efa9e3f9e",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "CBRS_S-1A_000162828026033143_index.json": {
+   "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026033143/index.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-09-28T07:11:57+00:00",
+   "bytes": 5171,
+   "sha256": "de81e52139b4e4ce9692c1bdfa840fa10f5a55dd4a8e58a6e30f37e77f8e8771"
+  },
+  "CBRS_S-1A_000162828026029503_index.json": {
+   "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026029503/index.json",
+   "http_status": 200,
+   "content_type": "application/json",
+   "retrieved_at_utc": "2026-09-28T07:11:57+00:00",
+   "bytes": 5383,
+   "sha256": "2c12dd877b7545b60cf2fb7d0102753e0ed21eb38c7417eb728d7ad2df1cd856",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "CBRS_S-1A_2026-05-04_ex1-1_underwriting_agreement.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026029503/exhibit11-sx1a.htm",
+   "http_status": 200,
+   "content_type": "text/html",
+   "retrieved_at_utc": "2026-09-28T07:12:06+00:00",
+   "bytes": 310515,
+   "sha256": "c160f04f69f7b01bc144e33d68864ea9bd136095beabb4e3162e74d0fdd67cb5",
+   "last_used_utc": "2026-09-28T07:28:28+00:00"
+  },
+  "CBRS_424B4_lockup.txt": {
+   "derived_from": "CBRS_424B4_cerebras-424b4.htm",
+   "note": "封面 + 第 14、71、72、82、189–194、201–205 页全文",
+   "written_at_utc": "2026-09-28T07:28:28+00:00",
+   "bytes": 56585,
+   "sha256": "c44966d6bb8e75417972a302fdba572d216120ffcf65a6928b1138bfa8599e23"
+  },
+  "CBRS_lockup_supporting.txt": {
+   "derived_from": "CBRS_S-1A ex1.1 + CBRS 10-Q 2026Q2",
+   "note": "原文摘录",
+   "written_at_utc": "2026-09-28T07:28:28+00:00",
+   "bytes": 2146,
+   "sha256": "3219df8863131917973ac6cd129112dfd3c2163b7f49a901e27fbb4d450981b9"
+  },
+  "dividends_evidence.txt": {
+   "derived_from": "INTC 8-K/10-K/companyfacts, LITE 10-K, NBIS 20-F, CBRS 424B4/10-Q",
+   "note": "分红原文摘录",
+   "written_at_utc": "2026-09-28T07:28:29+00:00",
+   "bytes": 3070,
+   "sha256": "24edf5f151aa66686cd3d3e7df2e7aaa8f804d42b4d756fe4266ab107a691f86"
+  }
+ }
+}

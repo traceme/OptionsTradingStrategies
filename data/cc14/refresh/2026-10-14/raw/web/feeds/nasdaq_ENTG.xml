@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>ENTG Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic ENTG</description>
+  <language>en</language>
+  <item>
+   <title>Stifel Initiates Coverage of Entegris with Buy</title>
+   <link>https://www.nasdaq.com/articles/stifel-initiates-coverage-entegris-buy</link>
+   <description>
+        Fintel reports that on October 8, 2026, Stifel initiated coverage of Entegris (NASDAQGS:ENTG) (BMV:ENTG) with a Buy recommendation. This initiation of coverage represents the primary action on this date for the company.Entegris, Inc. is a United States-based global corporation sp
+    </description>
+   <pubDate>Thu, 08 Oct 2026 13:02:32 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stifel-initiates-coverage-entegris-buy?time=1791464552</guid>
+   <dc:creator>Fintel</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ENTG</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://fintel.io/n/us/entg">Check out our Unique Analysis of Insider Sentiment for Entegris, Inc.</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://fintel.io/sopt/us/entg">Find out what the Options Markets think of Entegris, Inc.</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://fintel.io/seps/us/entg">See our take on Entegris, Inc. Upcoming Earnings</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Zacks Investment Ideas feature highlights: Taiwan, Entegris and MACOM Technology </title>
+   <link>https://www.nasdaq.com/articles/zacks-investment-ideas-feature-highlights-taiwan-entegris-and-macom-technology</link>
+   <description>
+        Taiwan, Entegris and MACOM Technology have been highlighted in this Investment Ideas article.
+    </description>
+   <pubDate>Wed, 07 Oct 2026 05:58:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/zacks-investment-ideas-feature-highlights-taiwan-entegris-and-macom-technology?time=1791352680</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>ENTG,TSM,MTSI</nasdaq:tickers>
+  </item>
+  <item>
+   <title>These 3 Red-Hot Stocks Have Benefited From AI Tailwinds</title>
+   <link>https://www.nasdaq.com/articles/these-3-red-hot-stocks-have-benefited-ai-tailwinds</link>
+   <description>
+        Taiwan Semiconductor Manufacturing (TSM), Entegris (ENTG), and MACOM Technology Solutions (MTSI) have all posted notable gains over the last month, with AI-related demand continuing to provide a strong industry-wide tailwind.
+    </description>
+   <pubDate>Tue, 06 Oct 2026 18:00:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/these-3-red-hot-stocks-have-benefited-ai-tailwinds?time=1791309600</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Investing,How to Invest,Stocks</category>
+   <nasdaq:tickers>ENTG,TSM,MTSI</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Here's Why Entegris (ENTG) is a Great Momentum Stock to Buy</title>
+   <link>https://www.nasdaq.com/articles/heres-why-entegris-entg-great-momentum-stock-buy</link>
+   <description>
+        Does Entegris (ENTG) have what it takes to be a top stock pick for momentum investors? Let's find out.
+    </description>
+   <pubDate>Mon, 05 Oct 2026 15:00:05 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/heres-why-entegris-entg-great-momentum-stock-buy?time=1791212405</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>ENTG</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Is Entegris (ENTG) Outperforming Other Computer and Technology Stocks This Year?</title>
+   <link>https://www.nasdaq.com/articles/entegris-entg-outperforming-other-computer-and-technology-stocks-year</link>
+   <description>
+        Here is how Entegris (ENTG) and BlackBerry (BB) have performed compared to their sector so far this year.
+    </description>
+   <pubDate>Mon, 28 Sep 2026 12:40:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/entegris-entg-outperforming-other-computer-and-technology-stocks-year?time=1790599202</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>ENTG,BB</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Top Research Reports for Micron, Costco &amp; Interactive Brokers</title>
+   <link>https://www.nasdaq.com/articles/top-research-reports-micron-costco-interactive-brokers</link>
+   <description>
+        Micron, Costco and Interactive Brokers highlight today's research, with AI demand, membership growth and product expansion shaping their outlooks.
+    </description>
+   <pubDate>Wed, 23 Sep 2026 20:07:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/top-research-reports-micron-costco-interactive-brokers?time=1790194020</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>IBKR,MU,COST,CPHC,SWAG,STX,PAG,ENTG</nasdaq:tickers>
+  </item>
+  <item>
+   <title>KLA Stock Jumps 40% Year to Date: 4 Reasons You Should Still Buy It</title>
+   <link>https://www.nasdaq.com/articles/kla-stock-jumps-40-year-date-4-reasons-you-should-still-buy-it</link>
+   <description>
+        KLAC's AI-driven process-control demand, advanced-packaging growth, robust backlog and strong capital returns support further upside despite margin pressure.
+    </description>
+   <pubDate>Tue, 15 Sep 2026 16:28:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/kla-stock-jumps-40-year-date-4-reasons-you-should-still-buy-it?time=1789489680</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>KLAC,LRCX,MKSI,ENTG</nasdaq:tickers>
+  </item>
+  <item>
+   <title>AXT Stock Falls 22% in Three Months: 3 Reasons the Dip Looks Attractive</title>
+   <link>https://www.nasdaq.com/articles/axt-stock-falls-22-three-months-3-reasons-dip-looks-attractive</link>
+   <description>
+        AXTI's 22% pullback looks attractive as surging InP demand, capacity expansion and supply deals support its AI data-center growth outlook.
+    </description>
+   <pubDate>Thu, 10 Sep 2026 14:22:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/axt-stock-falls-22-three-months-3-reasons-dip-looks-attractive?time=1789050120</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AXTI,LRCX,ENTG,AMBA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Has Entegris (ENTG) Outpaced Other Computer and Technology Stocks This Year?</title>
+   <link>https://www.nasdaq.com/articles/has-entegris-entg-outpaced-other-computer-and-technology-stocks-year</link>
+   <description>
+        Here is how Entegris (ENTG) and Arista Networks (ANET) have performed compared to their sector so far this year.
+    </description>
+   <pubDate>Wed, 09 Sep 2026 19:54:27 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/has-entegris-entg-outpaced-other-computer-and-technology-stocks-year?time=1788983667</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>ENTG,ANET</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Why Is Entegris (ENTG) Down 9.8% Since Last Earnings Report?</title>
+   <link>https://www.nasdaq.com/articles/why-entegris-entg-down-98-last-earnings-report</link>
+   <description>
+        Entegris (ENTG) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.
+    </description>
+   <pubDate>Thu, 03 Sep 2026 15:30:12 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/why-entegris-entg-down-98-last-earnings-report?time=1788449412</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>ENTG,QCOM</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Do Options Traders Know Something About Entegris Stock We Don't?</title>
+   <link>https://www.nasdaq.com/articles/do-options-traders-know-something-about-entegris-stock-we-dont</link>
+   <description>
+        Investors need to pay close attention to ENTG stock based on the movements in the options market lately. 
+    </description>
+   <pubDate>Wed, 26 Aug 2026 14:38:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/do-options-traders-know-something-about-entegris-stock-we-dont?time=1787755080</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ENTG</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Does Entegris (ENTG) Have the Potential to Rally 26.18% as Wall Street Analysts Expect?</title>
+   <link>https://www.nasdaq.com/articles/does-entegris-entg-have-potential-rally-2618-wall-street-analysts-expect</link>
+   <description>
+        The mean of analysts' price targets for Entegris (ENTG) points to a 26.2% upside in the stock. While this highly sought-after metric has not proven reasonably effective, strong agreement among analysts in raising earnings estimates does indicate an upside in the stock.
+    </description>
+   <pubDate>Tue, 25 Aug 2026 13:55:04 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/does-entegris-entg-have-potential-rally-2618-wall-street-analysts-expect?time=1787666104</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>ENTG</nasdaq:tickers>
+  </item>
+  <item>
+   <title>December 2028 Options Now Available For Entegris (ENTG)</title>
+   <link>https://www.nasdaq.com/articles/december-2028-options-now-available-entegris-entg</link>
+   <description>
+        Investors in Entegris Inc (Symbol: ENTG) saw new options begin trading today, for the December 2028 expiration.  One of the key inputs that goes into the price an option buyer is willing to pay, is the time value, so with 844 days until expiration the newly trading contracts rep
+    </description>
+   <pubDate>Mon, 24 Aug 2026 15:06:37 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/december-2028-options-now-available-entegris-entg?time=1787583997</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,Options</category>
+   <nasdaq:tickers>ENTG</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.ytdreturn.com/entg/">ENTG YTD Return</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.marketcaphistory.com/entg/">ENTG market cap history</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.cheapstockschannel.com/cheap-materials-shares/">Cheap Materials Shares</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Are Computer and Technology Stocks Lagging  Entegris (ENTG) This Year?</title>
+   <link>https://www.nasdaq.com/articles/are-computer-and-technology-stocks-lagging-entegris-entg-year</link>
+   <description>
+        Here is how Entegris (ENTG) and Arista Networks (ANET) have performed compared to their sector so far this year.
+    </description>
+   <pubDate>Mon, 24 Aug 2026 13:40:03 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/are-computer-and-technology-stocks-lagging-entegris-entg-year?time=1787578803</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>ENTG,ANET</nasdaq:tickers>
+  </item>
+  <item>
+   <title>KLA Drops 9% in a Month: Should You Buy the Stock on the Dip?</title>
+   <link>https://www.nasdaq.com/articles/kla-drops-9-month-should-you-buy-stock-dip</link>
+   <description>
+        KLAC's 9.3% monthly drop highlights near-term margin and supply risks, even as AI demand, HBM and advanced packaging support its long-term growth outlook.
+    </description>
+   <pubDate>Thu, 13 Aug 2026 17:42:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/kla-drops-9-month-should-you-buy-stock-dip?time=1786642920</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>KLAC,LRCX,MKSI,ENTG</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

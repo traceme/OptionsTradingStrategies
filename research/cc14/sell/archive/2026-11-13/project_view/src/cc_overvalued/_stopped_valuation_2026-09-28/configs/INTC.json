@@ -1,0 +1,103 @@
+{
+  "ticker": "INTC",
+  "name": "Intel",
+  "config_version": "2026-09-28 初始配置（基础设施搭建者按 E 报告 §2 生成；情景参数为占位〔假设〕，待个股分析师复核）",
+  "valuation_date": "2026-09-25",
+  "price_source": "data/prices_close.csv",
+  "adr_ratio": 1,
+  "shares": {
+    "basic": "yf_implied",
+    "items": [
+      {
+        "name": "escrow_nonconditional",
+        "shares": 71000000,
+        "include": true,
+        "category": "事实",
+        "source": "research/phaseA/E_fact_checks.csv：INTC 2026Q2 10-Q 第 705 行，托管股 1.43 亿中 7,100 万非条件股，已计入基本 EPS 分母、不在封面股数内"
+      },
+      {
+        "name": "escrow_conditional",
+        "shares": 71000000,
+        "include": false,
+        "category": "事实（条件性）",
+        "source": "research/phaseA/E_fact_checks.csv：同上；随 DOC 拨款释放",
+        "note": "与对应 DOC 拨款同进同出；计入时须在 bridge 加同额现金"
+      },
+      {
+        "name": "us_gov_warrants_strike20",
+        "shares": 241000000,
+        "include": false,
+        "category": "事实（条件性）",
+        "source": "research/phaseA/E_fact_checks.csv：10-Q 第 707 行，行权价 20 美元，仅在 Intel 对代工业务持股 <51% 时可行使",
+        "note": "分拆情景才计入；计入时 bridge 加行权现金 48.2 亿美元"
+      }
+    ]
+  },
+  "bridge": {
+    "auto_from_yf": true,
+    "exclude_auto": [],
+    "items": []
+  },
+  "lens_a": {
+    "metric": "ev_sales",
+    "window_days": 252,
+    "min_denominator": 0.0,
+    "history_start": "2026-01-01",
+    "notes": "E 报告：层 A W = 252，仅 2026-01 起有效（制度断裂，10 年分位自 2026-03 钉在 100%），分位法失效（research/phaseA/E_valuation_methods.md §2、§3）；按此配置有效历史不足 3 年，视角 A 为 N/A"
+  },
+  "lens_b": {
+    "metric": "ev_sales_fwd",
+    "period": "ntm",
+    "growth_source": "revenue",
+    "growth": "fy2_over_fy1",
+    "method": "regression",
+    "peers": [
+      "TSM",
+      "AMD",
+      "QCOM",
+      "TXN",
+      "MU",
+      "GFS"
+    ],
+    "peers_reference": [],
+    "notes": "E 报告同业 {TSM, AMD, QCOM, TXN, MU, GFS} 增速调整 EV/Sales"
+  },
+  "lens_c": {
+    "reverse_driver": "revenue",
+    "fcf_margin_start": "ttm",
+    "margin_ramp_years": 6,
+    "tax_rate": 0.21,
+    "fy3_growth": null,
+    "industry_max_growth": null,
+    "scenarios": {
+      "bear": {
+        "growth_scale": 0.5,
+        "fcf_margin_target": 0.05
+      },
+      "base": {
+        "growth_scale": 1.0,
+        "fcf_margin_target": 0.12
+      },
+      "bull": {
+        "growth_scale": 1.3,
+        "fcf_margin_target": 0.18
+      }
+    },
+    "notes": "情景参数为占位〔假设〕"
+  },
+  "vetoes": {
+    "events": [],
+    "revision_basis": "ntm",
+    "revision_basis_reason": null,
+    "revision_manual": null
+  },
+  "key_assumptions": [],
+  "adjustment_notes": [
+    "时点基本股数 5,286,105,262（10-Q 封面 5,044M + 2026-08 发行 242,105,262），yfinance 隐含股数应与之一致",
+    "托管股按股计入，不再扣 156 亿美元托管衍生负债（该负债不在 yfinance Total Debt 内）",
+    "Mobileye 持股：若从 EV 扣除，DCF 与倍数的营收分母须同步剔除 Mobileye 收入；初始配置未扣，待分析师补金额与出处",
+    "少数股东权益用 yfinance 资产负债表值（含 Arizona 等合资）"
+  ],
+  "sources": [],
+  "analyst_notes": ""
+}

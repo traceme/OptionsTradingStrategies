@@ -1,0 +1,27 @@
+URL: https://finance.yahoo.com/news/advanced-micro-devices-ceo-lisa-063400182.html | Published: 2026-03-04 | Retrieved: 2026-09-28T05:44:17Z
+Title: Advanced Micro Devices CEO Lisa Su Teases MI450 Ramp, 6GW Meta AI Deal, and 35% Growth Target
+Verbatim excerpt(s) of page text (line numbers refer to extracted page text):
+
+[lines 302-302]
+Advanced Micro Devices CEO Lisa Su Teases MI450 Ramp, 6GW Meta AI Deal, and 35% Growth Target
+
+[lines 323-324]
+MI450
+accelerator this year with a second‑half weighted ramp (small shipments in Q3 and a sharper ramp into Q4), leveraging the ZT Systems acquisition and the Helios rack to deliver rack‑scale solutions and saying CoWoS packaging capacity is sufficient for volume shipments.
+
+[lines 330-332]
+Advanced Micro Devices (NASDAQ:AMD) CEO Lisa Su outlined the company's priorities for 2026, highlighted new large-scale AI infrastructure agreements, and addressed questions around product ramp timelines, supply constraints, and market demand during a conversation with Morgan Stanley semiconductor analyst Joseph Moore.
+2026 outlook and financial targets
+Su said AMD entered 2026 with "a lot of momentum" driven by demand for high-performance compute and an environment that rewards strong product cycles and deep customer relationships. She pointed to growth potential in the data center business and said AMD is launching its MI450 accelerator this year.
+
+[lines 347-351]
+When asked whether other MI450/MI455 customers would receive similar warrant structures, Su said she does not expect that, adding that relationships with Meta and OpenAI are "pretty special" as multi-generational partnerships.
+MI450, rack-scale systems, and the Helios platform
+Su said AMD has made progress with MI300 and MI350, particularly optimizing infrastructure for inference and improving the software experience for customers. She said the time needed for customers to optimize workloads on AMD has shrunk from "a number of months" in early MI300 deployments to "a short number of days," citing improvements in tools and libraries and AMD's use of AI in software ecosystem development.
+Looking ahead, Su called MI450 a "huge step function" and tied the product strategy to AMD's acquisition of ZT Systems, which she said supports AMD's ability to deliver rack-scale solutions and reduce "time to workload" for customers. She also said the Helios rack is based on a standard developed jointly with Meta, reflecting AMD's emphasis on open ecosystem approaches.
+Moore raised concerns about the complexity of rack-scale deployments and whether AMD can meet timelines. Su acknowledged these are "very complex systems," but said AMD has done planning and risk mitigation, including validating rack-scale infrastructure before final silicon. She said AMD designed Helios with prior ecosystem issues in mind and emphasized that running workloads on systems is the key current focus. Su reiterated AMD's previously discussed ramp profile: second-half weighted, with "a little bit in Q3" and a sharper ramp into Q4.
+
+[lines 357-359]
+Su also emphasized that AI buildouts are not only about GPUs, saying the broader compute infrastructure required for "agents" increases overall compute needs. She said CPU demand has exceeded her expectations and suggested the compute market may be larger than AMD's earlier forecasts. On supply, she said there is CPU supply tightness because market sizing has grown faster than expected, but added AMD is positioned to meet a large percentage of demand while working with supply chain partners to expand capacity through 2026 and 2027.
+Discussing AMD's CPU roadmap, Su said the company feels "really good" about its Venice generation, noting it was among the first products on TSMC's 2-nanometer process using AMD's chiplet architecture and is on track to ramp in the second half of the year. She added that customer interest appears strong, with large customers wanting Venice "the moment it comes out." On ARM-based data center competition, Su said ARM has long been part of the ecosystem, typically on the lower-performance side, and framed the market as choosing the right processor for the workload based on performance per watt, performance per dollar, and total cost of ownership.
+On memory, Su said AMD plans years ahead with vendors for MI450 and HBM4 needs and feels good about its HBM positioning. However, she said broader memory price dynamics are raising system prices, and while enterprise data center demand appears durable, AMD is watching potential PC market impacts, expecting the second half could be more muted in parts of the market due to volatile memory prices.

@@ -1,0 +1,28 @@
+{
+  "asof": "2026-11-13",
+  "revision": "2026-11-15",
+  "inputs": {
+    "research/cc14/sell/cards/revision_2026-11-15/summary.csv": "8a4d2c301f1068fab5b819957e8d53dafba01268c58e0a0373c91627b00ebf30",
+    "research/cc14/sell/cards/revision_2026-11-15/contracts.csv": "62f55bac33ac4c6934ff20adfafc7ce996e7fd8c74238c6881e11b623cfdcf2e",
+    "research/cc14/sell/cards/revision_2026-11-15/other_valuations.csv": "4ca25f7a74b0154819c5bef0596b5ff7e60fbc10bb9adba6b57fe748fa64468b",
+    "research/cc14/sell/cards/revision_2026-11-15/run_manifest.json": "7715752ffa8e04bd62f55d3d049ac226a7d38577278a8e62d9b26721b1dd5175",
+    "research/cc14/sell/cards/cards_2026-10-14.png": "77291df94ed164915dd843ca1daa4100b3420667a5d1ced6691bb2c4e66fdbf8",
+    "research/cc14/sell/options/surface_INTC.csv": "462d5854a44bd0f76a93e97946d2acdb977056222f39c52e5b95377a8fd56a20",
+    "research/cc14/sell/options/surface_BE.csv": "49db6927537770123e60236fb489319151d0582cc64532402acd0b608a806811",
+    "research/cc14/sell/options/surface_TEM.csv": "2b63bfa595839137da60385405c7f35271e7e97f3071b7a90929e74a651d980c"
+  },
+  "code": {
+    "src/cc14/sell/classic_card.py": "fb9b71487b3cadca9e29765d2b459f76ff36ad0b4866a56861339a9e43ce7843",
+    "src/cc14/sell/cards.py": "18cee180ce106636589f34603984df9c1d985f15d3d395234807d7a9508e9e21"
+  },
+  "outputs": {
+    "research/cc14/sell/cards/classic_2026-11-15/metrics.csv": "2a2b0e8a16eda945437aaf518aa7e2972414a038e13a2fb66957f4a930a3f9c0",
+    "research/cc14/sell/cards/classic_2026-11-15/layout_check.json": "3a8914f826cb5fff5bb84ce2b0d4085b8f79a95cbf66d376dfeb0c8dc91805f7",
+    "research/cc14/sell/cards/classic_2026-11-15/palette_check.json": "20d1c4bfab40ad4afa6fd46bba4967e30150a505e9ba580c45ddf36d701b4990",
+    "research/cc14/sell/cards/classic_2026-11-15/README.md": "1ea0dc9d3e34d515150a4ed0b46ad8c78887f575ccaa1df1c77ae6b4d45459f2",
+    "research/cc14/sell/cards/classic_2026-11-15/cards_data.json": "6943b55c202db546d688311f9e2a7b685935fe5ddfe0ca336053601f833a89f5",
+    "research/cc14/sell/cards/classic_2026-11-15/display_lines.csv": "d4aeced66c9c40a2a139797330ea70b9863261eaf5f07e6f9c8111313a02c922",
+    "research/cc14/sell/cards/cards_2026-11-13-r3.html": "47724e9d53ac2af94efec0c5ad4423c19c4124795b801d7bcb18abae0751a535",
+    "research/cc14/sell/cards/cards_2026-11-13-r3.png": "b762320731d3a3030da88a9a960de8ac83f4255a7d99a774bdc09ae24e59adb2"
+  }
+}

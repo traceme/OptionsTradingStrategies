@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>LITE Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic LITE</description>
+  <language>en</language>
+  <item>
+   <title>Stocks Meltdown as AI Trade Unravels</title>
+   <link>https://www.nasdaq.com/articles/stocks-meltdown-ai-trade-unravels</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -3.70% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -1.93%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -5.61%.  December E-mini S&amp;P futures (ESZ26 ) fell -3.34%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Sat, 21 Nov 2026 10:00:21 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-meltdown-ai-trade-unravels?time=1795255221</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,AAPL,ANET,HRL,SNDK,HL,GPN,CDE,ADI,KHC,LITE,ELV,CRWV,TSLA,STX,WDC,AMD,SCCO,SPY,META,UHS,HCA,MU,ORCL,CAH,TSN,HSY,QQQ,GIS,AU,GAP,ZS,FCX,ARM,MRVL,AMAT,CVS,MDLZ,B,AVGO,INTU,ANT,TXN,UNH,MSFT,S,QCOM,SJM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,MKC,CI,OKTA,INTC,NEM,ROST,APLD,SOXX,NBIS,NET,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Sink as Tech Rout Deepens</title>
+   <link>https://www.nasdaq.com/articles/stocks-sink-tech-rout-deepens</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -1.52% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.19%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -2.85%.  December E-mini S&amp;P futures (ESZ26 ) are down -1.47%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Sat, 21 Nov 2026 00:10:36 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-sink-tech-rout-deepens?time=1795219836</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ANET,HRL,SNDK,HL,CDE,KHC,ADM,LITE,ELV,CRWV,STX,WDC,AMD,SCCO,SPY,UHS,HCA,MU,ORCL,CAH,TSN,HSY,QQQ,GIS,TOL,AU,GAP,ZS,FCX,ARM,MRVL,AMAT,CVS,MDLZ,B,AVGO,DHI,INTU,BLDR,ANT,UNH,KBH,S,PHM,SJM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,MKC,CI,OKTA,LEN,NEM,ROST,APLD,NBIS,NET,HD</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Global Stocks Retreat on Unwind of the AI Trade</title>
+   <link>https://www.nasdaq.com/articles/global-stocks-retreat-unwind-ai-trade</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.24% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.56%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.22%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.31%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 20 Nov 2026 21:54:41 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/global-stocks-retreat-unwind-ai-trade?time=1795211681</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ANET,HRL,SNDK,HL,CDE,KHC,LITE,ELV,CRWV,STX,AMD,SCCO,SPY,UHS,HCA,MU,ORCL,CAH,HSY,QQQ,GIS,AU,GAP,ZS,CNC,FCX,ARM,MRVL,AMAT,CVS,MDLZ,B,INTU,ANT,UNH,S,SJM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,MKC,CI,MOH,OKTA,NEM,ROST,APLD,NBIS,NET</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Notable Friday Option Activity: AMAT, LITE, XOM</title>
+   <link>https://www.nasdaq.com/articles/notable-friday-option-activity-amat-lite-xom</link>
+   <description>
+        Looking at options trading activity among components of the S&amp;amp;P 500 index, there is noteworthy activity today in Applied Materials, Inc. (Symbol: AMAT), where a total volume of 40,442 contracts has been traded thus far today, a contract volume which is representative of appr
+    </description>
+   <pubDate>Fri, 20 Nov 2026 19:31:45 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/notable-friday-option-activity-amat-lite-xom?time=1795203105</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,Options</category>
+   <nasdaq:tickers>AMAT,AMAT,LITE,XOM</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.averageannualreturn.com/amat/">AMAT Average Annual Return</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.stockmacd.com/amat/">AMAT MACD</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.dividendchannel.com/investment-brokerages-dividend-stocks/">Investment Brokerages Dividend Stocks</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Stock Indices Plunge Amid Broad Market Weakness</title>
+   <link>https://www.nasdaq.com/articles/stock-indices-plunge-amid-broad-market-weakness</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -2.02% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -2.19%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -2.21%.  December E-mini S&amp;P futures (ESZ26 ) fell -2.03%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 20 Nov 2026 19:21:29 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-indices-plunge-amid-broad-market-weakness?time=1795202489</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,AAPL,ANET,SNDK,UTI,LITE,ELV,CRWV,TSLA,AMD,SPY,META,UHS,HCA,ORCL,CAH,DKS,QQQ,CNC,ZS,ARM,MRVL,AMAT,CVS,AVGO,EXPD,UNH,ASML,MSFT,P,PDD,S,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,CI,MOH,OKTA,WSM,APLD,NBIS,NET,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Nasdaq 100 Movers: SNDK, HONIV  </title>
+   <link>https://www.nasdaq.com/articles/nasdaq-100-movers-sndk-honiv-0</link>
+   <description>
+        In early trading on Friday, shares of Honeywell International topped the list of the day's best performing components of the Nasdaq 100 index, trading up 7.5%.  Year to date, Honeywell International registers a 42.2% gain.
+
+And the worst performing Nasdaq 100 component thus far
+    </description>
+   <pubDate>Fri, 20 Nov 2026 15:36:58 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nasdaq-100-movers-sndk-honiv-0?time=1795189018</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks</category>
+   <nasdaq:tickers>SNDK,SNDK,LITE,AXON</nasdaq:tickers>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/cheaper-stocks-than-insiders/">10 Bargains You Can Buy Cheaper Than Insiders Did</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-stocks-below-book/">10 Stocks Crossing Below Book Value</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-oversold-stocks/">10 Oversold Stocks You Need To Know About</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>S&amp;P 500 Movers: SNDK, HONIV  </title>
+   <link>https://www.nasdaq.com/articles/sp-500-movers-sndk-honiv-2</link>
+   <description>
+        In early trading on Friday, shares of Honeywell International topped the list of the day's best performing components of the S&amp;amp;P 500 index, trading up 7.5%.  Year to date, Honeywell International registers a 42.2% gain.
+
+And the worst performing S&amp;amp;P 500 component thus fa
+    </description>
+   <pubDate>Fri, 20 Nov 2026 15:35:19 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/sp-500-movers-sndk-honiv-2?time=1795188919</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks</category>
+   <nasdaq:tickers>SNDK,SNDK,LITE,HUM</nasdaq:tickers>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/cheaper-stocks-than-insiders/">10 Bargains You Can Buy Cheaper Than Insiders Did</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-stocks-below-book/">10 Stocks Crossing Below Book Value</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-oversold-stocks/">10 Oversold Stocks You Need To Know About</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Here's Why Lumentum (LITE) is a Strong Growth Stock</title>
+   <link>https://www.nasdaq.com/articles/heres-why-lumentum-lite-strong-growth-stock-0</link>
+   <description>
+        Wondering how to pick strong, market-beating stocks for your investment portfolio? Look no further than the Zacks Style Scores.
+    </description>
+   <pubDate>Fri, 20 Nov 2026 13:45:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/heres-why-lumentum-lite-strong-growth-stock-0?time=1795182302</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>LITE</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Climb on AI Optimism After Strong Debut for Anthropic</title>
+   <link>https://www.nasdaq.com/articles/stocks-climb-ai-optimism-after-strong-debut-anthropic</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up +1.13% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.30%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +2.00%.  December E-mini S&amp;P futures (ESZ26 ) are up +0.85%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 20 Nov 2026 00:14:30 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-climb-ai-optimism-after-strong-debut-anthropic?time=1795133670</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,AAPL,ANET,SNDK,UTI,LITE,ELV,CRWV,TSLA,STX,AMD,SPY,META,UHS,HCA,MU,ORCL,DKS,ASTS,QQQ,FTNT,ZS,CNC,MCHP,MRVL,AMAT,AVGO,BE,ANT,UNH,ASML,MSFT,P,S,QCOM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,CI,MOH,OKTA,WSM,INTC,APLD,NBIS,NET,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Alger AI Enablers &amp; Adopters ETF Experiences Big Inflow</title>
+   <link>https://www.nasdaq.com/articles/alger-ai-enablers-adopters-etf-experiences-big-inflow-1</link>
+   <description>
+        Looking today at week-over-week shares outstanding changes among the universe of ETFs covered at ETF Channel, one standout is the Alger AI Enablers &amp;amp; Adopters ETF (Symbol: ALAI) where we have detected an approximate $379.9 million dollar inflow -- that's a 18.3% increase wee
+    </description>
+   <pubDate>Wed, 18 Nov 2026 15:56:51 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/alger-ai-enablers-adopters-etf-experiences-big-inflow-1?time=1795017411</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,ETFs</category>
+   <nasdaq:tickers>ALAI,ALAI,TLN,U,LITE</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.holdingschannel.com/funds/holding-alai/">Funds Holding ALAI</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.holdingschannel.com/institutional/holders-of-alai/">Institutional Holders of ALAI</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.canadastockchannel.com/slideshows/ten-stocks-below-book/">Canadian Stocks Crossing Below Book Value</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Stocks Pressured by Weakness in Software and Health Insurance Stocks</title>
+   <link>https://www.nasdaq.com/articles/stocks-pressured-weakness-software-and-health-insurance-stocks</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.10% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.33%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.16%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.13%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Tue, 17 Nov 2026 23:20:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-pressured-weakness-software-and-health-insurance-stocks?time=1794957600</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>CVS,ANET,INTU,ADI,DDOG,TRI,TXN,LITE,UNH,ELV,MSFT,IBM,STX,WDC,AMD,SPY,DIA,HUM,ADSK,CI,MOH,NXPI,NKE,ACM,WDAY,OMER,QQQ,FIX,NOW,ADBE,CNC,APLD,TEAM,NBIS,PEP,ARM,CRM,MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stock Indexes Settle Sharply Lower on Big Tech Drubbing</title>
+   <link>https://www.nasdaq.com/articles/stock-indexes-settle-sharply-lower-big-tech-drubbing</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -1.92% on Monday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -1.41%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -2.67%.  December E-mini S&amp;P futures (ESZ26 ) fell -1.91%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Tue, 17 Nov 2026 19:23:33 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-indexes-settle-sharply-lower-big-tech-drubbing?time=1794943413</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>BLSH,MSTR,GOOGL,MPC,ANET,AAPL,HRL,SNDK,ADI,GLXY,CRCL,SLB,LITE,COIN,ELV,CRWV,OXY,TSLA,FANG,STX,WDC,AMD,SPY,META,UHS,CHYM,HCA,SMMT,MU,BKR,ORCL,TSN,HSY,QQQ,IREN,GIS,PSX,XOM,CNC,ARM,HOOD,MRVL,AMAT,AVGO,CVX,ASML,MSFT,BMNR,SJM,LRCX,VLO,DIA,KLAC,MARA,NVDA,HUM,MKC,CI,MOH,HAL,APA,INTC,APLD,SOXX,NBIS,RIOT,DVN,AMZN,GXO</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Nasdaq 100 Movers: WDAY, HONIV  </title>
+   <link>https://www.nasdaq.com/articles/nasdaq-100-movers-wday-honiv</link>
+   <description>
+        In early trading on Tuesday, shares of Honeywell International topped the list of the day's best performing components of the Nasdaq 100 index, trading up 7.5%.  Year to date, Honeywell International registers a 42.2% gain.
+
+And the worst performing Nasdaq 100 component thus far
+    </description>
+   <pubDate>Tue, 17 Nov 2026 15:25:13 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nasdaq-100-movers-wday-honiv?time=1794929113</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks</category>
+   <nasdaq:tickers>WDAY,WDAY,INTU,LITE</nasdaq:tickers>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/cheaper-stocks-than-insiders/">10 Bargains You Can Buy Cheaper Than Insiders Did</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-stocks-below-book/">10 Stocks Crossing Below Book Value</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="http://www.marketnewsvideo.com/slideshows/ten-oversold-stocks/">10 Oversold Stocks You Need To Know About</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Stock Indexes Retreat as Chipmakers and AI Stocks Fall</title>
+   <link>https://www.nasdaq.com/articles/stock-indexes-retreat-chipmakers-and-ai-stocks-fall</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.95% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.47%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.58%.  December E-mini S&amp;P futures (ESZ26 ) are down -1.02%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Tue, 17 Nov 2026 00:34:46 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-indexes-retreat-chipmakers-and-ai-stocks-fall?time=1794875686</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>BLSH,MSTR,GOOGL,MPC,ANET,AAPL,HRL,SNDK,GLXY,CRCL,KHC,SLB,LITE,COIN,ELV,CRWV,TSLA,FANG,STX,WDC,AMD,SPY,META,UHS,CHYM,HCA,SMMT,MU,BKR,ORCL,TSN,HSY,QQQ,IREN,GIS,PSX,XOM,CNC,ARM,HOOD,MRVL,AMAT,AVGO,ASML,MSFT,BMNR,SJM,LRCX,VLO,DIA,KLAC,MARA,NVDA,HUM,MKC,CI,MOH,HAL,APA,INTC,APLD,SOXX,NBIS,RIOT,DVN,AMZN,GXO</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Weakness in Chipmakers and AI Stocks Weighs on Stock Indexes</title>
+   <link>https://www.nasdaq.com/articles/weakness-chipmakers-and-ai-stocks-weighs-stock-indexes</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.75% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.36%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.80%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Tue, 17 Nov 2026 00:34:46 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/weakness-chipmakers-and-ai-stocks-weighs-stock-indexes?time=1794875686</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>BLSH,MSTR,ANET,HRL,SNDK,ADI,GLXY,CRCL,KHC,LITE,COIN,ELV,CRWV,ARMK,STX,WDC,AMD,SPY,UHS,CHYM,HCA,SMMT,MU,ORCL,TSN,HSY,QQQ,IREN,GIS,CNC,ARM,HOOD,MRVL,AMAT,CVS,MDLZ,AVGO,TXN,ASML,BMNR,SJM,LRCX,DIA,KLAC,MARA,MKC,CI,MOH,INTC,APLD,SOXX,NBIS,RIOT,GXO</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

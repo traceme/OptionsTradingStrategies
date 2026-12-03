@@ -1,0 +1,3 @@
+stratified,n,h1_cum_excess_pct,h1_percentile,median,mean,p05,p25,p75,p95,share_pos,median_trades,median_W_T,e_share_mean,trig_freq_mean,relaxed_runs_total,h1_percentile_logW
+False,1000,-34.266,98,-128.853,-121.646,-141.003,-134.868,-120.361,-83.1206,0.013,22,0.377702,0.347758,0.35119,0,98
+True,1000,-34.266,91.2,-117.234,-99.8828,-136.092,-126.94,-77.2187,-18.6388,0.018,22,0.433818,0.686368,0.35119,275,91.2

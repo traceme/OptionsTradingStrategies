@@ -1,0 +1,16 @@
+{
+ "schema": "cc_overvalued-sec-raw/1",
+ "user_agent": "OptionsTradingStrategies research <email from config/sec_contact.local, redacted>",
+ "rate_limit": "min interval 0.25s between requests (<= 4 req/s)",
+ "files": {
+  "q326earningsrelease.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm",
+   "http_status": 200,
+   "content_type": "text/html",
+   "retrieved_at_utc": "2026-11-14T13:09:31+00:00",
+   "bytes": 422969,
+   "sha256": "64e9edc51a3743369282f10e1671072200d15f7b29f05cb45051bd870b1762dc",
+   "last_used_utc": "2026-11-14T13:11:40+00:00"
+  }
+ }
+}

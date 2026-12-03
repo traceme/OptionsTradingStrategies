@@ -1,0 +1,51 @@
+{
+  "asof": "2026-11-20",
+  "ticker": "PSNL",
+  "new_filings": [
+    {
+      "accessionNumber": "0001193125-26-463441",
+      "filingDate": "2026-11-16",
+      "reportDate": "",
+      "acceptanceDateTime": "2026-11-16T21:05:02.000Z",
+      "act": "34",
+      "form": "425",
+      "fileNumber": "001-38943",
+      "filmNumber": "261560437",
+      "items": "",
+      "core_type": "425",
+      "size": 21933,
+      "isXBRL": 0,
+      "isInlineXBRL": 0,
+      "isXBRLNumeric": 0,
+      "primaryDocument": "d171473d425.htm",
+      "primaryDocDescription": "425"
+    },
+    {
+      "accessionNumber": "0001193125-26-462584",
+      "filingDate": "2026-11-16",
+      "reportDate": "",
+      "acceptanceDateTime": "2026-11-16T15:38:02.000Z",
+      "act": "34",
+      "form": "SCHEDULE 13G/A",
+      "fileNumber": "005-91398",
+      "filmNumber": "261556881",
+      "items": "",
+      "core_type": "SCHEDULE 13G/A",
+      "size": 8600,
+      "isXBRL": 0,
+      "isInlineXBRL": 0,
+      "isXBRLNumeric": 0,
+      "primaryDocument": "xslSCHEDULE_13G_X02/primary_doc.xml",
+      "primaryDocDescription": ""
+    }
+  ],
+  "conclusion": "11月16日425为11月30日特别股东会催票通知；13G/A为持有人季度持仓报告。未见本周交割或条款修订文件，仍保留待股东批准/待交割状态。",
+  "model_action": "原合约条款与目标经营预测沿用历史已审阅输入，未添加交易完成概率；独立经营反事实和完成条件值分列。",
+  "limits": "本次目标端补查submissions及该周全部两份原文；没有新财报申报，不冒称重做目标财报或验证最终交割股册。",
+  "sources": {
+    "data/valuation/six_weekly_2026-11-20/PSNL/submissions.json": "85fdf211b4ee0f3c334da15f8a50dff1e051a79a446bd3c23fca06e1776fe194",
+    "data/valuation/six_weekly_2026-11-20/PSNL/manifest.json": "205e91a18d22a2cf64400cbc1999beb93c75622fd2432c1047e1ea87745a0af4",
+    "data/valuation/six_weekly_2026-11-20/PSNL/0001193125-26-463441/d171473d425.htm": "173c6c446bef307b1465b2f0edab3f4534fd09d78e6eac22b000f019badc4638",
+    "data/valuation/six_weekly_2026-11-20/PSNL/0001193125-26-462584/primary_doc.xml": "b2344781f7d6689e509ad3dcf7391885cf197cfad182255417c170c5c684307a"
+  }
+}

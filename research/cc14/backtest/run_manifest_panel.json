@@ -1,0 +1,162 @@
+{
+ "script": "src/cc14/backtest/panel.py",
+ "spec": "research/cc14/MODEL_SPEC.md v0.3 §13.0–§13.1",
+ "run_utc": "2026-09-28T19:52:21+00:00",
+ "runtime_sec": 61.6,
+ "inputs_sha256": {
+  "data/cc14/prices_daily.csv": "5e12830acb6658db5f22c1cd8eadcc611473db1ca6a8999518411ce98e10bfc5",
+  "data/cc14/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55",
+  "data/cc14/ticker_meta.csv": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c",
+  "data/cc14/earnings_dates.csv": "7e05bc71fae7cc3f31566b7cee09ed6464862f3bfd8c0273ba796f4c81fe0ae3",
+  "data/cc14/dividends.csv": "851d66fc029d295128ea3121f8277ee251324b94f470e8a09a227e6121808089",
+  "data/cc14/positions.csv": "a93a92b34b877d2ea2bb145a88720382e0f6f7e8586e96ec6fc22d1988114ce1",
+  "data/aux/dtb3_daily.csv": "1f156b45bfe9ff1279542015b82ce016ff3e6cc9bdc8570c17a5410e1e7d210f",
+  "data/cc14/model/vol_forecasts.parquet": "9bec5fa4cfd7ffcc4c2150b7f57a69ffba1c100f13f6b1f5bab2df8118d85fb4",
+  "research/cc14/vol/selection.json": "be7181f678bdaae63aed46d2f80a2ea001962e727c51b45b5efb361d581dca61",
+  "data/cc14/model/xi_pool.parquet": "8b3f1d03a4941eca96d86ac4db7d72b065070f58adf5be2c2c1acaf8311d6c6c"
+ },
+ "chain_files": {
+  "n": 7089,
+  "listing": "data/cc14/backtest/input_files.csv",
+  "listing_digest_sha256": "a364c83d3f9dec4029fe6968ed743795c29dc4243514c4048faabe114d436d00",
+  "per_ticker": {
+   "ADI": 354,
+   "AMAT": 354,
+   "AMD": 359,
+   "AVGO": 355,
+   "ENTG": 85,
+   "FORM": 379,
+   "GOOGL": 399,
+   "INTC": 405,
+   "KLAC": 356,
+   "LITE": 401,
+   "LRCX": 357,
+   "MCHP": 357,
+   "MRVL": 16,
+   "MU": 410,
+   "MXL": 383,
+   "NVDA": 404,
+   "NXPI": 291,
+   "ON": 229,
+   "QCOM": 354,
+   "TSM": 84,
+   "TXN": 353,
+   "WDC": 404
+  }
+ },
+ "parquet_copies_check": {
+  "option_chain_2019.parquet": {
+   "rows": 14090,
+   "rows_checked": 14090,
+   "rows_equal_bid_ask": 14090,
+   "files": 224
+  },
+  "option_chain_2020.parquet": {
+   "rows": 6848,
+   "rows_checked": 6848,
+   "rows_equal_bid_ask": 6848,
+   "files": 110
+  },
+  "option_chain_2026.parquet": {
+   "rows": 13260,
+   "rows_checked": 13260,
+   "rows_equal_bid_ask": 13260,
+   "files": 68
+  },
+  "option_chain_TSM.parquet": {
+   "rows": 13980,
+   "rows_checked": 13980,
+   "rows_equal_bid_ask": 13980,
+   "files": 176
+  }
+ },
+ "parameters": {
+  "dte": [
+   25,
+   52
+  ],
+  "min_bid": 0.05,
+  "max_spread": 0.15,
+  "parity_max_dev": 0.02,
+  "parity_dte": [
+   3,
+   60
+  ],
+  "parity_band": 0.1,
+  "split_tol": 0.01,
+  "sigma_selected": "F5",
+  "sigma_alt": "F1",
+  "mu2": {
+   "tickers": [
+    "INTC",
+    "LITE"
+   ],
+   "g": 0.15,
+   "H": 1.0
+  },
+  "periods": {
+   "P1": [
+    "1900-01-01",
+    "2022-12-31"
+   ],
+   "P2": [
+    "2023-01-01",
+    "2024-12-31"
+   ],
+   "P3": [
+    "2025-01-01",
+    "2026-09-30"
+   ]
+  },
+  "names": {
+   "A层": [
+    "MU",
+    "INTC",
+    "LITE"
+   ],
+   "校准样本": [
+    "FORM",
+    "WDC",
+    "MXL",
+    "ENTG"
+   ],
+   "仅列出": [
+    "MRVL"
+   ],
+   "对照组": [
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AVGO",
+    "KLAC",
+    "LRCX",
+    "MCHP",
+    "NXPI",
+    "ON",
+    "QCOM",
+    "TXN",
+    "NVDA",
+    "GOOGL",
+    "TSM"
+   ]
+  }
+ },
+ "outputs": {
+  "data/cc14/backtest/panel.parquet": "9ab176a8e44c6e7a8f419d4be77355ad4c87e82de6073dba48344b9f67717204",
+  "data/cc14/backtest/stamps.parquet": "18e4de68171b0a2d6a7007c038011a25043f361668ca57fe33acaf6cdf8f7c21",
+  "data/cc14/backtest/input_files.csv": "1d3a43b183c91e40f9c99c300f580b5c8b3211b32dbb9826fd72167a7e9c5a89",
+  "research/cc14/backtest/panel_qc.csv": "3591aade6afe345c9c2bef79b86c7678248888f4c55a325e42d2f5f37b092556",
+  "research/cc14/backtest/parity_dropped.csv": "38beafd75287350878cd64a0dc7dbc14a216e70b7ac1681c211650c98250e5f7",
+  "research/cc14/backtest/split_events.csv": "3ba0d6d9c4ac4ff242807ba1fb59d709345fab81b4275f25ae53a62171c5de67",
+  "research/cc14/backtest/ghat.csv": "634ec704f999255afad0c5584c72e1a297ac541533f56991f3fbbf77bb56eefd",
+  "research/cc14/backtest/panel_columns.csv": "56cdea3df3eacbda6c82269b30749569048bf1e2dbabd87a8468767fabbf9326"
+ },
+ "counts": {
+  "panel_rows": 42393,
+  "stamps": 7089,
+  "rows_span_split": 376,
+  "rows_realised": 42017,
+  "decision_stamps": 6882,
+  "decision_stamps_fallback": 136
+ }
+}

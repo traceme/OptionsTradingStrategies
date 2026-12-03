@@ -1,0 +1,2156 @@
+{
+ "schema": "cc14-prices-manifest/1",
+ "sections": {
+  "fetch_prices": {
+   "script": "src/cc14/data/fetch_prices.py",
+   "script_sha256": "f4573d54a018fb69367503a7d1f6b12cc82f5934465e63983592eae732d43739",
+   "params": {
+    "start": "2016-01-01",
+    "end_inclusive": "2026-09-25",
+    "tickers": [
+     "BE",
+     "TEM",
+     "AXTI",
+     "FORM",
+     "WDC",
+     "ENTG",
+     "MRVL",
+     "MXL",
+     "MU",
+     "HBM",
+     "INTC",
+     "NBIS",
+     "LITE",
+     "CBRS",
+     "NVDA",
+     "GOOGL",
+     "TSM",
+     "CRWV",
+     "AMD",
+     "QCOM",
+     "TXN",
+     "AVGO",
+     "AMAT",
+     "LRCX",
+     "KLAC",
+     "ADI",
+     "MCHP",
+     "ON",
+     "NXPI",
+     "SPY"
+    ],
+    "aux": [
+     "SNDK"
+    ],
+    "nbis_relist": "2024-10-21",
+    "ipo_names": [
+     "CBRS",
+     "TEM",
+     "CRWV"
+    ]
+   },
+   "inputs": {
+    "raw_dir": "data/cc14/raw/yf/20260928T103812Z",
+    "raw_manifest_sha256": "0ef52e2d941c80ebb9f564d8214d96e5b1264463cdd974d8d72b067a13e3d0b1",
+    "raw_files": {
+     "AXTI": "0e295e4cfa4eb7835e911b9b763da3d12efc54f1030934b5573d48ed6f310be1",
+     "BE": "829494ceafc4142277c30f74650a10864f5ee54909f4290695878a58fd857363",
+     "TEM": "f3a8f1e93b97baee2d2fb74f9c39cb0267cf779c26c9e61a37b9075e7f06a8e4",
+     "FORM": "efe9e8e52f36414640d138631cd436c37a33a0fada0fdd64fd6a73325ed99ae3",
+     "WDC": "503bfc307e3de14b1083a237cc72706acbe8990e040b09624ad879ee88d7ca52",
+     "ENTG": "8a79244543b75e79f7591cf209f636b5fb2937a40c9dfd42a3f9fd6a34db2763",
+     "MRVL": "2c6415ac5d4f1c25ca709bf7952a21f833781ddd9aed57cbdc49b41c9a9cb44b",
+     "MXL": "e897a1a9a25e014ea13e2df53ec66064d3d9c1ef6654b3e2ad24a405932bb413",
+     "MU": "cae45d68983df8010edc2cb5be100ecc8cd8c233cca1d156aaeca898a4868d0d",
+     "HBM": "6e34ad113c6ebca3fcd3a90a709e91bb0b53109fba7e17eabd70900627633272",
+     "INTC": "1688d3a42cbc84c19841ff6f6cfbaaa30bc3ce6ff7ef2ca65c131799ed31a53d",
+     "NBIS": "a8da365044d42a59cd121c2fc55cc00897ef5e13469b0087f236f5ae548ed975",
+     "LITE": "e4812e57e3519c97bb5afb1a529a89522d2d753b6ca8ed91de1340f54b6b16d0",
+     "CBRS": "e6f8281dcd278793a127cbdda1411eed37506dc76a0cc413eca7f9bacac6bac1",
+     "NVDA": "1d0a4fbe80f138f80f23fe6f889985be775ef0696f2cd656b5c68f4ffc2045a4",
+     "GOOGL": "5ae2190d2ef1f7e4dfe3cc37fa2495cba3f5c51b67e5f7829f07f56ccecf2e79",
+     "TSM": "fe77d4fc8521cdadcd7be56f51b700ebc4aa9ebc59ee620384c7ec4adb735b88",
+     "CRWV": "5ded03c0a0417babf83315f443f1f86d0b33e5008ee809904abb4374babc57ed",
+     "AMD": "9387b264cc2effca4c80625d3f5df51dfafc7fec76b84f32906d79c49d6ccd1c",
+     "QCOM": "9c89a38eaf639496feb28698250eb36c7869417780d466e71a3e56714fe765ce",
+     "TXN": "b97aa18bf12b26b724d138702bd621b32f8cb36cae8fd3f8a8081bbe4b40df96",
+     "AVGO": "2844a4c118528004dc20fe8bee6fbc5948e6b7a5e484f56735d111867eb160a2",
+     "AMAT": "d6625a52b5ab0e7f6672d9302e0ba0b203863dfe911a619b729b58886ce729d6",
+     "LRCX": "3fe8c98d691ba04f719fc52aa478382fd04f811b0176a1b31c2e5e26bd2a39e9",
+     "KLAC": "1be689ab20a17604f775acf04e7fc65ff157d30f792ca9a3efa88ec5b86f01c1",
+     "ADI": "f4f39cb5439c858834db96ee02224ea9ebfd3ee223e37cbc849259ddda7e9414",
+     "MCHP": "4783022f174d3a7de8808538e9c13d23fe669b8bd2e1dd1233912342c141f820",
+     "ON": "c99410adbaa56a48c66844902b54178ca101d61380f5c8950c1651459a7a4d92",
+     "NXPI": "c8ba698368ea07f810b5b672f23c95a3ad26a2cf0426052a2fe713c8d4fecfa0",
+     "SPY": "8433ea8a45d07ff902fd355f9c68bdf452e0d326f6c7e0921dd0d0e53ada880e",
+     "SNDK": "34a2cf7548e9ac4d71215ad9ed997f8a4ef7a090630922cc6242880e70add5f8"
+    },
+    "raw_fetched_at_utc": "2026-09-28T10:38:12+00:00",
+    "yfinance_version": "1.2.0"
+   },
+   "outputs": {
+    "data/cc14/prices_daily.csv": "5e12830acb6658db5f22c1cd8eadcc611473db1ca6a8999518411ce98e10bfc5",
+    "data/cc14/ticker_meta.csv": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c"
+   },
+   "checks": {
+    "n_rows": 71029,
+    "per_ticker": [
+     {
+      "ticker": "ADI",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "AMAT",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "AMD",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "AVGO",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "AXTI",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "BE",
+      "first": "2018-07-25",
+      "last": "2026-09-25",
+      "rows_valid": 2054,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "CBRS",
+      "first": "2026-05-14",
+      "last": "2026-09-25",
+      "rows_valid": 93,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "CRWV",
+      "first": "2025-03-28",
+      "last": "2026-09-25",
+      "rows_valid": 376,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "ENTG",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "FORM",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "GOOGL",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "HBM",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "INTC",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "KLAC",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "LITE",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "LRCX",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "MCHP",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "MRVL",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "MU",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "MXL",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "NBIS",
+      "first": "2024-10-21",
+      "last": "2026-09-25",
+      "rows_valid": 484,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "NVDA",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "NXPI",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "ON",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "QCOM",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "SPY",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "TEM",
+      "first": "2024-06-14",
+      "last": "2026-09-25",
+      "rows_valid": 572,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "TSM",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "TXN",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     },
+     {
+      "ticker": "WDC",
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "rows_valid": 2698,
+      "nonpositive": 0,
+      "nan_close": 0
+     }
+    ],
+    "splits": [
+     {
+      "ticker": "WDC",
+      "date": "2025-02-24",
+      "ratio": 1.323,
+      "in_output_window": true
+     },
+     {
+      "ticker": "NVDA",
+      "date": "2021-07-20",
+      "ratio": 4.0,
+      "in_output_window": true
+     },
+     {
+      "ticker": "NVDA",
+      "date": "2024-06-10",
+      "ratio": 10.0,
+      "in_output_window": true
+     },
+     {
+      "ticker": "GOOGL",
+      "date": "2022-07-18",
+      "ratio": 20.0,
+      "in_output_window": true
+     },
+     {
+      "ticker": "AVGO",
+      "date": "2024-07-15",
+      "ratio": 10.0,
+      "in_output_window": true
+     },
+     {
+      "ticker": "LRCX",
+      "date": "2024-10-03",
+      "ratio": 10.0,
+      "in_output_window": true
+     },
+     {
+      "ticker": "KLAC",
+      "date": "2026-06-12",
+      "ratio": 10.0,
+      "in_output_window": true
+     },
+     {
+      "ticker": "MCHP",
+      "date": "2021-10-13",
+      "ratio": 2.0,
+      "in_output_window": true
+     }
+    ],
+    "ohlc_violations": [],
+    "stale_runs": [
+     {
+      "ticker": "AXTI",
+      "start": "2016-04-07",
+      "end": "2016-04-11",
+      "n_same": 3
+     },
+     {
+      "ticker": "AXTI",
+      "start": "2016-11-23",
+      "end": "2016-11-28",
+      "n_same": 3
+     },
+     {
+      "ticker": "AXTI",
+      "start": "2017-03-27",
+      "end": "2017-03-29",
+      "n_same": 3
+     },
+     {
+      "ticker": "AXTI",
+      "start": "2017-05-17",
+      "end": "2017-05-19",
+      "n_same": 3
+     },
+     {
+      "ticker": "AXTI",
+      "start": "2018-07-30",
+      "end": "2018-08-01",
+      "n_same": 3
+     },
+     {
+      "ticker": "AXTI",
+      "start": "2018-08-27",
+      "end": "2018-08-29",
+      "n_same": 3
+     },
+     {
+      "ticker": "AXTI",
+      "start": "2018-09-17",
+      "end": "2018-09-19",
+      "n_same": 3
+     },
+     {
+      "ticker": "AXTI",
+      "start": "2023-09-15",
+      "end": "2023-09-20",
+      "n_same": 4
+     },
+     {
+      "ticker": "ENTG",
+      "start": "2017-02-23",
+      "end": "2017-02-27",
+      "n_same": 3
+     },
+     {
+      "ticker": "FORM",
+      "start": "2016-11-22",
+      "end": "2016-11-25",
+      "n_same": 3
+     },
+     {
+      "ticker": "FORM",
+      "start": "2017-05-08",
+      "end": "2017-05-10",
+      "n_same": 3
+     },
+     {
+      "ticker": "FORM",
+      "start": "2017-05-30",
+      "end": "2017-06-01",
+      "n_same": 3
+     },
+     {
+      "ticker": "HBM",
+      "start": "2017-07-05",
+      "end": "2017-07-07",
+      "n_same": 3
+     },
+     {
+      "ticker": "HBM",
+      "start": "2018-05-31",
+      "end": "2018-06-04",
+      "n_same": 3
+     },
+     {
+      "ticker": "HBM",
+      "start": "2018-07-02",
+      "end": "2018-07-05",
+      "n_same": 3
+     },
+     {
+      "ticker": "HBM",
+      "start": "2018-09-07",
+      "end": "2018-09-11",
+      "n_same": 3
+     },
+     {
+      "ticker": "HBM",
+      "start": "2019-02-07",
+      "end": "2019-02-11",
+      "n_same": 3
+     },
+     {
+      "ticker": "HBM",
+      "start": "2020-05-20",
+      "end": "2020-05-22",
+      "n_same": 3
+     },
+     {
+      "ticker": "MRVL",
+      "start": "2016-08-04",
+      "end": "2016-08-08",
+      "n_same": 3
+     },
+     {
+      "ticker": "MRVL",
+      "start": "2017-11-09",
+      "end": "2017-11-13",
+      "n_same": 3
+     },
+     {
+      "ticker": "TSM",
+      "start": "2018-04-25",
+      "end": "2018-04-27",
+      "n_same": 3
+     }
+    ],
+    "zero_volume": [],
+    "big_moves": [
+     {
+      "ticker": "AMD",
+      "date": "2016-04-22",
+      "logret_close": 0.42061695761976603
+     },
+     {
+      "ticker": "AXTI",
+      "date": "2024-02-23",
+      "logret_close": 0.5264917277615487
+     },
+     {
+      "ticker": "AXTI",
+      "date": "2024-04-04",
+      "logret_close": -0.4300061693236725
+     },
+     {
+      "ticker": "BE",
+      "date": "2019-08-13",
+      "logret_close": -0.5533852599239171
+     },
+     {
+      "ticker": "BE",
+      "date": "2024-11-15",
+      "logret_close": 0.46490782786987817
+     },
+     {
+      "ticker": "LITE",
+      "date": "2018-11-12",
+      "logret_close": -0.40011751536512596
+     },
+     {
+      "ticker": "MXL",
+      "date": "2024-07-25",
+      "logret_close": -0.4636532742551758
+     },
+     {
+      "ticker": "MXL",
+      "date": "2026-04-24",
+      "logret_close": 0.5659771538522094
+     },
+     {
+      "ticker": "NBIS",
+      "date": "2025-01-27",
+      "logret_close": -0.46909252504013965
+     },
+     {
+      "ticker": "NBIS",
+      "date": "2025-09-09",
+      "logret_close": 0.4016071696939605
+     }
+    ],
+    "split_day_check": [
+     {
+      "ticker": "AVGO",
+      "date": "2024-07-15",
+      "ratio": 10.0,
+      "logret_close": 0.007924189862595021,
+      "logret_close_raw": -2.294660903131451,
+      "resid": 0.0
+     },
+     {
+      "ticker": "GOOGL",
+      "date": "2022-07-18",
+      "ratio": 20.0,
+      "logret_close": -0.02488719295858388,
+      "logret_close_raw": -3.020619466512575,
+      "resid": -4.440892098500626e-16
+     },
+     {
+      "ticker": "KLAC",
+      "date": "2026-06-12",
+      "ratio": 10.0,
+      "logret_close": 0.053980762166409235,
+      "logret_close_raw": -2.2486043308276358,
+      "resid": 8.881784197001252e-16
+     },
+     {
+      "ticker": "LRCX",
+      "date": "2024-10-03",
+      "ratio": 10.0,
+      "logret_close": -0.00367952439418584,
+      "logret_close_raw": -2.3062646173882317,
+      "resid": 0.0
+     },
+     {
+      "ticker": "MCHP",
+      "date": "2021-10-13",
+      "ratio": 2.0,
+      "logret_close": -0.0034815161133270323,
+      "logret_close_raw": -0.6966286966732724,
+      "resid": -1.1102230246251565e-16
+     },
+     {
+      "ticker": "NVDA",
+      "date": "2021-07-20",
+      "ratio": 4.0,
+      "logret_close": -0.008972697666183471,
+      "logret_close_raw": -1.3952670587860743,
+      "resid": -2.220446049250313e-16
+     },
+     {
+      "ticker": "NVDA",
+      "date": "2024-06-10",
+      "ratio": 10.0,
+      "logret_close": 0.007433756488207877,
+      "logret_close_raw": -2.295151336505838,
+      "resid": 0.0
+     },
+     {
+      "ticker": "WDC",
+      "date": "2025-02-24",
+      "ratio": 1.323,
+      "logret_close": -0.05776450221407803,
+      "logret_close_raw": -0.33766638734689636,
+      "resid": 2.7755575615628914e-16
+     }
+    ],
+    "frozen_compare": [
+     {
+      "file": "prices_close.csv",
+      "ticker": "NVDA",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 0.9999999995379868,
+      "max_abs_dev": 1.0925141172846153e-06,
+      "date_max_dev": "2016-06-07",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "NVDA",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0048119218873408,
+      "max_abs_dev": 0.022381129317581072,
+      "date_max_dev": "2016-01-04",
+      "n_dev_gt_0p5pct": 793,
+      "n_dev_gt_2pct": 38
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "GOOGL",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0000000001184803,
+      "max_abs_dev": 4.3977732555600113e-07,
+      "date_max_dev": "2021-12-01",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "GOOGL",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0095156685060718,
+      "max_abs_dev": 0.009425975365165873,
+      "date_max_dev": "2026-09-18",
+      "n_dev_gt_0p5pct": 327,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "TSM",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 0.9999999997508848,
+      "max_abs_dev": 7.031166675552925e-07,
+      "date_max_dev": "2017-12-26",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "TSM",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.091917760506776,
+      "max_abs_dev": 0.1983868232377839,
+      "date_max_dev": "2016-02-25",
+      "n_dev_gt_0p5pct": 2511,
+      "n_dev_gt_2pct": 2195
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "MU",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 0.9999999999267671,
+      "max_abs_dev": 5.766051357491975e-07,
+      "date_max_dev": "2021-10-14",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "MU",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0254965778579224,
+      "max_abs_dev": 0.024862665512088378,
+      "date_max_dev": "2026-08-11",
+      "n_dev_gt_0p5pct": 1059,
+      "n_dev_gt_2pct": 436
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "INTC",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0,
+      "max_abs_dev": 7.975772486901178e-07,
+      "date_max_dev": "2017-01-27",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "INTC",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0927596692270538,
+      "max_abs_dev": 0.15791218458405876,
+      "date_max_dev": "2016-01-25",
+      "n_dev_gt_0p5pct": 2635,
+      "n_dev_gt_2pct": 2320
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "CRWV",
+      "field": "adj_close",
+      "n_overlap": 376,
+      "first": "2025-03-28",
+      "last": "2026-09-25",
+      "ratio_median": 1.0,
+      "max_abs_dev": 1.1293886492680372e-08,
+      "date_max_dev": "2025-04-16",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "CRWV",
+      "field": "close",
+      "n_overlap": 376,
+      "first": "2025-03-28",
+      "last": "2026-09-25",
+      "ratio_median": 1.0,
+      "max_abs_dev": 1.1293886492680372e-08,
+      "date_max_dev": "2025-04-16",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "NBIS",
+      "field": "adj_close",
+      "n_overlap": 484,
+      "first": "2024-10-21",
+      "last": "2026-09-25",
+      "ratio_median": 1.000000000218722,
+      "max_abs_dev": 2.4778252005752677e-08,
+      "date_max_dev": "2024-10-22",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "NBIS",
+      "field": "close",
+      "n_overlap": 484,
+      "first": "2024-10-21",
+      "last": "2026-09-25",
+      "ratio_median": 1.000000000218722,
+      "max_abs_dev": 2.4778252005752677e-08,
+      "date_max_dev": "2024-10-22",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "LITE",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0,
+      "max_abs_dev": 2.4986710478458463e-08,
+      "date_max_dev": "2016-01-21",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "LITE",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0,
+      "max_abs_dev": 2.4986710478458463e-08,
+      "date_max_dev": "2016-01-21",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "CBRS",
+      "field": "adj_close",
+      "n_overlap": 93,
+      "first": "2026-05-14",
+      "last": "2026-09-25",
+      "ratio_median": 1.0,
+      "max_abs_dev": 2.6884670045745906e-09,
+      "date_max_dev": "2026-06-24",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "CBRS",
+      "field": "close",
+      "n_overlap": 93,
+      "first": "2026-05-14",
+      "last": "2026-09-25",
+      "ratio_median": 1.0,
+      "max_abs_dev": 2.6884670045745906e-09,
+      "date_max_dev": "2026-06-24",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "HBM",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0,
+      "max_abs_dev": 6.450280587433355e-07,
+      "date_max_dev": "2016-10-20",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "HBM",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0107212363799982,
+      "max_abs_dev": 0.01800876036125909,
+      "date_max_dev": "2016-02-23",
+      "n_dev_gt_0p5pct": 1945,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "SPY",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0000000000234635,
+      "max_abs_dev": 6.998541211000742e-07,
+      "date_max_dev": "2020-04-17",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close.csv",
+      "ticker": "SPY",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0761072001159548,
+      "max_abs_dev": 0.10500499528418783,
+      "date_max_dev": "2016-01-06",
+      "n_dev_gt_0p5pct": 2511,
+      "n_dev_gt_2pct": 2070
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "AMD",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0,
+      "max_abs_dev": 5.4245283154230606e-08,
+      "date_max_dev": "2016-06-02",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "AMD",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0,
+      "max_abs_dev": 5.4245283154230606e-08,
+      "date_max_dev": "2016-06-02",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "QCOM",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 0.9999999996385142,
+      "max_abs_dev": 7.796615095756465e-07,
+      "date_max_dev": "2019-09-11",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "QCOM",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.1257622907415354,
+      "max_abs_dev": 0.19577264466596223,
+      "date_max_dev": "2016-02-10",
+      "n_dev_gt_0p5pct": 2574,
+      "n_dev_gt_2pct": 2195
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "TXN",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 0.9999999996848634,
+      "max_abs_dev": 6.161024903583723e-07,
+      "date_max_dev": "2016-04-29",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "TXN",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.158594437313281,
+      "max_abs_dev": 0.15640731483256198,
+      "date_max_dev": "2016-01-19",
+      "n_dev_gt_0p5pct": 2640,
+      "n_dev_gt_2pct": 2252
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "AVGO",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 0.9999999998231949,
+      "max_abs_dev": 8.755543392524601e-07,
+      "date_max_dev": "2017-02-03",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "AVGO",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.10905319002508,
+      "max_abs_dev": 0.1859966421084549,
+      "date_max_dev": "2016-01-13",
+      "n_dev_gt_0p5pct": 2634,
+      "n_dev_gt_2pct": 2382
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "MRVL",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0,
+      "max_abs_dev": 1.0798544858303671e-06,
+      "date_max_dev": "2016-02-02",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "MRVL",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0198226004810236,
+      "max_abs_dev": 0.06748480337781682,
+      "date_max_dev": "2016-02-01",
+      "n_dev_gt_0p5pct": 2133,
+      "n_dev_gt_2pct": 749
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "AMAT",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0000000002341154,
+      "max_abs_dev": 8.403327134143268e-07,
+      "date_max_dev": "2017-02-10",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "AMAT",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0459643903154967,
+      "max_abs_dev": 0.0778311909677949,
+      "date_max_dev": "2016-02-12",
+      "n_dev_gt_0p5pct": 2378,
+      "n_dev_gt_2pct": 1690
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "LRCX",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0,
+      "max_abs_dev": 8.973763863107109e-07,
+      "date_max_dev": "2016-09-26",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "LRCX",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.056659831938873,
+      "max_abs_dev": 0.09311862910381485,
+      "date_max_dev": "2016-03-04",
+      "n_dev_gt_0p5pct": 2393,
+      "n_dev_gt_2pct": 1940
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "KLAC",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.000000000361372,
+      "max_abs_dev": 9.264865457048188e-07,
+      "date_max_dev": "2017-04-19",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "KLAC",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0563937796671952,
+      "max_abs_dev": 0.13481995589922602,
+      "date_max_dev": "2016-01-20",
+      "n_dev_gt_0p5pct": 2511,
+      "n_dev_gt_2pct": 2008
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "ADI",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0000000002353766,
+      "max_abs_dev": 8.091937879761701e-07,
+      "date_max_dev": "2017-04-20",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "ADI",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0963221161982188,
+      "max_abs_dev": 0.12147540324306405,
+      "date_max_dev": "2016-02-02",
+      "n_dev_gt_0p5pct": 2515,
+      "n_dev_gt_2pct": 2130
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "MCHP",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0000000002972231,
+      "max_abs_dev": 7.880602184151542e-07,
+      "date_max_dev": "2017-11-24",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "MCHP",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.1218446026859514,
+      "max_abs_dev": 0.1086109499735125,
+      "date_max_dev": "2026-09-03",
+      "n_dev_gt_0p5pct": 2511,
+      "n_dev_gt_2pct": 2008
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "ON",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0,
+      "max_abs_dev": 5.735660857375535e-08,
+      "date_max_dev": "2016-02-23",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "ON",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.0,
+      "max_abs_dev": 5.735660857375535e-08,
+      "date_max_dev": "2016-02-23",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "NXPI",
+      "field": "adj_close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 0.9999999997109572,
+      "max_abs_dev": 7.62976828494466e-07,
+      "date_max_dev": "2019-01-23",
+      "n_dev_gt_0p5pct": 0,
+      "n_dev_gt_2pct": 0
+     },
+     {
+      "file": "prices_close_peers.csv",
+      "ticker": "NXPI",
+      "field": "close",
+      "n_overlap": 2698,
+      "first": "2016-01-04",
+      "last": "2026-09-25",
+      "ratio_median": 1.102232832897642,
+      "max_abs_dev": 0.09275067056940856,
+      "date_max_dev": "2026-09-24",
+      "n_dev_gt_0p5pct": 2510,
+      "n_dev_gt_2pct": 1942
+     }
+    ],
+    "wdc_spin": {
+     "spin_date": "2025-02-24",
+     "yf_split_ratio": 1.323,
+     "prev_session": "2025-02-21",
+     "close_raw_prev": 68.71000177188,
+     "close_raw_spin": 49.02000046,
+     "ret_close": -0.05612779892080155,
+     "ret_adj_close": -0.056127704288502,
+     "ret_close_raw": -0.2865667414367359,
+     "sndk_first_date": "2025-02-13",
+     "sndk_close_prev_when_issued": 50.36999893,
+     "sndk_close_spin": 48.59999847,
+     "ret_true_total_value": -0.05079321397002645,
+     "sndk_ref_price_implied_by_ratio": 50.32501263563999,
+     "distortion_close_minus_true": -0.005334584950775101
+    }
+   },
+   "run_at_utc": "2026-09-28T10:47:15+00:00"
+  },
+  "build_calendar": {
+   "script": "src/cc14/data/build_calendar.py",
+   "script_sha256": "cd034b4156f44acada740c4f1beeb5e06add8745eeb1219730f348fadc5d0eb1",
+   "params": {
+    "start": "2016-01-01",
+    "end": "2027-12-31",
+    "special_closed": {
+     "2018-12-05": "临时休市：George H. W. Bush 国葬日",
+     "2025-01-09": "临时休市：Jimmy Carter 国葬日"
+    }
+   },
+   "inputs": {
+    "data/cc_overvalued/raw/web/nyse_hours-calendars.html": "b7c8c2fa1923de735a0bc29a4697b94957a6cc6ad7e219739282fea871d2de6f",
+    "data/cc14/prices_daily.csv": "5e12830acb6658db5f22c1cd8eadcc611473db1ca6a8999518411ce98e10bfc5",
+    "data/cc14/ticker_meta.csv": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c"
+   },
+   "outputs": {
+    "data/cc14/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55"
+   },
+   "checks": {
+    "page_compare": {
+     "page_sha256": "b7c8c2fa1923de735a0bc29a4697b94957a6cc6ad7e219739282fea871d2de6f",
+     "years": {
+      "2026": {
+       "page": [
+        "2026-01-01",
+        "2026-01-19",
+        "2026-02-16",
+        "2026-04-03",
+        "2026-05-25",
+        "2026-06-19",
+        "2026-07-03",
+        "2026-09-07",
+        "2026-11-26",
+        "2026-12-25"
+       ],
+       "rule": [
+        "2026-01-01",
+        "2026-01-19",
+        "2026-02-16",
+        "2026-04-03",
+        "2026-05-25",
+        "2026-06-19",
+        "2026-07-03",
+        "2026-09-07",
+        "2026-11-26",
+        "2026-12-25"
+       ],
+       "early_page": [
+        "2026-11-27",
+        "2026-12-24"
+       ],
+       "early_rule": [
+        "2026-11-27",
+        "2026-12-24"
+       ]
+      },
+      "2027": {
+       "page": [
+        "2027-01-01",
+        "2027-01-18",
+        "2027-02-15",
+        "2027-03-26",
+        "2027-05-31",
+        "2027-06-18",
+        "2027-07-05",
+        "2027-09-06",
+        "2027-11-25",
+        "2027-12-24"
+       ],
+       "rule": [
+        "2027-01-01",
+        "2027-01-18",
+        "2027-02-15",
+        "2027-03-26",
+        "2027-05-31",
+        "2027-06-18",
+        "2027-07-05",
+        "2027-09-06",
+        "2027-11-25",
+        "2027-12-24"
+       ],
+       "early_page": [
+        "2027-11-26"
+       ],
+       "early_rule": [
+        "2027-11-26"
+       ]
+      }
+     },
+     "early_page": [
+      "2026-11-27",
+      "2026-12-24",
+      "2027-11-26",
+      "2028-07-03",
+      "2028-11-24"
+     ],
+     "mismatch": []
+    },
+    "n_days": 4383,
+    "n_sessions": 3016,
+    "n_early_close": 24,
+    "sessions_per_year": {
+     "2016": 252,
+     "2017": 251,
+     "2018": 251,
+     "2019": 252,
+     "2020": 253,
+     "2021": 252,
+     "2022": 251,
+     "2023": 250,
+     "2024": 252,
+     "2025": 250,
+     "2026": 251,
+     "2027": 251
+    },
+    "price_dates_not_session": [],
+    "spy_missing_2018_2026": [],
+    "spy_missing_2018_2026_n_sessions": 2195,
+    "spy_missing_2016_2026": [],
+    "spy_missing_2016_2026_n_sessions": 2698,
+    "gaps": [
+     {
+      "ticker": "ADI",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "AMAT",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "AMD",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "AVGO",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "AXTI",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "BE",
+      "first_valid": "2018-07-25",
+      "n_sessions": 2054,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "CBRS",
+      "first_valid": "2026-05-14",
+      "n_sessions": 93,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "CRWV",
+      "first_valid": "2025-03-28",
+      "n_sessions": 376,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "ENTG",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "FORM",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "GOOGL",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "HBM",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "INTC",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "KLAC",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "LITE",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "LRCX",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "MCHP",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "MRVL",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "MU",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "MXL",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "NBIS",
+      "first_valid": "2024-10-21",
+      "n_sessions": 484,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "NVDA",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "NXPI",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "ON",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "QCOM",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "SPY",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "TEM",
+      "first_valid": "2024-06-14",
+      "n_sessions": 572,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "TSM",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "TXN",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     },
+     {
+      "ticker": "WDC",
+      "first_valid": "2016-01-04",
+      "n_sessions": 2698,
+      "n_missing": 0,
+      "missing": []
+     }
+    ],
+    "early_close_spy_volume_ratio": [
+     {
+      "date": "2016-11-25",
+      "ratio": 0.4067204130748322
+     },
+     {
+      "date": "2017-07-03",
+      "ratio": 0.5913774509952
+     },
+     {
+      "date": "2017-11-24",
+      "ratio": 0.46592748949607943
+     },
+     {
+      "date": "2018-07-03",
+      "ratio": 0.5840310046397593
+     },
+     {
+      "date": "2018-11-23",
+      "ratio": 0.3793415739238391
+     },
+     {
+      "date": "2018-12-24",
+      "ratio": 1.1825892892981287
+     },
+     {
+      "date": "2019-07-03",
+      "ratio": 0.6688094217995219
+     },
+     {
+      "date": "2019-11-29",
+      "ratio": 0.7285906425121879
+     },
+     {
+      "date": "2019-12-24",
+      "ratio": 0.38375687950942733
+     },
+     {
+      "date": "2020-11-27",
+      "ratio": 0.3929391369535679
+     },
+     {
+      "date": "2020-12-24",
+      "ratio": 0.45555843482767555
+     },
+     {
+      "date": "2021-11-26",
+      "ratio": 2.1678132368489154
+     },
+     {
+      "date": "2022-11-25",
+      "ratio": 0.3592547311446662
+     },
+     {
+      "date": "2023-07-03",
+      "ratio": 0.4282724543840483
+     },
+     {
+      "date": "2023-11-24",
+      "ratio": 0.3653279147706611
+     },
+     {
+      "date": "2024-07-03",
+      "ratio": 0.8015992920284754
+     },
+     {
+      "date": "2024-11-29",
+      "ratio": 0.6611413448309102
+     },
+     {
+      "date": "2024-12-24",
+      "ratio": 0.9067668227161358
+     },
+     {
+      "date": "2025-07-03",
+      "ratio": 0.6796847132231977
+     },
+     {
+      "date": "2025-11-28",
+      "ratio": 0.5925144661084903
+     },
+     {
+      "date": "2025-12-24",
+      "ratio": 0.5220413365219566
+     }
+    ]
+   },
+   "run_at_utc": "2026-09-28T10:47:15+00:00"
+  },
+  "build_positions": {
+   "script": "src/cc14/data/build_positions.py",
+   "script_sha256": "c607bf55321a493f2fe4b86ddb4238f131d7d2f933836aeb8d565d067e049d74",
+   "params": {
+    "asof": "2026-09-25",
+    "fund_13f_total": 1630355272.0,
+    "alert": 0.005,
+    "tiers_bp": {
+     "A": ">=100",
+     "B": "10-100",
+     "C": "<10",
+     "none": "no 13F position"
+    },
+    "issuer_map": {
+     "BE": "BLOOM ENERGY CORP",
+     "TEM": "TEMPUS AI INC",
+     "AXTI": "AXT INC",
+     "FORM": "FORMFACTOR INC",
+     "WDC": "WESTERN DIGITAL CORP",
+     "ENTG": "ENTEGRIS INC",
+     "MRVL": "MARVELL TECHNOLOGY INC",
+     "MXL": null,
+     "MU": "MICRON TECHNOLOGY INC",
+     "HBM": "HUDBAY MINERALS INC",
+     "INTC": "INTEL CORP",
+     "NBIS": "NEBIUS GROUP N.V.",
+     "LITE": "LUMENTUM HLDGS INC",
+     "CBRS": "CEREBRAS SYSTEMS INC"
+    }
+   },
+   "inputs": {
+    "data/himension_13f_2026Q2_full.csv": "e51a5cf5e0a49b55383e2ce6c4c18ac0c44df5b4622f36ff5185718b2f539ee0",
+    "data/cc14/prices_daily.csv": "5e12830acb6658db5f22c1cd8eadcc611473db1ca6a8999518411ce98e10bfc5",
+    "data/cc14/trading_calendar.csv": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55",
+    "data/cc14/ticker_meta.csv": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c",
+    "data/cc14/chains/2026-09-25/BE.parquet": "d8b5d34038d501e5be7001510c4c27422ece91c4fed8ee0960cd50202e12f91f",
+    "data/cc14/chains/2026-09-25/TEM.parquet": "ab094ee415146922181b3586dfe668cf2b084408de1ba7c369a2388e506df805",
+    "data/cc14/chains/2026-09-25/AXTI.parquet": "dac709af003ace73a1aa9a86d1f4d1f2bac626f8e066da5f99fccff9bfe03986",
+    "data/cc14/chains/2026-09-25/FORM.parquet": "f89bd57aab439dd4a154611c97ef0a600fc27a795db05a8d09d0efd8c05734bb",
+    "data/cc14/chains/2026-09-25/WDC.parquet": "e03e7efd6f594000943d7d366bb18c7d5b2fb3249d6be288ad97d3f073d14b93",
+    "data/cc14/chains/2026-09-25/ENTG.parquet": "f0aa39e04311c231bc8fad2bad96c52903fe7d543f165e0adad57a775b2c48ea",
+    "data/cc14/chains/2026-09-25/MRVL.parquet": "cf2457bb4cc5a6f967380ab2d250e368602ae6c9c8c8c2bf5afe5e79e53480f7",
+    "data/cc14/chains/2026-09-25/MXL.parquet": "f5968c2a0b1be2f33d90818d023d1d5c04649c6820324e419f4914b27bc7c968",
+    "data/options/chains/MU_2026-09-27.parquet": "08fe9b7c041a4779b3476feb7dac9297e959e1c030d218d755050439f61c80e3",
+    "data/options/chains/INTC_2026-09-27.parquet": "27b1e579d051b12abc0f5be7932090bd32a97f68ddeb4ce79b225816c5ed942e",
+    "data/options/chains/NBIS_2026-09-27.parquet": "be638409724a9db20a6c6978fc2012dfb90cab0d3881639282f792134aea0010",
+    "data/options/chains/LITE_2026-09-27.parquet": "57bc5b2c2784f5d7921f21c2cb564062732f48bd6f6db1f443d09c77085204ff",
+    "data/options/chains/CBRS_2026-09-27.parquet": "e2183c0e42e9afa10e8347af30ddb4d62bf33c1938db7a80ac67b8c5e9237f72",
+    "data/forward/2026-09-25/cboe/chains/HBM.parquet": "e69899c0e7af0dc0b49da40f6476ce03d4e35c7f804ba92a6219260429d09580",
+    "data/cc14/chains/2026-09-25/_fetch_log.json": "1830cef805c54b947761221f68640542abe8756a9a68f23867b007ed83237480"
+   },
+   "outputs": {
+    "data/cc14/positions.csv": "a93a92b34b877d2ea2bb145a88720382e0f6f7e8586e96ec6fc22d1988114ce1"
+   },
+   "checks": {
+    "positions": {
+     "f13_total_value": 1630355272.0,
+     "fund_13f_total_const": 1630355272.0,
+     "total_matches_const": true,
+     "issuer_rows": {
+      "BE": {
+       "matched_rows": 1,
+       "cusip": [
+        "093712107"
+       ],
+       "cls": [
+        "COM CL A"
+       ],
+       "chain": "data/cc14/chains/2026-09-25/BE.parquet",
+       "chain_quote_time": "2026-09-28 10:05:00",
+       "S_chain": 288.7
+      },
+      "TEM": {
+       "matched_rows": 1,
+       "cusip": [
+        "88023B103"
+       ],
+       "cls": [
+        "CL A"
+       ],
+       "chain": "data/cc14/chains/2026-09-25/TEM.parquet",
+       "chain_quote_time": "2026-09-27 00:57:05",
+       "S_chain": 85.01
+      },
+      "AXTI": {
+       "matched_rows": 1,
+       "cusip": [
+        "00246W103"
+       ],
+       "cls": [
+        "COM"
+       ],
+       "chain": "data/cc14/chains/2026-09-25/AXTI.parquet",
+       "chain_quote_time": "2026-09-28 10:03:15",
+       "S_chain": 78.94
+      },
+      "FORM": {
+       "matched_rows": 1,
+       "cusip": [
+        "346375108"
+       ],
+       "cls": [
+        "COM"
+       ],
+       "chain": "data/cc14/chains/2026-09-25/FORM.parquet",
+       "chain_quote_time": "2026-09-27 10:55:25",
+       "S_chain": 129.69
+      },
+      "WDC": {
+       "matched_rows": 1,
+       "cusip": [
+        "958102105"
+       ],
+       "cls": [
+        "COM"
+       ],
+       "chain": "data/cc14/chains/2026-09-25/WDC.parquet",
+       "chain_quote_time": "2026-09-28 09:31:28",
+       "S_chain": 456.81
+      },
+      "ENTG": {
+       "matched_rows": 1,
+       "cusip": [
+        "29362U104"
+       ],
+       "cls": [
+        "COM"
+       ],
+       "chain": "data/cc14/chains/2026-09-25/ENTG.parquet",
+       "chain_quote_time": "2026-09-28 08:13:49",
+       "S_chain": 151.89
+      },
+      "MRVL": {
+       "matched_rows": 1,
+       "cusip": [
+        "573874104"
+       ],
+       "cls": [
+        "COM"
+       ],
+       "chain": "data/cc14/chains/2026-09-25/MRVL.parquet",
+       "chain_quote_time": "2026-09-28 09:25:38",
+       "S_chain": 261.935
+      },
+      "MXL": {
+       "matched_rows": 0,
+       "search": "MAXLINEAR",
+       "chain": "data/cc14/chains/2026-09-25/MXL.parquet",
+       "chain_quote_time": "2026-09-28 10:01:39",
+       "S_chain": 93.84
+      },
+      "MU": {
+       "matched_rows": 1,
+       "cusip": [
+        "595112103"
+       ],
+       "cls": [
+        "COM"
+       ],
+       "chain": "data/options/chains/MU_2026-09-27.parquet",
+       "chain_quote_time": "2026-09-27 04:41:58",
+       "S_chain": 1085.02
+      },
+      "HBM": {
+       "matched_rows": 1,
+       "cusip": [
+        "443628102"
+       ],
+       "cls": [
+        "COM"
+       ],
+       "chain": "data/forward/2026-09-25/cboe/chains/HBM.parquet",
+       "chain_quote_time": "2026-09-27 00:48:49",
+       "S_chain": 26.63
+      },
+      "INTC": {
+       "matched_rows": 1,
+       "cusip": [
+        "458140100"
+       ],
+       "cls": [
+        "COM"
+       ],
+       "chain": "data/options/chains/INTC_2026-09-27.parquet",
+       "chain_quote_time": "2026-09-27 00:51:14",
+       "S_chain": 122.9498
+      },
+      "NBIS": {
+       "matched_rows": 1,
+       "cusip": [
+        "N97284108"
+       ],
+       "cls": [
+        "SHS CLASS A"
+       ],
+       "chain": "data/options/chains/NBIS_2026-09-27.parquet",
+       "chain_quote_time": "2026-09-27 00:13:37",
+       "S_chain": 238.38
+      },
+      "LITE": {
+       "matched_rows": 1,
+       "cusip": [
+        "55024U109"
+       ],
+       "cls": [
+        "COM"
+       ],
+       "chain": "data/options/chains/LITE_2026-09-27.parquet",
+       "chain_quote_time": "2026-09-27 00:42:19",
+       "S_chain": 942.37
+      },
+      "CBRS": {
+       "matched_rows": 1,
+       "cusip": [
+        "15675D103"
+       ],
+       "cls": [
+        "COM CL A"
+       ],
+       "chain": "data/options/chains/CBRS_2026-09-27.parquet",
+       "chain_quote_time": "2026-09-27 01:14:06",
+       "S_chain": 206.5
+      }
+     }
+    },
+    "asof_vs_chain": [
+     {
+      "ticker": "BE",
+      "S_chain": 288.7,
+      "close_raw_0925": 288.700012,
+      "diff": 4.156563915280742e-08,
+      "flag": false,
+      "cboe_close_field": 288.7,
+      "cboe_last_trade_time": "2026-09-25T15:59:59",
+      "close_raw_minus_cboe_close": 1.2000000026546331e-05,
+      "chain_quote_time": "2026-09-28 10:05:00",
+      "chain_fetched_at_et": "2026-09-28T06:06:05-04:00",
+      "tier_if_close_raw": "C",
+      "tier_changes": false
+     },
+     {
+      "ticker": "TEM",
+      "S_chain": 85.01,
+      "close_raw_0925": 85.010002,
+      "diff": 2.352664396632065e-08,
+      "flag": false,
+      "cboe_close_field": 85.01,
+      "cboe_last_trade_time": "2026-09-25T15:59:59",
+      "close_raw_minus_cboe_close": 1.9999999949504854e-06,
+      "chain_quote_time": "2026-09-27 00:57:05",
+      "chain_fetched_at_et": "2026-09-28T06:06:05-04:00",
+      "tier_if_close_raw": "B",
+      "tier_changes": false
+     },
+     {
+      "ticker": "AXTI",
+      "S_chain": 78.94,
+      "close_raw_0925": 78.940002,
+      "diff": 2.533569820606374e-08,
+      "flag": false,
+      "cboe_close_field": 78.94,
+      "cboe_last_trade_time": "2026-09-25T15:59:59",
+      "close_raw_minus_cboe_close": 2.00000000916134e-06,
+      "chain_quote_time": "2026-09-28 10:03:15",
+      "chain_fetched_at_et": "2026-09-28T06:06:05-04:00",
+      "tier_if_close_raw": "C",
+      "tier_changes": false
+     },
+     {
+      "ticker": "FORM",
+      "S_chain": 129.69,
+      "close_raw_0925": 129.690002,
+      "diff": 1.5421389498726512e-08,
+      "flag": false,
+      "cboe_close_field": 129.69,
+      "cboe_last_trade_time": "2026-09-25T15:59:59",
+      "close_raw_minus_cboe_close": 1.9999999949504854e-06,
+      "chain_quote_time": "2026-09-27 10:55:25",
+      "chain_fetched_at_et": "2026-09-28T06:06:05-04:00",
+      "tier_if_close_raw": "C",
+      "tier_changes": false
+     },
+     {
+      "ticker": "WDC",
+      "S_chain": 456.81,
+      "close_raw_0925": 456.809998,
+      "diff": -4.378187812292822e-09,
+      "flag": false,
+      "cboe_close_field": 456.81,
+      "cboe_last_trade_time": "2026-09-25T15:59:59",
+      "close_raw_minus_cboe_close": -1.9999999949504854e-06,
+      "chain_quote_time": "2026-09-28 09:31:28",
+      "chain_fetched_at_et": "2026-09-28T06:06:05-04:00",
+      "tier_if_close_raw": "B",
+      "tier_changes": false
+     },
+     {
+      "ticker": "ENTG",
+      "S_chain": 151.89,
+      "close_raw_0925": 151.889999,
+      "diff": -6.583711908980661e-09,
+      "flag": false,
+      "cboe_close_field": 151.89,
+      "cboe_last_trade_time": "2026-09-25T15:59:59",
+      "close_raw_minus_cboe_close": -9.999999974752427e-07,
+      "chain_quote_time": "2026-09-28 08:13:49",
+      "chain_fetched_at_et": "2026-09-28T06:06:05-04:00",
+      "tier_if_close_raw": "C",
+      "tier_changes": false
+     },
+     {
+      "ticker": "MRVL",
+      "S_chain": 261.935,
+      "close_raw_0925": 261.940002,
+      "diff": 1.9096340695190506e-05,
+      "flag": false,
+      "cboe_close_field": 261.935,
+      "cboe_last_trade_time": "2026-09-25T15:59:59",
+      "close_raw_minus_cboe_close": 0.005001999999990403,
+      "chain_quote_time": "2026-09-28 09:25:38",
+      "chain_fetched_at_et": "2026-09-28T06:06:05-04:00",
+      "tier_if_close_raw": "B",
+      "tier_changes": false
+     },
+     {
+      "ticker": "MXL",
+      "S_chain": 93.84,
+      "close_raw_0925": 93.839996,
+      "diff": -4.262574604396718e-08,
+      "flag": false,
+      "cboe_close_field": 93.84,
+      "cboe_last_trade_time": "2026-09-25T15:59:59",
+      "close_raw_minus_cboe_close": -4.0000000041118255e-06,
+      "chain_quote_time": "2026-09-28 10:01:39",
+      "chain_fetched_at_et": "2026-09-28T06:06:05-04:00",
+      "tier_if_close_raw": "none",
+      "tier_changes": false
+     },
+     {
+      "ticker": "MU",
+      "S_chain": 1085.02,
+      "close_raw_0925": 1082.280029,
+      "diff": -0.002525272345210161,
+      "flag": false,
+      "cboe_close_field": null,
+      "cboe_last_trade_time": null,
+      "close_raw_minus_cboe_close": null,
+      "chain_quote_time": null,
+      "chain_fetched_at_et": null,
+      "tier_if_close_raw": "A",
+      "tier_changes": false
+     },
+     {
+      "ticker": "HBM",
+      "S_chain": 26.63,
+      "close_raw_0925": 26.629999,
+      "diff": -3.755163335839029e-08,
+      "flag": false,
+      "cboe_close_field": null,
+      "cboe_last_trade_time": null,
+      "close_raw_minus_cboe_close": null,
+      "chain_quote_time": null,
+      "chain_fetched_at_et": null,
+      "tier_if_close_raw": "B",
+      "tier_changes": false
+     },
+     {
+      "ticker": "INTC",
+      "S_chain": 122.9498,
+      "close_raw_0925": 123.0,
+      "diff": 0.0004082967194740661,
+      "flag": false,
+      "cboe_close_field": null,
+      "cboe_last_trade_time": null,
+      "close_raw_minus_cboe_close": null,
+      "chain_quote_time": null,
+      "chain_fetched_at_et": null,
+      "tier_if_close_raw": "A",
+      "tier_changes": false
+     },
+     {
+      "ticker": "NBIS",
+      "S_chain": 238.38,
+      "close_raw_0925": 237.330002,
+      "diff": -0.0044047235506333715,
+      "flag": false,
+      "cboe_close_field": null,
+      "cboe_last_trade_time": null,
+      "close_raw_minus_cboe_close": null,
+      "chain_quote_time": null,
+      "chain_fetched_at_et": null,
+      "tier_if_close_raw": "A",
+      "tier_changes": false
+     },
+     {
+      "ticker": "LITE",
+      "S_chain": 942.37,
+      "close_raw_0925": 941.650024,
+      "diff": -0.0007640056453409594,
+      "flag": false,
+      "cboe_close_field": null,
+      "cboe_last_trade_time": null,
+      "close_raw_minus_cboe_close": null,
+      "chain_quote_time": null,
+      "chain_fetched_at_et": null,
+      "tier_if_close_raw": "A",
+      "tier_changes": false
+     },
+     {
+      "ticker": "CBRS",
+      "S_chain": 206.5,
+      "close_raw_0925": 206.75,
+      "diff": 0.001210653753026536,
+      "flag": false,
+      "cboe_close_field": null,
+      "cboe_last_trade_time": null,
+      "close_raw_minus_cboe_close": null,
+      "chain_quote_time": null,
+      "chain_fetched_at_et": null,
+      "tier_if_close_raw": "B",
+      "tier_changes": false
+     }
+    ],
+    "loaders": {
+     "load_prices_shape": [
+      2698,
+      14
+     ],
+     "load_prices_nbis_before_relist_nonnull": 0,
+     "load_prices_nbis_first": "2024-10-21",
+     "sessions_n": 3016,
+     "sessions_first_last": [
+      "2016-01-04",
+      "2027-12-31"
+     ],
+     "early_closes_n": 24,
+     "first_valid": {
+      "BE": "2018-07-25",
+      "TEM": "2024-06-14",
+      "AXTI": "2016-01-04",
+      "FORM": "2016-01-04",
+      "WDC": "2016-01-04",
+      "ENTG": "2016-01-04",
+      "MRVL": "2016-01-04",
+      "MXL": "2016-01-04",
+      "MU": "2016-01-04",
+      "HBM": "2016-01-04",
+      "INTC": "2016-01-04",
+      "NBIS": "2024-10-21",
+      "LITE": "2016-01-04",
+      "CBRS": "2026-05-14"
+     },
+     "next_session_2026-09-26": "2026-09-28",
+     "sessions_between_0925_1120": 40,
+     "load_positions_cols": [
+      "issuer_13f",
+      "shares_13f",
+      "value_13f_usd",
+      "S_asof",
+      "value_asof_usd",
+      "bp_13f_total",
+      "contracts_20pct",
+      "contracts_30pct",
+      "tier_prelim"
+     ],
+     "load_positions_rows": 14,
+     "weekly_beta_INTC": {
+      "beta_raw": 1.9541585133696804,
+      "n_weeks": 104
+     }
+    }
+   },
+   "run_at_utc": "2026-09-28T14:12:12+00:00",
+   "report": {
+    "research/cc14/data/DATA_REPORT_prices.md": "b4cfcff1ede567b0561418cfb88aaecd354bd8d920cb95e56f9673764643368d"
+   }
+  }
+ }
+}

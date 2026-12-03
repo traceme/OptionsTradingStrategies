@@ -1,0 +1,21 @@
+ticker,date,timing,kind,event,confirmed,source,alt_dates
+MU,2026-09-30,AMC,earnings,FY26 Q4 财报（电话会 2:30pm MT）,True,"investors.micron.com PR 2026-08-26 (WebSearch 核实)",
+TSM,2026-10-15,BMO,earnings,3Q26 财报（14:00 台北 = 2:00am ET）；静默期 10-05~10-14,True,"investor.tsmc.com financial-calendar (WebFetch 核实)",
+INTC,2026-10-22,AMC,earnings,Q3 2026 财报,False,"yfinance 估算 = stockanalysis 估算 10-22；intc.com IR 日历 09-27 仍显示无排期",
+GOOGL,2026-10-28,AMC,earnings,Q3 2026 财报,False,"yfinance 估算 = stockanalysis 估算 10-28；abc.xyz 未公告",
+LITE,2026-11-05,AMC,earnings,FY27 Q1 财报,False,"yfinance 估算 11-05；stockanalysis 估算 11-03；IR 未公告",2026-11-03
+NBIS,2026-11-10,BMO,earnings,Q3 2026 财报,False,"yfinance 估算 = stockanalysis 估算 11-10；IR 未公告",
+CBRS,2026-11-10,AMC,earnings,Q3 2026 财报,False,"yfinance 估算 11-10（与 180 天锁定到期日重合，疑为混淆）；investing.com 12-02；stockanalysis 未给；IR 未公告",2026-12-02
+CRWV,2026-11-11,AMC,earnings,Q3 2026 财报,False,"yfinance 估算 11-11；stockanalysis 估算 11-09；第三方 11-16；IR 未公告",2026-11-09;2026-11-16
+NVDA,2026-11-17,AMC,earnings,FY27 Q3 财报,True,"nvidianews.nvidia.com 8/26 公告电话会 11-17（时间未定，历史均 AMC）",
+TSM,2026-10-08,BMO,monthly_revenue,9 月营收（台北盘后 = 美东盘前）,True,"investor.tsmc.com financial-calendar (WebFetch 核实)",
+TSM,2026-11-10,BMO,monthly_revenue,10 月营收,True,"investor.tsmc.com financial-calendar (WebFetch 核实)",
+CBRS,2026-09-30,BMO,unlock,解禁 ~19.4M 股（D&O/员工/非员工持有人）,True,"SEC 424B4 2026-05-14 (acc 0001628280-26-035214) Shares Eligible for Future Sale",
+CBRS,2026-10-14,BMO,unlock,解禁 ~19.4M 股,True,"SEC 424B4 同上",
+CBRS,2026-10-28,BMO,unlock,解禁 ~19.4M 股,True,"SEC 424B4 同上",
+CBRS,2026-11-10,BMO,unlock,全部剩余锁定股解禁：Q3 财报后第 2 个交易日 与 招股书日+180 天(=11-10) 二者较早者,True,"SEC 424B4 同上；180 天 = 2026-11-10 由脚本计算",
+NVDA,2026-10-20,,conference,GTC Berlin 10-20~10-22,True,"nvidia.com/gtc (WebFetch 核实)",
+NVDA,2026-11-30,,conference,GTC Washington DC 11-30~12-03（超出 8 周窗口，列示供参考）,True,"nvidia.com/gtc (WebFetch 核实)",
+MACRO,2026-10-28,,macro,FOMC 10-27~10-28 决议日,True,"federalreserve.gov fomccalendars (WebFetch 核实)",
+MACRO,2026-10-16,,opex,10 月月度期权到期（第三个周五）,True,"日历规则",
+MACRO,2026-11-20,,opex,11 月月度期权到期（第三个周五）,True,"日历规则",

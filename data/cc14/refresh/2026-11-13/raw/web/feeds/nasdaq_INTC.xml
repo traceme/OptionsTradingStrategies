@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>INTC Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic INTC</description>
+  <language>en</language>
+  <item>
+   <title>Stock Indexes Settle Mostly Lower as Chipmakers Slide</title>
+   <link>https://www.nasdaq.com/articles/stock-indexes-settle-mostly-lower-chipmakers-slide</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -0.40% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.10%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.22%.  December E-mini S&amp;P futures (ESZ26 ) fell -0.46%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 23:19:04 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-indexes-settle-mostly-lower-chipmakers-slide?time=1794611944</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>BLSH,MSTR,ANET,HRL,SNDK,STE,ADI,GLXY,CRCL,KHC,ADM,LITE,COIN,CRWV,STX,WDC,AMD,SPY,MU,ORCL,HSY,QQQ,IREN,GIS,ARM,HOOD,MRVL,AMAT,MDLZ,CSCO,NU,TXN,NHI,BMNR,QCOM,SJM,LRCX,DIA,KLAC,MARA,MOD,MKC,INTC,APLD,SOXX,NBIS,RIOT,FND,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Retreat as Chipmakers Sink and Bond Yields Rise</title>
+   <link>https://www.nasdaq.com/articles/stocks-retreat-chipmakers-sink-and-bond-yields-rise</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.93% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.17%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -2.06%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.92%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 23:19:03 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-retreat-chipmakers-sink-and-bond-yields-rise?time=1794611943</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>BLSH,MSTR,ANET,SNDK,STE,GLXY,LITE,COIN,CRWV,STX,WDC,AMD,SPY,MU,ORCL,QQQ,IREN,MCHP,ARM,HOOD,MRVL,AMAT,AVGO,CSCO,NU,TXN,NHI,BMNR,QCOM,LRCX,DIA,KLAC,MARA,MOD,NXPI,INTC,APLD,SOXX,NBIS,RIOT,FND,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Why Intel Stock Slumped Today</title>
+   <link>https://www.nasdaq.com/articles/why-intel-stock-slumped-today-0</link>
+   <description>
+        Key PointsJensen Huang's exit from Nvidia continued to roil the semiconductor industry.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 23:09:51 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/why-intel-stock-slumped-today-0?time=1794611391</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>INTC,INTC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Pressured by Rising Bond Yields</title>
+   <link>https://www.nasdaq.com/articles/stocks-pressured-rising-bond-yields-2</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.22% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.07%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.77%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.24%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 21:52:06 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-pressured-rising-bond-yields-2?time=1794606726</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,BLSH,ANET,CSCO,SNDK,STE,GLXY,NU,LITE,BMNR,CRWV,WDC,AMD,SPY,DIA,KLAC,MARA,NVDA,MOD,NXPI,MU,ORCL,QQQ,IREN,LOW,INTC,APLD,NBIS,RIOT,ARM,HOOD,FND,MRVL,CBRS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Settle Lower on Nvidia Rout and Higher Crude and Bond Yields</title>
+   <link>https://www.nasdaq.com/articles/stocks-settle-lower-nvidia-rout-and-higher-crude-and-bond-yields</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -0.35% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.36%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.30%.  December E-mini S&amp;P futures (ESZ26 ) fell -0.33%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 13 Nov 2026 18:59:12 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-settle-lower-nvidia-rout-and-higher-crude-and-bond-yields?time=1794596352</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,ALK,TTEK,GOOGL,SNDK,GPN,GLXY,LITE,COIN,CRWV,GLW,STX,KDP,AMD,SPY,MU,YETI,ORCL,AAL,LUNR,QQQ,IREN,RCL,ARM,HOOD,MRVL,AMAT,UAL,CTVA,AVGO,ASML,BMNR,NCLH,DIA,KLAC,MARA,SMCI,INGM,LUV,CCL,DAL,INTC,APLD,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>AMD or Intel: 1 Chip Stock Is the Clear Winner</title>
+   <link>https://www.nasdaq.com/articles/amd-or-intel-1-chip-stock-clear-winner</link>
+   <description>
+        Key PointsAMD and Intel are both posting solid financial results, but AMD's have been more impressive.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 18:50:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/amd-or-intel-1-chip-stock-clear-winner?time=1794595800</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>AMD,AMD,INTC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Intel Corporation (INTC) Is a Trending Stock: Facts to Know Before Betting on It</title>
+   <link>https://www.nasdaq.com/articles/intel-corporation-intc-trending-stock-facts-know-betting-it-0</link>
+   <description>
+        Recently, Zacks.com users have been paying close attention to Intel (INTC). This makes it worthwhile to examine what the stock has in store.
+    </description>
+   <pubDate>Fri, 13 Nov 2026 13:00:05 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/intel-corporation-intc-trending-stock-facts-know-betting-it-0?time=1794574805</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>INTC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>What's Going on With Intel Stock? </title>
+   <link>https://www.nasdaq.com/articles/whats-going-intel-stock</link>
+   <description>
+        Should you buy stock in Intel right now?
+Before you buy stock in Intel, consider this:Missed Nvidia in 2009? This Rare Signal Is Flashing Again. In 2009, a "Double Down" signal flashed for a little-known chipmaker called Nvidia. For the first time in years, that same "Total Convi
+    </description>
+   <pubDate>Fri, 13 Nov 2026 12:50:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/whats-going-intel-stock?time=1794574202</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>INTC,INTC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Slip as Nvidia Weakness Weighs on Chipmakers and AI Stocks</title>
+   <link>https://www.nasdaq.com/articles/stocks-slip-nvidia-weakness-weighs-chipmakers-and-ai-stocks</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.29% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.13%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.44%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.20%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Thu, 12 Nov 2026 22:45:10 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-slip-nvidia-weakness-weighs-chipmakers-and-ai-stocks?time=1794523510</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,TTEK,CTVA,AVGO,SNDK,GLXY,LITE,COIN,BMNR,CRWV,GLW,STX,KDP,WDC,AMD,SPY,DIA,MARA,MU,YETI,ORCL,INGM,LUNR,QQQ,IREN,INTC,APLD,NBIS,HOOD,MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stock Indexes Finish Sharply Higher on AI Demand Optimism</title>
+   <link>https://www.nasdaq.com/articles/stock-indexes-finish-sharply-higher-ai-demand-optimism</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed up +1.31% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.49%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +2.28%.  December E-mini S&amp;P futures (ESZ26 ) rose +1.33%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Thu, 12 Nov 2026 18:19:39 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-indexes-finish-sharply-higher-ai-demand-optimism?time=1794507579</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,AMAT,ANET,SNDK,GLXY,LITE,COIN,BMNR,CRWV,GLW,BV,STX,WDC,AMD,LRCX,PHR,SPY,DIA,KLAC,MARA,HGTY,MU,ORCL,QQQ,IREN,INTC,APLD,NBIS,ARM,HOOD,MRVL,MRCY</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Prediction: This Will Be Intel’s Stock Price After 1 Year (Hint: It Implies a Nice Jump)</title>
+   <link>https://www.nasdaq.com/articles/prediction-will-be-intels-stock-price-after-1-year-hint-it-implies-nice-jump</link>
+   <description>
+        Key PointsIntel's guidance for the current quarter is weaker than expected, but it is on track to post a solid jump in earnings.
+    </description>
+   <pubDate>Thu, 12 Nov 2026 17:53:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/prediction-will-be-intels-stock-price-after-1-year-hint-it-implies-nice-jump?time=1794505982</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>INTC,INTC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>AMD is Trading at a Premium at 38.39X P/E: Is the Stock Still a Buy?</title>
+   <link>https://www.nasdaq.com/articles/amd-trading-premium-3839x-p-e-stock-still-buy</link>
+   <description>
+        AMD trades at a steep premium with a 38.39X forward P/E, but surging data center revenues, AI GPU adoption and strong 2027 growth prospects support its valuation.
+    </description>
+   <pubDate>Thu, 12 Nov 2026 16:59:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/amd-trading-premium-3839x-p-e-stock-still-buy?time=1794502740</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AMD,INTC,NVDA,AVGO</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Can Intel's Altera Partnership Drive Growth in Edge and Physical AI?</title>
+   <link>https://www.nasdaq.com/articles/can-intels-altera-partnership-drive-growth-edge-and-physical-ai</link>
+   <description>
+        INTC partners with Altera to advance Edge and Physical AI, combining processors, FPGAs and software to simplify sensor integration and accelerate intelligent systems.
+    </description>
+   <pubDate>Thu, 12 Nov 2026 14:58:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/can-intels-altera-partnership-drive-growth-edge-and-physical-ai?time=1794495480</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>INTC,QCOM,AMD</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Wall Street's Next Blockbuster Stock Split Could Come From This Chip Equipment Giant</title>
+   <link>https://www.nasdaq.com/articles/wall-streets-next-blockbuster-stock-split-could-come-chip-equipment-giant</link>
+   <description>
+        Key PointsASML reported record third-quarter results on Oct. 14, and management said its planned supply for 2027 and 2028 won&amp;rsquo;t fully meet customer demand.
+    </description>
+   <pubDate>Thu, 12 Nov 2026 13:51:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/wall-streets-next-blockbuster-stock-split-could-come-chip-equipment-giant?time=1794491460</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>ASML,ASML,TSM,INTC</nasdaq:tickers>
+  </item>
+  <item>
+   <title>NVIDIA Gears Up for Q3 Earnings: Should Investors Buy the Stock?</title>
+   <link>https://www.nasdaq.com/articles/nvidia-gears-q3-earnings-should-investors-buy-stock</link>
+   <description>
+        NVDA heads into Q3 earnings with expectations of surging revenues and profits, fueled by AI chip demand, but will its growth momentum deliver an earnings beat?
+    </description>
+   <pubDate>Thu, 12 Nov 2026 11:22:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nvidia-gears-q3-earnings-should-investors-buy-stock?time=1794482520</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>NVDA,INTC,AMD,MRVL</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

@@ -1,0 +1,217 @@
+ticker,estimator,label,fair,basis,price_cmp,over,band,note,in_pool
+BE,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,134.9251543,估值口径,280.5,1.078930363,高估,,False
+BE,F1_v2,V2 同业回归隐含价（29 只）,199.9566236,估值口径,280.5,0.4028042428,高估,,True
+BE,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,69.89368503,估值口径,280.5,3.013238104,高估,,True
+BE,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,40.94924826,估值口径,280.5,5.849942598,高估,yfinance beta（5 年月度）,True
+BE,F4_pt_mean,一致预期平均目标价,283.77692,报价口径,280.5,-0.0115475212,合理,,True
+BE,F5_pt_median,一致预期目标价中位数,303,报价口径,280.5,-0.07425742574,合理,,True
+BE,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,,估值口径,,,无,Electrical Equipment & Parts 组内其他成员 0 只 < 5,True
+BE,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,,估值口径,,,无,组太小或 NTM EPS ≤ 0,True
+BE,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,,估值口径,,,无,EBITDA 利润率 12.9% < 15%，倍数不可比,True
+BE,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,74.0095278,估值口径,280.5,2.790052556,高估,杠杆点驱动，不计入,False
+BE,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,44.18712882,估值口径,280.5,5.348002404,高估,,True
+BE,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,,估值口径,,,无,P/E 不可判定,True
+TEM,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,54.75628126,估值口径,70.93,0.2953765005,高估,,False
+TEM,F1_v2,V2 同业回归隐含价（29 只）,70.61999011,估值口径,70.93,0.004389832006,合理,,True
+TEM,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,38.89257241,估值口径,70.93,0.8237415424,高估,,True
+TEM,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,22.46846184,估值口径,70.93,2.156869415,高估,yfinance beta（5 年月度）,True
+TEM,F4_pt_mean,一致预期平均目标价,72.72222,报价口径,70.93,-0.02464473719,合理,,True
+TEM,F5_pt_median,一致预期目标价中位数,75,报价口径,70.93,-0.05426666667,合理,,True
+TEM,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,,估值口径,,,无,Health Information Services 组内其他成员 0 只 < 5,True
+TEM,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,,估值口径,,,无,组太小或 NTM EPS ≤ 0,True
+TEM,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,,估值口径,,,无,TTM EBITDA ≤ 0 或缺,True
+TEM,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,,估值口径,,,无,TTM EBITDA ≤ 0 或缺,False
+TEM,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,,估值口径,,,无,历史不足两年,True
+TEM,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,,估值口径,,,无,P/E 不可判定,True
+AXTI,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,67.4639954,估值口径,68.46,0.01476349857,合理,,False
+AXTI,F1_v2,V2 同业回归隐含价（29 只）,70.1307486,估值口径,68.46,-0.02382333896,合理,,True
+AXTI,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,64.79724221,估值口径,68.46,0.05652644572,合理,,True
+AXTI,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,69.19354303,估值口径,68.46,-0.01060132193,合理,yfinance beta（5 年月度）,True
+AXTI,F4_pt_mean,一致预期平均目标价,91.6,报价口径,68.46,-0.2526200873,低估,,True
+AXTI,F5_pt_median,一致预期目标价中位数,93,报价口径,68.46,-0.2638709677,低估,,True
+AXTI,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,43.21767442,估值口径,68.46,0.5840741299,高估,Semiconductor Equipment & Materials，其他成员 20 只,True
+AXTI,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,53.26826824,估值口径,68.46,0.2851928973,高估,Semiconductor Equipment & Materials,True
+AXTI,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,,估值口径,,,无,EBITDA 利润率 10.7% < 15%，倍数不可比,True
+AXTI,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,28.63030156,估值口径,68.46,1.391172858,高估,杠杆点驱动，不计入,False
+AXTI,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,7.919638974,估值口径,68.46,7.644333438,高估,,True
+AXTI,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,,估值口径,,,无,P/E 不可判定,True
+FORM,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,80.25248435,估值口径,139.67,0.740382259,高估,,False
+FORM,F1_v2,V2 同业回归隐含价（29 只）,130.6618051,估值口径,139.67,0.06894283183,合理,,True
+FORM,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,29.84316355,估值口径,139.67,3.680133852,高估,,True
+FORM,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,43.25964974,估值口径,139.67,2.228643802,高估,yfinance beta（5 年月度）,True
+FORM,F4_pt_mean,一致预期平均目标价,153.88889,报价口径,139.67,-0.09239711847,合理,,True
+FORM,F5_pt_median,一致预期目标价中位数,165,报价口径,139.67,-0.1535151515,低估,,True
+FORM,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,95.97606833,估值口径,139.67,0.4552586121,高估,Semiconductor Equipment & Materials，其他成员 20 只,True
+FORM,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,99.85957622,估值口径,139.67,0.3986640569,高估,Semiconductor Equipment & Materials,True
+FORM,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,58.93169879,估值口径,139.67,1.370031797,高估,,True
+FORM,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,56.37376618,估值口径,139.67,1.477570854,高估,杠杆点驱动，不计入,False
+FORM,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,47.57719151,估值口径,139.67,1.935650373,高估,,True
+FORM,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,62.20016353,估值口径,139.67,1.245492489,高估,,True
+WDC,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,340.4392677,估值口径,397.28,0.1669629144,高估,,False
+WDC,F1_v2,V2 同业回归隐含价（29 只）,473.887695,估值口径,397.28,-0.1616579114,低估,,True
+WDC,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,206.9908404,估值口径,397.28,0.9193119814,高估,,True
+WDC,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,192.4157538,估值口径,397.28,1.064695807,高估,yfinance beta（5 年月度）,True
+WDC,F4_pt_mean,一致预期平均目标价,670.7917,报价口径,397.28,-0.4077446098,低估,,True
+WDC,F5_pt_median,一致预期目标价中位数,650,报价口径,397.28,-0.3888,低估,,True
+WDC,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,,估值口径,,,无,Computer Hardware 组内其他成员 0 只 < 5,True
+WDC,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,,估值口径,,,无,组太小或 NTM EPS ≤ 0,True
+WDC,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,401.4455636,估值口径,397.28,-0.01037640969,合理,,True
+WDC,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,496.1445528,估值口径,397.28,-0.1992656217,低估,杠杆点驱动，不计入,False
+WDC,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,,估值口径,,,无,历史不足两年,True
+WDC,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,,估值口径,,,无,P/E 不可判定,True
+ENTG,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,107.8246059,估值口径,165.79,0.5375896681,高估,,False
+ENTG,F1_v2,V2 同业回归隐含价（29 只）,193.0526517,估值口径,165.79,-0.1412187375,合理,,True
+ENTG,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,22.59656006,估值口径,165.79,6.336957463,高估,,True
+ENTG,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,36.86220283,估值口径,165.79,3.497560842,高估,yfinance beta（5 年月度）,True
+ENTG,F4_pt_mean,一致预期平均目标价,175.58333,报价口径,165.79,-0.05577596689,合理,,True
+ENTG,F5_pt_median,一致预期目标价中位数,174,报价口径,165.79,-0.04718390805,合理,,True
+ENTG,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,146.974254,估值口径,165.79,0.128020694,合理,Semiconductor Equipment & Materials，其他成员 20 只,True
+ENTG,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,131.4960763,估值口径,165.79,0.2607980756,高估,Semiconductor Equipment & Materials,True
+ENTG,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,133.0162633,估值口径,165.79,0.2463889448,高估,,True
+ENTG,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,111.3121805,估值口径,165.79,0.4894147192,高估,杠杆点驱动，不计入,False
+ENTG,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,111.4668823,估值口径,165.79,0.4873476013,高估,,True
+ENTG,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,112.085028,估值口径,165.79,0.4791449221,高估,,True
+MRVL,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,117.9839233,估值口径,275.28,1.333199239,高估,,False
+MRVL,F1_v2,V2 同业回归隐含价（29 只）,154.5460298,估值口径,275.28,0.7812168998,高估,,True
+MRVL,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,81.42181677,估值口径,275.28,2.380912032,高估,,True
+MRVL,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,72.47378213,估值口径,275.28,2.798339095,高估,yfinance beta（5 年月度）,True
+MRVL,F4_pt_mean,一致预期平均目标价,337.9938,报价口径,275.28,-0.1855471905,低估,,True
+MRVL,F5_pt_median,一致预期目标价中位数,350,报价口径,275.28,-0.2134857143,低估,,True
+MRVL,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,169.9558587,估值口径,275.28,0.6197146839,高估,Semiconductors，其他成员 14 只,True
+MRVL,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,121.0208079,估值口径,275.28,1.274650159,高估,Semiconductors,True
+MRVL,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,100.2503541,估值口径,275.28,1.745925464,高估,,True
+MRVL,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,140.8483431,估值口径,275.28,0.9544425871,高估,杠杆点驱动，不计入,False
+MRVL,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,105.862987,估值口径,275.28,1.60034227,高估,,True
+MRVL,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,,估值口径,,,无,P/E 不可判定,True
+MXL,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,51.64558194,估值口径,96.16,0.8619211243,高估,,False
+MXL,F1_v2,V2 同业回归隐含价（29 只）,71.6550794,估值口径,96.16,0.3419844176,高估,,True
+MXL,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,31.63608448,估值口径,96.16,2.03956705,高估,,True
+MXL,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,16.4997445,估值口径,96.16,4.827969032,高估,yfinance beta（5 年月度）,True
+MXL,F4_pt_mean,一致预期平均目标价,94.54545,报价口径,96.16,0.01707697197,合理,,True
+MXL,F5_pt_median,一致预期目标价中位数,100,报价口径,96.16,-0.0384,合理,,True
+MXL,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,83.95783296,估值口径,96.16,0.1453368508,合理,Semiconductors，其他成员 14 只,True
+MXL,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,46.23362349,估值口径,96.16,1.07987159,高估,Semiconductors,True
+MXL,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,,估值口径,,,无,TTM EBITDA ≤ 0 或缺,True
+MXL,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,,估值口径,,,无,TTM EBITDA ≤ 0 或缺,False
+MXL,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,16.77694585,估值口径,96.16,4.731674933,高估,,True
+MXL,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,,估值口径,,,无,P/E 不可判定,True
+MU,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,1315.308195,估值口径,1029,-0.2176738469,低估,,False
+MU,F1_v2,V2 同业回归隐含价（29 只）,1637.611938,估值口径,1029,-0.3716460071,低估,,True
+MU,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,993.0044513,估值口径,1029,0.03624913129,合理,,True
+MU,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,906.4737819,估值口径,1029,0.1351679668,合理,yfinance beta（5 年月度）,True
+MU,F4_pt_mean,一致预期平均目标价,1555.1304,报价口径,1029,-0.3383191532,低估,,True
+MU,F5_pt_median,一致预期目标价中位数,1550,报价口径,1029,-0.3361290323,低估,,True
+MU,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,2423.504985,估值口径,1029,-0.5754083418,低估,Semiconductors，其他成员 14 只,True
+MU,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,3969.977384,估值口径,1029,-0.7408045687,低估,Semiconductors,True
+MU,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,3406.406766,估值口径,1029,-0.6979221594,低估,,True
+MU,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,5538.979136,估值口径,1029,-0.8142256949,低估,杠杆点驱动，不计入,False
+MU,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,528.0706472,估值口径,1029,0.9486029102,高估,,True
+MU,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,1593.65101,估值口径,1029,-0.3543128365,低估,,True
+HBM,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,38.59184176,估值口径,26.12,-0.3231730126,低估,,False
+HBM,F1_v2,V2 同业回归隐含价（29 只）,64.80276652,估值口径,26.12,-0.5969307885,低估,,True
+HBM,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,12.38091701,估值口径,26.12,1.109698335,高估,,True
+HBM,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,9.658662169,估值口径,26.12,1.704308272,高估,yfinance beta（5 年月度）,True
+HBM,F4_pt_mean,一致预期平均目标价,34.95167,报价口径,26.12,-0.2526823468,低估,,True
+HBM,F5_pt_median,一致预期目标价中位数,33.75,报价口径,26.12,-0.2260740741,低估,,True
+HBM,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,,估值口径,,,无,Copper 组内其他成员 0 只 < 5,True
+HBM,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,,估值口径,,,无,组太小或 NTM EPS ≤ 0,True
+HBM,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,95.37149901,估值口径,26.12,-0.7261236295,低估,,True
+HBM,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,93.54868869,估值口径,26.12,-0.7207871071,低估,杠杆点驱动，不计入,False
+HBM,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,10.21219273,估值口径,26.12,1.557726896,高估,,True
+HBM,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,38.25058458,估值口径,26.12,-0.3171346194,低估,,True
+INTC,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,74.22300317,估值口径,104.7,0.4106139005,高估,,False
+INTC,F1_v2,V2 同业回归隐含价（29 只）,115.5845212,估值口径,104.7,-0.0941693668,合理,,True
+INTC,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,32.86148516,估值口径,104.7,2.186100673,高估,,True
+INTC,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,28.69247761,估值口径,104.7,2.649040053,高估,yfinance beta（5 年月度）,True
+INTC,F4_pt_mean,一致预期平均目标价,118.04651,报价口径,104.7,-0.1130614535,合理,,True
+INTC,F5_pt_median,一致预期目标价中位数,115,报价口径,104.7,-0.08956521739,合理,,True
+INTC,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,127.5685171,估值口径,104.7,-0.1792645838,低估,Semiconductors，其他成员 14 只,True
+INTC,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,37.51812287,估值口径,104.7,1.790651344,高估,Semiconductors,True
+INTC,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,60.08636175,估值口径,104.7,0.7424919225,高估,,True
+INTC,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,53.92912606,估值口径,104.7,0.941436987,高估,杠杆点驱动，不计入,False
+INTC,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,28.29121389,估值口径,104.7,2.700795605,高估,,True
+INTC,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,,估值口径,,,无,P/E 不可判定,True
+NBIS,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,806.323818,估值口径,221.07,-0.7258297534,低估,,False
+NBIS,F1_v2,V2 同业回归隐含价（29 只）,328.5430662,估值口径,221.07,-0.3271201778,低估,,True
+NBIS,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,1284.10457,估值口径,221.07,-0.8278411235,低估,,True
+NBIS,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,1773.106374,估值口径,221.07,-0.8753205091,低估,yfinance beta（5 年月度）,True
+NBIS,F4_pt_mean,一致预期平均目标价,283.6,报价口径,221.07,-0.2204866008,低估,,True
+NBIS,F5_pt_median,一致预期目标价中位数,302,报价口径,221.07,-0.2679801325,低估,,True
+NBIS,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,,估值口径,,,无,Internet Content & Information 组内其他成员 1 只 < 5,True
+NBIS,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,,估值口径,,,无,组太小或 NTM EPS ≤ 0,True
+NBIS,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,,估值口径,,,无,EBITDA 利润率 6.1% < 15%，倍数不可比,True
+NBIS,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,152.1700101,估值口径,221.07,0.4527829756,高估,杠杆点驱动，不计入,False
+NBIS,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,,估值口径,,,无,历史不足两年,True
+NBIS,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,,估值口径,,,无,P/E 不可判定,True
+LITE,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,605.6506978,估值口径,1103.355,0.8217679002,高估,,False
+LITE,F1_v2,V2 同业回归隐含价（29 只）,703.8130907,估值口径,1103.355,0.5676818385,高估,,True
+LITE,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,507.4883049,估值口径,1103.355,1.174148624,高估,,True
+LITE,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,638.5489265,估值口径,1103.355,0.7279098817,高估,yfinance beta（5 年月度）,True
+LITE,F4_pt_mean,一致预期平均目标价,1161.9557,报价口径,1103.355,-0.05043281771,合理,,True
+LITE,F5_pt_median,一致预期目标价中位数,1193,报价口径,1103.355,-0.0751424979,合理,,True
+LITE,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,,估值口径,,,无,Communication Equipment 组内其他成员 0 只 < 5,True
+LITE,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,,估值口径,,,无,组太小或 NTM EPS ≤ 0,True
+LITE,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,322.8306027,估值口径,1103.355,2.417752192,高估,,True
+LITE,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,597.723516,估值口径,1103.355,0.8459287119,高估,杠杆点驱动，不计入,False
+LITE,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,134.2765951,估值口径,1103.355,7.217031415,高估,,True
+LITE,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,,估值口径,,,无,P/E 不可判定,True
+CBRS,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,215.4958204,估值口径,164.17,-0.2381754798,低估,,False
+CBRS,F1_v2,V2 同业回归隐含价（29 只）,139.3412676,估值口径,164.17,0.1781864971,高估,,True
+CBRS,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,291.6503733,估值口径,164.17,-0.4370999832,低估,,True
+CBRS,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,291.6503733,估值口径,164.17,-0.4370999832,低估,yfinance 无 beta，沿用原值,True
+CBRS,F4_pt_mean,一致预期平均目标价,291.63635,报价口径,164.17,-0.4370729163,低估,,True
+CBRS,F5_pt_median,一致预期目标价中位数,300,报价口径,164.17,-0.4527666667,低估,,True
+CBRS,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,124.7802856,估值口径,164.17,0.315672578,高估,Semiconductors，其他成员 14 只,True
+CBRS,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,16.78290196,估值口径,164.17,8.781979327,高估,Semiconductors,True
+CBRS,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,,估值口径,,,无,TTM EBITDA ≤ 0 或缺,True
+CBRS,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,,估值口径,,,无,TTM EBITDA ≤ 0 或缺,False
+CBRS,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,,估值口径,,,无,历史不足两年,True
+CBRS,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,,估值口径,,,无,P/E 不可判定,True
+TSM,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,273.1060021,估值口径,399.3685279,0.4623205819,高估,,False
+TSM,F1_v2,V2 同业回归隐含价（29 只）,322.0057463,估值口径,399.3685279,0.2402527983,高估,,True
+TSM,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,224.2062579,估值口径,399.3685279,0.7812550445,高估,,True
+TSM,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,247.524337,估值口径,399.3685279,0.6134515606,高估,yfinance beta（5 年月度）,True
+TSM,F4_pt_mean,一致预期平均目标价,555.0094,报价口径,453.31,-0.1832390587,低估,,True
+TSM,F5_pt_median,一致预期目标价中位数,538.5,报价口径,453.31,-0.1581987001,低估,,True
+TSM,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,423.6172024,估值口径,399.3685279,-0.05724194955,合理,Semiconductors，其他成员 14 只,True
+TSM,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,463.0189611,估值口径,399.3685279,-0.1374683081,合理,Semiconductors,True
+TSM,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,601.0919561,估值口径,399.3685279,-0.3355949555,低估,,True
+TSM,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,703.1282689,估值口径,399.3685279,-0.4320118455,低估,杠杆点驱动，不计入,False
+TSM,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,250.0295528,估值口径,399.3685279,0.5972852947,高估,,True
+TSM,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,308.5721258,估值口径,399.3685279,0.2942469343,高估,,True
+NVDA,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,179.8936118,估值口径,229.28,0.2745310839,高估,,False
+NVDA,F1_v2,V2 同业回归隐含价（29 只）,174.7175328,估值口径,229.28,0.3122895928,高估,,True
+NVDA,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,185.0696907,估值口径,229.28,0.2388846553,高估,,True
+NVDA,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,154.4047016,估值口径,229.28,0.4849288765,高估,yfinance beta（5 年月度）,True
+NVDA,F4_pt_mean,一致预期平均目标价,328.71695,报价口径,229.28,-0.3025002209,低估,,True
+NVDA,F5_pt_median,一致预期目标价中位数,315,报价口径,229.28,-0.2721269841,低估,,True
+NVDA,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,247.8558265,估值口径,229.28,-0.07494609572,合理,Semiconductors，其他成员 14 只,True
+NVDA,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,309.4166483,估值口径,229.28,-0.2589926843,低估,Semiconductors,True
+NVDA,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,290.1991221,估值口径,229.28,-0.2099218,低估,,True
+NVDA,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,450.7370192,估值口径,229.28,-0.4913220121,低估,杠杆点驱动，不计入,False
+NVDA,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,318.0686782,估值口径,229.28,-0.2791493922,低估,,True
+NVDA,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,451.1734509,估值口径,229.28,-0.4918140694,低估,,True
+GOOGL,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,289.3712042,估值口径,351.66,0.2152556818,高估,,False
+GOOGL,F1_v2,V2 同业回归隐含价（29 只）,362.1949412,估值口径,351.66,-0.0290863842,合理,,True
+GOOGL,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,216.5474671,估值口径,351.66,0.6239395673,高估,,True
+GOOGL,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,213.464507,估值口径,351.66,0.6473933066,高估,yfinance beta（5 年月度）,True
+GOOGL,F4_pt_mean,一致预期平均目标价,429.47406,报价口径,351.66,-0.18118454,低估,,True
+GOOGL,F5_pt_median,一致预期目标价中位数,430,报价口径,351.66,-0.1821860465,低估,,True
+GOOGL,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,,估值口径,,,无,Internet Content & Information 组内其他成员 1 只 < 5,True
+GOOGL,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,,估值口径,,,无,组太小或 NTM EPS ≤ 0,True
+GOOGL,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,402.4443496,估值口径,351.66,-0.1261897444,合理,,True
+GOOGL,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,392.1813631,估值口径,351.66,-0.1033230207,合理,杠杆点驱动，不计入,False
+GOOGL,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,225.8475565,估值口径,351.66,0.5570679863,高估,,True
+GOOGL,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,495.1988229,估值口径,351.66,-0.2898609938,低估,,True
+CRWV,F0_orig_mid,原合理价区间中点（V2 隐含与 V3 一致预期 DCF 两点的中点）,359.1912798,估值口径,82.08,-0.7714866573,低估,,False
+CRWV,F1_v2,V2 同业回归隐含价（29 只）,272.790567,估值口径,82.08,-0.6991098303,低估,,True
+CRWV,F2_v3_clip,V3 一致预期 DCF 价（原 WACC，β 截到 2.0）,445.5919926,估值口径,82.08,-0.8157956127,低估,,True
+CRWV,F3_v3_yf,V3 一致预期 DCF 价（WACC 用 yfinance β）,445.5919926,估值口径,82.08,-0.8157956127,低估,yfinance 无 beta，沿用原值,True
+CRWV,F4_pt_mean,一致预期平均目标价,141.47368,报价口径,82.08,-0.4198214113,低估,,True
+CRWV,F5_pt_median,一致预期目标价中位数,147.5,报价口径,82.08,-0.4435254237,低估,,True
+CRWV,F6_grp_evs,同行业组 EV/NTM 营收中位数隐含价,,估值口径,,,无,Software - Infrastructure 组内其他成员 0 只 < 5,True
+CRWV,F7_grp_pe,同行业组 NTM P/E 中位数隐含价,,估值口径,,,无,组太小或 NTM EPS ≤ 0,True
+CRWV,F8_ebitda_reg,EV/EBITDA 回归隐含价（EBITDA 利润率 ≥ 15% 的同业池名字）,241.0713112,估值口径,82.08,-0.6595198342,低估,,True
+CRWV,F8x_ebitda_reg_all,对照：EV/EBITDA 回归隐含价（EBITDA > 0 全部，上一版 F8，不计入汇总）,679.3102529,估值口径,82.08,-0.8791715572,低估,杠杆点驱动，不计入,False
+CRWV,F9_hist_evs,本股 5 年中位数 EV/Sales × TTM 营收,,估值口径,,,无,历史不足两年,True
+CRWV,F10_hist_pe,本股 5 年中位数 P/E × TTM EPS,,估值口径,,,无,P/E 不可判定,True

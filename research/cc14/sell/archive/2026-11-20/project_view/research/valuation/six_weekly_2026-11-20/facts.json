@@ -1,0 +1,629 @@
+{
+  "asof": "2026-11-20",
+  "units": "USD billion; shares billion; TSM per ADS equivalent",
+  "companies": {
+    "INTC": {
+      "quote_price": 51.28,
+      "comparison_price": 51.28,
+      "revenue_ttm_bn": 59.892,
+      "revenue_ntm_bn": 68.38322209,
+      "fy1_revenue_bn": 69.13247061,
+      "forward_eps_vendor": 1.79046,
+      "capital": {
+        "shares_bn": 5.447,
+        "fixed_claims_bn": 66.776,
+        "nonoperating_assets_bn": 66.53028579091279,
+        "convertibles": [],
+        "warrants": [],
+        "note": "全部托管股作为已释放稀释，不再扣同一13.7bn衍生负债；政府控制权权证仅在代工失去控制情景；NCI用账面代理，不代表Arizona伙伴经济索偿已闭环。已确认税收应收款按流动一年、非流动两年回收并按基准要求回报折现，时点是研究假设。权益投资八折、3bn经营现金储备为假设；不另加已合并Mobileye。Classiq待完成，基准不加入交易资产或支出。"
+      },
+      "source_dates": {
+        "asof": "2026-11-20",
+        "bs_end": "2026-09-26",
+        "ttm_end": "2026-09-26",
+        "shares_sec_date": "2026-10-23",
+        "yf_estimates_fetched_at_utc": "2026-11-21T10:46:37+00:00"
+      }
+    },
+    "BE": {
+      "quote_price": 142.39,
+      "comparison_price": 142.39,
+      "revenue_ttm_bn": 3.829939,
+      "revenue_ntm_bn": 6.79877021506849,
+      "fy1_revenue_bn": 7.08594123,
+      "forward_eps_vendor": 5.31428,
+      "capital": {
+        "shares_bn": 0.30497600399999997,
+        "fixed_claims_bn": 0.22279700000000002,
+        "nonoperating_assets_bn": 2.236702,
+        "convertibles": [
+          {
+            "principal_bn": 2.5,
+            "strike": 194.97
+          },
+          {
+            "principal_bn": 0.022771,
+            "strike": 20.84
+          }
+        ],
+        "warrants": [
+          {
+            "shares_bn": 0.004979585,
+            "strike": 15.44
+          }
+        ],
+        "note": "已归属/已发行客户股份包含实际普通股；Oracle客户对价不加作非经营资产。经营租赁保留在经营利润中，不另扣租赁本金。PSU/新增激励与make-whole另外给股数压力。"
+      },
+      "source_dates": {
+        "asof": "2026-11-20",
+        "bs_end": "2026-09-30",
+        "ttm_end": "2026-09-30",
+        "shares_sec_date": "2026-10-19",
+        "yf_estimates_fetched_at_utc": "2026-11-21T10:45:09+00:00"
+      }
+    },
+    "TEM": {
+      "quote_price": 54.04,
+      "comparison_price": 54.04,
+      "revenue_ttm_bn": 1.50935,
+      "revenue_ntm_bn": 1.9441565427397298,
+      "fy1_revenue_bn": 1.9875347,
+      "forward_eps_vendor": -0.03955,
+      "capital": {
+        "shares_bn": 0.19027006600000002,
+        "fixed_claims_bn": 0.261301,
+        "nonoperating_assets_bn": 0.6848415000000001,
+        "convertibles": [
+          {
+            "principal_bn": 0.75,
+            "strike": 84.19,
+            "call_cap": 111.195
+          },
+          {
+            "principal_bn": 0.46,
+            "strike": 69.26,
+            "call_cap": 98.94
+          }
+        ],
+        "warrants": [],
+        "note": "独立经营保留Personalis所持股票的七五折值；交易完成分支必须移除。Google票据按重置本金0.2388bn及利息缓冲，不再另加Google潜在股票；0.1bn运营现金为假设。未来SBC在经济利润中，不再假设逐年额外无偿稀释。"
+      },
+      "source_dates": {
+        "asof": "2026-11-20",
+        "bs_end": "2026-09-30",
+        "ttm_end": "2026-09-30",
+        "shares_sec_date": "2026-10-29",
+        "yf_estimates_fetched_at_utc": "2026-11-21T10:45:18+00:00"
+      }
+    },
+    "MRVL": {
+      "quote_price": 122.28,
+      "comparison_price": 122.28,
+      "revenue_ttm_bn": 9.4503,
+      "revenue_ntm_bn": 18.304379872465802,
+      "fy1_revenue_bn": 19.83630029,
+      "forward_eps_vendor": 7.37109,
+      "capital": {
+        "shares_bn": 0.92566749,
+        "fixed_claims_bn": 5.849461606679999,
+        "nonoperating_assets_bn": 3.4328000000000003,
+        "convertibles": [],
+        "warrants": [
+          {
+            "shares_bn": 0.058970907,
+            "strike": 206.58
+          },
+          {
+            "shares_bn": 0.001045171,
+            "strike": 87.0029
+          },
+          {
+            "shares_bn": 0.004180683,
+            "strike": 87.7706
+          }
+        ],
+        "note": "优先股按协议转换；RSU/PSU按目标，未核行权价的少量员工期权按零价上界计。Celestial用0.7495bn公允价值索偿，不重复加最高现金/股份；0.1bn其他资本索偿缓冲与0.5bn运营现金为假设。大额权证按全部归属的价值相关索偿计，为保守边界。"
+      },
+      "source_dates": {
+        "asof": "2026-11-20",
+        "bs_end": "2026-08-01",
+        "ttm_end": "2026-08-01",
+        "shares_sec_date": "2026-08-21",
+        "yf_estimates_fetched_at_utc": "2026-11-21T10:46:02+00:00"
+      }
+    },
+    "LITE": {
+      "quote_price": 460.54,
+      "comparison_price": 460.54,
+      "revenue_ttm_bn": 3.7428,
+      "revenue_ntm_bn": 8.208843678,
+      "fy1_revenue_bn": 10.52547132,
+      "forward_eps_vendor": 40.13453,
+      "capital": {
+        "shares_bn": 0.09601045200000002,
+        "fixed_claims_bn": 0.35252023035999996,
+        "nonoperating_assets_bn": 1.7295999999999998,
+        "convertibles": [
+          {
+            "principal_bn": 0.0042,
+            "strike": 99.29
+          },
+          {
+            "principal_bn": 0.0211,
+            "strike": 131.03
+          },
+          {
+            "principal_bn": 0.0272,
+            "strike": 69.54
+          },
+          {
+            "principal_bn": 1.265,
+            "strike": 187.77,
+            "call_cap": 268.24
+          }
+        ],
+        "warrants": [],
+        "note": "转债本金和转股只算一次；仅已核2032封顶看涨作内在价值抵销，无时间价值。小额旧债不假设未核保护；未付capex作为现有索偿，与未来新投入分开。少量员工期权按零价上界，0.25bn运营现金为假设。"
+      },
+      "source_dates": {
+        "asof": "2026-11-20",
+        "bs_end": "2026-09-26",
+        "ttm_end": "2026-09-26",
+        "shares_sec_date": "2026-10-28",
+        "yf_estimates_fetched_at_utc": "2026-11-21T10:46:55+00:00"
+      }
+    },
+    "TSM": {
+      "quote_price": 318.71,
+      "comparison_price": 302.788998549308,
+      "revenue_ttm_bn": 149.723617956708,
+      "revenue_ntm_bn": 225.83731924587102,
+      "fy1_revenue_bn": 233.027041191627,
+      "forward_eps_vendor": 23.38529,
+      "capital": {
+        "shares_bn": 5.1865049041999995,
+        "fixed_claims_bn": 33.763026944072664,
+        "nonoperating_assets_bn": 113.6219464070134,
+        "convertibles": [],
+        "warrants": [],
+        "note": "补齐流动有息债；不把所有账上现金当可分配超额现金，留8bn经营储备。租赁按融资口径：扣现有流动及非流动租赁本金；经济资本投入/折旧参数含未来使用权新增投入/折旧，不再额外扣租金或本金偿付。参数不是逐项租约预测，另做资本投入压力；未单独加入战略权益投资，已合并利润不重复加。尚未支付且买方有权收到的普通股股息不是额外企业债务。"
+      },
+      "source_dates": {
+        "asof": "2026-11-20",
+        "bs_end": "2026-09-30",
+        "ttm_end": "2026-09-30",
+        "shares_sec_date": "2025-12-31",
+        "yf_estimates_fetched_at_utc": "2026-11-21T10:47:12+00:00"
+      },
+      "fx_twd_per_usd": 33.026299
+    }
+  },
+  "sources": {
+    "data/cc14/valuation/snapshot.csv": "95bdeca1de2c6e6eafa82593ec0091d6b89dc72131038197da8592ea54f19310",
+    "research/cc14/sell/recheck/method/v3_beta.csv": "04f6a019f95b8e4b7889e553e78a221abd50759c0041cdfcb3d167a7def21617",
+    "research/cc14/sell/recheck/method/run_manifest.json": "ab8d42e186dd68222141a59860be6c19940b03c93b990ecebbb0c4f7b90a0dba",
+    "data/cc14/valuation/raw/sec/snap/2026-11-20/_manifest.json": "78fe15b6bb05569eb859d6e32782c79f3f2e3c10ec5aed2b9c47c0df3e484f3f",
+    "data/cc14/valuation/raw/sec/snap/2026-11-20/INTC_submissions.json": "9a17aa0d3a296cc418353bd2a0ccba7f92d4c2bb8e661d7fc32f2301927941e4",
+    "data/cc14/valuation/raw/sec/snap/2026-11-13/INTC_submissions.json": "d756db2711dece646e16a1dbe262a56158e4ff9f8b0524a823e4bfc541a3a096",
+    "data/cc14/valuation/raw/sec/snap/2026-11-20/INTC_companyfacts.json": "9c568557a91cfbc234c999183d6434f8bbf7b8ebf2f29577f28d761a9becb59d",
+    "data/cc14/valuation/raw/sec/snap/2026-11-13/INTC_companyfacts.json": "9c568557a91cfbc234c999183d6434f8bbf7b8ebf2f29577f28d761a9becb59d",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/INTC_000005086326000197_index-headers.html": "bfa3a232d0a9ac6620d451c5ba206dfe36b9339797dc07a02aeb7e7c2fc2d30d",
+    "data/cc14/valuation/raw/sec/snap/2026-11-20/BE_submissions.json": "f48048ab71d44b3971c49d829ecb9314e88a0ecf01e3e99808fb5e2102429a8f",
+    "data/cc14/valuation/raw/sec/snap/2026-11-13/BE_submissions.json": "b5319319dfbe04d2b5ae8fc807c5cf1b9c54100b17bc781215f883ac2cba1263",
+    "data/cc14/valuation/raw/sec/snap/2026-11-20/BE_companyfacts.json": "7680d329aec9de53ab3ee6c1cf50ee373d586c21d9e719244bc1a6c00ccf6bf9",
+    "data/cc14/valuation/raw/sec/snap/2026-11-13/BE_companyfacts.json": "7680d329aec9de53ab3ee6c1cf50ee373d586c21d9e719244bc1a6c00ccf6bf9",
+    "data/valuation/six_weekly_2026-11-20/BE_0001193125-26-465823/ownership.xml": "ebf649a6f9ceab3168358f84969857bc0a2274c6400ba289f37a73e0343e81f6",
+    "data/valuation/six_weekly_2026-11-20/BE_0001193125-26-465821/ownership.xml": "ac01fff98b58e55158866bd00966409d0f4e13dc32de1cddccec8f27b1516370",
+    "data/valuation/six_weekly_2026-11-20/BE_0001193125-26-465814/ownership.xml": "88eba521d0833e396d7126c725460f3ab386aef86d1aa5c6f67886e694814412",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/BE_000195004726011173_index-headers.html": "74050d58d459a4771e2a5ee6589cf6d1e4dfc5ed3e996415fe2579132909d27e",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/BE_000195004726011172_index-headers.html": "28dd76cd738b5fafcb0d3b2c9d60d239ae36c0a92b62e9e8a8ec659b5f0404d0",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/BE_000195004726011113_index-headers.html": "0e90f04e0c8ea7e9fc4f0668ca6af9ee486a4b3e95d42a7895ce86d85b573a1d",
+    "data/cc14/valuation/raw/sec/snap/2026-11-20/TEM_submissions.json": "67e01c252e1d1c453a5088447c1c84bd120ce8a23d83dac12a6d916468306a5b",
+    "data/cc14/valuation/raw/sec/snap/2026-11-13/TEM_submissions.json": "e5df30db9c1c2905eb48d2c221a8581b2e225f41c116fdd1cc656b0c47664d60",
+    "data/cc14/valuation/raw/sec/snap/2026-11-20/TEM_companyfacts.json": "59e152bb01be3485398a755ff0550476b92fa68383b472b9c592118eb0d6b5e5",
+    "data/cc14/valuation/raw/sec/snap/2026-11-13/TEM_companyfacts.json": "59e152bb01be3485398a755ff0550476b92fa68383b472b9c592118eb0d6b5e5",
+    "data/valuation/six_weekly_2026-11-20/TEM_0002024169-26-000025/form4-11192026_111115.xml": "d798afef99492440d186babcf84667d412d6ff0bde09704589189bd8ade5dc2f",
+    "data/valuation/six_weekly_2026-11-20/TEM_0001114357-26-000046/form4-11192026_111124.xml": "7b4172679d61716854f8db435f8916e0f054963c8b679491c9dddf921ee8c0ce",
+    "data/valuation/six_weekly_2026-11-20/TEM_0002024630-26-000029/form4-11192026_061107.xml": "996b7b8ec695a22f6c73487e9654b50602b2e803b2f564387011be95ef28f08a",
+    "data/valuation/six_weekly_2026-11-20/TEM_0002024250-26-000044/form4-11192026_061105.xml": "f5307c5d47dd46651ce5856853ee01029af496f18351647d4ddb3e6443f31242",
+    "data/valuation/six_weekly_2026-11-20/TEM_0001754464-26-000023/form4-11192026_061102.xml": "ccdf9501c0fa45e0a5c49ce337a50a2d499e264304560eba09ae9bf91d7fc76d",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000196858226001161_index-headers.html": "de068fd16f1a99501f446193c5fe28d18d00a5f07ef2018f1e6491e7af4d5dff",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000119312526466240_d138111d8k.htm": "12e84c520b35e8eb1c3c42848aea1c63b27af148e515ec685f31db652d7db0b5",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000119312526466240_d138111dex101.htm": "81e3dcf7817e2b9f58a4bdbac7b9026d492e76fd4c0d0a541d602e78e40669aa",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000111435726000044_index-headers.html": "9f06407d360533b74713c314145ed9d799cc94ceb906f6d696345a2b2ca04e51",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000202463026000027_index-headers.html": "6cc1c315099da81d09783da202dbf13cde920e58d9f68cf6c32169ecd913587e",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000202425026000042_index-headers.html": "07faa12a62f6c01aa3ed72a7259a5f164ae18ce3957ef07b06b79484335af602",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000175446426000021_index-headers.html": "1e852a744f85149d78cf74c609f7b83fd90e883f7cbec03bd7cf7d958cd44ca5",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000202416926000023_index-headers.html": "d5f301aa141d30feb32d82ff7a428039c7bb9870c82453820d7846c6e0105aa3",
+    "data/cc14/valuation/raw/sec/snap/2026-11-20/MRVL_submissions.json": "0b8f6aed5d423af3cbf7a011fb14649ecd92b51162c667afd9d183ca387ec963",
+    "data/cc14/valuation/raw/sec/snap/2026-11-13/MRVL_submissions.json": "ef9077d3cb0ff110667a825aacc969c56b44323af330c00dc7bde329c86723a6",
+    "data/cc14/valuation/raw/sec/snap/2026-11-20/MRVL_companyfacts.json": "2190d7525c2749e96636b0f95376c5f7d73d9cb47a7452b3a94f70e156ec1169",
+    "data/cc14/valuation/raw/sec/snap/2026-11-13/MRVL_companyfacts.json": "2190d7525c2749e96636b0f95376c5f7d73d9cb47a7452b3a94f70e156ec1169",
+    "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074618/wk-form4_1794960225.xml": "86154b247a2fa4ce1fa7470e76605a479643cdc72d69a94376bb264bfbe031e9",
+    "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074462/wk-form4_1794947404.xml": "0f16b7850eb7ad16f6a62818a5ca77e6156a9906bf18c71ca5604a90206f2144",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/MRVL_000195824426000721_index-headers.html": "790631eab7d69a51dded056baefb3e72969ea00f329c83c58d9b09a9f5468479",
+    "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074228/wk-form4_1794865144.xml": "3f7df608839e9b497839029032c02d02b9fa72d70209234f6704c49178e28a3f",
+    "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074226/wk-form4_1794865102.xml": "7e4e59220137ba043d076b70561350227d9fe2f7efe21c0d9ff71d23c6c21ce4",
+    "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074222/wk-form4_1794865053.xml": "5a3926cb2fec64ad040b8f52b9e91553eed8eb28d9d5416c18a040e9cfdc4320",
+    "data/cc14/valuation/raw/sec/snap/2026-11-20/LITE_submissions.json": "6da1620e76932bf77b9138dc6266ade5c5023349d384a6008da863746b982ce1",
+    "data/cc14/valuation/raw/sec/snap/2026-11-13/LITE_submissions.json": "b0c6c88493ff3a2303d67578ed72d1840dcd65c7e8c3e0dae7733a2c8ae4c0f6",
+    "data/cc14/valuation/raw/sec/snap/2026-11-20/LITE_companyfacts.json": "eba01ff45ebf4ee4c93d52c30d8d467b1d384e4516ac65ddb919dbea2fb350ed",
+    "data/cc14/valuation/raw/sec/snap/2026-11-13/LITE_companyfacts.json": "eba01ff45ebf4ee4c93d52c30d8d467b1d384e4516ac65ddb919dbea2fb350ed",
+    "data/valuation/six_weekly_2026-11-20/LITE_0001489550-26-000017/form4-11212026_121109.xml": "0500501e8e883ccded4635ecb898e8e51c91aec5ef36d23c99b2108903071198",
+    "data/valuation/six_weekly_2026-11-20/LITE_0001607990-26-000002/form4-11212026_121148.xml": "f1c4c260c81508b47c12b72d99835ffbf9d8f9765afab33e4732693ce7ba0f54",
+    "data/valuation/six_weekly_2026-11-20/LITE_0001714910-26-000004/form4-11212026_121147.xml": "d484719448147ca6593b27f50bb6bdc6f65dac99342581929b71e865f1e0a702",
+    "data/valuation/six_weekly_2026-11-20/LITE_0001688179-26-000001/form4-11212026_121146.xml": "701f7adb20af7f85732cc6b8f9cdc043bc771088382ab68467a5233b68471982",
+    "data/valuation/six_weekly_2026-11-20/LITE_0001648231-26-000005/form4-11212026_121133.xml": "e32b213e5e4f51e0c229aaa2f8b98b050b3b6ddc287b0e5dfef99d7672b4e61f",
+    "data/valuation/six_weekly_2026-11-20/LITE_0001232019-26-000006/form4-11212026_121107.xml": "b3fa2bb98952671830fb1007e328727f1b0dabb1507de4a593df4f590421c117",
+    "data/valuation/six_weekly_2026-11-20/LITE_0001866503-26-000007/form4-11212026_121149.xml": "87da8bf38ccbad278d737eb172b4ca8959652e62b403b6e12c8fad0457f63a3c",
+    "data/valuation/six_weekly_2026-11-20/LITE_0001711035-26-000003/form4-11212026_121142.xml": "951ac79081227d9e6d68c3eba8336b811a5c12202c43c012747ace08d0e8aaa4",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011395_index-headers.html": "a0540a678134ad3424c1ba27caac7cb28faabed022e1bd90cfd786e4527964c6",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011361_index-headers.html": "d9e08b97bafef902342a2d0081662123f51f91d62884bc258fabd40957ec8d15",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011294_index-headers.html": "0285c92a25c553a6d771104624000e55ada7a94b61ca4c85adbd990c5db53452",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011281_index-headers.html": "ccd6094ffb24e957e206dd0d0dcc76dafffadbd5b711e31b71fb3a8e433adb97",
+    "data/valuation/six_weekly_2026-11-20/LITE_0001489550-26-000016/form4-11172026_101146.xml": "5ed3789a899e6d7f213b7cb1db85ef13e7eefc7ea031f047d03084352b14ed87",
+    "data/valuation/six_weekly_2026-11-20/LITE_0001570465-26-000008/form4-11172026_101121.xml": "3c13fafb404ef235ff4d35e73612a157789babaf6fb2101c0dc74191ade3db4b",
+    "data/valuation/six_weekly_2026-11-20/LITE_0001573338-26-000022/form4-11172026_101159.xml": "60720b6c1381c709219da81be39ec8b1128291e2b80c6d28774d84657f7bf192",
+    "data/valuation/six_weekly_2026-11-20/LITE_0001561100-26-000010/form4-11172026_101119.xml": "f62c38efec4833e2b2c913705e2becef13832f3706d470c49daae3ce77bd83a2",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011207_index-headers.html": "62de582792149add3085f173c372c0ba2332a83e9de53469b6263d1f363a989f",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011206_index-headers.html": "fc20c62ee736da15873a6260fa708396ab7a0d5d8eb42b2aa7a3504a46c0f3d8",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011124_index-headers.html": "b7db44ab81dac8ad46bc10d4826411e27119ec878e4f13261a432d403aa12d0b",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011108_index-headers.html": "7cd4f366f54acd97b1ba11ee13b93aaf8579c87d368b6e552424b856d1a7c0e8",
+    "data/cc14/valuation/raw/sec/snap/2026-11-20/TSM_submissions.json": "f1f0470bbd95da08c1ca7dcf64ffef9bdcd40ed2efde452f31fb3f5886d38ca1",
+    "data/cc14/valuation/raw/sec/snap/2026-11-13/TSM_submissions.json": "54cf3ecb639d4ead158d7d084ff00a5b88743dab7ef752951a527db4e06879ea",
+    "data/cc14/valuation/raw/sec/snap/2026-11-20/TSM_companyfacts.json": "d3ebb91e3ad78c9482e238c4db36df60b295a3b49ca137774706f4f5e526044a",
+    "data/cc14/valuation/raw/sec/snap/2026-11-13/TSM_companyfacts.json": "d3ebb91e3ad78c9482e238c4db36df60b295a3b49ca137774706f4f5e526044a",
+    "data/valuation/six_weekly_2026-11-20/TSM_0002114032-26-000002/wk-form4_1795172790.xml": "819fd89de0dbfbf10a020f32a413ad4d690dc10f9b07631b5b51bb5f263ede77",
+    "data/cc14/refresh/2026-11-20/raw/sec/filings/TSM_000104617926000803_wk-form4_1794999834.xml": "b83d3795829b282e867e20be21a7e94fff73687e8e13197f648720acb1e58d9f",
+    "research/valuation/six_weekly_2026-11-20/transaction_disclosure_review.json": "2a9cb273b749b14bc918bcff3845522aecf3e99c3442a33116b256ee0aff7b6d",
+    "data/valuation/six_weekly_2026-11-20/PSNL/submissions.json": "85fdf211b4ee0f3c334da15f8a50dff1e051a79a446bd3c23fca06e1776fe194",
+    "data/valuation/six_weekly_2026-11-20/PSNL/manifest.json": "205e91a18d22a2cf64400cbc1999beb93c75622fd2432c1047e1ea87745a0af4",
+    "data/valuation/six_weekly_2026-11-20/PSNL/0001193125-26-463441/d171473d425.htm": "173c6c446bef307b1465b2f0edab3f4534fd09d78e6eac22b000f019badc4638",
+    "data/valuation/six_weekly_2026-11-20/PSNL/0001193125-26-462584/primary_doc.xml": "b2344781f7d6689e509ad3dcf7391885cf197cfad182255417c170c5c684307a",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/INTC_earnings_estimate.csv": "fdca3f4cc9b745ff6c59a2db4028d4a1c48f0bdd47ade44f9c3cd29fa167eed6",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/INTC_revenue_estimate.csv": "1c404a1705167a2bdf144c75eeb3959fac2fb1f21d88f7c1c3b21aa1af5ef6da",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/INTC_eps_trend.csv": "37b96d03c0a6bd14511ed8ccf5dacc0cd1802b95ce3322a2346f81e7a49ed8b5",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/INTC_info.json": "a59be32cfedd001b3ba3913457aa47a82ddc247fba406a7e75ca9869e1a2fbf9",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/BE_earnings_estimate.csv": "a32c92f0797c687b78e2343334209ccb9217c3a273837b8578f607a6786a812f",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/BE_revenue_estimate.csv": "0ffdb3156e95ac802b0c265f76c8ae21d8ea59fa911a5f2c6cdaccff61901915",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/BE_eps_trend.csv": "ae2ceecd454dae73a277ddec1173d940edd7edbe3c4522b2a8577cdf72336ff5",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/BE_info.json": "b58293a12569d02920d33c4c772f129559306836fcad21355a2887f1eb6dea61",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/TEM_earnings_estimate.csv": "5cd51fca74fa6d1831d4a7c8fb3139e9ae119f549c2595de2d4c5876138d5ca6",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/TEM_revenue_estimate.csv": "d9364b29f871bd78b6ef8776f4a15f4808fbb6f6ce34b3392a35b28c83618f4b",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/TEM_eps_trend.csv": "8eec922585fff11dbd0d1324a559ecb551dfe99171f80451f436f5d926646671",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/TEM_info.json": "7cb77c01732a02aa7d117ec249c3a6cbc48c9b21341429f7a5c3de18dfc71abc",
+    "data/cc14/valuation/raw/sec/filings/INTC_0000050863-26-000191_intc-20260926_htm.xml": "0c9ec261a3fbaf1172ce4bea311da48ecd85998966b9382111290e538805243a",
+    "data/cc14/valuation/raw/sec/filings/BE_0001628280-26-066931_be-20260930_htm.xml": "e5f2468b0555cc79f509bd1eaccca0e5da1172cab482af9cff21d232d71a1bc3",
+    "data/cc14/valuation/raw/sec/filings/TEM_0001193125-26-442624_tem-20260930_htm.xml": "95ebaf7d69aae1f46da8b28d5b4476116099f376d1af2f7b3a4c6d25b31978a9",
+    "data/valuation/six_review_2026-11-14/intc_release/q326earningsrelease.htm": "64e9edc51a3743369282f10e1671072200d15f7b29f05cb45051bd870b1762dc",
+    "data/cc14/refresh/2026-11-13/raw/sec/filings/BE_000162828026066890_ex991_q326financialresults.htm": "0960a3d379eb036170f5cd296fe91bad8644352f5e91d85ff1941998f84cc0a9",
+    "data/cc14/refresh/2026-11-13/raw/sec/filings/TEM_000119312526442619_tem-ex99_1.htm": "695e5824ccfb38c630048e3f2a4f989c107c50bce76c1270c75859535cd49d10",
+    "data/cc14/valuation/raw/sec/filings/TEM_0001193125-26-066961_tem-20251231_htm.xml": "0b15ef7da6570f89a3f0cc45e14102c67d555d42ce0eece1af32d85cec478adb",
+    "data/cc14/refresh/2026-11-13/raw/sec/filings/TEM_000119312526426683_d864810ds4a.htm": "8b206bc6f8317c64b9f3e7c3ecc7606cd84ced2d3ca6b747ed719186b27e46f7",
+    "../OptionsTradingStrategies-codex/work/raw/2026-11-07-six-stock-valuation/Personalis-Q3-release.txt": "42f747408db5d335fcdc8e5fd1cdbe816e89898b32e01ed7057e1976f33dbebc",
+    "data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm": "53a5e64fefa10f598f9772fd6f31227875da686e157a238ca6371ef15d665ffd",
+    "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm": "e2bc8660025d3b51a3bc280b4d24f213e886a3cc29eda1efb3d1e6b7f7ebef40",
+    "data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm": "c46582d5bb2028b8317270bd93ab8cb8e4e8a44f5bb2c2c3c971c60572bd4820",
+    "data/cc14/raw/events/sec/filings/MRVL_2026-08-27_000183563226000022_q227_8kx812026ex-991.htm": "50c8ff5a4f7582e8ee7aee0b00a63c3c6ce9b63b1aad0efb24dfe4cff4d34099",
+    "data/cc14/refresh/2026-11-13/raw/sec/filings/MRVL_000119312526430424_d147430d8k.htm": "3414c2eb1abfd1f17641fd0248b17874e88f9417af79946fb3fecef5b9f81383",
+    "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000119312526442758_d163169dex991.htm": "dca35c63a74f4e6e3277d9c28bd9685dba188cd7585ad0d3025be323b93a3403",
+    "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000119312526442758_d163169dex992.htm": "6dd5b6da24c46f8e9d7c3eb0656a8ae4b9c8aeca57da117fd8b76f2082329dc8",
+    "data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000119312526442758_d163169d8k.htm": "49b41c179df2aae8dc16d1102046529d8a82f1970f47c519400e26a76ac875ac",
+    "data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f",
+    "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm": "40cf0c8e6a7ff678142668f00123b5e2ada8102cf94646b8ff0f9d91e09b4286",
+    "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000726_a3q26e_withguidancexfinal.htm": "4594af42de8cdaf72c782e77cdec1250014d3a18dbf48ef10187aed079c2ea9c",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/TW_2330_history.csv": "b82fa6ec72d503cde08fb2652b55412ab95ef31464f0d3ede6b60829190fbf91",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/FX_TWDX_history.csv": "0a9f0faa0708a12158cd6263e53b3f7e64763217bc68997d3a6b68ee8f21b2ba",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/LITE_revenue_estimate.csv": "0f266dfafd7d47cd36fcf15fa53b3ad2aef14a341c3d786b1c23293d58f1ba06",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/LITE_earnings_estimate.csv": "55345adf49db5b134231c7b51c67284536c3be6f800f5cfb01b9ba0c41109f78",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/LITE_info.json": "f989136b60d1221b3f079d69a9b271e2c6d1c31c563f991262ca26cde5d8cc3d",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/MRVL_revenue_estimate.csv": "deb5e6bfc63b76c679a82735c01644803f96e6a243cb2dcb4ba375ef1178c76b",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/MRVL_earnings_estimate.csv": "86fd832fe75780bf8c2abb49ba8b0b47b6b92253445c214a46b16f5f0eb97ca6",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/MRVL_info.json": "3ef56b919fac7c512724c97cd929074f8bf89e791e8cace84f1646ccb18a981b",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/TSM_revenue_estimate.csv": "751e59a46f4f6395203af4d0119ef8380f3ece08576f0c21c5a38049a61453b1",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/TSM_earnings_estimate.csv": "98bf14de8dd59a0232fb3888ea044d07b030d9b6d240e23847e35e1d8defd4ed",
+    "data/cc14/valuation/raw/yf/20261113T233518Z/TSM_info.json": "23e923ae7198813eb0ba2c47d42b9ae543e078e3ba9f96b5e350643d203a3755",
+    "research/valuation/six_review_2026-11-14/evidence_intc_be_tem.json": "77b818a0606c4a17c1d0f1eb0d09514cb0250e5de2841cf8bdf8c44519761ce1",
+    "research/valuation/six_review_2026-11-14/evidence_lite_mrvl_tsm.json": "528273c8c9aae1ef5343cf6a0fdfe0ab8d669113db84c9843f4144406a0cc1b6",
+    "research/valuation/six_weekly_2026-11-20/disclosure_review.json": "eec4f8512fe21d30feaa6d1cb57e156762d13b9be5050cfd82404b7c2e4cc9c5",
+    "research/valuation/six_review_2026-11-14/facts.json": "858b90027f9421c1dbcd2d4cda11b0c37e0b49739df90bb2c4ceaae4b4b5bc58",
+    "research/valuation/six_review_2026-11-14/assumptions.json": "f0f9c492635176083c9888a563aab0f6a9d07b66c8a169a8ae334536e6fe191b",
+    "data/valuation/six_weekly_2026-11-20/manifest.json": "f33edab27efd0befd26d22a0e046a901189c6955c29d29c307d9f4d8defd26a9",
+    "data/valuation/six_weekly_2026-11-20/sources.json": "273e88f7bd32a3585e187a11e7e96a1d5881e526a87699f41b0d69f913376200"
+  },
+  "supplemental": [
+    {
+      "source": "data/cc14/valuation/raw/sec/filings/INTC_0000050863-26-000191_intc-20260926_htm.xml",
+      "tag": "EquityInvestments",
+      "end": "2026-09-26",
+      "dimension": null,
+      "value": 8798000000.0
+    },
+    {
+      "source": "data/cc14/valuation/raw/sec/filings/BE_0001628280-26-066931_be-20260930_htm.xml",
+      "tag": "ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsNonvestedNumber",
+      "end": "2026-09-30",
+      "dimension": "us-gaap:RestrictedStockUnitsRSUMember",
+      "value": 9319315.0
+    },
+    {
+      "source": "data/cc14/valuation/raw/sec/filings/BE_0001628280-26-066931_be-20260930_htm.xml",
+      "tag": "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber",
+      "end": "2026-09-30",
+      "dimension": null,
+      "value": 4979585.0
+    },
+    {
+      "source": "data/cc14/valuation/raw/sec/filings/BE_0001628280-26-066931_be-20260930_htm.xml",
+      "tag": "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice",
+      "end": "2026-09-30",
+      "dimension": null,
+      "value": 15.44
+    },
+    {
+      "source": "data/cc14/valuation/raw/sec/filings/INTC_0000050863-26-000191_intc-20260926_htm.xml",
+      "term": "refundable_tax_receivables",
+      "current_bn": 7.4,
+      "long_bn": 2.5,
+      "assumed_receipt_years": [
+        1,
+        2
+      ],
+      "discount": 0.1343535866,
+      "pv_bn": 8.486885790912785,
+      "remaining_receipt_years": [
+        0.9808350444900753,
+        1.9808350444900753
+      ]
+    },
+    {
+      "source": "data/cc14/valuation/raw/sec/filings/TEM_0001193125-26-066961_tem-20251231_htm.xml",
+      "term": "TEM_federal_tax_effected_NOL",
+      "tax_effected_bn": 0.3328,
+      "mechanical_tax_rate": 0.21,
+      "mechanical_loss_bn": 1.5847619047619048,
+      "warning": "仅税盾机械上界压力，不是经税务核准的可用额"
+    },
+    {
+      "source": "data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm",
+      "term": "total lease carrying amount",
+      "value_twd_m": 38162.573,
+      "value_usd_bn": 1.1555207260734843
+    }
+  ],
+  "personalis_forecasts": {
+    "personalis_management": {
+      "years": [
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039
+      ],
+      "rows": {
+        "Revenue (2)": {
+          "2026": 90.0,
+          "2027": 143.0,
+          "2028": 272.0,
+          "2029": 457.0,
+          "2030": 758.0,
+          "2031": 1150.0,
+          "2032": 1575.0,
+          "2033": 1940.0,
+          "2034": 2240.0,
+          "2035": 2539.0,
+          "2036": 2825.0,
+          "2037": 3084.0,
+          "2038": 3302.0,
+          "2039": 3467.0
+        },
+        "EBIT (3)": {
+          "2026": -126.0,
+          "2027": -119.0,
+          "2028": -85.0,
+          "2029": -35.0,
+          "2030": 46.0,
+          "2031": 160.0,
+          "2032": 310.0,
+          "2033": 441.0,
+          "2034": 594.0,
+          "2035": 673.0,
+          "2036": 749.0,
+          "2037": 818.0,
+          "2038": 876.0,
+          "2039": 919.0
+        },
+        "(Plus): D&A": {
+          "2026": 10.0,
+          "2027": 13.0,
+          "2028": 16.0,
+          "2029": 19.0,
+          "2030": 21.0,
+          "2031": 27.0,
+          "2032": 32.0,
+          "2033": 38.0,
+          "2034": 45.0,
+          "2035": 50.0,
+          "2036": 53.0,
+          "2037": 57.0,
+          "2038": 60.0,
+          "2039": 60.0
+        },
+        "(Plus): SBC": {
+          "2026": 10.0,
+          "2027": 11.0,
+          "2028": 25.0,
+          "2029": 33.0,
+          "2030": 38.0,
+          "2031": 46.0,
+          "2032": 51.0,
+          "2033": 51.0,
+          "2034": 56.0,
+          "2035": 64.0,
+          "2036": 74.0,
+          "2037": 82.0,
+          "2038": 89.0,
+          "2039": 96.0
+        },
+        "NOPAT (5)": {
+          "2026": -126.0,
+          "2027": -119.0,
+          "2028": -85.0,
+          "2029": -35.0,
+          "2030": 33.0,
+          "2031": 115.0,
+          "2032": 223.0,
+          "2033": 318.0,
+          "2034": 428.0,
+          "2035": 485.0,
+          "2036": 539.0,
+          "2037": 589.0,
+          "2038": 631.0,
+          "2039": 662.0
+        },
+        "Unlevered Free Cash Flow (6)": {
+          "2026": -125.0,
+          "2027": -124.0,
+          "2028": -66.0,
+          "2029": -31.0,
+          "2030": 6.0,
+          "2031": 103.0,
+          "2032": 216.0,
+          "2033": 311.0,
+          "2034": 415.0,
+          "2035": 477.0,
+          "2036": 541.0,
+          "2037": 604.0,
+          "2038": 661.0,
+          "2039": 708.0
+        }
+      },
+      "undiscounted_negative_fcf_2027_forward": -221.0,
+      "first_positive_fcf_year": 2030
+    },
+    "tempus_management_for_personalis": {
+      "years": [
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040
+      ],
+      "rows": {
+        "Revenue": {
+          "2026": 79.0,
+          "2027": 115.0,
+          "2028": 172.0,
+          "2029": 242.0,
+          "2030": 333.0,
+          "2031": 457.0,
+          "2032": 623.0,
+          "2033": 843.0,
+          "2034": 1127.0,
+          "2035": 1484.0,
+          "2036": 1915.0,
+          "2037": 2413.0,
+          "2038": 2963.0,
+          "2039": 3539.0,
+          "2040": 4109.0
+        },
+        "Adj. EBITDA (1)": {
+          "2026": -95.0,
+          "2027": -86.0,
+          "2028": -73.0,
+          "2029": -28.0,
+          "2030": 0.0,
+          "2031": 25.0,
+          "2032": 68.0,
+          "2033": 137.0,
+          "2034": 243.0,
+          "2035": 400.0,
+          "2036": 561.0,
+          "2037": 764.0,
+          "2038": 1008.0,
+          "2039": 1287.0,
+          "2040": 1591.0
+        },
+        "Unlevered Free Cash Flow (2)": {
+          "2026": -112.0,
+          "2027": -113.0,
+          "2028": -110.0,
+          "2029": -73.0,
+          "2030": -56.0,
+          "2031": -51.0,
+          "2032": -34.0,
+          "2033": -7.0,
+          "2034": 43.0,
+          "2035": 128.0,
+          "2036": 210.0,
+          "2037": 324.0,
+          "2038": 471.0,
+          "2039": 653.0,
+          "2040": 864.0
+        }
+      },
+      "undiscounted_negative_fcf_2027_forward": -444.0,
+      "first_positive_fcf_year": 2034
+    }
+  },
+  "personalis_merger": {
+    "status": "Pending; shareholder meeting 2026-11-30, not yet closed at review cutoff.",
+    "exchange_ratio_formula": "0.3356 if closing contractual VWAP <= 48.42; otherwise 16.25 / VWAP.",
+    "exchange_ratio_max": 0.3356,
+    "exchange_ratio_min": null,
+    "ratio_min_caveat": "No fixed positive minimum ratio above floor; do not invent a two-sided collar.",
+    "cash_election_max_fraction": 0.5,
+    "cash_election_deadline": "Prior to third business day before closing; subject to tax-treatment limitation.",
+    "anticipated_max_new_TEM_shares_including_awards": 38874419,
+    "registration_cap_verified": false,
+    "illustrative_common_shares_excluding_cancelled_shares": 93836923,
+    "illustrative_common_only_max_new_TEM_shares": 31491671,
+    "target_cash_and_short_investments_2026_09_30_m": 190.602,
+    "source_evidence": [
+      "TEM_merger_terms",
+      "TEM_merger_vwap",
+      "TEM_merger_max_shares",
+      "TEM_merger_illustrative_base",
+      "PSNL_cash_and_short_investments"
+    ],
+    "ownership_warning": "Cancel TEM-owned Personalis shares; do not add their listed stake value after consolidating all Personalis cash flows/assets. Awards are additional to common-share illustration.",
+    "spot_price_used": false
+  },
+  "baseline_asof": "2026-11-13",
+  "weekly_operating_disclosures": [
+    {
+      "ticker": "TEM",
+      "accession": "0001193125-26-466240",
+      "total_commitment_usd_m": 200.0,
+      "annual_target_usd_m": 40.0,
+      "annual_floor_usd_m": 32.0,
+      "term": "2027-2031, shortfall rollover to 2032",
+      "exception_excerpt": "shortfall will be waived (or reduced proportionately)",
+      "limitation": "若干豁免/减额条件为[***]保密条款，非无条件保底现金流；本期不改经营路径。"
+    }
+  ],
+  "capital_measurement_dates": {
+    "MRVL": "2026-10-30",
+    "LITE": "2026-10-29"
+  },
+  "target_transaction_status_review": "11月16日425为11月30日特别股东会催票通知；13G/A为持有人季度持仓报告。未见本周交割或条款修订文件，仍保留待股东批准/待交割状态。"
+}

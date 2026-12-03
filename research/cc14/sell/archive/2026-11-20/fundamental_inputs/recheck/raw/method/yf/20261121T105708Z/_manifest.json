@@ -1,0 +1,579 @@
+{
+ "schema": "cc14-sell-recheck-method-yf/1",
+ "source": "Yahoo Finance 非官方接口，经 yfinance 库",
+ "yfinance_version": "1.2.0",
+ "http_client_note": "yfinance 库默认会话：yfinance 1.x 用 curl_cffi 以 Chrome 浏览器指纹（impersonate='chrome'）访问 Yahoo 非官方接口，本项目没有另设 User-Agent，与 src/cc14/data/fetch_prices.py、src/cc14/sell/refresh.py 的既有用法相同；是否符合数据源规定待法务确认",
+ "purpose": "ENTG、FORM 的同行业组（半导体设备与材料）同业；候选名单事先列出，纳入条件见 GROUP_RULE",
+ "candidates": [
+  "TER",
+  "ONTO",
+  "NVMI",
+  "CAMT",
+  "MKSI",
+  "AEIS",
+  "UCTT",
+  "ICHR",
+  "ACMR",
+  "COHU",
+  "PLAB",
+  "KLIC",
+  "VECO",
+  "AEHR",
+  "ACLS",
+  "AMKR",
+  "ASML",
+  "AMBA"
+ ],
+ "group_rule": {
+  "industry_field": "industry",
+  "currency": "USD",
+  "min_mktcap": 1000000000.0,
+  "min_group_n": 5
+ },
+ "started_at_utc": "2026-11-21T10:57:08+00:00",
+ "files": {
+  "TER_info": {
+   "file": "TER_info.json",
+   "fetched_at_utc": "2026-11-21T10:57:11+00:00",
+   "bytes": 9915,
+   "sha256": "631b443b69f24475f261106481650d972ea601575a421746053243601a61cc08"
+  },
+  "TER_revenue_estimate": {
+   "file": "TER_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:12+00:00",
+   "bytes": 292,
+   "sha256": "8f0cb7ba397381987dcf60c9a5c190220ec8dd2c2fd296e4b63ac7cd29c6ad35"
+  },
+  "TER_earnings_estimate": {
+   "file": "TER_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:12+00:00",
+   "bytes": 207,
+   "sha256": "7202da442acfb7bf6f9a7e913bcfaca32c20cd3285953e6be6f7cef325756329"
+  },
+  "TER_analyst_price_targets": {
+   "file": "TER_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:57:13+00:00",
+   "bytes": 90,
+   "sha256": "2d122850391db2b05642c79c0adfd7cde1a8f824e2ca9f92f264a2c9720a5ac1"
+  },
+  "TER_history": {
+   "file": "TER_history.csv",
+   "fetched_at_utc": "2026-11-21T10:57:13+00:00",
+   "bytes": 985,
+   "sha256": "7014c54473d16bfbb239c645ce9e6e15abc1384ced48fb905fff3c0e2f9c994d"
+  },
+  "ONTO_info": {
+   "file": "ONTO_info.json",
+   "fetched_at_utc": "2026-11-21T10:57:14+00:00",
+   "bytes": 9084,
+   "sha256": "f2c8e33aee2bf9a490f5f1ee638442091f4b8e5e409f7b663004f429d5f5ce17"
+  },
+  "ONTO_revenue_estimate": {
+   "file": "ONTO_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:15+00:00",
+   "bytes": 288,
+   "sha256": "4e63b7aa98602238e70669bf86c00de2fd58f19a1bc7fe3ae6bc0f7a86359ea2"
+  },
+  "ONTO_earnings_estimate": {
+   "file": "ONTO_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:15+00:00",
+   "bytes": 207,
+   "sha256": "5ddabb35def6bb3cc1967bcffeb3079ce410878135f847c279ff7306ff66d371"
+  },
+  "ONTO_analyst_price_targets": {
+   "file": "ONTO_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:57:16+00:00",
+   "bytes": 87,
+   "sha256": "d04ae79583253c9d5d0d1160c4030c4fdb35b7d50e41ba0c2d150249ebd34bf0"
+  },
+  "ONTO_history": {
+   "file": "ONTO_history.csv",
+   "fetched_at_utc": "2026-11-21T10:57:17+00:00",
+   "bytes": 983,
+   "sha256": "cfaf3dff622399a730d85d786cbfb896e79814a905a6659ae2c0cc6c47c35aaa"
+  },
+  "NVMI_info": {
+   "file": "NVMI_info.json",
+   "fetched_at_utc": "2026-11-21T10:57:18+00:00",
+   "bytes": 8252,
+   "sha256": "f66727a7b6bf335edd750e66b17644dfbc7e649d48821c491227949d2064ff1b"
+  },
+  "NVMI_revenue_estimate": {
+   "file": "NVMI_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:19+00:00",
+   "bytes": 276,
+   "sha256": "bdb7093f152348375efb2d3dbb7eba781b387510b53f34d3824860a3c9543336"
+  },
+  "NVMI_earnings_estimate": {
+   "file": "NVMI_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:19+00:00",
+   "bytes": 211,
+   "sha256": "1d39b1a8789d490685a18cb17f108efea028bfdc5ac7d044d61a4cf796274df3"
+  },
+  "NVMI_analyst_price_targets": {
+   "file": "NVMI_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:57:19+00:00",
+   "bytes": 89,
+   "sha256": "80b7b540d8a31da5b5fdfd858ce0a31d4aade57b99c11a12290ac8913c314685"
+  },
+  "NVMI_history": {
+   "file": "NVMI_history.csv",
+   "fetched_at_utc": "2026-11-21T10:57:20+00:00",
+   "bytes": 975,
+   "sha256": "0f774ecca620bf81b1a5cb7c697d328ed6922de2e3a5d9a26fede6e81e25d6d5"
+  },
+  "CAMT_info": {
+   "file": "CAMT_info.json",
+   "fetched_at_utc": "2026-11-21T10:57:21+00:00",
+   "bytes": 8822,
+   "sha256": "b9b37df85bde58ba44c9b4c715beac2660a8f0d9c1c8a4a3344ad4def194d48b"
+  },
+  "CAMT_revenue_estimate": {
+   "file": "CAMT_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:22+00:00",
+   "bytes": 273,
+   "sha256": "cea90e9488aa67e636b68a1bbff0ae383c0e6c8ad0797243bd557ee60d97b164"
+  },
+  "CAMT_earnings_estimate": {
+   "file": "CAMT_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:22+00:00",
+   "bytes": 204,
+   "sha256": "e0fd2bda6d1f15c3d2f989fe726b7a6283fc1f833c74c86470627f1f2c7168e3"
+  },
+  "CAMT_analyst_price_targets": {
+   "file": "CAMT_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:57:23+00:00",
+   "bytes": 89,
+   "sha256": "a44805c9f172b4d8237a13cb4a853de65c2a944a4714fc015d36e1cca98cbca6"
+  },
+  "CAMT_history": {
+   "file": "CAMT_history.csv",
+   "fetched_at_utc": "2026-11-21T10:57:23+00:00",
+   "bytes": 952,
+   "sha256": "cb798a925b83ce4c54f777c1fda8c97c35986c29ed4ab3d1abd1b1c92983f80c"
+  },
+  "MKSI_info": {
+   "file": "MKSI_info.json",
+   "fetched_at_utc": "2026-11-21T10:57:25+00:00",
+   "bytes": 9580,
+   "sha256": "6f0d16008eba29992bb34a166aa49e1812e31459bc819043a98c41d84b0411f9"
+  },
+  "MKSI_revenue_estimate": {
+   "file": "MKSI_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:25+00:00",
+   "bytes": 297,
+   "sha256": "c6bfa7c55a8de4896ce0cd196caa32c71d784e8a8ab525da7dab62f60f377e4c"
+  },
+  "MKSI_earnings_estimate": {
+   "file": "MKSI_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:26+00:00",
+   "bytes": 214,
+   "sha256": "4691da19d91254711551277179270547b21274d4713d082f42da3f0ab4a7025c"
+  },
+  "MKSI_analyst_price_targets": {
+   "file": "MKSI_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:57:26+00:00",
+   "bytes": 90,
+   "sha256": "5bfcdf69246eca55ff3f80adb7668d9fdb6dce01404071bbb567cec71887c2d2"
+  },
+  "MKSI_history": {
+   "file": "MKSI_history.csv",
+   "fetched_at_utc": "2026-11-21T10:57:27+00:00",
+   "bytes": 985,
+   "sha256": "9c64c1cf66daf51c3d8e9bba2103bcd610513ffc94d693de9db2555343024cc3"
+  },
+  "AEIS_info": {
+   "file": "AEIS_info.json",
+   "fetched_at_utc": "2026-11-21T10:57:28+00:00",
+   "bytes": 9325,
+   "sha256": "34d4c5455a76796d43334818dddb3dcf00690ce4d6988b4bf7b845abb5a3e752"
+  },
+  "AEIS_revenue_estimate": {
+   "file": "AEIS_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:29+00:00",
+   "bytes": 289,
+   "sha256": "bf3d2d7e92e4e0443014b9dd4297aa928d6193a6ab90364d1cda690203da6700"
+  },
+  "AEIS_earnings_estimate": {
+   "file": "AEIS_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:29+00:00",
+   "bytes": 209,
+   "sha256": "5ed5b1a0b27b07286d4a744299937659ba415416843c65855522c1668a1d292c"
+  },
+  "AEIS_analyst_price_targets": {
+   "file": "AEIS_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:57:30+00:00",
+   "bytes": 91,
+   "sha256": "25fdd8bcc50d3391bac13c2448096cadf24a6e1d62e296cbecdf0148641ea79f"
+  },
+  "AEIS_history": {
+   "file": "AEIS_history.csv",
+   "fetched_at_utc": "2026-11-21T10:57:30+00:00",
+   "bytes": 975,
+   "sha256": "47a6234f52339a7d22ba334fc9c7a77280fd71251e810c7ee2260a43286cbb96"
+  },
+  "UCTT_info": {
+   "file": "UCTT_info.json",
+   "fetched_at_utc": "2026-11-21T10:57:32+00:00",
+   "bytes": 8249,
+   "sha256": "988e908a7425af9e48f46104874216c4023dd382198779485e485201a3ffc210"
+  },
+  "UCTT_revenue_estimate": {
+   "file": "UCTT_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:32+00:00",
+   "bytes": 279,
+   "sha256": "274645bec4c23aa811d81f90300847ae6f4b27227a75ac4cede656939f861b68"
+  },
+  "UCTT_earnings_estimate": {
+   "file": "UCTT_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:33+00:00",
+   "bytes": 213,
+   "sha256": "1064cf26169a24529a0de48c1f4ddbd3ccf06a1e7f3692213a70a1746a969aa1"
+  },
+  "UCTT_analyst_price_targets": {
+   "file": "UCTT_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:57:33+00:00",
+   "bytes": 84,
+   "sha256": "62588e417cf96a3ad8dd040debf2478e12aae2366b88c42b6a369b8e54e75429"
+  },
+  "UCTT_history": {
+   "file": "UCTT_history.csv",
+   "fetched_at_utc": "2026-11-21T10:57:34+00:00",
+   "bytes": 927,
+   "sha256": "72e6a27040fdfb1c00dd59c93d64ab0acb66ce7b9326afc9d4491583715700cf"
+  },
+  "ICHR_info": {
+   "file": "ICHR_info.json",
+   "fetched_at_utc": "2026-11-21T10:57:35+00:00",
+   "bytes": 7381,
+   "sha256": "509e7ab2457f175e9de93eb6ed3ae04a660ddcb22ad7782d59b48fcdb177308b"
+  },
+  "ICHR_revenue_estimate": {
+   "file": "ICHR_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:36+00:00",
+   "bytes": 279,
+   "sha256": "036cf2fb9bb651b721214d3d6e9f4e2a3a2300d1e2a5408c511c16daae344a0e"
+  },
+  "ICHR_earnings_estimate": {
+   "file": "ICHR_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:36+00:00",
+   "bytes": 205,
+   "sha256": "a4771c30c5c128ac2d5790fe3c612a544a9cc3d84215b1ee70feba95728092ea"
+  },
+  "ICHR_analyst_price_targets": {
+   "file": "ICHR_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:57:37+00:00",
+   "bytes": 84,
+   "sha256": "f1b594752282dd36b3b3744e81f704a4f0682504ff7bab9f3ecc3412d7a04cd9"
+  },
+  "ICHR_history": {
+   "file": "ICHR_history.csv",
+   "fetched_at_utc": "2026-11-21T10:57:37+00:00",
+   "bytes": 928,
+   "sha256": "641f9a3ea234797f7c38e28b5b2714a0e8fbbccbad58df7132b1d50d63f068bb"
+  },
+  "ACMR_info": {
+   "file": "ACMR_info.json",
+   "fetched_at_utc": "2026-11-21T10:57:39+00:00",
+   "bytes": 9301,
+   "sha256": "d8e25e296f959ccf115fba60edb68b3106c3beb1d1e470bf764523ae1740ec2f"
+  },
+  "ACMR_revenue_estimate": {
+   "file": "ACMR_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:39+00:00",
+   "bytes": 280,
+   "sha256": "9823d0111e074c09ebda54b7bee9c596a252cf82a42e1421a741492a5b06fd5b"
+  },
+  "ACMR_earnings_estimate": {
+   "file": "ACMR_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:40+00:00",
+   "bytes": 187,
+   "sha256": "9ae2c4089eb1a658965d2135274a54d953f1142d25e405cd0185bcda0be63333"
+  },
+  "ACMR_analyst_price_targets": {
+   "file": "ACMR_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:57:40+00:00",
+   "bytes": 88,
+   "sha256": "78b344db3eae823bf938e99a5d3daaf5b05bf808a196cb20190ca64dabc4b879"
+  },
+  "ACMR_history": {
+   "file": "ACMR_history.csv",
+   "fetched_at_utc": "2026-11-21T10:57:41+00:00",
+   "bytes": 931,
+   "sha256": "df83693db5fb7e1fa896662020e85411d66572d51d932cbe2b26fa0421a241bb"
+  },
+  "COHU_info": {
+   "file": "COHU_info.json",
+   "fetched_at_utc": "2026-11-21T10:57:42+00:00",
+   "bytes": 8605,
+   "sha256": "cf24a1edbd7784104c88283e92498804e0394a448868ebd29e49b3f64088c06b"
+  },
+  "COHU_revenue_estimate": {
+   "file": "COHU_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:43+00:00",
+   "bytes": 273,
+   "sha256": "1d12e923fbd7391ddf8dba4dfc73ed98a7393fc58d2ede69a0395f1b30b04938"
+  },
+  "COHU_earnings_estimate": {
+   "file": "COHU_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:43+00:00",
+   "bytes": 203,
+   "sha256": "498cf44a75b6373f084930ad22e12a96b4e2f00d9ed9a2aa3635d3dbd5cda8c9"
+  },
+  "COHU_analyst_price_targets": {
+   "file": "COHU_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:57:44+00:00",
+   "bytes": 82,
+   "sha256": "a59ed69646223319550847d1c2768d344028ed6e8aba8ff865c4b2fcadb758de"
+  },
+  "COHU_history": {
+   "file": "COHU_history.csv",
+   "fetched_at_utc": "2026-11-21T10:57:44+00:00",
+   "bytes": 932,
+   "sha256": "9b219e682a2e94dad6198cba715f44c642d668902df3f00b47ed3ab8118f2c45"
+  },
+  "PLAB_info": {
+   "file": "PLAB_info.json",
+   "fetched_at_utc": "2026-11-21T10:57:46+00:00",
+   "bytes": 8362,
+   "sha256": "01c3f29c33bd046ff9656ce7ff2436938fad8fc0cd46aa4e07299ee14ac4cb8e"
+  },
+  "PLAB_revenue_estimate": {
+   "file": "PLAB_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:46+00:00",
+   "bytes": 273,
+   "sha256": "1d5d2c925724c837e4da27429e9a654835b457ab8e2075e8dc251b82aff30862"
+  },
+  "PLAB_earnings_estimate": {
+   "file": "PLAB_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:47+00:00",
+   "bytes": 189,
+   "sha256": "ffeb551440b164dbea966f87179250fb1361d3d04f94c685607efae751627f7e"
+  },
+  "PLAB_analyst_price_targets": {
+   "file": "PLAB_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:57:47+00:00",
+   "bytes": 86,
+   "sha256": "245abb3dda15450c1618a99c42b7ba5d1e28819b2412e7de01e43161ebd51c86"
+  },
+  "PLAB_history": {
+   "file": "PLAB_history.csv",
+   "fetched_at_utc": "2026-11-21T10:57:48+00:00",
+   "bytes": 925,
+   "sha256": "ce0cd73e0aaa36622837a23bd1b71905bbc00aa8a847f141e52b57e5e2bfc3b8"
+  },
+  "KLIC_info": {
+   "file": "KLIC_info.json",
+   "fetched_at_utc": "2026-11-21T10:57:49+00:00",
+   "bytes": 8988,
+   "sha256": "05c5b8f36c14faef46d4080396ca8aee25dc93d638fb219dcd379681542a7f07"
+  },
+  "KLIC_revenue_estimate": {
+   "file": "KLIC_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:50+00:00",
+   "bytes": 276,
+   "sha256": "5915843d78b4bc95339c14e474b4c5212745dd382a056f3e33457f93b60e5375"
+  },
+  "KLIC_earnings_estimate": {
+   "file": "KLIC_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:50+00:00",
+   "bytes": 187,
+   "sha256": "9b43ae6b42f967b43ae9a7264fdf7f7cd9cbdec3d6dcf7a2ef008acc32bfcc12"
+  },
+  "KLIC_analyst_price_targets": {
+   "file": "KLIC_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:57:51+00:00",
+   "bytes": 82,
+   "sha256": "ce424a9edfc88d374ce6b2feb241913df970b6f5c57777a408429ded7cec21c7"
+  },
+  "KLIC_history": {
+   "file": "KLIC_history.csv",
+   "fetched_at_utc": "2026-11-21T10:57:51+00:00",
+   "bytes": 928,
+   "sha256": "63e55e6da220998d7a56a0076df73e6036ae37087883ec171df16c41ffaafcf4"
+  },
+  "VECO_info": {
+   "file": "VECO_info.json",
+   "fetched_at_utc": "2026-11-21T10:57:52+00:00",
+   "bytes": 8775,
+   "sha256": "80663f0f907c748a2f6cbc7d7149559996aa96e8440deac6b5072f2723bdbad3"
+  },
+  "VECO_revenue_estimate": {
+   "file": "VECO_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:53+00:00",
+   "bytes": 283,
+   "sha256": "26c65284472966e84f6fd0f15c751897a99d02fdfa53212f8ed07dadb4e67ec5"
+  },
+  "VECO_earnings_estimate": {
+   "file": "VECO_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:53+00:00",
+   "bytes": 204,
+   "sha256": "01255fdd37803cb9a9090267d13b1ffccefa78fd0b635a27b457649a17c8cafd"
+  },
+  "VECO_analyst_price_targets": {
+   "file": "VECO_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:57:54+00:00",
+   "bytes": 86,
+   "sha256": "30647f6e8022927b87af07d1946779380d1c861a95085b374ad231b7c3f59ac7"
+  },
+  "VECO_history": {
+   "file": "VECO_history.csv",
+   "fetched_at_utc": "2026-11-21T10:57:55+00:00",
+   "bytes": 928,
+   "sha256": "85b86697f3808de908436bfcfbe9a9a293d030a07ffb45791ccfa8a54080e2e4"
+  },
+  "AEHR_info": {
+   "file": "AEHR_info.json",
+   "fetched_at_utc": "2026-11-21T10:57:56+00:00",
+   "bytes": 8898,
+   "sha256": "745c7b62ead20fb5d51f108befa63ab7a4a303d35628125c2970eddb596dce1a"
+  },
+  "AEHR_revenue_estimate": {
+   "file": "AEHR_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:57+00:00",
+   "bytes": 269,
+   "sha256": "2a7229ab7adec8be583214833fb8d906d752905d933ff42e892bee08c928de76"
+  },
+  "AEHR_earnings_estimate": {
+   "file": "AEHR_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:57:57+00:00",
+   "bytes": 187,
+   "sha256": "e4ef3c6fe8ff4ac112de85bcb03993211d661ac092697d9daa2dc85cb00942bd"
+  },
+  "AEHR_analyst_price_targets": {
+   "file": "AEHR_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:57:57+00:00",
+   "bytes": 85,
+   "sha256": "a448fffb62936f79f45bf345a9812f5aad088ec354b65032b4049d2b3c23a38b"
+  },
+  "AEHR_history": {
+   "file": "AEHR_history.csv",
+   "fetched_at_utc": "2026-11-21T10:57:58+00:00",
+   "bytes": 935,
+   "sha256": "b8059ec57b6dd28889b1fe3df4abafca9f48ffa55e60fbd3391c271e7a2ed89b"
+  },
+  "ACLS_info": {
+   "file": "ACLS_info.json",
+   "fetched_at_utc": "2026-11-21T10:57:59+00:00",
+   "bytes": 7515,
+   "sha256": "47ebfea2903f8932c716c6420574565dd0469f7943587589c657525047843ac6"
+  },
+  "ACLS_revenue_estimate": {
+   "file": "ACLS_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:58:00+00:00",
+   "bytes": 280,
+   "sha256": "7790547ce831ab80fc32f98237831e1d2ca99e73f7b189b06a6e71ceba2b470c"
+  },
+  "ACLS_earnings_estimate": {
+   "file": "ACLS_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:58:00+00:00",
+   "bytes": 189,
+   "sha256": "84bc4e344c12d23438d4060908364036cbcf03278ce99d9eb8c2a4db47c20aed"
+  },
+  "ACLS_analyst_price_targets": {
+   "file": "ACLS_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:58:01+00:00",
+   "bytes": 86,
+   "sha256": "44104357d007e7f4b865b866ec271dd68a1250018999320f265b3801503633bf"
+  },
+  "ACLS_history": {
+   "file": "ACLS_history.csv",
+   "fetched_at_utc": "2026-11-21T10:58:02+00:00",
+   "bytes": 958,
+   "sha256": "54bb6ad2369593cdce7d34bd14d5a156218cf5cdc2198979d3aef6b189633dad"
+  },
+  "AMKR_info": {
+   "file": "AMKR_info.json",
+   "fetched_at_utc": "2026-11-21T10:58:03+00:00",
+   "bytes": 9700,
+   "sha256": "c61a72982c450c8e9a9baddf3fa914cdfa24541e0675ed49aa0f52284df464a9"
+  },
+  "AMKR_revenue_estimate": {
+   "file": "AMKR_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:58:03+00:00",
+   "bytes": 290,
+   "sha256": "fc9c0ec11d5fffd1d8775f4262ac184e8475dc8662776711d08d365ab558f6d5"
+  },
+  "AMKR_earnings_estimate": {
+   "file": "AMKR_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:58:04+00:00",
+   "bytes": 204,
+   "sha256": "65652b77db76a33bc488406b2eeec31b10f7f33db8aac225962990941f393a43"
+  },
+  "AMKR_analyst_price_targets": {
+   "file": "AMKR_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:58:04+00:00",
+   "bytes": 82,
+   "sha256": "d4b89f4605d56bbd96387cc4cf3cd4070c96f54ee4acac25e8001f23980c60f6"
+  },
+  "AMKR_history": {
+   "file": "AMKR_history.csv",
+   "fetched_at_utc": "2026-11-21T10:58:05+00:00",
+   "bytes": 935,
+   "sha256": "9fc02f7f311ee0dd7c8562cc2f853390492d1c6cb1ff630a1768fd3a74b6f1ba"
+  },
+  "ASML_info": {
+   "file": "ASML_info.json",
+   "fetched_at_utc": "2026-11-21T10:58:06+00:00",
+   "bytes": 9382,
+   "sha256": "7cf3e7ea48ed9b0899faef4d28e755799e6e64b537ecf8e09e2d21770135db0a"
+  },
+  "ASML_revenue_estimate": {
+   "file": "ASML_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:58:07+00:00",
+   "bytes": 311,
+   "sha256": "66e49340dac06ed72e582dbc5d716263a80b5e7bf4bd4a35d9fa14d235599145"
+  },
+  "ASML_earnings_estimate": {
+   "file": "ASML_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:58:07+00:00",
+   "bytes": 225,
+   "sha256": "35434277acbce8f8e39fb9984c8a37edebcbf606d43bce80c197b97197f75f8a"
+  },
+  "ASML_analyst_price_targets": {
+   "file": "ASML_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:58:08+00:00",
+   "bytes": 101,
+   "sha256": "9cebd37d093034dbb2d0b325b06963673a53aa0d57a0a6a111df8af7ed689fa6"
+  },
+  "ASML_history": {
+   "file": "ASML_history.csv",
+   "fetched_at_utc": "2026-11-21T10:58:08+00:00",
+   "bytes": 1035,
+   "sha256": "5687708a376a003d26c0c2cfed71214db5bf630adefa9b7ed92739ccbd8ee291"
+  },
+  "AMBA_info": {
+   "file": "AMBA_info.json",
+   "fetched_at_utc": "2026-11-21T10:58:10+00:00",
+   "bytes": 8908,
+   "sha256": "4d2ab3aeb6e43c94d3bd7f23aa606e6ee4307bd9bd0b842955f281a477cfb594"
+  },
+  "AMBA_revenue_estimate": {
+   "file": "AMBA_revenue_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:58:10+00:00",
+   "bytes": 273,
+   "sha256": "c97a90db116dd3343663c6c76117a44df4399e827e17b3315b862beac9f66ac7"
+  },
+  "AMBA_earnings_estimate": {
+   "file": "AMBA_earnings_estimate.csv",
+   "fetched_at_utc": "2026-11-21T10:58:11+00:00",
+   "bytes": 207,
+   "sha256": "64122209b8b6ad06517af9f00b7aa2c4d742a5682a60532117ce8db313be629a"
+  },
+  "AMBA_analyst_price_targets": {
+   "file": "AMBA_analyst_price_targets.json",
+   "fetched_at_utc": "2026-11-21T10:58:11+00:00",
+   "bytes": 87,
+   "sha256": "b889d5ea141324962c17f9f645ba90e822a2abd73d31a99e707abbc308cf4038"
+  },
+  "AMBA_history": {
+   "file": "AMBA_history.csv",
+   "fetched_at_utc": "2026-11-21T10:58:12+00:00",
+   "bytes": 929,
+   "sha256": "ac5f5af3ea25faf0c780f1ab224728ceb00bd6706f67a52a34b5ba8792bf54c3"
+  }
+ },
+ "complete": true,
+ "asof": "2026-11-20",
+ "finished_at_utc": "2026-11-21T10:58:12+00:00"
+}

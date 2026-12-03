@@ -1,0 +1,186 @@
+{
+ "script": "src/cc14/screen/report.py",
+ "asof": "2026-09-25",
+ "spec": "research/cc14/MODEL_SPEC.md v0.3",
+ "started_utc": "2026-09-28T23:19:26.390511+00:00",
+ "finished_utc": "2026-09-28T23:19:26.498866+00:00",
+ "upstream_runs": {
+  "screen.py": {
+   "started_utc": "2026-09-28T23:18:18.528821+00:00",
+   "finished_utc": "2026-09-28T23:18:53.936940+00:00"
+  },
+  "portfolio.py": {
+   "started_utc": "2026-09-28T23:18:54.388270+00:00",
+   "finished_utc": "2026-09-28T23:19:13.225921+00:00"
+  }
+ },
+ "inputs": {
+  "research/cc14/MODEL_SPEC.md": {
+   "sha256": "36d520a409d56fcf11065b699d3ca4e9e43b74c2cbcf1acc1872579f1968edd4",
+   "bytes": 32249,
+   "mtime_utc": "2026-09-28T14:14:32.876093+00:00"
+  },
+  "research/cc14/backtest/calibration/delta.json": {
+   "sha256": "1ab60d6017fe70007b016c0602f7ce7b7a8970b2c41438766c20a4b3c66af07a",
+   "bytes": 65873,
+   "mtime_utc": "2026-09-28T23:17:49.570776+00:00"
+  },
+  "research/cc14/backtest/calibration/run_manifest_calibration.json": {
+   "sha256": "1b5176ee950542a00cadd943a6845a4bd72ec4adc83dc0376a419186afa4c2da",
+   "bytes": 6676,
+   "mtime_utc": "2026-09-28T23:17:49.754133+00:00"
+  },
+  "research/cc14/facts/prior_evidence.csv": {
+   "sha256": "c3ce4647634dbaeb6b65c868af15cae484819a4ed86f5b7be87e754d53ff7c07",
+   "bytes": 92571,
+   "mtime_utc": "2026-09-28T23:08:17.342342+00:00"
+  },
+  "research/cc14/screen/backtest_evidence.csv": {
+   "sha256": "2e4404e86ef13077b2ad557f8bbb9e90aada0542f699d2be7ab29fdadd7287e9",
+   "bytes": 6090,
+   "mtime_utc": "2026-09-28T23:18:53.903997+00:00"
+  },
+  "research/cc14/screen/calibration_used.csv": {
+   "sha256": "bb61a2a9e2597f07d07cd5f1ad6064556c9f4a08b60b66fc2907f669059f26c7",
+   "bytes": 6205,
+   "mtime_utc": "2026-09-28T23:18:53.907406+00:00"
+  },
+  "research/cc14/screen/candidates_AXTI.csv": {
+   "sha256": "a5ce2bd07b35db8707910ae04a3d6bd2e7eccf960a3b73d701cebb1923fb9ff3",
+   "bytes": 130432,
+   "mtime_utc": "2026-09-28T23:18:53.779221+00:00"
+  },
+  "research/cc14/screen/candidates_BE.csv": {
+   "sha256": "675d856311a7160f53035f090a90f1841bc2c76b5481b1e79b6a0863daaca997",
+   "bytes": 167315,
+   "mtime_utc": "2026-09-28T23:18:53.772388+00:00"
+  },
+  "research/cc14/screen/candidates_CBRS.csv": {
+   "sha256": "5785481ce517be6fcf3748575e98f4e8c94d6159a2d6abcd6f45b2f9e3644183",
+   "bytes": 168307,
+   "mtime_utc": "2026-09-28T23:18:53.849560+00:00"
+  },
+  "research/cc14/screen/candidates_INTC.csv": {
+   "sha256": "ca920e2d8d115195cfccca9233013a5b573923120f680cd285d5edd9e71f985f",
+   "bytes": 257790,
+   "mtime_utc": "2026-09-28T23:18:53.825784+00:00"
+  },
+  "research/cc14/screen/candidates_LITE.csv": {
+   "sha256": "a3bab9fcdc3936b7339859c713f2017f2ea3cb15b3e0017b8e8568a7420c8047",
+   "bytes": 550722,
+   "mtime_utc": "2026-09-28T23:18:53.844897+00:00"
+  },
+  "research/cc14/screen/candidates_MRVL.csv": {
+   "sha256": "a11e60d8bc60977c639b25631c44370323f73f93a00961a083c63b6030e9b425",
+   "bytes": 139072,
+   "mtime_utc": "2026-09-28T23:18:53.795705+00:00"
+  },
+  "research/cc14/screen/candidates_MU.csv": {
+   "sha256": "f746319022d6df76f311564cb21a68f60f148a9ce747f8cf2366ff5a5807241e",
+   "bytes": 732430,
+   "mtime_utc": "2026-09-28T23:18:53.817065+00:00"
+  },
+  "research/cc14/screen/candidates_MXL.csv": {
+   "sha256": "6487c77e39869e742b1f0adef802d4d33bd82f42b57123c57f3c22f729f82c11",
+   "bytes": 13892,
+   "mtime_utc": "2026-09-28T23:18:53.796874+00:00"
+  },
+  "research/cc14/screen/candidates_NBIS.csv": {
+   "sha256": "894497e41373c93b2ade381b4b3fa5213738ba991bd3b0664ade0f4eafc63dbe",
+   "bytes": 177471,
+   "mtime_utc": "2026-09-28T23:18:53.830712+00:00"
+  },
+  "research/cc14/screen/candidates_TEM.csv": {
+   "sha256": "0560b9d8fa1195ca4f5fc56eba46f18821ff9b3b53d7ccc4d59d9ef15df4760c",
+   "bytes": 81796,
+   "mtime_utc": "2026-09-28T23:18:53.775114+00:00"
+  },
+  "research/cc14/screen/candidates_WDC.csv": {
+   "sha256": "41aeacbda24caec05f524d384220670ef897b8656423d35122f66d71dcd456d7",
+   "bytes": 362471,
+   "mtime_utc": "2026-09-28T23:18:53.790048+00:00"
+  },
+  "research/cc14/screen/decision_changes.csv": {
+   "sha256": "cf08af3e34d64181b5c09845b421df014b58242503545f03e1ed1f5536c07830",
+   "bytes": 4829,
+   "mtime_utc": "2026-09-28T23:18:53.913363+00:00"
+  },
+  "research/cc14/screen/decisions.csv": {
+   "sha256": "b1ba82f45be57d20e8fc4ce48e805a3ce8bb4cb6f58c4a93c625a3352488b260",
+   "bytes": 47921,
+   "mtime_utc": "2026-09-28T23:18:53.856305+00:00"
+  },
+  "research/cc14/screen/decisions_prev_v02.csv": {
+   "sha256": "9e0ba658bfd616130ee828d852aff52a3542761cb039f7115252291f1155ccef",
+   "bytes": 40862,
+   "mtime_utc": "2026-09-28T13:49:33.968967+00:00"
+  },
+  "research/cc14/screen/gates.csv": {
+   "sha256": "99b14b1dfad15164577cf64084eff8a3e4a9513ed125a0d1d679fa6c27c65252",
+   "bytes": 44949,
+   "mtime_utc": "2026-09-28T23:18:53.903086+00:00"
+  },
+  "research/cc14/screen/gates_long.csv": {
+   "sha256": "963c3bf721f57bf4a219acd1c004a53c02821b1963e76b006d8d155a7cf7af02",
+   "bytes": 59977,
+   "mtime_utc": "2026-09-28T23:18:53.898293+00:00"
+  },
+  "research/cc14/screen/inputs.csv": {
+   "sha256": "30e8ff42461c7fb000910e773f702677554b858483936002c1ee78b3471074e5",
+   "bytes": 36521,
+   "mtime_utc": "2026-09-28T23:18:24.981469+00:00"
+  },
+  "research/cc14/screen/portfolio_sim.csv": {
+   "sha256": "eaa8cfee93ab1d876ff9053deeba9d8dff3c627eea5fb14955be72ce2d9bb138",
+   "bytes": 42704,
+   "mtime_utc": "2026-09-28T23:19:13.225658+00:00"
+  },
+  "research/cc14/screen/portfolio_stress.csv": {
+   "sha256": "613e36cc67deed93df82e1ac60ed7b430a0b1c51f344c5bf44d1e722989d98b6",
+   "bytes": 11211,
+   "mtime_utc": "2026-09-28T23:18:54.477231+00:00"
+  },
+  "research/cc14/screen/run_manifest.json": {
+   "sha256": "64d2ccfa3a6ef2e969352c8b686283a9afb06af170870c5049a0b6770720026c",
+   "bytes": 7813,
+   "mtime_utc": "2026-09-28T23:18:53.937420+00:00"
+  },
+  "research/cc14/screen/run_manifest_portfolio.json": {
+   "sha256": "9c9e3c3bf39816fd6adcd217907eedb157b3edc099df697d5273dc215084262d",
+   "bytes": 2463,
+   "mtime_utc": "2026-09-28T23:19:13.243653+00:00"
+  },
+  "research/cc14/screen/selection.csv": {
+   "sha256": "917487bd3ffc2a44c7dae827e5ea6e37021a3369c4a454d5bdbc778318cca3ef",
+   "bytes": 13163,
+   "mtime_utc": "2026-09-28T23:18:53.850918+00:00"
+  },
+  "research/cc14/screen/sensitivity.csv": {
+   "sha256": "5b4170b6181cdcdf127c90edae6f0c2d7aa3759cd0fb5e0e5faab338c3bf91fb",
+   "bytes": 62560,
+   "mtime_utc": "2026-09-28T23:18:53.877280+00:00"
+  },
+  "research/cc14/screen/split_plan.csv": {
+   "sha256": "7a26d5302e0a9d60308b893354d297652965679808c699a0282dea689cf9b6b4",
+   "bytes": 6544,
+   "mtime_utc": "2026-09-28T23:18:53.874814+00:00"
+  },
+  "research/cc14/screen/stress_limits.csv": {
+   "sha256": "25bdbd8aaabd444f7a3c1f788aed929bc3fec91dd2f2cc8132013f56dffec45e",
+   "bytes": 7517,
+   "mtime_utc": "2026-09-28T23:18:53.873968+00:00"
+  },
+  "research/cc14/vol/selection.json": {
+   "sha256": "be7181f678bdaae63aed46d2f80a2ea001962e727c51b45b5efb361d581dca61",
+   "bytes": 3765,
+   "mtime_utc": "2026-09-28T14:44:12.059709+00:00"
+  }
+ },
+ "code": {
+  "src/cc14/screen/report.py": "072888b696023df8545e7c0d7cbb2e5c5b06ce8d46d06fadedb9b6dc20d0e431",
+  "src/cc14/screen/screen.py": "e2f6d216bfd4f4bf14dae5299c0c5caef7fffc42b3fec26914856f809ab3be7b"
+ },
+ "outputs": {
+  "SCREEN.md": "7802cc79a550880dfef2a58321ef52966d668a45f588f520817f39863a78cf7f"
+ }
+}

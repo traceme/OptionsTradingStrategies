@@ -1,0 +1,3385 @@
+check,passed,detail
+inputs_sha256:data/cc14/valuation/snapshot.csv,True,
+inputs_sha256:research/cc14/sell/recheck/method/v3_beta.csv,True,
+inputs_sha256:research/cc14/sell/recheck/method/run_manifest.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-20/_manifest.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-20/INTC_submissions.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-13/INTC_submissions.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-20/INTC_companyfacts.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-13/INTC_companyfacts.json,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/INTC_000005086326000197_index-headers.html,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-20/BE_submissions.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-13/BE_submissions.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-20/BE_companyfacts.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-13/BE_companyfacts.json,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/BE_0001193125-26-465823/ownership.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/BE_0001193125-26-465821/ownership.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/BE_0001193125-26-465814/ownership.xml,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/BE_000195004726011173_index-headers.html,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/BE_000195004726011172_index-headers.html,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/BE_000195004726011113_index-headers.html,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-20/TEM_submissions.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-13/TEM_submissions.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-20/TEM_companyfacts.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-13/TEM_companyfacts.json,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/TEM_0002024169-26-000025/form4-11192026_111115.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/TEM_0001114357-26-000046/form4-11192026_111124.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/TEM_0002024630-26-000029/form4-11192026_061107.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/TEM_0002024250-26-000044/form4-11192026_061105.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/TEM_0001754464-26-000023/form4-11192026_061102.xml,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000196858226001161_index-headers.html,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000119312526466240_d138111d8k.htm,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000119312526466240_d138111dex101.htm,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000111435726000044_index-headers.html,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000202463026000027_index-headers.html,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000202425026000042_index-headers.html,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000175446426000021_index-headers.html,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/TEM_000202416926000023_index-headers.html,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-20/MRVL_submissions.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-13/MRVL_submissions.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-20/MRVL_companyfacts.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-13/MRVL_companyfacts.json,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074618/wk-form4_1794960225.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074462/wk-form4_1794947404.xml,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/MRVL_000195824426000721_index-headers.html,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074228/wk-form4_1794865144.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074226/wk-form4_1794865102.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074222/wk-form4_1794865053.xml,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-20/LITE_submissions.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-13/LITE_submissions.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-20/LITE_companyfacts.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-13/LITE_companyfacts.json,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/LITE_0001489550-26-000017/form4-11212026_121109.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/LITE_0001607990-26-000002/form4-11212026_121148.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/LITE_0001714910-26-000004/form4-11212026_121147.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/LITE_0001688179-26-000001/form4-11212026_121146.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/LITE_0001648231-26-000005/form4-11212026_121133.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/LITE_0001232019-26-000006/form4-11212026_121107.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/LITE_0001866503-26-000007/form4-11212026_121149.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/LITE_0001711035-26-000003/form4-11212026_121142.xml,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011395_index-headers.html,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011361_index-headers.html,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011294_index-headers.html,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011281_index-headers.html,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/LITE_0001489550-26-000016/form4-11172026_101146.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/LITE_0001570465-26-000008/form4-11172026_101121.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/LITE_0001573338-26-000022/form4-11172026_101159.xml,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/LITE_0001561100-26-000010/form4-11172026_101119.xml,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011207_index-headers.html,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011206_index-headers.html,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011124_index-headers.html,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/LITE_000195004726011108_index-headers.html,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-20/TSM_submissions.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-13/TSM_submissions.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-20/TSM_companyfacts.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/snap/2026-11-13/TSM_companyfacts.json,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/TSM_0002114032-26-000002/wk-form4_1795172790.xml,True,
+inputs_sha256:data/cc14/refresh/2026-11-20/raw/sec/filings/TSM_000104617926000803_wk-form4_1794999834.xml,True,
+inputs_sha256:research/valuation/six_weekly_2026-11-20/transaction_disclosure_review.json,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/PSNL/submissions.json,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/PSNL/manifest.json,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/PSNL/0001193125-26-463441/d171473d425.htm,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/PSNL/0001193125-26-462584/primary_doc.xml,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/INTC_earnings_estimate.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/INTC_revenue_estimate.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/INTC_eps_trend.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/INTC_info.json,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/BE_earnings_estimate.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/BE_revenue_estimate.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/BE_eps_trend.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/BE_info.json,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/TEM_earnings_estimate.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/TEM_revenue_estimate.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/TEM_eps_trend.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/TEM_info.json,True,
+inputs_sha256:data/cc14/valuation/raw/sec/filings/INTC_0000050863-26-000191_intc-20260926_htm.xml,True,
+inputs_sha256:data/cc14/valuation/raw/sec/filings/BE_0001628280-26-066931_be-20260930_htm.xml,True,
+inputs_sha256:data/cc14/valuation/raw/sec/filings/TEM_0001193125-26-442624_tem-20260930_htm.xml,True,
+inputs_sha256:data/valuation/six_review_2026-11-14/intc_release/q326earningsrelease.htm,True,
+inputs_sha256:data/cc14/refresh/2026-11-13/raw/sec/filings/BE_000162828026066890_ex991_q326financialresults.htm,True,
+inputs_sha256:data/cc14/refresh/2026-11-13/raw/sec/filings/TEM_000119312526442619_tem-ex99_1.htm,True,
+inputs_sha256:data/cc14/valuation/raw/sec/filings/TEM_0001193125-26-066961_tem-20251231_htm.xml,True,
+inputs_sha256:data/cc14/refresh/2026-11-13/raw/sec/filings/TEM_000119312526426683_d864810ds4a.htm,True,
+inputs_sha256:../OptionsTradingStrategies-codex/work/raw/2026-11-07-six-stock-valuation/Personalis-Q3-release.txt,True,
+inputs_sha256:data/cc14/valuation/raw/sec/filings/LITE_0001628280-26-069615_lite-20260926.htm,True,
+inputs_sha256:data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000162828026068655_lite_ex991xq1fy27.htm,True,
+inputs_sha256:data/cc14/raw/web/sec/MRVL_10-Q_2026-08-28_mrvl-20260801.htm,True,
+inputs_sha256:data/cc14/raw/events/sec/filings/MRVL_2026-08-27_000183563226000022_q227_8kx812026ex-991.htm,True,
+inputs_sha256:data/cc14/refresh/2026-11-13/raw/sec/filings/MRVL_000119312526430424_d147430d8k.htm,True,
+inputs_sha256:data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000119312526442758_d163169dex991.htm,True,
+inputs_sha256:data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000119312526442758_d163169dex992.htm,True,
+inputs_sha256:data/cc14/refresh/2026-11-13/raw/sec/filings/LITE_000119312526442758_d163169d8k.htm,True,
+inputs_sha256:data/valuation/six_review_2026-11-14/lite_merger_agreement/d163169dex21.htm,True,
+inputs_sha256:data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000801_a2026q3consolidatedreport-.htm,True,
+inputs_sha256:data/cc14/valuation/raw/sec/filings/TSM_0001046179-26-000726_a3q26e_withguidancexfinal.htm,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/TW_2330_history.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/FX_TWDX_history.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/LITE_revenue_estimate.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/LITE_earnings_estimate.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/LITE_info.json,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/MRVL_revenue_estimate.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/MRVL_earnings_estimate.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/MRVL_info.json,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/TSM_revenue_estimate.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/TSM_earnings_estimate.csv,True,
+inputs_sha256:data/cc14/valuation/raw/yf/20261113T233518Z/TSM_info.json,True,
+inputs_sha256:research/valuation/six_review_2026-11-14/evidence_intc_be_tem.json,True,
+inputs_sha256:research/valuation/six_review_2026-11-14/evidence_lite_mrvl_tsm.json,True,
+inputs_sha256:research/valuation/six_weekly_2026-11-20/disclosure_review.json,True,
+inputs_sha256:research/valuation/six_review_2026-11-14/facts.json,True,
+inputs_sha256:research/valuation/six_review_2026-11-14/assumptions.json,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/manifest.json,True,
+inputs_sha256:data/valuation/six_weekly_2026-11-20/sources.json,True,
+code_sha256:src/valuation/six_weekly/run.py,True,
+code_sha256:src/valuation/six_weekly/disclosures.py,True,
+code_sha256:src/valuation/six_weekly/fetch_sources.py,True,
+code_sha256:src/valuation/six_weekly/test_weekly.py,True,
+code_sha256:src/valuation/six_weekly/review_sources.py,True,
+code_sha256:src/valuation/six_weekly/verify.py,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/inputs_run.txt,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/tem_transaction.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/summary.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/codex_evidence.json,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/cashflows.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/merger_pair.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/evidence_intc_be_tem.json,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/personalis_values.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/old_family_sensitivity.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/REPORT.md,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/old_inputs.json,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/assumptions.json,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/RUNBOOK.md,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/model_run.json,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/NOTES_INTC_BE_TEM.md,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/V_status_six_review.json,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/evidence_lite_mrvl_tsm.json,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/reverse_checks.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/manifest.json,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/report_prose.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/operating_cases.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/verification_checks.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/forward_diagnostics.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/old_weekly_values.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/SPEC.md,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/facts.json,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/personalis_cashflows.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/transaction_cases.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/sensitivity.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/codex_comparison.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/report_tables.csv,True,
+preserved_baseline_sha256:research/valuation/six_review_2026-11-14/NOTES_LITE_MRVL_TSM.md,True,
+preserved_baseline_sha256:src/valuation/six_review/evidence_lite_mrvl_tsm.py,True,
+preserved_baseline_sha256:src/valuation/six_review/test_model.py,True,
+preserved_baseline_sha256:src/valuation/six_review/diagnose_old.py,True,
+preserved_baseline_sha256:src/valuation/six_review/seal.py,True,
+preserved_baseline_sha256:src/valuation/six_review/evidence_intc_be_tem.py,True,
+preserved_baseline_sha256:src/valuation/six_review/fetch_sources.py,True,
+preserved_baseline_sha256:src/valuation/six_review/model.py,True,
+preserved_baseline_sha256:src/valuation/six_review/inputs.py,True,
+preserved_baseline_sha256:src/valuation/six_review/compare_codex.py,True,
+preserved_baseline_sha256:src/valuation/six_review/verify.py,True,
+preserved_baseline_sha256:src/valuation/six_review/report.py,True,
+preserved_baseline_sha256:src/valuation/six_review/analyze.py,True,
+outputs_sha256:research/valuation/six_weekly_2026-11-20/companyfacts_changes.json,True,
+outputs_sha256:research/valuation/six_weekly_2026-11-20/summary.csv,True,
+outputs_sha256:research/valuation/six_weekly_2026-11-20/cashflows.csv,True,
+outputs_sha256:research/valuation/six_weekly_2026-11-20/update_audit.json,True,
+outputs_sha256:research/valuation/six_weekly_2026-11-20/form4_evidence.json,True,
+outputs_sha256:research/valuation/six_weekly_2026-11-20/number_register.csv,True,
+outputs_sha256:research/valuation/six_weekly_2026-11-20/assumptions.json,True,
+outputs_sha256:research/valuation/six_weekly_2026-11-20/transaction_disclosure_review.json,True,
+outputs_sha256:research/valuation/six_weekly_2026-11-20/disclosure_audit.csv,True,
+outputs_sha256:research/valuation/six_weekly_2026-11-20/operating_cases.csv,True,
+outputs_sha256:research/valuation/six_weekly_2026-11-20/disclosure_review.json,True,
+outputs_sha256:research/valuation/six_weekly_2026-11-20/facts.json,True,
+outputs_sha256:research/valuation/six_weekly_2026-11-20/transaction_cases.csv,True,
+outputs_sha256:research/valuation/six_weekly_2026-11-20/disclosure_filings.json,True,
+exact company set,True,
+asof,True,
+18 scenario records,True,
+180 independent annual flows,True,
+TSM.snapshot date,True,
+TSM.snapshot.quote_price,True,318.71 vs 318.71
+TSM.snapshot.comparison_price,True,302.788998549 vs 302.788998549
+TSM.snapshot.revenue_ttm_bn,True,149.723617957 vs 149.723617957
+TSM.snapshot.revenue_ntm_bn,True,225.837319246 vs 225.837319246
+TSM.snapshot.fy1_revenue_bn,True,233.027041192 vs 233.027041192
+TSM.snapshot.forward_eps_vendor,True,23.38529 vs 23.38529
+TSM.bear.economic assumptions unchanged,True,
+TSM.bear.risk update,True,0.1408724325 vs 0.1408724325
+TSM.bear.fair,True,159.021671964 vs 159.021671964
+TSM.bear.multiple_fair,True,281.87460247 vs 281.87460247
+TSM.bear.enterprise_value_bn,True,744.907762052 vs 744.907762052
+TSM.bear.multiple_ev_bn,True,1382.08508862 vs 1382.08508862
+TSM.bear.pv_explicit_bn,True,411.784920532 vs 411.784920532
+TSM.bear.pv_terminal_bn,True,333.12284152 vs 333.12284152
+TSM.bear.terminal_share,True,0.447200121264 vs 0.447200121264
+TSM.bear.terminal_nopat_bn,True,162.322949045 vs 162.322949045
+TSM.bear.terminal_reinvestment_bn,True,24.3484423567 vs 24.3484423567
+TSM.bear.year1.year,True,1 vs 1
+TSM.bear.year1.revenue_bn,True,203.253587321 vs 203.253587321
+TSM.bear.year1.growth,True,0.357525219435 vs 0.357525219435
+TSM.bear.year1.margin,True,0.52 vs 0.52
+TSM.bear.year1.ebit_bn,True,105.691865407 vs 105.691865407
+TSM.bear.year1.tax_bn,True,17.9676171192 vs 17.9676171192
+TSM.bear.year1.nopat_bn,True,87.7242482879 vs 87.7242482879
+TSM.bear.year1.capex_bn,True,71.1387555624 vs 71.1387555624
+TSM.bear.year1.da_bn,True,30.4880380982 vs 30.4880380982
+TSM.bear.year1.nwc_bn,True,5.8882966301 vs 5.8882966301
+TSM.bear.year1.reinvestment_bn,True,46.5390140944 vs 46.5390140944
+TSM.bear.year1.fcff_bn,True,41.1852341935 vs 41.1852341935
+TSM.bear.year1.pv_bn,True,36.099771561 vs 36.099771561
+TSM.bear.year2.year,True,2 vs 2
+TSM.bear.year2.revenue_bn,True,241.871768912 vs 241.871768912
+TSM.bear.year2.growth,True,0.19 vs 0.19
+TSM.bear.year2.margin,True,0.5025 vs 0.5025
+TSM.bear.year2.ebit_bn,True,121.540563878 vs 121.540563878
+TSM.bear.year2.tax_bn,True,20.6618958593 vs 20.6618958593
+TSM.bear.year2.nopat_bn,True,100.878668019 vs 100.878668019
+TSM.bear.year2.capex_bn,True,81.8332818153 vs 81.8332818153
+TSM.bear.year2.da_bn,True,39.1026026408 vs 39.1026026408
+TSM.bear.year2.nwc_bn,True,4.24799997501 vs 4.24799997501
+TSM.bear.year2.reinvestment_bn,True,46.9786791495 vs 46.9786791495
+TSM.bear.year2.fcff_bn,True,53.8999888696 vs 53.8999888696
+TSM.bear.year2.pv_bn,True,41.4108841578 vs 41.4108841578
+TSM.bear.year3.year,True,3 vs 3
+TSM.bear.year3.revenue_bn,True,275.73381656 vs 275.73381656
+TSM.bear.year3.growth,True,0.14 vs 0.14
+TSM.bear.year3.margin,True,0.485 vs 0.485
+TSM.bear.year3.ebit_bn,True,133.730901032 vs 133.730901032
+TSM.bear.year3.tax_bn,True,22.7342531754 vs 22.7342531754
+TSM.bear.year3.nopat_bn,True,110.996647856 vs 110.996647856
+TSM.bear.year3.capex_bn,True,90.073046743 vs 90.073046743
+TSM.bear.year3.da_bn,True,47.7938615371 vs 47.7938615371
+TSM.bear.year3.nwc_bn,True,3.72482524125 vs 3.72482524125
+TSM.bear.year3.reinvestment_bn,True,46.0040104471 vs 46.0040104471
+TSM.bear.year3.fcff_bn,True,64.9926374091 vs 64.9926374091
+TSM.bear.year3.pv_bn,True,43.7676171161 vs 43.7676171161
+TSM.bear.year4.year,True,4 vs 4
+TSM.bear.year4.revenue_bn,True,303.307198216 vs 303.307198216
+TSM.bear.year4.growth,True,0.1 vs 0.1
+TSM.bear.year4.margin,True,0.4675 vs 0.4675
+TSM.bear.year4.ebit_bn,True,141.796115166 vs 141.796115166
+TSM.bear.year4.tax_bn,True,24.1053395782 vs 24.1053395782
+TSM.bear.year4.nopat_bn,True,117.690775588 vs 117.690775588
+TSM.bear.year4.capex_bn,True,95.5417674381 vs 95.5417674381
+TSM.bear.year4.da_bn,True,56.11183167 vs 56.11183167
+TSM.bear.year4.nwc_bn,True,3.03307198216 vs 3.03307198216
+TSM.bear.year4.reinvestment_bn,True,42.4630077502 vs 42.4630077502
+TSM.bear.year4.fcff_bn,True,75.2277678375 vs 75.2277678375
+TSM.bear.year4.pv_bn,True,44.4047910616 vs 44.4047910616
+TSM.bear.year5.year,True,5 vs 5
+TSM.bear.year5.revenue_bn,True,324.538702091 vs 324.538702091
+TSM.bear.year5.growth,True,0.07 vs 0.07
+TSM.bear.year5.margin,True,0.45 vs 0.45
+TSM.bear.year5.ebit_bn,True,146.042415941 vs 146.042415941
+TSM.bear.year5.tax_bn,True,24.82721071 vs 24.82721071
+TSM.bear.year5.nopat_bn,True,121.215205231 vs 121.215205231
+TSM.bear.year5.capex_bn,True,98.443406301 vs 98.443406301
+TSM.bear.year5.da_bn,True,63.8259447446 vs 63.8259447446
+TSM.bear.year5.nwc_bn,True,2.33546542626 vs 2.33546542626
+TSM.bear.year5.reinvestment_bn,True,36.9529269827 vs 36.9529269827
+TSM.bear.year5.fcff_bn,True,84.2622782484 vs 84.2622782484
+TSM.bear.year5.pv_bn,True,43.5961126757 vs 43.5961126757
+TSM.bear.year6.year,True,6 vs 6
+TSM.bear.year6.revenue_bn,True,337.520250175 vs 337.520250175
+TSM.bear.year6.growth,True,0.04 vs 0.04
+TSM.bear.year6.margin,True,0.45 vs 0.45
+TSM.bear.year6.ebit_bn,True,151.884112579 vs 151.884112579
+TSM.bear.year6.tax_bn,True,25.8202991384 vs 25.8202991384
+TSM.bear.year6.nopat_bn,True,126.06381344 vs 126.06381344
+TSM.bear.year6.capex_bn,True,98.443406301 vs 98.443406301
+TSM.bear.year6.da_bn,True,70.3167187864 vs 70.3167187864
+TSM.bear.year6.nwc_bn,True,1.4279702892 vs 1.4279702892
+TSM.bear.year6.reinvestment_bn,True,29.5546578038 vs 29.5546578038
+TSM.bear.year6.fcff_bn,True,96.5091556365 vs 96.5091556365
+TSM.bear.year6.pv_bn,True,43.766921387 vs 43.766921387
+TSM.bear.year7.year,True,7 vs 7
+TSM.bear.year7.revenue_bn,True,364.521870189 vs 364.521870189
+TSM.bear.year7.growth,True,0.08 vs 0.08
+TSM.bear.year7.margin,True,0.45 vs 0.45
+TSM.bear.year7.ebit_bn,True,164.034841585 vs 164.034841585
+TSM.bear.year7.tax_bn,True,27.8859230694 vs 27.8859230694
+TSM.bear.year7.nopat_bn,True,136.148918516 vs 136.148918516
+TSM.bear.year7.capex_bn,True,102.066123653 vs 102.066123653
+TSM.bear.year7.da_bn,True,80.1948114415 vs 80.1948114415
+TSM.bear.year7.nwc_bn,True,2.97017820154 vs 2.97017820154
+TSM.bear.year7.reinvestment_bn,True,24.8414904129 vs 24.8414904129
+TSM.bear.year7.fcff_bn,True,111.307428103 vs 111.307428103
+TSM.bear.year7.pv_bn,True,44.245035179 vs 44.245035179
+TSM.bear.year8.year,True,8 vs 8
+TSM.bear.year8.revenue_bn,True,386.3931824 vs 386.3931824
+TSM.bear.year8.growth,True,0.06 vs 0.06
+TSM.bear.year8.margin,True,0.45 vs 0.45
+TSM.bear.year8.ebit_bn,True,173.87693208 vs 173.87693208
+TSM.bear.year8.tax_bn,True,29.5590784536 vs 29.5590784536
+TSM.bear.year8.nopat_bn,True,144.317853626 vs 144.317853626
+TSM.bear.year8.capex_bn,True,108.190091072 vs 108.190091072
+TSM.bear.year8.da_bn,True,85.006500128 vs 85.006500128
+TSM.bear.year8.nwc_bn,True,2.40584434325 vs 2.40584434325
+TSM.bear.year8.reinvestment_bn,True,25.5894352873 vs 25.5894352873
+TSM.bear.year8.fcff_bn,True,118.728418339 vs 118.728418339
+TSM.bear.year8.pv_bn,True,41.3673778262 vs 41.3673778262
+TSM.bear.year9.year,True,9 vs 9
+TSM.bear.year9.revenue_bn,True,405.71284152 vs 405.71284152
+TSM.bear.year9.growth,True,0.05 vs 0.05
+TSM.bear.year9.margin,True,0.45 vs 0.45
+TSM.bear.year9.ebit_bn,True,182.570778684 vs 182.570778684
+TSM.bear.year9.tax_bn,True,31.0370323763 vs 31.0370323763
+TSM.bear.year9.nopat_bn,True,151.533746308 vs 151.533746308
+TSM.bear.year9.capex_bn,True,113.599595626 vs 113.599595626
+TSM.bear.year9.da_bn,True,89.2568251344 vs 89.2568251344
+TSM.bear.year9.nwc_bn,True,2.1251625032 vs 2.1251625032
+TSM.bear.year9.reinvestment_bn,True,26.4679329944 vs 26.4679329944
+TSM.bear.year9.fcff_bn,True,125.065813313 vs 125.065813313
+TSM.bear.year9.pv_bn,True,38.1948524064 vs 38.1948524064
+TSM.bear.year10.year,True,10 vs 10
+TSM.bear.year10.revenue_bn,True,421.941355181 vs 421.941355181
+TSM.bear.year10.growth,True,0.04 vs 0.04
+TSM.bear.year10.margin,True,0.45 vs 0.45
+TSM.bear.year10.ebit_bn,True,189.873609831 vs 189.873609831
+TSM.bear.year10.tax_bn,True,32.2785136713 vs 32.2785136713
+TSM.bear.year10.nopat_bn,True,157.59509616 vs 157.59509616
+TSM.bear.year10.capex_bn,True,118.143579451 vs 118.143579451
+TSM.bear.year10.da_bn,True,92.8270981398 vs 92.8270981398
+TSM.bear.year10.nwc_bn,True,1.78513650269 vs 1.78513650269
+TSM.bear.year10.reinvestment_bn,True,27.1016178135 vs 27.1016178135
+TSM.bear.year10.fcff_bn,True,130.493478347 vs 130.493478347
+TSM.bear.year10.pv_bn,True,34.9315571607 vs 34.9315571607
+TSM.bear.price independence dcf,True,159.021671964 vs 159.021671964
+TSM.bear.price independence earnings,True,281.87460247 vs 281.87460247
+TSM.base.economic assumptions unchanged,True,
+TSM.base.risk update,True,0.1208724325 vs 0.1208724325
+TSM.base.fair,True,312.428961984 vs 312.428961984
+TSM.base.multiple_fair,True,493.382619431 vs 493.382619431
+TSM.base.enterprise_value_bn,True,1540.55542408 vs 1540.55542408
+TSM.base.multiple_ev_bn,True,2479.07245586 vs 2479.07245586
+TSM.base.pv_explicit_bn,True,733.055841633 vs 733.055841633
+TSM.base.pv_terminal_bn,True,807.499582448 vs 807.499582448
+TSM.base.terminal_share,True,0.524161331573 vs 0.524161331573
+TSM.base.terminal_nopat_bn,True,261.007909002 vs 261.007909002
+TSM.base.terminal_reinvestment_bn,True,31.3209490803 vs 31.3209490803
+TSM.base.year1.year,True,1 vs 1
+TSM.base.year1.revenue_bn,True,225.837319246 vs 225.837319246
+TSM.base.year1.growth,True,0.508361354928 vs 0.508361354928
+TSM.base.year1.margin,True,0.56 vs 0.56
+TSM.base.year1.ebit_bn,True,126.468898778 vs 126.468898778
+TSM.base.year1.tax_bn,True,21.4997127922 vs 21.4997127922
+TSM.base.year1.nopat_bn,True,104.969185985 vs 104.969185985
+TSM.base.year1.capex_bn,True,74.5263153511 vs 74.5263153511
+TSM.base.year1.da_bn,True,33.8755978869 vs 33.8755978869
+TSM.base.year1.nwc_bn,True,6.08909610313 vs 6.08909610313
+TSM.base.year1.reinvestment_bn,True,46.7398135674 vs 46.7398135674
+TSM.base.year1.fcff_bn,True,58.2293724181 vs 58.2293724181
+TSM.base.year1.pv_bn,True,51.9500442064 vs 51.9500442064
+TSM.base.year2.year,True,2 vs 2
+TSM.base.year2.revenue_bn,True,282.296649057 vs 282.296649057
+TSM.base.year2.growth,True,0.25 vs 0.25
+TSM.base.year2.margin,True,0.545 vs 0.545
+TSM.base.year2.ebit_bn,True,153.851673736 vs 153.851673736
+TSM.base.year2.tax_bn,True,26.1547845352 vs 26.1547845352
+TSM.base.year2.nopat_bn,True,127.696889201 vs 127.696889201
+TSM.base.year2.capex_bn,True,90.3349276983 vs 90.3349276983
+TSM.base.year2.da_bn,True,45.6379582643 vs 45.6379582643
+TSM.base.year2.nwc_bn,True,4.51674638492 vs 4.51674638492
+TSM.base.year2.reinvestment_bn,True,49.213715819 vs 49.213715819
+TSM.base.year2.fcff_bn,True,78.4831733821 vs 78.4831733821
+TSM.base.year2.pv_bn,True,62.4689460871 vs 62.4689460871
+TSM.base.year3.year,True,3 vs 3
+TSM.base.year3.revenue_bn,True,338.755978869 vs 338.755978869
+TSM.base.year3.growth,True,0.2 vs 0.2
+TSM.base.year3.margin,True,0.53 vs 0.53
+TSM.base.year3.ebit_bn,True,179.5406688 vs 179.5406688
+TSM.base.year3.tax_bn,True,30.5219136961 vs 30.5219136961
+TSM.base.year3.nopat_bn,True,149.018755104 vs 149.018755104
+TSM.base.year3.capex_bn,True,105.014353449 vs 105.014353449
+TSM.base.year3.da_bn,True,58.7177030039 vs 58.7177030039
+TSM.base.year3.nwc_bn,True,4.51674638492 vs 4.51674638492
+TSM.base.year3.reinvestment_bn,True,50.8133968303 vs 50.8133968303
+TSM.base.year3.fcff_bn,True,98.2053582741 vs 98.2053582741
+TSM.base.year3.pv_bn,True,69.737539514 vs 69.737539514
+TSM.base.year4.year,True,4 vs 4
+TSM.base.year4.revenue_bn,True,392.956935488 vs 392.956935488
+TSM.base.year4.growth,True,0.16 vs 0.16
+TSM.base.year4.margin,True,0.515 vs 0.515
+TSM.base.year4.ebit_bn,True,202.372821776 vs 202.372821776
+TSM.base.year4.tax_bn,True,34.403379702 vs 34.403379702
+TSM.base.year4.nopat_bn,True,167.969442074 vs 167.969442074
+TSM.base.year4.capex_bn,True,117.887080646 vs 117.887080646
+TSM.base.year4.da_bn,True,72.6970330652 vs 72.6970330652
+TSM.base.year4.nwc_bn,True,4.33607652952 vs 4.33607652952
+TSM.base.year4.reinvestment_bn,True,49.5261241106 vs 49.5261241106
+TSM.base.year4.fcff_bn,True,118.443317964 vs 118.443317964
+TSM.base.year4.pv_bn,True,75.0387883656 vs 75.0387883656
+TSM.base.year5.year,True,5 vs 5
+TSM.base.year5.revenue_bn,True,444.041337101 vs 444.041337101
+TSM.base.year5.growth,True,0.13 vs 0.13
+TSM.base.year5.margin,True,0.5 vs 0.5
+TSM.base.year5.ebit_bn,True,222.020668551 vs 222.020668551
+TSM.base.year5.tax_bn,True,37.7435136536 vs 37.7435136536
+TSM.base.year5.nopat_bn,True,184.277154897 vs 184.277154897
+TSM.base.year5.capex_bn,True,128.771987759 vs 128.771987759
+TSM.base.year5.da_bn,True,87.3281296299 vs 87.3281296299
+TSM.base.year5.nwc_bn,True,4.08675212907 vs 4.08675212907
+TSM.base.year5.reinvestment_bn,True,45.5306102585 vs 45.5306102585
+TSM.base.year5.fcff_bn,True,138.746544638 vs 138.746544638
+TSM.base.year5.pv_bn,True,78.4225999495 vs 78.4225999495
+TSM.base.year6.year,True,6 vs 6
+TSM.base.year6.revenue_bn,True,488.445470811 vs 488.445470811
+TSM.base.year6.growth,True,0.1 vs 0.1
+TSM.base.year6.margin,True,0.5 vs 0.5
+TSM.base.year6.ebit_bn,True,244.222735406 vs 244.222735406
+TSM.base.year6.tax_bn,True,41.517865019 vs 41.517865019
+TSM.base.year6.nopat_bn,True,202.704870387 vs 202.704870387
+TSM.base.year6.capex_bn,True,136.764731827 vs 136.764731827
+TSM.base.year6.da_bn,True,101.759473086 vs 101.759473086
+TSM.base.year6.nwc_bn,True,3.55233069681 vs 3.55233069681
+TSM.base.year6.reinvestment_bn,True,38.5575894383 vs 38.5575894383
+TSM.base.year6.fcff_bn,True,164.147280948 vs 164.147280948
+TSM.base.year6.pv_bn,True,82.7744998706 vs 82.7744998706
+TSM.base.year7.year,True,7 vs 7
+TSM.base.year7.revenue_bn,True,527.521108476 vs 527.521108476
+TSM.base.year7.growth,True,0.08 vs 0.08
+TSM.base.year7.margin,True,0.5 vs 0.5
+TSM.base.year7.ebit_bn,True,263.760554238 vs 263.760554238
+TSM.base.year7.tax_bn,True,44.8392942205 vs 44.8392942205
+TSM.base.year7.nopat_bn,True,218.921260018 vs 218.921260018
+TSM.base.year7.capex_bn,True,142.430699289 vs 142.430699289
+TSM.base.year7.da_bn,True,116.054643865 vs 116.054643865
+TSM.base.year7.nwc_bn,True,3.12605101319 vs 3.12605101319
+TSM.base.year7.reinvestment_bn,True,29.502106437 vs 29.502106437
+TSM.base.year7.fcff_bn,True,189.419153581 vs 189.419153581
+TSM.base.year7.pv_bn,True,85.2178505719 vs 85.2178505719
+TSM.base.year8.year,True,8 vs 8
+TSM.base.year8.revenue_bn,True,559.172374985 vs 559.172374985
+TSM.base.year8.growth,True,0.06 vs 0.06
+TSM.base.year8.margin,True,0.5 vs 0.5
+TSM.base.year8.ebit_bn,True,279.586187492 vs 279.586187492
+TSM.base.year8.tax_bn,True,47.5296518737 vs 47.5296518737
+TSM.base.year8.nopat_bn,True,232.056535619 vs 232.056535619
+TSM.base.year8.capex_bn,True,150.976541246 vs 150.976541246
+TSM.base.year8.da_bn,True,123.017922497 vs 123.017922497
+TSM.base.year8.nwc_bn,True,2.53210132069 vs 2.53210132069
+TSM.base.year8.reinvestment_bn,True,30.4907200699 vs 30.4907200699
+TSM.base.year8.fcff_bn,True,201.565815549 vs 201.565815549
+TSM.base.year8.pv_bn,True,80.903512325 vs 80.903512325
+TSM.base.year9.year,True,9 vs 9
+TSM.base.year9.revenue_bn,True,587.130993734 vs 587.130993734
+TSM.base.year9.growth,True,0.05 vs 0.05
+TSM.base.year9.margin,True,0.5 vs 0.5
+TSM.base.year9.ebit_bn,True,293.565496867 vs 293.565496867
+TSM.base.year9.tax_bn,True,49.9061344674 vs 49.9061344674
+TSM.base.year9.nopat_bn,True,243.6593624 vs 243.6593624
+TSM.base.year9.capex_bn,True,158.525368308 vs 158.525368308
+TSM.base.year9.da_bn,True,129.168818621 vs 129.168818621
+TSM.base.year9.nwc_bn,True,2.23668949994 vs 2.23668949994
+TSM.base.year9.reinvestment_bn,True,31.5932391866 vs 31.5932391866
+TSM.base.year9.fcff_bn,True,212.066123213 vs 212.066123213
+TSM.base.year9.pv_bn,True,75.9391279244 vs 75.9391279244
+TSM.base.year10.year,True,10 vs 10
+TSM.base.year10.revenue_bn,True,610.616233483 vs 610.616233483
+TSM.base.year10.growth,True,0.04 vs 0.04
+TSM.base.year10.margin,True,0.5 vs 0.5
+TSM.base.year10.ebit_bn,True,305.308116742 vs 305.308116742
+TSM.base.year10.tax_bn,True,51.9023798461 vs 51.9023798461
+TSM.base.year10.nopat_bn,True,253.405736896 vs 253.405736896
+TSM.base.year10.capex_bn,True,164.866383041 vs 164.866383041
+TSM.base.year10.da_bn,True,134.335571366 vs 134.335571366
+TSM.base.year10.nwc_bn,True,1.87881917995 vs 1.87881917995
+TSM.base.year10.reinvestment_bn,True,32.4096308541 vs 32.4096308541
+TSM.base.year10.fcff_bn,True,220.996106042 vs 220.996106042
+TSM.base.year10.pv_bn,True,70.6029328187 vs 70.6029328187
+TSM.base.price independence dcf,True,312.428961984 vs 312.428961984
+TSM.base.price independence earnings,True,493.382619431 vs 493.382619431
+TSM.bull.economic assumptions unchanged,True,
+TSM.bull.risk update,True,0.1008724325 vs 0.1008724325
+TSM.bull.fair,True,639.94959189 vs 639.94959189
+TSM.bull.multiple_fair,True,816.792144557 vs 816.792144557
+TSM.bull.enterprise_value_bn,True,3239.24277731 vs 3239.24277731
+TSM.bull.multiple_ev_bn,True,4156.43754399 vs 4156.43754399
+TSM.bull.pv_explicit_bn,True,1267.63515436 vs 1267.63515436
+TSM.bull.pv_terminal_bn,True,1971.60762295 vs 1971.60762295
+TSM.bull.terminal_share,True,0.60866312237 vs 0.60866312237
+TSM.bull.terminal_nopat_bn,True,405.90582419 vs 405.90582419
+TSM.bull.terminal_reinvestment_bn,True,40.590582419 vs 40.590582419
+TSM.bull.year1.year,True,1 vs 1
+TSM.bull.year1.revenue_bn,True,248.42105117 vs 248.42105117
+TSM.bull.year1.growth,True,0.659197490421 vs 0.659197490421
+TSM.bull.year1.margin,True,0.6 vs 0.6
+TSM.bull.year1.ebit_bn,True,149.052630702 vs 149.052630702
+TSM.bull.year1.tax_bn,True,25.3389472194 vs 25.3389472194
+TSM.bull.year1.nopat_bn,True,123.713683483 vs 123.713683483
+TSM.bull.year1.capex_bn,True,77.0105258628 vs 77.0105258628
+TSM.bull.year1.da_bn,True,37.2631576756 vs 37.2631576756
+TSM.bull.year1.nwc_bn,True,4.93487166069 vs 4.93487166069
+TSM.bull.year1.reinvestment_bn,True,44.682239848 vs 44.682239848
+TSM.bull.year1.fcff_bn,True,79.0314436349 vs 79.0314436349
+TSM.bull.year1.pv_bn,True,71.7898289591 vs 71.7898289591
+TSM.bull.year2.year,True,2 vs 2
+TSM.bull.year2.revenue_bn,True,325.431577033 vs 325.431577033
+TSM.bull.year2.growth,True,0.31 vs 0.31
+TSM.bull.year2.margin,True,0.5875 vs 0.5875
+TSM.bull.year2.ebit_bn,True,191.191051507 vs 191.191051507
+TSM.bull.year2.tax_bn,True,32.5024787562 vs 32.5024787562
+TSM.bull.year2.nopat_bn,True,158.688572751 vs 158.688572751
+TSM.bull.year2.capex_bn,True,98.1718590717 vs 98.1718590717
+TSM.bull.year2.da_bn,True,52.6114382871 vs 52.6114382871
+TSM.bull.year2.nwc_bn,True,3.85052629314 vs 3.85052629314
+TSM.bull.year2.reinvestment_bn,True,49.4109470778 vs 49.4109470778
+TSM.bull.year2.fcff_bn,True,109.277625673 vs 109.277625673
+TSM.bull.year2.pv_bn,True,90.1690008553 vs 90.1690008553
+TSM.bull.year3.year,True,3 vs 3
+TSM.bull.year3.revenue_bn,True,410.043787062 vs 410.043787062
+TSM.bull.year3.growth,True,0.26 vs 0.26
+TSM.bull.year3.margin,True,0.575 vs 0.575
+TSM.bull.year3.ebit_bn,True,235.775177561 vs 235.775177561
+TSM.bull.year3.tax_bn,True,40.0817801853 vs 40.0817801853
+TSM.bull.year3.nopat_bn,True,195.693397375 vs 195.693397375
+TSM.bull.year3.capex_bn,True,120.279510872 vs 120.279510872
+TSM.bull.year3.da_bn,True,71.0742564241 vs 71.0742564241
+TSM.bull.year3.nwc_bn,True,4.23061050143 vs 4.23061050143
+TSM.bull.year3.reinvestment_bn,True,53.4358649489 vs 53.4358649489
+TSM.bull.year3.fcff_bn,True,142.257532426 vs 142.257532426
+TSM.bull.year3.pv_bn,True,106.626285917 vs 106.626285917
+TSM.bull.year4.year,True,4 vs 4
+TSM.bull.year4.revenue_bn,True,500.253420216 vs 500.253420216
+TSM.bull.year4.growth,True,0.22 vs 0.22
+TSM.bull.year4.margin,True,0.5625 vs 0.5625
+TSM.bull.year4.ebit_bn,True,281.392548871 vs 281.392548871
+TSM.bull.year4.tax_bn,True,47.8367333081 vs 47.8367333081
+TSM.bull.year4.nopat_bn,True,233.555815563 vs 233.555815563
+TSM.bull.year4.capex_bn,True,142.572224761 vs 142.572224761
+TSM.bull.year4.da_bn,True,92.5468827399 vs 92.5468827399
+TSM.bull.year4.nwc_bn,True,4.51048165768 vs 4.51048165768
+TSM.bull.year4.reinvestment_bn,True,54.5358236792 vs 54.5358236792
+TSM.bull.year4.fcff_bn,True,179.019991884 vs 179.019991884
+TSM.bull.year4.pv_bn,True,121.885922094 vs 121.885922094
+TSM.bull.year5.year,True,5 vs 5
+TSM.bull.year5.revenue_bn,True,595.301570057 vs 595.301570057
+TSM.bull.year5.growth,True,0.19 vs 0.19
+TSM.bull.year5.margin,True,0.55 vs 0.55
+TSM.bull.year5.ebit_bn,True,327.415863531 vs 327.415863531
+TSM.bull.year5.tax_bn,True,55.6606968003 vs 55.6606968003
+TSM.bull.year5.nopat_bn,True,271.755166731 vs 271.755166731
+TSM.bull.year5.capex_bn,True,164.700101049 vs 164.700101049
+TSM.bull.year5.da_bn,True,117.075975444 vs 117.075975444
+TSM.bull.year5.nwc_bn,True,4.75240749205 vs 4.75240749205
+TSM.bull.year5.reinvestment_bn,True,52.3765330966 vs 52.3765330966
+TSM.bull.year5.fcff_bn,True,219.378633634 vs 219.378633634
+TSM.bull.year5.pv_bn,True,135.677972425 vs 135.677972425
+TSM.bull.year6.year,True,6 vs 6
+TSM.bull.year6.revenue_bn,True,690.549821266 vs 690.549821266
+TSM.bull.year6.growth,True,0.16 vs 0.16
+TSM.bull.year6.margin,True,0.55 vs 0.55
+TSM.bull.year6.ebit_bn,True,379.802401696 vs 379.802401696
+TSM.bull.year6.tax_bn,True,64.5664082883 vs 64.5664082883
+TSM.bull.year6.nopat_bn,True,315.235993408 vs 315.235993408
+TSM.bull.year6.capex_bn,True,185.297535373 vs 185.297535373
+TSM.bull.year6.da_bn,True,143.864546097 vs 143.864546097
+TSM.bull.year6.nwc_bn,True,4.76241256045 vs 4.76241256045
+TSM.bull.year6.reinvestment_bn,True,46.1954018364 vs 46.1954018364
+TSM.bull.year6.fcff_bn,True,269.040591571 vs 269.040591571
+TSM.bull.year6.pv_bn,True,151.145711874 vs 151.145711874
+TSM.bull.year7.year,True,7 vs 7
+TSM.bull.year7.revenue_bn,True,745.793806967 vs 745.793806967
+TSM.bull.year7.growth,True,0.08 vs 0.08
+TSM.bull.year7.margin,True,0.55 vs 0.55
+TSM.bull.year7.ebit_bn,True,410.186593832 vs 410.186593832
+TSM.bull.year7.tax_bn,True,69.7317209514 vs 69.7317209514
+TSM.bull.year7.nopat_bn,True,340.45487288 vs 340.45487288
+TSM.bull.year7.capex_bn,True,193.906389811 vs 193.906389811
+TSM.bull.year7.da_bn,True,164.074637533 vs 164.074637533
+TSM.bull.year7.nwc_bn,True,2.76219928506 vs 2.76219928506
+TSM.bull.year7.reinvestment_bn,True,32.5939515637 vs 32.5939515637
+TSM.bull.year7.fcff_bn,True,307.860921317 vs 307.860921317
+TSM.bull.year7.pv_bn,True,157.107019421 vs 157.107019421
+TSM.bull.year8.year,True,8 vs 8
+TSM.bull.year8.revenue_bn,True,790.541435385 vs 790.541435385
+TSM.bull.year8.growth,True,0.06 vs 0.06
+TSM.bull.year8.margin,True,0.55 vs 0.55
+TSM.bull.year8.ebit_bn,True,434.797789462 vs 434.797789462
+TSM.bull.year8.tax_bn,True,73.9156242085 vs 73.9156242085
+TSM.bull.year8.nopat_bn,True,360.882165253 vs 360.882165253
+TSM.bull.year8.capex_bn,True,205.5407732 vs 205.5407732
+TSM.bull.year8.da_bn,True,173.919115785 vs 173.919115785
+TSM.bull.year8.nwc_bn,True,2.2373814209 vs 2.2373814209
+TSM.bull.year8.reinvestment_bn,True,33.8590388363 vs 33.8590388363
+TSM.bull.year8.fcff_bn,True,327.023126417 vs 327.023126417
+TSM.bull.year8.pv_bn,True,151.594168202 vs 151.594168202
+TSM.bull.year9.year,True,9 vs 9
+TSM.bull.year9.revenue_bn,True,830.068507154 vs 830.068507154
+TSM.bull.year9.growth,True,0.05 vs 0.05
+TSM.bull.year9.margin,True,0.55 vs 0.55
+TSM.bull.year9.ebit_bn,True,456.537678935 vs 456.537678935
+TSM.bull.year9.tax_bn,True,77.6114054189 vs 77.6114054189
+TSM.bull.year9.nopat_bn,True,378.926273516 vs 378.926273516
+TSM.bull.year9.capex_bn,True,215.81781186 vs 215.81781186
+TSM.bull.year9.da_bn,True,182.615071574 vs 182.615071574
+TSM.bull.year9.nwc_bn,True,1.97635358846 vs 1.97635358846
+TSM.bull.year9.reinvestment_bn,True,35.1790938746 vs 35.1790938746
+TSM.bull.year9.fcff_bn,True,343.747179641 vs 343.747179641
+TSM.bull.year9.pv_bn,True,144.745868122 vs 144.745868122
+TSM.bull.year10.year,True,10 vs 10
+TSM.bull.year10.revenue_bn,True,863.27124744 vs 863.27124744
+TSM.bull.year10.growth,True,0.04 vs 0.04
+TSM.bull.year10.margin,True,0.55 vs 0.55
+TSM.bull.year10.ebit_bn,True,474.799186092 vs 474.799186092
+TSM.bull.year10.tax_bn,True,80.7158616357 vs 80.7158616357
+TSM.bull.year10.nopat_bn,True,394.083324456 vs 394.083324456
+TSM.bull.year10.capex_bn,True,224.450524334 vs 224.450524334
+TSM.bull.year10.da_bn,True,189.919674437 vs 189.919674437
+TSM.bull.year10.nwc_bn,True,1.66013701431 vs 1.66013701431
+TSM.bull.year10.reinvestment_bn,True,36.1909869119 vs 36.1909869119
+TSM.bull.year10.fcff_bn,True,357.892337545 vs 357.892337545
+TSM.bull.year10.pv_bn,True,136.893376488 vs 136.893376488
+TSM.bull.price independence dcf,True,639.94959189 vs 639.94959189
+TSM.bull.price independence earnings,True,816.792144557 vs 816.792144557
+BE.snapshot date,True,
+BE.snapshot.quote_price,True,142.39 vs 142.39
+BE.snapshot.comparison_price,True,142.39 vs 142.39
+BE.snapshot.revenue_ttm_bn,True,3.829939 vs 3.829939
+BE.snapshot.revenue_ntm_bn,True,6.79877021507 vs 6.79877021507
+BE.snapshot.fy1_revenue_bn,True,7.08594123 vs 7.08594123
+BE.snapshot.forward_eps_vendor,True,5.31428 vs 5.31428
+BE.bear.economic assumptions unchanged,True,
+BE.bear.risk update,True,0.1691200018 vs 0.1691200018
+BE.bear.fair,True,19.6467245774 vs 19.6467245774
+BE.bear.multiple_fair,True,59.4264165281 vs 59.4264165281
+BE.bear.enterprise_value_bn,True,6.52159329591 vs 6.52159329591
+BE.bear.multiple_ev_bn,True,18.8936929149 vs 18.8936929149
+BE.bear.pv_explicit_bn,True,2.99331208257 vs 2.99331208257
+BE.bear.pv_terminal_bn,True,3.52828121334 vs 3.52828121334
+BE.bear.terminal_share,True,0.541015217179 vs 0.541015217179
+BE.bear.terminal_nopat_bn,True,2.75501994865 vs 2.75501994865
+BE.bear.terminal_reinvestment_bn,True,0.413252992298 vs 0.413252992298
+BE.bear.year1.year,True,1 vs 1
+BE.bear.year1.revenue_bn,True,6.11889319356 vs 6.11889319356
+BE.bear.year1.growth,True,0.597647689313 vs 0.597647689313
+BE.bear.year1.margin,True,0.15 vs 0.15
+BE.bear.year1.ebit_bn,True,0.917833979034 vs 0.917833979034
+BE.bear.year1.tax_bn,True,0.211101815178 vs 0.211101815178
+BE.bear.year1.nopat_bn,True,0.706732163856 vs 0.706732163856
+BE.bear.year1.capex_bn,True,0.673078251292 vs 0.673078251292
+BE.bear.year1.da_bn,True,0.122377863871 vs 0.122377863871
+BE.bear.year1.nwc_bn,True,0.526459464519 vs 0.526459464519
+BE.bear.year1.reinvestment_bn,True,1.07715985194 vs 1.07715985194
+BE.bear.year1.fcff_bn,True,-0.370427688083 vs -0.370427688083
+BE.bear.year1.pv_bn,True,-0.316843170515 vs -0.316843170515
+BE.bear.year2.year,True,2 vs 2
+BE.bear.year2.revenue_bn,True,7.58742756002 vs 7.58742756002
+BE.bear.year2.growth,True,0.24 vs 0.24
+BE.bear.year2.margin,True,0.16 vs 0.16
+BE.bear.year2.ebit_bn,True,1.2139884096 vs 1.2139884096
+BE.bear.year2.tax_bn,True,0.279217334209 vs 0.279217334209
+BE.bear.year2.nopat_bn,True,0.934771075394 vs 0.934771075394
+BE.bear.year2.capex_bn,True,0.758742756002 vs 0.758742756002
+BE.bear.year2.da_bn,True,0.1643942638 vs 0.1643942638
+BE.bear.year2.nwc_bn,True,0.337762904285 vs 0.337762904285
+BE.bear.year2.reinvestment_bn,True,0.932111396486 vs 0.932111396486
+BE.bear.year2.fcff_bn,True,0.00265967890813 vs 0.00265967890813
+BE.bear.year2.pv_bn,True,0.00194585747885 vs 0.00194585747885
+BE.bear.year3.year,True,3 vs 3
+BE.bear.year3.revenue_bn,True,9.18078734762 vs 9.18078734762
+BE.bear.year3.growth,True,0.21 vs 0.21
+BE.bear.year3.margin,True,0.17 vs 0.17
+BE.bear.year3.ebit_bn,True,1.5607338491 vs 1.5607338491
+BE.bear.year3.tax_bn,True,0.358968785292 vs 0.358968785292
+BE.bear.year3.nopat_bn,True,1.2017650638 vs 1.2017650638
+BE.bear.year3.capex_bn,True,0.826270861286 vs 0.826270861286
+BE.bear.year3.da_bn,True,0.214218371444 vs 0.214218371444
+BE.bear.year3.nwc_bn,True,0.366472751149 vs 0.366472751149
+BE.bear.year3.reinvestment_bn,True,0.97852524099 vs 0.97852524099
+BE.bear.year3.fcff_bn,True,0.223239822813 vs 0.223239822813
+BE.bear.year3.pv_bn,True,0.13969935377 vs 0.13969935377
+BE.bear.year4.year,True,4 vs 4
+BE.bear.year4.revenue_bn,True,10.8333290702 vs 10.8333290702
+BE.bear.year4.growth,True,0.18 vs 0.18
+BE.bear.year4.margin,True,0.18 vs 0.18
+BE.bear.year4.ebit_bn,True,1.94999923263 vs 1.94999923263
+BE.bear.year4.tax_bn,True,0.448499823506 vs 0.448499823506
+BE.bear.year4.nopat_bn,True,1.50149940913 vs 1.50149940913
+BE.bear.year4.capex_bn,True,0.866666325615 vs 0.866666325615
+BE.bear.year4.da_bn,True,0.270833226755 vs 0.270833226755
+BE.bear.year4.nwc_bn,True,0.380084596191 vs 0.380084596191
+BE.bear.year4.reinvestment_bn,True,0.975917695052 vs 0.975917695052
+BE.bear.year4.fcff_bn,True,0.525581714077 vs 0.525581714077
+BE.bear.year4.pv_bn,True,0.281322121767 vs 0.281322121767
+BE.bear.year5.year,True,5 vs 5
+BE.bear.year5.revenue_bn,True,12.34999514 vs 12.34999514
+BE.bear.year5.growth,True,0.14 vs 0.14
+BE.bear.year5.margin,True,0.19 vs 0.19
+BE.bear.year5.ebit_bn,True,2.3464990766 vs 2.3464990766
+BE.bear.year5.tax_bn,True,0.539694787619 vs 0.539694787619
+BE.bear.year5.nopat_bn,True,1.80680428898 vs 1.80680428898
+BE.bear.year5.capex_bn,True,0.864499659801 vs 0.864499659801
+BE.bear.year5.da_bn,True,0.329333203734 vs 0.329333203734
+BE.bear.year5.nwc_bn,True,0.34883319606 vs 0.34883319606
+BE.bear.year5.reinvestment_bn,True,0.883999652128 vs 0.883999652128
+BE.bear.year5.fcff_bn,True,0.922804636857 vs 0.922804636857
+BE.bear.year5.pv_bn,True,0.422487938328 vs 0.422487938328
+BE.bear.year6.year,True,6 vs 6
+BE.bear.year6.revenue_bn,True,13.584994654 vs 13.584994654
+BE.bear.year6.growth,True,0.1 vs 0.1
+BE.bear.year6.margin,True,0.19 vs 0.19
+BE.bear.year6.ebit_bn,True,2.58114898426 vs 2.58114898426
+BE.bear.year6.tax_bn,True,0.593664266381 vs 0.593664266381
+BE.bear.year6.nopat_bn,True,1.98748471788 vs 1.98748471788
+BE.bear.year6.capex_bn,True,0.815099679241 vs 0.815099679241
+BE.bear.year6.da_bn,True,0.384908181864 vs 0.384908181864
+BE.bear.year6.nwc_bn,True,0.28404988822 vs 0.28404988822
+BE.bear.year6.reinvestment_bn,True,0.714241385598 vs 0.714241385598
+BE.bear.year6.fcff_bn,True,1.27324333229 vs 1.27324333229
+BE.bear.year6.pv_bn,True,0.49860527237 vs 0.49860527237
+BE.bear.year7.year,True,7 vs 7
+BE.bear.year7.revenue_bn,True,15.2151940125 vs 15.2151940125
+BE.bear.year7.growth,True,0.12 vs 0.12
+BE.bear.year7.margin,True,0.19 vs 0.19
+BE.bear.year7.ebit_bn,True,2.89088686238 vs 2.89088686238
+BE.bear.year7.tax_bn,True,0.664903978346 vs 0.664903978346
+BE.bear.year7.nopat_bn,True,2.22598288403 vs 2.22598288403
+BE.bear.year7.capex_bn,True,0.760759700625 vs 0.760759700625
+BE.bear.year7.da_bn,True,0.456455820375 vs 0.456455820375
+BE.bear.year7.nwc_bn,True,0.374945852451 vs 0.374945852451
+BE.bear.year7.reinvestment_bn,True,0.679249732701 vs 0.679249732701
+BE.bear.year7.fcff_bn,True,1.54673315133 vs 1.54673315133
+BE.bear.year7.pv_bn,True,0.518085883717 vs 0.518085883717
+BE.bear.year8.year,True,8 vs 8
+BE.bear.year8.revenue_bn,True,16.5845614736 vs 16.5845614736
+BE.bear.year8.growth,True,0.09 vs 0.09
+BE.bear.year8.margin,True,0.19 vs 0.19
+BE.bear.year8.ebit_bn,True,3.15106667999 vs 3.15106667999
+BE.bear.year8.tax_bn,True,0.724745336398 vs 0.724745336398
+BE.bear.year8.nopat_bn,True,2.42632134359 vs 2.42632134359
+BE.bear.year8.capex_bn,True,0.829228073681 vs 0.829228073681
+BE.bear.year8.da_bn,True,0.497536844209 vs 0.497536844209
+BE.bear.year8.nwc_bn,True,0.314954516059 vs 0.314954516059
+BE.bear.year8.reinvestment_bn,True,0.646645745531 vs 0.646645745531
+BE.bear.year8.fcff_bn,True,1.77967559806 vs 1.77967559806
+BE.bear.year8.pv_bn,True,0.509880168096 vs 0.509880168096
+BE.bear.year9.year,True,9 vs 9
+BE.bear.year9.revenue_bn,True,17.579635162 vs 17.579635162
+BE.bear.year9.growth,True,0.06 vs 0.06
+BE.bear.year9.margin,True,0.19 vs 0.19
+BE.bear.year9.ebit_bn,True,3.34013068079 vs 3.34013068079
+BE.bear.year9.tax_bn,True,0.768230056581 vs 0.768230056581
+BE.bear.year9.nopat_bn,True,2.57190062421 vs 2.57190062421
+BE.bear.year9.capex_bn,True,0.878981758102 vs 0.878981758102
+BE.bear.year9.da_bn,True,0.527389054861 vs 0.527389054861
+BE.bear.year9.nwc_bn,True,0.228866948336 vs 0.228866948336
+BE.bear.year9.reinvestment_bn,True,0.580459651577 vs 0.580459651577
+BE.bear.year9.fcff_bn,True,1.99144097263 vs 1.99144097263
+BE.bear.year9.pv_bn,True,0.488017754384 vs 0.488017754384
+BE.bear.year10.year,True,10 vs 10
+BE.bear.year10.revenue_bn,True,18.2828205685 vs 18.2828205685
+BE.bear.year10.growth,True,0.04 vs 0.04
+BE.bear.year10.margin,True,0.19 vs 0.19
+BE.bear.year10.ebit_bn,True,3.47373590802 vs 3.47373590802
+BE.bear.year10.tax_bn,True,0.798959258845 vs 0.798959258845
+BE.bear.year10.nopat_bn,True,2.67477664918 vs 2.67477664918
+BE.bear.year10.capex_bn,True,0.914141028426 vs 0.914141028426
+BE.bear.year10.da_bn,True,0.548484617056 vs 0.548484617056
+BE.bear.year10.nwc_bn,True,0.161732643491 vs 0.161732643491
+BE.bear.year10.reinvestment_bn,True,0.527389054861 vs 0.527389054861
+BE.bear.year10.fcff_bn,True,2.14738759431 vs 2.14738759431
+BE.bear.year10.pv_bn,True,0.450110903178 vs 0.450110903178
+BE.bear.price independence dcf,True,19.6467245774 vs 19.6467245774
+BE.bear.price independence earnings,True,59.4264165281 vs 59.4264165281
+BE.base.economic assumptions unchanged,True,
+BE.base.risk update,True,0.1491200018 vs 0.1491200018
+BE.base.fair,True,55.3506538674 vs 55.3506538674
+BE.base.multiple_fair,True,132.201994036 vs 132.201994036
+BE.base.enterprise_value_bn,True,17.6259340827 vs 17.6259340827
+BE.base.multiple_ev_bn,True,41.5304087487 vs 41.5304087487
+BE.base.pv_explicit_bn,True,8.49310325245 vs 8.49310325245
+BE.base.pv_terminal_bn,True,9.13283083025 vs 9.13283083025
+BE.base.terminal_share,True,0.518147338314 vs 0.518147338314
+BE.base.terminal_nopat_bn,True,4.96319425689 vs 4.96319425689
+BE.base.terminal_reinvestment_bn,True,0.595583310827 vs 0.595583310827
+BE.base.year1.year,True,1 vs 1
+BE.base.year1.revenue_bn,True,6.79877021507 vs 6.79877021507
+BE.base.year1.growth,True,0.775164099237 vs 0.775164099237
+BE.base.year1.margin,True,0.19 vs 0.19
+BE.base.year1.ebit_bn,True,1.29176634086 vs 1.29176634086
+BE.base.year1.tax_bn,True,0.297106258398 vs 0.297106258398
+BE.base.year1.nopat_bn,True,0.994660082465 vs 0.994660082465
+BE.base.year1.capex_bn,True,0.611889319356 vs 0.611889319356
+BE.base.year1.da_bn,True,0.135975404301 vs 0.135975404301
+BE.base.year1.nwc_bn,True,0.593766243014 vs 0.593766243014
+BE.base.year1.reinvestment_bn,True,1.06968015807 vs 1.06968015807
+BE.base.year1.fcff_bn,True,-0.075020075604 vs -0.075020075604
+BE.base.year1.pv_bn,True,-0.0652848053175 vs -0.0652848053175
+BE.base.year2.year,True,2 vs 2
+BE.base.year2.revenue_bn,True,8.83840127959 vs 8.83840127959
+BE.base.year2.growth,True,0.3 vs 0.3
+BE.base.year2.margin,True,0.2025 vs 0.2025
+BE.base.year2.ebit_bn,True,1.78977625912 vs 1.78977625912
+BE.base.year2.tax_bn,True,0.411648539597 vs 0.411648539597
+BE.base.year2.nopat_bn,True,1.37812771952 vs 1.37812771952
+BE.base.year2.capex_bn,True,0.721802771166 vs 0.721802771166
+BE.base.year2.da_bn,True,0.191498694391 vs 0.191498694391
+BE.base.year2.nwc_bn,True,0.407926212904 vs 0.407926212904
+BE.base.year2.reinvestment_bn,True,0.938230289679 vs 0.938230289679
+BE.base.year2.fcff_bn,True,0.43989742984 vs 0.43989742984
+BE.base.year2.pv_bn,True,0.333135301575 vs 0.333135301575
+BE.base.year3.year,True,3 vs 3
+BE.base.year3.revenue_bn,True,11.2247696251 vs 11.2247696251
+BE.base.year3.growth,True,0.27 vs 0.27
+BE.base.year3.margin,True,0.215 vs 0.215
+BE.base.year3.ebit_bn,True,2.41332546939 vs 2.41332546939
+BE.base.year3.tax_bn,True,0.55506485796 vs 0.55506485796
+BE.base.year3.nopat_bn,True,1.85826061143 vs 1.85826061143
+BE.base.year3.capex_bn,True,0.823149772506 vs 0.823149772506
+BE.base.year3.da_bn,True,0.261911291252 vs 0.261911291252
+BE.base.year3.nwc_bn,True,0.477273669098 vs 0.477273669098
+BE.base.year3.reinvestment_bn,True,1.03851215035 vs 1.03851215035
+BE.base.year3.fcff_bn,True,0.81974846108 vs 0.81974846108
+BE.base.year3.pv_bn,True,0.540237164983 vs 0.540237164983
+BE.base.year4.year,True,4 vs 4
+BE.base.year4.revenue_bn,True,13.9187143351 vs 13.9187143351
+BE.base.year4.growth,True,0.24 vs 0.24
+BE.base.year4.margin,True,0.2275 vs 0.2275
+BE.base.year4.ebit_bn,True,3.16650751123 vs 3.16650751123
+BE.base.year4.tax_bn,True,0.728296727584 vs 0.728296727584
+BE.base.year4.nopat_bn,True,2.43821078365 vs 2.43821078365
+BE.base.year4.capex_bn,True,0.904716431781 vs 0.904716431781
+BE.base.year4.da_bn,True,0.347967858377 vs 0.347967858377
+BE.base.year4.nwc_bn,True,0.538788942004 vs 0.538788942004
+BE.base.year4.reinvestment_bn,True,1.09553751541 vs 1.09553751541
+BE.base.year4.fcff_bn,True,1.34267326824 vs 1.34267326824
+BE.base.year4.pv_bn,True,0.77003205776 vs 0.77003205776
+BE.base.year5.year,True,5 vs 5
+BE.base.year5.revenue_bn,True,16.7024572021 vs 16.7024572021
+BE.base.year5.growth,True,0.2 vs 0.2
+BE.base.year5.margin,True,0.24 vs 0.24
+BE.base.year5.ebit_bn,True,4.00858972851 vs 4.00858972851
+BE.base.year5.tax_bn,True,0.921975637557 vs 0.921975637557
+BE.base.year5.nopat_bn,True,3.08661409095 vs 3.08661409095
+BE.base.year5.capex_bn,True,0.946472574787 vs 0.946472574787
+BE.base.year5.da_bn,True,0.445398858723 vs 0.445398858723
+BE.base.year5.nwc_bn,True,0.556748573404 vs 0.556748573404
+BE.base.year5.reinvestment_bn,True,1.05782228947 vs 1.05782228947
+BE.base.year5.fcff_bn,True,2.02879180148 vs 2.02879180148
+BE.base.year5.pv_bn,True,1.01253620368 vs 1.01253620368
+BE.base.year6.year,True,6 vs 6
+BE.base.year6.revenue_bn,True,19.3748503545 vs 19.3748503545
+BE.base.year6.growth,True,0.16 vs 0.16
+BE.base.year6.margin,True,0.24 vs 0.24
+BE.base.year6.ebit_bn,True,4.64996408507 vs 4.64996408507
+BE.base.year6.tax_bn,True,1.06949173957 vs 1.06949173957
+BE.base.year6.nopat_bn,True,3.5804723455 vs 3.5804723455
+BE.base.year6.capex_bn,True,0.936451100465 vs 0.936451100465
+BE.base.year6.da_bn,True,0.548954093376 vs 0.548954093376
+BE.base.year6.nwc_bn,True,0.534478630468 vs 0.534478630468
+BE.base.year6.reinvestment_bn,True,0.921975637557 vs 0.921975637557
+BE.base.year6.fcff_bn,True,2.65849670795 vs 2.65849670795
+BE.base.year6.pv_bn,True,1.15463261823 vs 1.15463261823
+BE.base.year7.year,True,7 vs 7
+BE.base.year7.revenue_bn,True,21.699832397 vs 21.699832397
+BE.base.year7.growth,True,0.12 vs 0.12
+BE.base.year7.margin,True,0.24 vs 0.24
+BE.base.year7.ebit_bn,True,5.20795977528 vs 5.20795977528
+BE.base.year7.tax_bn,True,1.19783074831 vs 1.19783074831
+BE.base.year7.nopat_bn,True,4.01012902696 vs 4.01012902696
+BE.base.year7.capex_bn,True,0.86799329588 vs 0.86799329588
+BE.base.year7.da_bn,True,0.65099497191 vs 0.65099497191
+BE.base.year7.nwc_bn,True,0.464996408507 vs 0.464996408507
+BE.base.year7.reinvestment_bn,True,0.681994732477 vs 0.681994732477
+BE.base.year7.fcff_bn,True,3.32813429449 vs 3.32813429449
+BE.base.year7.pv_bn,True,1.25789141592 vs 1.25789141592
+BE.base.year8.year,True,8 vs 8
+BE.base.year8.revenue_bn,True,23.6528173127 vs 23.6528173127
+BE.base.year8.growth,True,0.09 vs 0.09
+BE.base.year8.margin,True,0.24 vs 0.24
+BE.base.year8.ebit_bn,True,5.67667615505 vs 5.67667615505
+BE.base.year8.tax_bn,True,1.30563551566 vs 1.30563551566
+BE.base.year8.nopat_bn,True,4.37104063939 vs 4.37104063939
+BE.base.year8.capex_bn,True,0.946112692509 vs 0.946112692509
+BE.base.year8.da_bn,True,0.709584519382 vs 0.709584519382
+BE.base.year8.nwc_bn,True,0.390596983146 vs 0.390596983146
+BE.base.year8.reinvestment_bn,True,0.627125156273 vs 0.627125156273
+BE.base.year8.fcff_bn,True,3.74391548312 vs 3.74391548312
+BE.base.year8.pv_bn,True,1.23141081412 vs 1.23141081412
+BE.base.year9.year,True,9 vs 9
+BE.base.year9.revenue_bn,True,25.0719863515 vs 25.0719863515
+BE.base.year9.growth,True,0.06 vs 0.06
+BE.base.year9.margin,True,0.24 vs 0.24
+BE.base.year9.ebit_bn,True,6.01727672436 vs 6.01727672436
+BE.base.year9.tax_bn,True,1.3839736466 vs 1.3839736466
+BE.base.year9.nopat_bn,True,4.63330307775 vs 4.63330307775
+BE.base.year9.capex_bn,True,1.00287945406 vs 1.00287945406
+BE.base.year9.da_bn,True,0.752159590544 vs 0.752159590544
+BE.base.year9.nwc_bn,True,0.283833807753 vs 0.283833807753
+BE.base.year9.reinvestment_bn,True,0.534553671267 vs 0.534553671267
+BE.base.year9.fcff_bn,True,4.09874940649 vs 4.09874940649
+BE.base.year9.pv_bn,True,1.17317529695 vs 1.17317529695
+BE.base.year10.year,True,10 vs 10
+BE.base.year10.revenue_bn,True,26.0748658055 vs 26.0748658055
+BE.base.year10.growth,True,0.04 vs 0.04
+BE.base.year10.margin,True,0.24 vs 0.24
+BE.base.year10.ebit_bn,True,6.25796779333 vs 6.25796779333
+BE.base.year10.tax_bn,True,1.43933259247 vs 1.43933259247
+BE.base.year10.nopat_bn,True,4.81863520086 vs 4.81863520086
+BE.base.year10.capex_bn,True,1.04299463222 vs 1.04299463222
+BE.base.year10.da_bn,True,0.782245974166 vs 0.782245974166
+BE.base.year10.nwc_bn,True,0.200575890812 vs 0.200575890812
+BE.base.year10.reinvestment_bn,True,0.461324548867 vs 0.461324548867
+BE.base.year10.fcff_bn,True,4.357310652 vs 4.357310652
+BE.base.year10.pv_bn,True,1.08533718456 vs 1.08533718456
+BE.base.price independence dcf,True,55.3506538674 vs 55.3506538674
+BE.base.price independence earnings,True,132.201994036 vs 132.201994036
+BE.bull.economic assumptions unchanged,True,
+BE.bull.risk update,True,0.1291200018 vs 0.1291200018
+BE.bull.fair,True,130.564073637 vs 130.564073637
+BE.bull.multiple_fair,True,257.269744705 vs 257.269744705
+BE.bull.enterprise_value_bn,True,41.0209364791 vs 41.0209364791
+BE.bull.multiple_ev_bn,True,81.231350968 vs 81.231350968
+BE.bull.pv_explicit_bn,True,18.4641515337 vs 18.4641515337
+BE.bull.pv_terminal_bn,True,22.5567849455 vs 22.5567849455
+BE.bull.terminal_share,True,0.54988469015 vs 0.54988469015
+BE.bull.terminal_nopat_bn,True,8.36752461631 vs 8.36752461631
+BE.bull.terminal_reinvestment_bn,True,0.836752461631 vs 0.836752461631
+BE.bull.year1.year,True,1 vs 1
+BE.bull.year1.revenue_bn,True,7.47864723658 vs 7.47864723658
+BE.bull.year1.growth,True,0.952680509161 vs 0.952680509161
+BE.bull.year1.margin,True,0.23 vs 0.23
+BE.bull.year1.ebit_bn,True,1.72008886441 vs 1.72008886441
+BE.bull.year1.tax_bn,True,0.395620438815 vs 0.395620438815
+BE.bull.year1.nopat_bn,True,1.3244684256 vs 1.3244684256
+BE.bull.year1.capex_bn,True,0.52350530656 vs 0.52350530656
+BE.bull.year1.da_bn,True,0.149572944732 vs 0.149572944732
+BE.bull.year1.nwc_bn,True,0.620280400218 vs 0.620280400218
+BE.bull.year1.reinvestment_bn,True,0.994212762047 vs 0.994212762047
+BE.bull.year1.fcff_bn,True,0.330255663551 vs 0.330255663551
+BE.bull.year1.pv_bn,True,0.292489428072 vs 0.292489428072
+BE.bull.year2.year,True,2 vs 2
+BE.bull.year2.revenue_bn,True,10.1709602417 vs 10.1709602417
+BE.bull.year2.growth,True,0.36 vs 0.36
+BE.bull.year2.margin,True,0.245 vs 0.245
+BE.bull.year2.ebit_bn,True,2.49188525923 vs 2.49188525923
+BE.bull.year2.tax_bn,True,0.573133609622 vs 0.573133609622
+BE.bull.year2.nopat_bn,True,1.9187516496 vs 1.9187516496
+BE.bull.year2.capex_bn,True,0.64416081531 vs 0.64416081531
+BE.bull.year2.da_bn,True,0.220370805238 vs 0.220370805238
+BE.bull.year2.nwc_bn,True,0.457693210878 vs 0.457693210878
+BE.bull.year2.reinvestment_bn,True,0.881483220951 vs 0.881483220951
+BE.bull.year2.fcff_bn,True,1.03726842865 vs 1.03726842865
+BE.bull.year2.pv_bn,True,0.813600033708 vs 0.813600033708
+BE.bull.year3.year,True,3 vs 3
+BE.bull.year3.revenue_bn,True,13.5273771215 vs 13.5273771215
+BE.bull.year3.growth,True,0.33 vs 0.33
+BE.bull.year3.margin,True,0.26 vs 0.26
+BE.bull.year3.ebit_bn,True,3.51711805159 vs 3.51711805159
+BE.bull.year3.tax_bn,True,0.808937151867 vs 0.808937151867
+BE.bull.year3.nopat_bn,True,2.70818089973 vs 2.70818089973
+BE.bull.year3.capex_bn,True,0.766551370219 vs 0.766551370219
+BE.bull.year3.da_bn,True,0.315638799502 vs 0.315638799502
+BE.bull.year3.nwc_bn,True,0.570590869562 vs 0.570590869562
+BE.bull.year3.reinvestment_bn,True,1.02150344028 vs 1.02150344028
+BE.bull.year3.fcff_bn,True,1.68667745945 vs 1.68667745945
+BE.bull.year3.pv_bn,True,1.17168734361 vs 1.17168734361
+BE.bull.year4.year,True,4 vs 4
+BE.bull.year4.revenue_bn,True,17.585590258 vs 17.585590258
+BE.bull.year4.growth,True,0.3 vs 0.3
+BE.bull.year4.margin,True,0.275 vs 0.275
+BE.bull.year4.ebit_bn,True,4.83603732094 vs 4.83603732094
+BE.bull.year4.tax_bn,True,1.11228858382 vs 1.11228858382
+BE.bull.year4.nopat_bn,True,3.72374873713 vs 3.72374873713
+BE.bull.year4.capex_bn,True,0.879279512899 vs 0.879279512899
+BE.bull.year4.da_bn,True,0.439639756449 vs 0.439639756449
+BE.bull.year4.nwc_bn,True,0.689896233197 vs 0.689896233197
+BE.bull.year4.reinvestment_bn,True,1.12953598965 vs 1.12953598965
+BE.bull.year4.fcff_bn,True,2.59421274748 vs 2.59421274748
+BE.bull.year4.pv_bn,True,1.59604519819 vs 1.59604519819
+BE.bull.year5.year,True,5 vs 5
+BE.bull.year5.revenue_bn,True,22.157843725 vs 22.157843725
+BE.bull.year5.growth,True,0.26 vs 0.26
+BE.bull.year5.margin,True,0.29 vs 0.29
+BE.bull.year5.ebit_bn,True,6.42577468026 vs 6.42577468026
+BE.bull.year5.tax_bn,True,1.47792817646 vs 1.47792817646
+BE.bull.year5.nopat_bn,True,4.9478465038 vs 4.9478465038
+BE.bull.year5.capex_bn,True,0.960173228085 vs 0.960173228085
+BE.bull.year5.da_bn,True,0.590875832668 vs 0.590875832668
+BE.bull.year5.nwc_bn,True,0.777283089402 vs 0.777283089402
+BE.bull.year5.reinvestment_bn,True,1.14658048482 vs 1.14658048482
+BE.bull.year5.fcff_bn,True,3.80126601898 vs 3.80126601898
+BE.bull.year5.pv_bn,True,2.07122728898 vs 2.07122728898
+BE.bull.year6.year,True,6 vs 6
+BE.bull.year6.revenue_bn,True,27.0325693446 vs 27.0325693446
+BE.bull.year6.growth,True,0.22 vs 0.22
+BE.bull.year6.margin,True,0.29 vs 0.29
+BE.bull.year6.ebit_bn,True,7.83944510992 vs 7.83944510992
+BE.bull.year6.tax_bn,True,1.80307237528 vs 1.80307237528
+BE.bull.year6.nopat_bn,True,6.03637273464 vs 6.03637273464
+BE.bull.year6.capex_bn,True,0.9911942093 vs 0.9911942093
+BE.bull.year6.da_bn,True,0.765922798096 vs 0.765922798096
+BE.bull.year6.nwc_bn,True,0.828703355317 vs 0.828703355317
+BE.bull.year6.reinvestment_bn,True,1.05397476652 vs 1.05397476652
+BE.bull.year6.fcff_bn,True,4.98239796812 vs 4.98239796812
+BE.bull.year6.pv_bn,True,2.40435067057 vs 2.40435067057
+BE.bull.year7.year,True,7 vs 7
+BE.bull.year7.revenue_bn,True,30.2764776659 vs 30.2764776659
+BE.bull.year7.growth,True,0.12 vs 0.12
+BE.bull.year7.margin,True,0.29 vs 0.29
+BE.bull.year7.ebit_bn,True,8.78017852311 vs 8.78017852311
+BE.bull.year7.tax_bn,True,2.01944106032 vs 2.01944106032
+BE.bull.year7.nopat_bn,True,6.7607374628 vs 6.7607374628
+BE.bull.year7.capex_bn,True,0.908294329977 vs 0.908294329977
+BE.bull.year7.da_bn,True,0.908294329977 vs 0.908294329977
+BE.bull.year7.nwc_bn,True,0.551464414629 vs 0.551464414629
+BE.bull.year7.reinvestment_bn,True,0.551464414629 vs 0.551464414629
+BE.bull.year7.fcff_bn,True,6.20927304817 vs 6.20927304817
+BE.bull.year7.pv_bn,True,2.65375027737 vs 2.65375027737
+BE.bull.year8.year,True,8 vs 8
+BE.bull.year8.revenue_bn,True,33.0013606558 vs 33.0013606558
+BE.bull.year8.growth,True,0.09 vs 0.09
+BE.bull.year8.margin,True,0.29 vs 0.29
+BE.bull.year8.ebit_bn,True,9.57039459019 vs 9.57039459019
+BE.bull.year8.tax_bn,True,2.20119075574 vs 2.20119075574
+BE.bull.year8.nopat_bn,True,7.36920383445 vs 7.36920383445
+BE.bull.year8.capex_bn,True,0.990040819675 vs 0.990040819675
+BE.bull.year8.da_bn,True,0.990040819675 vs 0.990040819675
+BE.bull.year8.nwc_bn,True,0.463230108288 vs 0.463230108288
+BE.bull.year8.reinvestment_bn,True,0.463230108288 vs 0.463230108288
+BE.bull.year8.fcff_bn,True,6.90597372616 vs 6.90597372616
+BE.bull.year8.pv_bn,True,2.6139911656 vs 2.6139911656
+BE.bull.year9.year,True,9 vs 9
+BE.bull.year9.revenue_bn,True,34.9814422952 vs 34.9814422952
+BE.bull.year9.growth,True,0.06 vs 0.06
+BE.bull.year9.margin,True,0.29 vs 0.29
+BE.bull.year9.ebit_bn,True,10.1446182656 vs 10.1446182656
+BE.bull.year9.tax_bn,True,2.33326220109 vs 2.33326220109
+BE.bull.year9.nopat_bn,True,7.81135606451 vs 7.81135606451
+BE.bull.year9.capex_bn,True,1.04944326886 vs 1.04944326886
+BE.bull.year9.da_bn,True,1.04944326886 vs 1.04944326886
+BE.bull.year9.nwc_bn,True,0.33661387869 vs 0.33661387869
+BE.bull.year9.reinvestment_bn,True,0.33661387869 vs 0.33661387869
+BE.bull.year9.fcff_bn,True,7.47474218582 vs 7.47474218582
+BE.bull.year9.pv_bn,True,2.50573598986 vs 2.50573598986
+BE.bull.year10.year,True,10 vs 10
+BE.bull.year10.revenue_bn,True,36.380699987 vs 36.380699987
+BE.bull.year10.growth,True,0.04 vs 0.04
+BE.bull.year10.margin,True,0.29 vs 0.29
+BE.bull.year10.ebit_bn,True,10.5504029962 vs 10.5504029962
+BE.bull.year10.tax_bn,True,2.42659268913 vs 2.42659268913
+BE.bull.year10.nopat_bn,True,8.1238103071 vs 8.1238103071
+BE.bull.year10.capex_bn,True,1.09142099961 vs 1.09142099961
+BE.bull.year10.da_bn,True,1.09142099961 vs 1.09142099961
+BE.bull.year10.nwc_bn,True,0.237873807607 vs 0.237873807607
+BE.bull.year10.reinvestment_bn,True,0.237873807607 vs 0.237873807607
+BE.bull.year10.fcff_bn,True,7.88593649949 vs 7.88593649949
+BE.bull.year10.pv_bn,True,2.34127413769 vs 2.34127413769
+BE.bull.price independence dcf,True,130.564073637 vs 130.564073637
+BE.bull.price independence earnings,True,257.269744705 vs 257.269744705
+LITE.snapshot date,True,
+LITE.snapshot.quote_price,True,460.54 vs 460.54
+LITE.snapshot.comparison_price,True,460.54 vs 460.54
+LITE.snapshot.revenue_ttm_bn,True,3.7428 vs 3.7428
+LITE.snapshot.revenue_ntm_bn,True,8.208843678 vs 8.208843678
+LITE.snapshot.fy1_revenue_bn,True,10.52547132 vs 10.52547132
+LITE.snapshot.forward_eps_vendor,True,40.13453 vs 40.13453
+LITE.bear.economic assumptions unchanged,True,
+LITE.bear.risk update,True,0.1682167372 vs 0.1682167372
+LITE.bear.fair,True,171.930308554 vs 171.930308554
+LITE.bear.multiple_fair,True,499.143904647 vs 499.143904647
+LITE.bear.enterprise_value_bn,True,16.4972349561 vs 16.4972349561
+LITE.bear.multiple_ev_bn,True,49.6632717999 vs 49.6632717999
+LITE.bear.pv_explicit_bn,True,9.49849310268 vs 9.49849310268
+LITE.bear.pv_terminal_bn,True,6.9987418534 vs 6.9987418534
+LITE.bear.terminal_share,True,0.424237265944 vs 0.424237265944
+LITE.bear.terminal_nopat_bn,True,5.38760723346 vs 5.38760723346
+LITE.bear.terminal_reinvestment_bn,True,0.808141085019 vs 0.808141085019
+LITE.bear.year1.year,True,1 vs 1
+LITE.bear.year1.revenue_bn,True,7.3879593102 vs 7.3879593102
+LITE.bear.year1.growth,True,0.973912394517 vs 0.973912394517
+LITE.bear.year1.margin,True,0.34 vs 0.34
+LITE.bear.year1.ebit_bn,True,2.51190616547 vs 2.51190616547
+LITE.bear.year1.tax_bn,True,0.452143109784 vs 0.452143109784
+LITE.bear.year1.nopat_bn,True,2.05976305568 vs 2.05976305568
+LITE.bear.year1.capex_bn,True,1.32983267584 vs 1.32983267584
+LITE.bear.year1.da_bn,True,0.258578575857 vs 0.258578575857
+LITE.bear.year1.nwc_bn,True,0.656128675836 vs 0.656128675836
+LITE.bear.year1.reinvestment_bn,True,1.72738277581 vs 1.72738277581
+LITE.bear.year1.fcff_bn,True,0.332380279869 vs 0.332380279869
+LITE.bear.year1.pv_bn,True,0.284519361249 vs 0.284519361249
+LITE.bear.year2.year,True,2 vs 2
+LITE.bear.year2.revenue_bn,True,9.75210628946 vs 9.75210628946
+LITE.bear.year2.growth,True,0.32 vs 0.32
+LITE.bear.year2.margin,True,0.3275 vs 0.3275
+LITE.bear.year2.ebit_bn,True,3.1938148098 vs 3.1938148098
+LITE.bear.year2.tax_bn,True,0.574886665764 vs 0.574886665764
+LITE.bear.year2.nopat_bn,True,2.61892814404 vs 2.61892814404
+LITE.bear.year2.capex_bn,True,1.60097078252 vs 1.60097078252
+LITE.bear.year2.da_bn,True,0.373830741096 vs 0.373830741096
+LITE.bear.year2.nwc_bn,True,0.425546456268 vs 0.425546456268
+LITE.bear.year2.reinvestment_bn,True,1.65268649769 vs 1.65268649769
+LITE.bear.year2.fcff_bn,True,0.966241646344 vs 0.966241646344
+LITE.bear.year2.pv_bn,True,0.708009204772 vs 0.708009204772
+LITE.bear.year3.year,True,3 vs 3
+LITE.bear.year3.revenue_bn,True,12.0926117989 vs 12.0926117989
+LITE.bear.year3.growth,True,0.24 vs 0.24
+LITE.bear.year3.margin,True,0.315 vs 0.315
+LITE.bear.year3.ebit_bn,True,3.80917271666 vs 3.80917271666
+LITE.bear.year3.tax_bn,True,0.685651089 vs 0.685651089
+LITE.bear.year3.nopat_bn,True,3.12352162767 vs 3.12352162767
+LITE.bear.year3.capex_bn,True,1.79373741684 vs 1.79373741684
+LITE.bear.year3.da_bn,True,0.503858824956 vs 0.503858824956
+LITE.bear.year3.nwc_bn,True,0.421290991705 vs 0.421290991705
+LITE.bear.year3.reinvestment_bn,True,1.71116958359 vs 1.71116958359
+LITE.bear.year3.fcff_bn,True,1.41235204407 vs 1.41235204407
+LITE.bear.year3.pv_bn,True,0.885875498976 vs 0.885875498976
+LITE.bear.year4.year,True,4 vs 4
+LITE.bear.year4.revenue_bn,True,14.1483558048 vs 14.1483558048
+LITE.bear.year4.growth,True,0.17 vs 0.17
+LITE.bear.year4.margin,True,0.3025 vs 0.3025
+LITE.bear.year4.ebit_bn,True,4.27987763094 vs 4.27987763094
+LITE.bear.year4.tax_bn,True,0.770377973569 vs 0.770377973569
+LITE.bear.year4.nopat_bn,True,3.50949965737 vs 3.50949965737
+LITE.bear.year4.capex_bn,True,1.87465714413 vs 1.87465714413
+LITE.bear.year4.da_bn,True,0.636676011214 vs 0.636676011214
+LITE.bear.year4.nwc_bn,True,0.370033921047 vs 0.370033921047
+LITE.bear.year4.reinvestment_bn,True,1.60801505396 vs 1.60801505396
+LITE.bear.year4.fcff_bn,True,1.90148460341 vs 1.90148460341
+LITE.bear.year4.pv_bn,True,1.02093740711 vs 1.02093740711
+LITE.bear.year5.year,True,5 vs 5
+LITE.bear.year5.revenue_bn,True,15.8461585013 vs 15.8461585013
+LITE.bear.year5.growth,True,0.12 vs 0.12
+LITE.bear.year5.margin,True,0.29 vs 0.29
+LITE.bear.year5.ebit_bn,True,4.59538596538 vs 4.59538596538
+LITE.bear.year5.tax_bn,True,0.827169473769 vs 0.827169473769
+LITE.bear.year5.nopat_bn,True,3.76821649162 vs 3.76821649162
+LITE.bear.year5.capex_bn,True,1.84871849182 vs 1.84871849182
+LITE.bear.year5.da_bn,True,0.765897660897 vs 0.765897660897
+LITE.bear.year5.nwc_bn,True,0.305604485383 vs 0.305604485383
+LITE.bear.year5.reinvestment_bn,True,1.38842531631 vs 1.38842531631
+LITE.bear.year5.fcff_bn,True,2.37979117531 vs 2.37979117531
+LITE.bear.year5.pv_bn,True,1.09375922512 vs 1.09375922512
+LITE.bear.year6.year,True,6 vs 6
+LITE.bear.year6.revenue_bn,True,17.1138511814 vs 17.1138511814
+LITE.bear.year6.growth,True,0.08 vs 0.08
+LITE.bear.year6.margin,True,0.29 vs 0.29
+LITE.bear.year6.ebit_bn,True,4.96301684261 vs 4.96301684261
+LITE.bear.year6.tax_bn,True,0.893343031671 vs 0.893343031671
+LITE.bear.year6.nopat_bn,True,4.06967381094 vs 4.06967381094
+LITE.bear.year6.capex_bn,True,1.72564666079 vs 1.72564666079
+LITE.bear.year6.da_bn,True,0.884215644374 vs 0.884215644374
+LITE.bear.year6.nwc_bn,True,0.228184682419 vs 0.228184682419
+LITE.bear.year6.reinvestment_bn,True,1.06961569884 vs 1.06961569884
+LITE.bear.year6.fcff_bn,True,3.0000581121 vs 3.0000581121
+LITE.bear.year6.pv_bn,True,1.1802910729 vs 1.1802910729
+LITE.bear.year7.year,True,7 vs 7
+LITE.bear.year7.revenue_bn,True,18.8252362996 vs 18.8252362996
+LITE.bear.year7.growth,True,0.1 vs 0.1
+LITE.bear.year7.margin,True,0.29 vs 0.29
+LITE.bear.year7.ebit_bn,True,5.45931852688 vs 5.45931852688
+LITE.bear.year7.tax_bn,True,0.982677334838 vs 0.982677334838
+LITE.bear.year7.nopat_bn,True,4.47664119204 vs 4.47664119204
+LITE.bear.year7.capex_bn,True,1.60014508546 vs 1.60014508546
+LITE.bear.year7.da_bn,True,1.03538799648 vs 1.03538799648
+LITE.bear.year7.nwc_bn,True,0.308049321266 vs 0.308049321266
+LITE.bear.year7.reinvestment_bn,True,0.872806410253 vs 0.872806410253
+LITE.bear.year7.fcff_bn,True,3.60383478179 vs 3.60383478179
+LITE.bear.year7.pv_bn,True,1.21367080057 vs 1.21367080057
+LITE.bear.year8.year,True,8 vs 8
+LITE.bear.year8.revenue_bn,True,20.1430028405 vs 20.1430028405
+LITE.bear.year8.growth,True,0.07 vs 0.07
+LITE.bear.year8.margin,True,0.29 vs 0.29
+LITE.bear.year8.ebit_bn,True,5.84147082376 vs 5.84147082376
+LITE.bear.year8.tax_bn,True,1.05146474828 vs 1.05146474828
+LITE.bear.year8.nopat_bn,True,4.79000607548 vs 4.79000607548
+LITE.bear.year8.capex_bn,True,1.71215524145 vs 1.71215524145
+LITE.bear.year8.da_bn,True,1.10786515623 vs 1.10786515623
+LITE.bear.year8.nwc_bn,True,0.237197977375 vs 0.237197977375
+LITE.bear.year8.reinvestment_bn,True,0.841488062591 vs 0.841488062591
+LITE.bear.year8.fcff_bn,True,3.94851801289 vs 3.94851801289
+LITE.bear.year8.pv_bn,True,1.13827377575 vs 1.13827377575
+LITE.bear.year9.year,True,9 vs 9
+LITE.bear.year9.revenue_bn,True,21.1501529826 vs 21.1501529826
+LITE.bear.year9.growth,True,0.05 vs 0.05
+LITE.bear.year9.margin,True,0.29 vs 0.29
+LITE.bear.year9.ebit_bn,True,6.13354436495 vs 6.13354436495
+LITE.bear.year9.tax_bn,True,1.10403798569 vs 1.10403798569
+LITE.bear.year9.nopat_bn,True,5.02950637926 vs 5.02950637926
+LITE.bear.year9.capex_bn,True,1.79776300352 vs 1.79776300352
+LITE.bear.year9.da_bn,True,1.16325841404 vs 1.16325841404
+LITE.bear.year9.nwc_bn,True,0.181287025565 vs 0.181287025565
+LITE.bear.year9.reinvestment_bn,True,0.815791615042 vs 0.815791615042
+LITE.bear.year9.fcff_bn,True,4.21371476421 vs 4.21371476421
+LITE.bear.year9.pv_bn,True,1.03981078247 vs 1.03981078247
+LITE.bear.year10.year,True,10 vs 10
+LITE.bear.year10.revenue_bn,True,21.9961591019 vs 21.9961591019
+LITE.bear.year10.growth,True,0.04 vs 0.04
+LITE.bear.year10.margin,True,0.29 vs 0.29
+LITE.bear.year10.ebit_bn,True,6.37888613954 vs 6.37888613954
+LITE.bear.year10.tax_bn,True,1.14819950512 vs 1.14819950512
+LITE.bear.year10.nopat_bn,True,5.23068663443 vs 5.23068663443
+LITE.bear.year10.capex_bn,True,1.86967352366 vs 1.86967352366
+LITE.bear.year10.da_bn,True,1.2097887506 vs 1.2097887506
+LITE.bear.year10.nwc_bn,True,0.152281101475 vs 0.152281101475
+LITE.bear.year10.reinvestment_bn,True,0.812165874531 vs 0.812165874531
+LITE.bear.year10.fcff_bn,True,4.41852075989 vs 4.41852075989
+LITE.bear.year10.pv_bn,True,0.933345973766 vs 0.933345973766
+LITE.bear.price independence dcf,True,171.930308554 vs 171.930308554
+LITE.bear.price independence earnings,True,499.143904647 vs 499.143904647
+LITE.base.economic assumptions unchanged,True,
+LITE.base.risk update,True,0.1482167372 vs 0.1482167372
+LITE.base.fair,True,367.364153511 vs 367.364153511
+LITE.base.multiple_fair,True,868.083099427 vs 868.083099427
+LITE.base.enterprise_value_bn,True,36.0449030717 vs 36.0449030717
+LITE.base.multiple_ev_bn,True,87.7901459937 vs 87.7901459937
+LITE.base.pv_explicit_bn,True,19.2378929513 vs 19.2378929513
+LITE.base.pv_terminal_bn,True,16.8070101203 vs 16.8070101203
+LITE.base.terminal_share,True,0.466279797921 vs 0.466279797921
+LITE.base.terminal_nopat_bn,True,8.99343270992 vs 8.99343270992
+LITE.base.terminal_reinvestment_bn,True,1.07921192519 vs 1.07921192519
+LITE.base.year1.year,True,1 vs 1
+LITE.base.year1.revenue_bn,True,8.208843678 vs 8.208843678
+LITE.base.year1.growth,True,1.19323599391 vs 1.19323599391
+LITE.base.year1.margin,True,0.38 vs 0.38
+LITE.base.year1.ebit_bn,True,3.11936059764 vs 3.11936059764
+LITE.base.year1.tax_bn,True,0.561484907575 vs 0.561484907575
+LITE.base.year1.nopat_bn,True,2.55787569006 vs 2.55787569006
+LITE.base.year1.capex_bn,True,1.31341498848 vs 1.31341498848
+LITE.base.year1.da_bn,True,0.28730952873 vs 0.28730952873
+LITE.base.year1.nwc_bn,True,0.6699065517 vs 0.6699065517
+LITE.base.year1.reinvestment_bn,True,1.69601201145 vs 1.69601201145
+LITE.base.year1.fcff_bn,True,0.861863678615 vs 0.861863678615
+LITE.base.year1.pv_bn,True,0.750610621403 vs 0.750610621403
+LITE.base.year2.year,True,2 vs 2
+LITE.base.year2.revenue_bn,True,11.3282042756 vs 11.3282042756
+LITE.base.year2.growth,True,0.38 vs 0.38
+LITE.base.year2.margin,True,0.37 vs 0.37
+LITE.base.year2.ebit_bn,True,4.19143558199 vs 4.19143558199
+LITE.base.year2.tax_bn,True,0.754458404758 vs 0.754458404758
+LITE.base.year2.nopat_bn,True,3.43697717723 vs 3.43697717723
+LITE.base.year2.capex_bn,True,1.6520297902 vs 1.6520297902
+LITE.base.year2.da_bn,True,0.434247830566 vs 0.434247830566
+LITE.base.year2.nwc_bn,True,0.467904089646 vs 0.467904089646
+LITE.base.year2.reinvestment_bn,True,1.68568604928 vs 1.68568604928
+LITE.base.year2.fcff_bn,True,1.75129112795 vs 1.75129112795
+LITE.base.year2.pv_bn,True,1.32834413091 vs 1.32834413091
+LITE.base.year3.year,True,3 vs 3
+LITE.base.year3.revenue_bn,True,14.7266655583 vs 14.7266655583
+LITE.base.year3.growth,True,0.3 vs 0.3
+LITE.base.year3.margin,True,0.36 vs 0.36
+LITE.base.year3.ebit_bn,True,5.301599601 vs 5.301599601
+LITE.base.year3.tax_bn,True,0.95428792818 vs 0.95428792818
+LITE.base.year3.nopat_bn,True,4.34731167282 vs 4.34731167282
+LITE.base.year3.capex_bn,True,1.93901096518 vs 1.93901096518
+LITE.base.year3.da_bn,True,0.61361106493 vs 0.61361106493
+LITE.base.year3.nwc_bn,True,0.509769192404 vs 0.509769192404
+LITE.base.year3.reinvestment_bn,True,1.83516909265 vs 1.83516909265
+LITE.base.year3.fcff_bn,True,2.51214258017 vs 2.51214258017
+LITE.base.year3.pv_bn,True,1.65948245552 vs 1.65948245552
+LITE.base.year4.year,True,4 vs 4
+LITE.base.year4.revenue_bn,True,18.1137986367 vs 18.1137986367
+LITE.base.year4.growth,True,0.23 vs 0.23
+LITE.base.year4.margin,True,0.35 vs 0.35
+LITE.base.year4.ebit_bn,True,6.33982952286 vs 6.33982952286
+LITE.base.year4.tax_bn,True,1.14116931412 vs 1.14116931412
+LITE.base.year4.nopat_bn,True,5.19866020875 vs 5.19866020875
+LITE.base.year4.capex_bn,True,2.12837133982 vs 2.12837133982
+LITE.base.year4.da_bn,True,0.815120938654 vs 0.815120938654
+LITE.base.year4.nwc_bn,True,0.508069961762 vs 0.508069961762
+LITE.base.year4.reinvestment_bn,True,1.82132036293 vs 1.82132036293
+LITE.base.year4.fcff_bn,True,3.37733984582 vs 3.37733984582
+LITE.base.year4.pv_bn,True,1.94302894931 vs 1.94302894931
+LITE.base.year5.year,True,5 vs 5
+LITE.base.year5.revenue_bn,True,21.3742823914 vs 21.3742823914
+LITE.base.year5.growth,True,0.18 vs 0.18
+LITE.base.year5.margin,True,0.34 vs 0.34
+LITE.base.year5.ebit_bn,True,7.26725601306 vs 7.26725601306
+LITE.base.year5.tax_bn,True,1.30810608235 vs 1.30810608235
+LITE.base.year5.nopat_bn,True,5.95914993071 vs 5.95914993071
+LITE.base.year5.capex_bn,True,2.20867584711 vs 2.20867584711
+LITE.base.year5.da_bn,True,1.03309031558 vs 1.03309031558
+LITE.base.year5.nwc_bn,True,0.489072563192 vs 0.489072563192
+LITE.base.year5.reinvestment_bn,True,1.66465809472 vs 1.66465809472
+LITE.base.year5.fcff_bn,True,4.29449183599 vs 4.29449183599
+LITE.base.year5.pv_bn,True,2.15175299286 vs 2.15175299286
+LITE.base.year6.year,True,6 vs 6
+LITE.base.year6.revenue_bn,True,24.3666819262 vs 24.3666819262
+LITE.base.year6.growth,True,0.14 vs 0.14
+LITE.base.year6.margin,True,0.34 vs 0.34
+LITE.base.year6.ebit_bn,True,8.28467185489 vs 8.28467185489
+LITE.base.year6.tax_bn,True,1.49124093388 vs 1.49124093388
+LITE.base.year6.nopat_bn,True,6.79343092101 vs 6.79343092101
+LITE.base.year6.capex_bn,True,2.17269580508 vs 2.17269580508
+LITE.base.year6.da_bn,True,1.25894523285 vs 1.25894523285
+LITE.base.year6.nwc_bn,True,0.448859930219 vs 0.448859930219
+LITE.base.year6.reinvestment_bn,True,1.36261050245 vs 1.36261050245
+LITE.base.year6.fcff_bn,True,5.43082041856 vs 5.43082041856
+LITE.base.year6.pv_bn,True,2.36985733994 vs 2.36985733994
+LITE.base.year7.year,True,7 vs 7
+LITE.base.year7.revenue_bn,True,26.8033501188 vs 26.8033501188
+LITE.base.year7.growth,True,0.1 vs 0.1
+LITE.base.year7.margin,True,0.34 vs 0.34
+LITE.base.year7.ebit_bn,True,9.11313904038 vs 9.11313904038
+LITE.base.year7.tax_bn,True,1.64036502727 vs 1.64036502727
+LITE.base.year7.nopat_bn,True,7.47277401311 vs 7.47277401311
+LITE.base.year7.capex_bn,True,2.01025125891 vs 2.01025125891
+LITE.base.year7.da_bn,True,1.47418425653 vs 1.47418425653
+LITE.base.year7.nwc_bn,True,0.365500228892 vs 0.365500228892
+LITE.base.year7.reinvestment_bn,True,0.901567231268 vs 0.901567231268
+LITE.base.year7.fcff_bn,True,6.57120678185 vs 6.57120678185
+LITE.base.year7.pv_bn,True,2.4973420029 vs 2.4973420029
+LITE.base.year8.year,True,8 vs 8
+LITE.base.year8.revenue_bn,True,28.6795846271 vs 28.6795846271
+LITE.base.year8.growth,True,0.07 vs 0.07
+LITE.base.year8.margin,True,0.34 vs 0.34
+LITE.base.year8.ebit_bn,True,9.75105877321 vs 9.75105877321
+LITE.base.year8.tax_bn,True,1.75519057918 vs 1.75519057918
+LITE.base.year8.nopat_bn,True,7.99586819403 vs 7.99586819403
+LITE.base.year8.capex_bn,True,2.15096884703 vs 2.15096884703
+LITE.base.year8.da_bn,True,1.57737715449 vs 1.57737715449
+LITE.base.year8.nwc_bn,True,0.281435176247 vs 0.281435176247
+LITE.base.year8.reinvestment_bn,True,0.855026868789 vs 0.855026868789
+LITE.base.year8.fcff_bn,True,7.14084132524 vs 7.14084132524
+LITE.base.year8.pv_bn,True,2.36351518894 vs 2.36351518894
+LITE.base.year9.year,True,9 vs 9
+LITE.base.year9.revenue_bn,True,30.1135638584 vs 30.1135638584
+LITE.base.year9.growth,True,0.05 vs 0.05
+LITE.base.year9.margin,True,0.34 vs 0.34
+LITE.base.year9.ebit_bn,True,10.2386117119 vs 10.2386117119
+LITE.base.year9.tax_bn,True,1.84295010814 vs 1.84295010814
+LITE.base.year9.nopat_bn,True,8.39566160373 vs 8.39566160373
+LITE.base.year9.capex_bn,True,2.25851728938 vs 2.25851728938
+LITE.base.year9.da_bn,True,1.65624601221 vs 1.65624601221
+LITE.base.year9.nwc_bn,True,0.215096884703 vs 0.215096884703
+LITE.base.year9.reinvestment_bn,True,0.817368161872 vs 0.817368161872
+LITE.base.year9.fcff_bn,True,7.57829344186 vs 7.57829344186
+LITE.base.year9.pv_bn,True,2.18452268695 vs 2.18452268695
+LITE.base.year10.year,True,10 vs 10
+LITE.base.year10.revenue_bn,True,31.3181064128 vs 31.3181064128
+LITE.base.year10.growth,True,0.04 vs 0.04
+LITE.base.year10.margin,True,0.34 vs 0.34
+LITE.base.year10.ebit_bn,True,10.6481561803 vs 10.6481561803
+LITE.base.year10.tax_bn,True,1.91666811246 vs 1.91666811246
+LITE.base.year10.nopat_bn,True,8.73148806788 vs 8.73148806788
+LITE.base.year10.capex_bn,True,2.34885798096 vs 2.34885798096
+LITE.base.year10.da_bn,True,1.7224958527 vs 1.7224958527
+LITE.base.year10.nwc_bn,True,0.180681383151 vs 0.180681383151
+LITE.base.year10.reinvestment_bn,True,0.807043511406 vs 0.807043511406
+LITE.base.year10.fcff_bn,True,7.92444455648 vs 7.92444455648
+LITE.base.year10.pv_bn,True,1.98943658257 vs 1.98943658257
+LITE.base.price independence dcf,True,367.364153511 vs 367.364153511
+LITE.base.price independence earnings,True,868.083099427 vs 868.083099427
+LITE.bull.economic assumptions unchanged,True,
+LITE.bull.risk update,True,0.1282167372 vs 0.1282167372
+LITE.bull.fair,True,746.907782054 vs 746.907782054
+LITE.bull.multiple_fair,True,1430.965289 vs 1430.965289
+LITE.bull.enterprise_value_bn,True,75.2676595075 vs 75.2676595075
+LITE.bull.multiple_ev_bn,True,145.959456089 vs 145.959456089
+LITE.bull.pv_explicit_bn,True,35.8568711535 vs 35.8568711535
+LITE.bull.pv_terminal_bn,True,39.410788354 vs 39.410788354
+LITE.bull.terminal_share,True,0.523608527379 vs 0.523608527379
+LITE.bull.terminal_nopat_bn,True,14.3708844651 vs 14.3708844651
+LITE.bull.terminal_reinvestment_bn,True,1.43708844651 vs 1.43708844651
+LITE.bull.year1.year,True,1 vs 1
+LITE.bull.year1.revenue_bn,True,9.0297280458 vs 9.0297280458
+LITE.bull.year1.growth,True,1.4125595933 vs 1.4125595933
+LITE.bull.year1.margin,True,0.42 vs 0.42
+LITE.bull.year1.ebit_bn,True,3.79248577924 vs 3.79248577924
+LITE.bull.year1.tax_bn,True,0.682647440262 vs 0.682647440262
+LITE.bull.year1.nopat_bn,True,3.10983833897 vs 3.10983833897
+LITE.bull.year1.capex_bn,True,1.26416192641 vs 1.26416192641
+LITE.bull.year1.da_bn,True,0.316040481603 vs 0.316040481603
+LITE.bull.year1.nwc_bn,True,0.634431365496 vs 0.634431365496
+LITE.bull.year1.reinvestment_bn,True,1.58255281031 vs 1.58255281031
+LITE.bull.year1.fcff_bn,True,1.52728552867 vs 1.52728552867
+LITE.bull.year1.pv_bn,True,1.3537164255 vs 1.3537164255
+LITE.bull.year2.year,True,2 vs 2
+LITE.bull.year2.revenue_bn,True,13.002808386 vs 13.002808386
+LITE.bull.year2.growth,True,0.44 vs 0.44
+LITE.bull.year2.margin,True,0.4125 vs 0.4125
+LITE.bull.year2.ebit_bn,True,5.36365845921 vs 5.36365845921
+LITE.bull.year2.tax_bn,True,0.965458522657 vs 0.965458522657
+LITE.bull.year2.nopat_bn,True,4.39819993655 vs 4.39819993655
+LITE.bull.year2.capex_bn,True,1.65785806921 vs 1.65785806921
+LITE.bull.year2.da_bn,True,0.498440988128 vs 0.498440988128
+LITE.bull.year2.nwc_bn,True,0.476769640818 vs 0.476769640818
+LITE.bull.year2.reinvestment_bn,True,1.6361867219 vs 1.6361867219
+LITE.bull.year2.fcff_bn,True,2.76201321465 vs 2.76201321465
+LITE.bull.year2.pv_bn,True,2.16990477559 vs 2.16990477559
+LITE.bull.year3.year,True,3 vs 3
+LITE.bull.year3.revenue_bn,True,17.6838194049 vs 17.6838194049
+LITE.bull.year3.growth,True,0.36 vs 0.36
+LITE.bull.year3.margin,True,0.405 vs 0.405
+LITE.bull.year3.ebit_bn,True,7.16194685898 vs 7.16194685898
+LITE.bull.year3.tax_bn,True,1.28915043462 vs 1.28915043462
+LITE.bull.year3.nopat_bn,True,5.87279642437 vs 5.87279642437
+LITE.bull.year3.capex_bn,True,2.03363923156 vs 2.03363923156
+LITE.bull.year3.da_bn,True,0.736825808537 vs 0.736825808537
+LITE.bull.year3.nwc_bn,True,0.561721322273 vs 0.561721322273
+LITE.bull.year3.reinvestment_bn,True,1.8585347453 vs 1.8585347453
+LITE.bull.year3.fcff_bn,True,4.01426167907 vs 4.01426167907
+LITE.bull.year3.pv_bn,True,2.79529768519 vs 2.79529768519
+LITE.bull.year4.year,True,4 vs 4
+LITE.bull.year4.revenue_bn,True,22.8121270323 vs 22.8121270323
+LITE.bull.year4.growth,True,0.29 vs 0.29
+LITE.bull.year4.margin,True,0.3975 vs 0.3975
+LITE.bull.year4.ebit_bn,True,9.06782049534 vs 9.06782049534
+LITE.bull.year4.tax_bn,True,1.63220768916 vs 1.63220768916
+LITE.bull.year4.nopat_bn,True,7.43561280618 vs 7.43561280618
+LITE.bull.year4.capex_bn,True,2.33824302081 vs 2.33824302081
+LITE.bull.year4.da_bn,True,1.02654571645 vs 1.02654571645
+LITE.bull.year4.nwc_bn,True,0.61539691529 vs 0.61539691529
+LITE.bull.year4.reinvestment_bn,True,1.92709421965 vs 1.92709421965
+LITE.bull.year4.fcff_bn,True,5.50851858653 vs 5.50851858653
+LITE.bull.year4.pv_bn,True,3.39988843498 vs 3.39988843498
+LITE.bull.year5.year,True,5 vs 5
+LITE.bull.year5.revenue_bn,True,28.2870375201 vs 28.2870375201
+LITE.bull.year5.growth,True,0.24 vs 0.24
+LITE.bull.year5.margin,True,0.39 vs 0.39
+LITE.bull.year5.ebit_bn,True,11.0319446328 vs 11.0319446328
+LITE.bull.year5.tax_bn,True,1.98575003391 vs 1.98575003391
+LITE.bull.year5.nopat_bn,True,9.04619459892 vs 9.04619459892
+LITE.bull.year5.capex_bn,True,2.54583337681 vs 2.54583337681
+LITE.bull.year5.da_bn,True,1.36720681347 vs 1.36720681347
+LITE.bull.year5.nwc_bn,True,0.656989258531 vs 0.656989258531
+LITE.bull.year5.reinvestment_bn,True,1.83561582187 vs 1.83561582187
+LITE.bull.year5.fcff_bn,True,7.21057877705 vs 7.21057877705
+LITE.bull.year5.pv_bn,True,3.94464054937 vs 3.94464054937
+LITE.bull.year6.year,True,6 vs 6
+LITE.bull.year6.revenue_bn,True,33.9444450241 vs 33.9444450241
+LITE.bull.year6.growth,True,0.2 vs 0.2
+LITE.bull.year6.margin,True,0.39 vs 0.39
+LITE.bull.year6.ebit_bn,True,13.2383335594 vs 13.2383335594
+LITE.bull.year6.tax_bn,True,2.38290004069 vs 2.38290004069
+LITE.bull.year6.nopat_bn,True,10.8554335187 vs 10.8554335187
+LITE.bull.year6.capex_bn,True,2.63069448937 vs 2.63069448937
+LITE.bull.year6.da_bn,True,1.75379632624 vs 1.75379632624
+LITE.bull.year6.nwc_bn,True,0.678888900482 vs 0.678888900482
+LITE.bull.year6.reinvestment_bn,True,1.5557870636 vs 1.5557870636
+LITE.bull.year6.fcff_bn,True,9.2996464551 vs 9.2996464551
+LITE.bull.year6.pv_bn,True,4.50932159 vs 4.50932159
+LITE.bull.year7.year,True,7 vs 7
+LITE.bull.year7.revenue_bn,True,37.3388895265 vs 37.3388895265
+LITE.bull.year7.growth,True,0.1 vs 0.1
+LITE.bull.year7.margin,True,0.39 vs 0.39
+LITE.bull.year7.ebit_bn,True,14.5621669153 vs 14.5621669153
+LITE.bull.year7.tax_bn,True,2.62119004476 vs 2.62119004476
+LITE.bull.year7.nopat_bn,True,11.9409768706 vs 11.9409768706
+LITE.bull.year7.capex_bn,True,2.42702781922 vs 2.42702781922
+LITE.bull.year7.da_bn,True,2.05363892396 vs 2.05363892396
+LITE.bull.year7.nwc_bn,True,0.407333340289 vs 0.407333340289
+LITE.bull.year7.reinvestment_bn,True,0.780722235554 vs 0.780722235554
+LITE.bull.year7.fcff_bn,True,11.160254635 vs 11.160254635
+LITE.bull.year7.pv_bn,True,4.79652084318 vs 4.79652084318
+LITE.bull.year8.year,True,8 vs 8
+LITE.bull.year8.revenue_bn,True,39.9526117933 vs 39.9526117933
+LITE.bull.year8.growth,True,0.07 vs 0.07
+LITE.bull.year8.margin,True,0.39 vs 0.39
+LITE.bull.year8.ebit_bn,True,15.5815185994 vs 15.5815185994
+LITE.bull.year8.tax_bn,True,2.80467334789 vs 2.80467334789
+LITE.bull.year8.nopat_bn,True,12.7768452515 vs 12.7768452515
+LITE.bull.year8.capex_bn,True,2.59691976657 vs 2.59691976657
+LITE.bull.year8.da_bn,True,2.19739364863 vs 2.19739364863
+LITE.bull.year8.nwc_bn,True,0.313646672023 vs 0.313646672023
+LITE.bull.year8.reinvestment_bn,True,0.713172789956 vs 0.713172789956
+LITE.bull.year8.fcff_bn,True,12.0636724616 vs 12.0636724616
+LITE.bull.year8.pv_bn,True,4.59556836684 vs 4.59556836684
+LITE.bull.year9.year,True,9 vs 9
+LITE.bull.year9.revenue_bn,True,41.950242383 vs 41.950242383
+LITE.bull.year9.growth,True,0.05 vs 0.05
+LITE.bull.year9.margin,True,0.39 vs 0.39
+LITE.bull.year9.ebit_bn,True,16.3605945294 vs 16.3605945294
+LITE.bull.year9.tax_bn,True,2.94490701529 vs 2.94490701529
+LITE.bull.year9.nopat_bn,True,13.4156875141 vs 13.4156875141
+LITE.bull.year9.capex_bn,True,2.7267657549 vs 2.7267657549
+LITE.bull.year9.da_bn,True,2.30726333107 vs 2.30726333107
+LITE.bull.year9.nwc_bn,True,0.23971567076 vs 0.23971567076
+LITE.bull.year9.reinvestment_bn,True,0.65921809459 vs 0.65921809459
+LITE.bull.year9.fcff_bn,True,12.7564694195 vs 12.7564694195
+LITE.bull.year9.pv_bn,True,4.30722588463 vs 4.30722588463
+LITE.bull.year10.year,True,10 vs 10
+LITE.bull.year10.revenue_bn,True,43.6282520783 vs 43.6282520783
+LITE.bull.year10.growth,True,0.04 vs 0.04
+LITE.bull.year10.margin,True,0.39 vs 0.39
+LITE.bull.year10.ebit_bn,True,17.0150183106 vs 17.0150183106
+LITE.bull.year10.tax_bn,True,3.0627032959 vs 3.0627032959
+LITE.bull.year10.nopat_bn,True,13.9523150147 vs 13.9523150147
+LITE.bull.year10.capex_bn,True,2.83583638509 vs 2.83583638509
+LITE.bull.year10.da_bn,True,2.39955386431 vs 2.39955386431
+LITE.bull.year10.nwc_bn,True,0.201361163438 vs 0.201361163438
+LITE.bull.year10.reinvestment_bn,True,0.637643684222 vs 0.637643684222
+LITE.bull.year10.fcff_bn,True,13.3146713304 vs 13.3146713304
+LITE.bull.year10.pv_bn,True,3.98478659818 vs 3.98478659818
+LITE.bull.price independence dcf,True,746.907782054 vs 746.907782054
+LITE.bull.price independence earnings,True,1430.965289 vs 1430.965289
+MRVL.snapshot date,True,
+MRVL.snapshot.quote_price,True,122.28 vs 122.28
+MRVL.snapshot.comparison_price,True,122.28 vs 122.28
+MRVL.snapshot.revenue_ttm_bn,True,9.4503 vs 9.4503
+MRVL.snapshot.revenue_ntm_bn,True,18.3043798725 vs 18.3043798725
+MRVL.snapshot.fy1_revenue_bn,True,19.83630029 vs 19.83630029
+MRVL.snapshot.forward_eps_vendor,True,7.37109 vs 7.37109
+MRVL.bear.economic assumptions unchanged,True,
+MRVL.bear.risk update,True,0.1682839466 vs 0.1682839466
+MRVL.bear.fair,True,36.6982368856 vs 36.6982368856
+MRVL.bear.multiple_fair,True,96.6937561864 vs 96.6937561864
+MRVL.bear.enterprise_value_bn,True,36.387026432 vs 36.387026432
+MRVL.bear.multiple_ev_bn,True,91.9703616836 vs 91.9703616836
+MRVL.bear.pv_explicit_bn,True,22.4697497441 vs 22.4697497441
+MRVL.bear.pv_terminal_bn,True,13.9172766878 vs 13.9172766878
+MRVL.bear.terminal_share,True,0.382479088086 vs 0.382479088086
+MRVL.bear.terminal_nopat_bn,True,10.7248491516 vs 10.7248491516
+MRVL.bear.terminal_reinvestment_bn,True,1.60872737274 vs 1.60872737274
+MRVL.bear.year1.year,True,1 vs 1
+MRVL.bear.year1.revenue_bn,True,16.4739418852 vs 16.4739418852
+MRVL.bear.year1.growth,True,0.743218933285 vs 0.743218933285
+MRVL.bear.year1.margin,True,0.26 vs 0.26
+MRVL.bear.year1.ebit_bn,True,4.28322489016 vs 4.28322489016
+MRVL.bear.year1.tax_bn,True,0.685315982425 vs 0.685315982425
+MRVL.bear.year1.nopat_bn,True,3.59790890773 vs 3.59790890773
+MRVL.bear.year1.capex_bn,True,1.40028506024 vs 1.40028506024
+MRVL.bear.year1.da_bn,True,0.576587965983 vs 0.576587965983
+MRVL.bear.year1.nwc_bn,True,1.26425553934 vs 1.26425553934
+MRVL.bear.year1.reinvestment_bn,True,2.0879526336 vs 2.0879526336
+MRVL.bear.year1.fcff_bn,True,1.50995627413 vs 1.50995627413
+MRVL.bear.year1.pv_bn,True,1.29245658003 vs 1.29245658003
+MRVL.bear.year2.year,True,2 vs 2
+MRVL.bear.year2.revenue_bn,True,21.2513850319 vs 21.2513850319
+MRVL.bear.year2.growth,True,0.29 vs 0.29
+MRVL.bear.year2.margin,True,0.2625 vs 0.2625
+MRVL.bear.year2.ebit_bn,True,5.57848857088 vs 5.57848857088
+MRVL.bear.year2.tax_bn,True,0.892558171341 vs 0.892558171341
+MRVL.bear.year2.nopat_bn,True,4.68593039954 vs 4.68593039954
+MRVL.bear.year2.capex_bn,True,1.70011080255 vs 1.70011080255
+MRVL.bear.year2.da_bn,True,0.726088988591 vs 0.726088988591
+MRVL.bear.year2.nwc_bn,True,0.859939766408 vs 0.859939766408
+MRVL.bear.year2.reinvestment_bn,True,1.83396158037 vs 1.83396158037
+MRVL.bear.year2.fcff_bn,True,2.85196881917 vs 2.85196881917
+MRVL.bear.year2.pv_bn,True,2.0895268439 vs 2.0895268439
+MRVL.bear.year3.year,True,3 vs 3
+MRVL.bear.year3.revenue_bn,True,25.926689739 vs 25.926689739
+MRVL.bear.year3.growth,True,0.22 vs 0.22
+MRVL.bear.year3.margin,True,0.265 vs 0.265
+MRVL.bear.year3.ebit_bn,True,6.87057278082 vs 6.87057278082
+MRVL.bear.year3.tax_bn,True,1.09929164493 vs 1.09929164493
+MRVL.bear.year3.nopat_bn,True,5.77128113589 vs 5.77128113589
+MRVL.bear.year3.capex_bn,True,1.94450173042 vs 1.94450173042
+MRVL.bear.year3.da_bn,True,0.864222991299 vs 0.864222991299
+MRVL.bear.year3.nwc_bn,True,0.841554847265 vs 0.841554847265
+MRVL.bear.year3.reinvestment_bn,True,1.92183358639 vs 1.92183358639
+MRVL.bear.year3.fcff_bn,True,3.8494475495 vs 3.8494475495
+MRVL.bear.year3.pv_bn,True,2.41408845592 vs 2.41408845592
+MRVL.bear.year4.year,True,4 vs 4
+MRVL.bear.year4.revenue_bn,True,30.0749600972 vs 30.0749600972
+MRVL.bear.year4.growth,True,0.16 vs 0.16
+MRVL.bear.year4.margin,True,0.2675 vs 0.2675
+MRVL.bear.year4.ebit_bn,True,8.045051826 vs 8.045051826
+MRVL.bear.year4.tax_bn,True,1.28720829216 vs 1.28720829216
+MRVL.bear.year4.nopat_bn,True,6.75784353384 vs 6.75784353384
+MRVL.bear.year4.capex_bn,True,2.1052472068 vs 2.1052472068
+MRVL.bear.year4.da_bn,True,0.977436203159 vs 0.977436203159
+MRVL.bear.year4.nwc_bn,True,0.746688664482 vs 0.746688664482
+MRVL.bear.year4.reinvestment_bn,True,1.87449966813 vs 1.87449966813
+MRVL.bear.year4.fcff_bn,True,4.88334386571 vs 4.88334386571
+MRVL.bear.year4.pv_bn,True,2.6213419054 vs 2.6213419054
+MRVL.bear.year5.year,True,5 vs 5
+MRVL.bear.year5.revenue_bn,True,33.3832057079 vs 33.3832057079
+MRVL.bear.year5.growth,True,0.11 vs 0.11
+MRVL.bear.year5.margin,True,0.27 vs 0.27
+MRVL.bear.year5.ebit_bn,True,9.01346554113 vs 9.01346554113
+MRVL.bear.year5.tax_bn,True,1.44215448658 vs 1.44215448658
+MRVL.bear.year5.nopat_bn,True,7.57131105455 vs 7.57131105455
+MRVL.bear.year5.capex_bn,True,2.16990837101 vs 2.16990837101
+MRVL.bear.year5.da_bn,True,1.05713484742 vs 1.05713484742
+MRVL.bear.year5.nwc_bn,True,0.595484209924 vs 0.595484209924
+MRVL.bear.year5.reinvestment_bn,True,1.70825773352 vs 1.70825773352
+MRVL.bear.year5.fcff_bn,True,5.86305332103 vs 5.86305332103
+MRVL.bear.year5.pv_bn,True,2.69390203532 vs 2.69390203532
+MRVL.bear.year6.year,True,6 vs 6
+MRVL.bear.year6.revenue_bn,True,35.7200301074 vs 35.7200301074
+MRVL.bear.year6.growth,True,0.07 vs 0.07
+MRVL.bear.year6.margin,True,0.27 vs 0.27
+MRVL.bear.year6.ebit_bn,True,9.64440812901 vs 9.64440812901
+MRVL.bear.year6.tax_bn,True,1.54310530064 vs 1.54310530064
+MRVL.bear.year6.nopat_bn,True,8.10130282837 vs 8.10130282837
+MRVL.bear.year6.capex_bn,True,2.14320180645 vs 2.14320180645
+MRVL.bear.year6.da_bn,True,1.10136759498 vs 1.10136759498
+MRVL.bear.year6.nwc_bn,True,0.420628391919 vs 0.420628391919
+MRVL.bear.year6.reinvestment_bn,True,1.46246260339 vs 1.46246260339
+MRVL.bear.year6.fcff_bn,True,6.63884022498 vs 6.63884022498
+MRVL.bear.year6.pv_bn,True,2.61096928084 vs 2.61096928084
+MRVL.bear.year7.year,True,7 vs 7
+MRVL.bear.year7.revenue_bn,True,39.2920331182 vs 39.2920331182
+MRVL.bear.year7.growth,True,0.1 vs 0.1
+MRVL.bear.year7.margin,True,0.27 vs 0.27
+MRVL.bear.year7.ebit_bn,True,10.6088489419 vs 10.6088489419
+MRVL.bear.year7.tax_bn,True,1.69741583071 vs 1.69741583071
+MRVL.bear.year7.nopat_bn,True,8.9114331112 vs 8.9114331112
+MRVL.bear.year7.capex_bn,True,2.1610618215 vs 2.1610618215
+MRVL.bear.year7.da_bn,True,1.17876099355 vs 1.17876099355
+MRVL.bear.year7.nwc_bn,True,0.642960541934 vs 0.642960541934
+MRVL.bear.year7.reinvestment_bn,True,1.62526136989 vs 1.62526136989
+MRVL.bear.year7.fcff_bn,True,7.28617174131 vs 7.28617174131
+MRVL.bear.year7.pv_bn,True,2.45279097813 vs 2.45279097813
+MRVL.bear.year8.year,True,8 vs 8
+MRVL.bear.year8.revenue_bn,True,42.0424754364 vs 42.0424754364
+MRVL.bear.year8.growth,True,0.07 vs 0.07
+MRVL.bear.year8.margin,True,0.27 vs 0.27
+MRVL.bear.year8.ebit_bn,True,11.3514683678 vs 11.3514683678
+MRVL.bear.year8.tax_bn,True,1.81623493885 vs 1.81623493885
+MRVL.bear.year8.nopat_bn,True,9.53523342899 vs 9.53523342899
+MRVL.bear.year8.capex_bn,True,2.312336149 vs 2.312336149
+MRVL.bear.year8.da_bn,True,1.26127426309 vs 1.26127426309
+MRVL.bear.year8.nwc_bn,True,0.495079617289 vs 0.495079617289
+MRVL.bear.year8.reinvestment_bn,True,1.5461415032 vs 1.5461415032
+MRVL.bear.year8.fcff_bn,True,7.98909192579 vs 7.98909192579
+MRVL.bear.year8.pv_bn,True,2.30202558242 vs 2.30202558242
+MRVL.bear.year9.year,True,9 vs 9
+MRVL.bear.year9.revenue_bn,True,44.1445992083 vs 44.1445992083
+MRVL.bear.year9.growth,True,0.05 vs 0.05
+MRVL.bear.year9.margin,True,0.27 vs 0.27
+MRVL.bear.year9.ebit_bn,True,11.9190417862 vs 11.9190417862
+MRVL.bear.year9.tax_bn,True,1.9070466858 vs 1.9070466858
+MRVL.bear.year9.nopat_bn,True,10.0119951004 vs 10.0119951004
+MRVL.bear.year9.capex_bn,True,2.42795295645 vs 2.42795295645
+MRVL.bear.year9.da_bn,True,1.32433797625 vs 1.32433797625
+MRVL.bear.year9.nwc_bn,True,0.378382278928 vs 0.378382278928
+MRVL.bear.year9.reinvestment_bn,True,1.48199725913 vs 1.48199725913
+MRVL.bear.year9.fcff_bn,True,8.5299978413 vs 8.5299978413
+MRVL.bear.year9.pv_bn,True,2.10384257434 vs 2.10384257434
+MRVL.bear.year10.year,True,10 vs 10
+MRVL.bear.year10.revenue_bn,True,45.9103831766 vs 45.9103831766
+MRVL.bear.year10.growth,True,0.04 vs 0.04
+MRVL.bear.year10.margin,True,0.27 vs 0.27
+MRVL.bear.year10.ebit_bn,True,12.3958034577 vs 12.3958034577
+MRVL.bear.year10.tax_bn,True,1.98332855323 vs 1.98332855323
+MRVL.bear.year10.nopat_bn,True,10.4124749045 vs 10.4124749045
+MRVL.bear.year10.capex_bn,True,2.52507107471 vs 2.52507107471
+MRVL.bear.year10.da_bn,True,1.3773114953 vs 1.3773114953
+MRVL.bear.year10.nwc_bn,True,0.3178411143 vs 0.3178411143
+MRVL.bear.year10.reinvestment_bn,True,1.46560069371 vs 1.46560069371
+MRVL.bear.year10.fcff_bn,True,8.94687421074 vs 8.94687421074
+MRVL.bear.year10.pv_bn,True,1.88880550781 vs 1.88880550781
+MRVL.bear.price independence dcf,True,36.6982368856 vs 36.6982368856
+MRVL.bear.price independence earnings,True,96.6937561864 vs 96.6937561864
+MRVL.base.economic assumptions unchanged,True,
+MRVL.base.risk update,True,0.1482839466 vs 0.1482839466
+MRVL.base.fair,True,81.3330424712 vs 81.3330424712
+MRVL.base.multiple_fair,True,175.78692981 vs 175.78692981
+MRVL.base.enterprise_value_bn,True,77.704014885 vs 77.704014885
+MRVL.base.multiple_ev_bn,True,165.597670566 vs 165.597670566
+MRVL.base.pv_explicit_bn,True,43.8155093355 vs 43.8155093355
+MRVL.base.pv_terminal_bn,True,33.8885055495 vs 33.8885055495
+MRVL.base.terminal_share,True,0.436122967387 vs 0.436122967387
+MRVL.base.terminal_nopat_bn,True,18.1546752428 vs 18.1546752428
+MRVL.base.terminal_reinvestment_bn,True,2.17856102913 vs 2.17856102913
+MRVL.base.year1.year,True,1 vs 1
+MRVL.base.year1.revenue_bn,True,18.3043798725 vs 18.3043798725
+MRVL.base.year1.growth,True,0.936909925872 vs 0.936909925872
+MRVL.base.year1.margin,True,0.3 vs 0.3
+MRVL.base.year1.ebit_bn,True,5.49131396174 vs 5.49131396174
+MRVL.base.year1.tax_bn,True,0.878610233878 vs 0.878610233878
+MRVL.base.year1.nopat_bn,True,4.61270372786 vs 4.61270372786
+MRVL.base.year1.capex_bn,True,1.18978469171 vs 1.18978469171
+MRVL.base.year1.da_bn,True,0.640653295536 vs 0.640653295536
+MRVL.base.year1.nwc_bn,True,1.32811198087 vs 1.32811198087
+MRVL.base.year1.reinvestment_bn,True,1.87724337704 vs 1.87724337704
+MRVL.base.year1.fcff_bn,True,2.73546035082 vs 2.73546035082
+MRVL.base.year1.pv_bn,True,2.38221596576 vs 2.38221596576
+MRVL.base.year2.year,True,2 vs 2
+MRVL.base.year2.revenue_bn,True,24.7109128278 vs 24.7109128278
+MRVL.base.year2.growth,True,0.35 vs 0.35
+MRVL.base.year2.margin,True,0.305 vs 0.305
+MRVL.base.year2.ebit_bn,True,7.53682841249 vs 7.53682841249
+MRVL.base.year2.tax_bn,True,1.205892546 vs 1.205892546
+MRVL.base.year2.nopat_bn,True,6.33093586649 vs 6.33093586649
+MRVL.base.year2.capex_bn,True,1.52383962438 vs 1.52383962438
+MRVL.base.year2.da_bn,True,0.844289521617 vs 0.844289521617
+MRVL.base.year2.nwc_bn,True,0.960979943304 vs 0.960979943304
+MRVL.base.year2.reinvestment_bn,True,1.64053004607 vs 1.64053004607
+MRVL.base.year2.fcff_bn,True,4.69040582042 vs 4.69040582042
+MRVL.base.year2.pv_bn,True,3.55722907642 vs 3.55722907642
+MRVL.base.year3.year,True,3 vs 3
+MRVL.base.year3.revenue_bn,True,31.6299684196 vs 31.6299684196
+MRVL.base.year3.growth,True,0.28 vs 0.28
+MRVL.base.year3.margin,True,0.31 vs 0.31
+MRVL.base.year3.ebit_bn,True,9.80529021008 vs 9.80529021008
+MRVL.base.year3.tax_bn,True,1.56884643361 vs 1.56884643361
+MRVL.base.year3.nopat_bn,True,8.23644377647 vs 8.23644377647
+MRVL.base.year3.capex_bn,True,1.84508149114 vs 1.84508149114
+MRVL.base.year3.da_bn,True,1.05433228065 vs 1.05433228065
+MRVL.base.year3.nwc_bn,True,1.03785833877 vs 1.03785833877
+MRVL.base.year3.reinvestment_bn,True,1.82860754926 vs 1.82860754926
+MRVL.base.year3.fcff_bn,True,6.40783622721 vs 6.40783622721
+MRVL.base.year3.pv_bn,True,4.23217408546 vs 4.23217408546
+MRVL.base.year4.year,True,4 vs 4
+MRVL.base.year4.revenue_bn,True,38.5885614719 vs 38.5885614719
+MRVL.base.year4.growth,True,0.22 vs 0.22
+MRVL.base.year4.margin,True,0.315 vs 0.315
+MRVL.base.year4.ebit_bn,True,12.1553968637 vs 12.1553968637
+MRVL.base.year4.tax_bn,True,1.94486349819 vs 1.94486349819
+MRVL.base.year4.nopat_bn,True,10.2105333655 vs 10.2105333655
+MRVL.base.year4.capex_bn,True,2.12237088096 vs 2.12237088096
+MRVL.base.year4.da_bn,True,1.25412824784 vs 1.25412824784
+MRVL.base.year4.nwc_bn,True,1.04378895785 vs 1.04378895785
+MRVL.base.year4.reinvestment_bn,True,1.91203159097 vs 1.91203159097
+MRVL.base.year4.fcff_bn,True,8.29850177451 vs 8.29850177451
+MRVL.base.year4.pv_bn,True,4.77312181405 vs 4.77312181405
+MRVL.base.year5.year,True,5 vs 5
+MRVL.base.year5.revenue_bn,True,45.1486169222 vs 45.1486169222
+MRVL.base.year5.growth,True,0.17 vs 0.17
+MRVL.base.year5.margin,True,0.32 vs 0.32
+MRVL.base.year5.ebit_bn,True,14.4475574151 vs 14.4475574151
+MRVL.base.year5.tax_bn,True,2.31160918641 vs 2.31160918641
+MRVL.base.year5.nopat_bn,True,12.1359482287 vs 12.1359482287
+MRVL.base.year5.capex_bn,True,2.33267854098 vs 2.33267854098
+MRVL.base.year5.da_bn,True,1.42970620254 vs 1.42970620254
+MRVL.base.year5.nwc_bn,True,0.984008317534 vs 0.984008317534
+MRVL.base.year5.reinvestment_bn,True,1.88698065598 vs 1.88698065598
+MRVL.base.year5.fcff_bn,True,10.2489675727 vs 10.2489675727
+MRVL.base.year5.pv_bn,True,5.13373743167 vs 5.13373743167
+MRVL.base.year6.year,True,6 vs 6
+MRVL.base.year6.revenue_bn,True,51.017937122 vs 51.017937122
+MRVL.base.year6.growth,True,0.13 vs 0.13
+MRVL.base.year6.margin,True,0.32 vs 0.32
+MRVL.base.year6.ebit_bn,True,16.3257398791 vs 16.3257398791
+MRVL.base.year6.tax_bn,True,2.61211838065 vs 2.61211838065
+MRVL.base.year6.nopat_bn,True,13.7136214984 vs 13.7136214984
+MRVL.base.year6.capex_bn,True,2.4658669609 vs 2.4658669609
+MRVL.base.year6.da_bn,True,1.57305306126 vs 1.57305306126
+MRVL.base.year6.nwc_bn,True,0.880398029982 vs 0.880398029982
+MRVL.base.year6.reinvestment_bn,True,1.77321192962 vs 1.77321192962
+MRVL.base.year6.fcff_bn,True,11.9404095688 vs 11.9404095688
+MRVL.base.year6.pv_bn,True,5.20862947362 vs 5.20862947362
+MRVL.base.year7.year,True,7 vs 7
+MRVL.base.year7.revenue_bn,True,56.1197308343 vs 56.1197308343
+MRVL.base.year7.growth,True,0.1 vs 0.1
+MRVL.base.year7.margin,True,0.32 vs 0.32
+MRVL.base.year7.ebit_bn,True,17.958313867 vs 17.958313867
+MRVL.base.year7.tax_bn,True,2.87333021871 vs 2.87333021871
+MRVL.base.year7.nopat_bn,True,15.0849836482 vs 15.0849836482
+MRVL.base.year7.capex_bn,True,2.52538788754 vs 2.52538788754
+MRVL.base.year7.da_bn,True,1.68359192503 vs 1.68359192503
+MRVL.base.year7.nwc_bn,True,0.765269056831 vs 0.765269056831
+MRVL.base.year7.reinvestment_bn,True,1.60706501934 vs 1.60706501934
+MRVL.base.year7.fcff_bn,True,13.4779186289 vs 13.4779186289
+MRVL.base.year7.pv_bn,True,5.12009214661 vs 5.12009214661
+MRVL.base.year8.year,True,8 vs 8
+MRVL.base.year8.revenue_bn,True,60.0481119927 vs 60.0481119927
+MRVL.base.year8.growth,True,0.07 vs 0.07
+MRVL.base.year8.margin,True,0.32 vs 0.32
+MRVL.base.year8.ebit_bn,True,19.2153958376 vs 19.2153958376
+MRVL.base.year8.tax_bn,True,3.07446333402 vs 3.07446333402
+MRVL.base.year8.nopat_bn,True,16.1409325036 vs 16.1409325036
+MRVL.base.year8.capex_bn,True,2.70216503967 vs 2.70216503967
+MRVL.base.year8.da_bn,True,1.80144335978 vs 1.80144335978
+MRVL.base.year8.nwc_bn,True,0.58925717376 vs 0.58925717376
+MRVL.base.year8.reinvestment_bn,True,1.48997885365 vs 1.48997885365
+MRVL.base.year8.fcff_bn,True,14.65095365 vs 14.65095365
+MRVL.base.year8.pv_bn,True,4.84698357636 vs 4.84698357636
+MRVL.base.year9.year,True,9 vs 9
+MRVL.base.year9.revenue_bn,True,63.0505175923 vs 63.0505175923
+MRVL.base.year9.growth,True,0.05 vs 0.05
+MRVL.base.year9.margin,True,0.32 vs 0.32
+MRVL.base.year9.ebit_bn,True,20.1761656295 vs 20.1761656295
+MRVL.base.year9.tax_bn,True,3.22818650072 vs 3.22818650072
+MRVL.base.year9.nopat_bn,True,16.9479791288 vs 16.9479791288
+MRVL.base.year9.capex_bn,True,2.83727329165 vs 2.83727329165
+MRVL.base.year9.da_bn,True,1.89151552777 vs 1.89151552777
+MRVL.base.year9.nwc_bn,True,0.450360839945 vs 0.450360839945
+MRVL.base.year9.reinvestment_bn,True,1.39611860383 vs 1.39611860383
+MRVL.base.year9.fcff_bn,True,15.551860525 vs 15.551860525
+MRVL.base.year9.pv_bn,True,4.48062619065 vs 4.48062619065
+MRVL.base.year10.year,True,10 vs 10
+MRVL.base.year10.revenue_bn,True,65.572538296 vs 65.572538296
+MRVL.base.year10.growth,True,0.04 vs 0.04
+MRVL.base.year10.margin,True,0.32 vs 0.32
+MRVL.base.year10.ebit_bn,True,20.9832122547 vs 20.9832122547
+MRVL.base.year10.tax_bn,True,3.35731396075 vs 3.35731396075
+MRVL.base.year10.nopat_bn,True,17.625898294 vs 17.625898294
+MRVL.base.year10.capex_bn,True,2.95076422332 vs 2.95076422332
+MRVL.base.year10.da_bn,True,1.96717614888 vs 1.96717614888
+MRVL.base.year10.nwc_bn,True,0.378303105554 vs 0.378303105554
+MRVL.base.year10.reinvestment_bn,True,1.36189117999 vs 1.36189117999
+MRVL.base.year10.fcff_bn,True,16.264007114 vs 16.264007114
+MRVL.base.year10.pv_bn,True,4.0806995749 vs 4.0806995749
+MRVL.base.price independence dcf,True,81.3330424712 vs 81.3330424712
+MRVL.base.price independence earnings,True,175.78692981 vs 175.78692981
+MRVL.bull.economic assumptions unchanged,True,
+MRVL.bull.risk update,True,0.1282839466 vs 0.1282839466
+MRVL.bull.fair,True,170.15997492 vs 170.15997492
+MRVL.bull.multiple_fair,True,292.640377116 vs 292.640377116
+MRVL.bull.enterprise_value_bn,True,160.359575712 vs 160.359575712
+MRVL.bull.multiple_ev_bn,True,279.450825382 vs 279.450825382
+MRVL.bull.pv_explicit_bn,True,80.0389973081 vs 80.0389973081
+MRVL.bull.pv_terminal_bn,True,80.3205784039 vs 80.3205784039
+MRVL.bull.terminal_share,True,0.500877967825 vs 0.500877967825
+MRVL.bull.terminal_nopat_bn,True,29.3258760656 vs 29.3258760656
+MRVL.bull.terminal_reinvestment_bn,True,2.93258760656 vs 2.93258760656
+MRVL.bull.year1.year,True,1 vs 1
+MRVL.bull.year1.revenue_bn,True,20.1348178597 vs 20.1348178597
+MRVL.bull.year1.growth,True,1.13060091846 vs 1.13060091846
+MRVL.bull.year1.margin,True,0.34 vs 0.34
+MRVL.bull.year1.ebit_bn,True,6.8458380723 vs 6.8458380723
+MRVL.bull.year1.tax_bn,True,1.09533409157 vs 1.09533409157
+MRVL.bull.year1.nopat_bn,True,5.75050398073 vs 5.75050398073
+MRVL.bull.year1.capex_bn,True,0.906066803687 vs 0.906066803687
+MRVL.bull.year1.da_bn,True,0.70471862509 vs 0.70471862509
+MRVL.bull.year1.nwc_bn,True,1.28214214317 vs 1.28214214317
+MRVL.bull.year1.reinvestment_bn,True,1.48349032176 vs 1.48349032176
+MRVL.bull.year1.fcff_bn,True,4.26701365897 vs 4.26701365897
+MRVL.bull.year1.pv_bn,True,3.78186153568 vs 3.78186153568
+MRVL.bull.year2.year,True,2 vs 2
+MRVL.bull.year2.revenue_bn,True,28.3900931822 vs 28.3900931822
+MRVL.bull.year2.growth,True,0.41 vs 0.41
+MRVL.bull.year2.margin,True,0.3475 vs 0.3475
+MRVL.bull.year2.ebit_bn,True,9.86555738081 vs 9.86555738081
+MRVL.bull.year2.tax_bn,True,1.57848918093 vs 1.57848918093
+MRVL.bull.year2.nopat_bn,True,8.28706819988 vs 8.28706819988
+MRVL.bull.year2.capex_bn,True,1.23023737123 vs 1.23023737123
+MRVL.bull.year2.da_bn,True,0.969994850392 vs 0.969994850392
+MRVL.bull.year2.nwc_bn,True,0.990633038698 vs 0.990633038698
+MRVL.bull.year2.reinvestment_bn,True,1.25087555953 vs 1.25087555953
+MRVL.bull.year2.fcff_bn,True,7.03619264035 vs 7.03619264035
+MRVL.bull.year2.pv_bn,True,5.52714557578 vs 5.52714557578
+MRVL.bull.year3.year,True,3 vs 3
+MRVL.bull.year3.revenue_bn,True,38.0427248641 vs 38.0427248641
+MRVL.bull.year3.growth,True,0.34 vs 0.34
+MRVL.bull.year3.margin,True,0.355 vs 0.355
+MRVL.bull.year3.ebit_bn,True,13.5051673268 vs 13.5051673268
+MRVL.bull.year3.tax_bn,True,2.16082677228 vs 2.16082677228
+MRVL.bull.year3.nopat_bn,True,11.3443405545 vs 11.3443405545
+MRVL.bull.year3.capex_bn,True,1.58511353601 vs 1.58511353601
+MRVL.bull.year3.da_bn,True,1.2680908288 vs 1.2680908288
+MRVL.bull.year3.nwc_bn,True,1.15831580183 vs 1.15831580183
+MRVL.bull.year3.reinvestment_bn,True,1.47533850903 vs 1.47533850903
+MRVL.bull.year3.fcff_bn,True,9.86900204545 vs 9.86900204545
+MRVL.bull.year3.pv_bn,True,6.87096936282 vs 6.87096936282
+MRVL.bull.year4.year,True,4 vs 4
+MRVL.bull.year4.revenue_bn,True,48.6946878261 vs 48.6946878261
+MRVL.bull.year4.growth,True,0.28 vs 0.28
+MRVL.bull.year4.margin,True,0.3625 vs 0.3625
+MRVL.bull.year4.ebit_bn,True,17.651824337 vs 17.651824337
+MRVL.bull.year4.tax_bn,True,2.82429189391 vs 2.82429189391
+MRVL.bull.year4.nopat_bn,True,14.827532443 vs 14.827532443
+MRVL.bull.year4.capex_bn,True,1.94778751304 vs 1.94778751304
+MRVL.bull.year4.da_bn,True,1.58257735435 vs 1.58257735435
+MRVL.bull.year4.nwc_bn,True,1.27823555544 vs 1.27823555544
+MRVL.bull.year4.reinvestment_bn,True,1.64344571413 vs 1.64344571413
+MRVL.bull.year4.fcff_bn,True,13.1840867289 vs 13.1840867289
+MRVL.bull.year4.pv_bn,True,8.13535324882 vs 8.13535324882
+MRVL.bull.year5.year,True,5 vs 5
+MRVL.bull.year5.revenue_bn,True,59.8944660261 vs 59.8944660261
+MRVL.bull.year5.growth,True,0.23 vs 0.23
+MRVL.bull.year5.margin,True,0.37 vs 0.37
+MRVL.bull.year5.ebit_bn,True,22.1609524297 vs 22.1609524297
+MRVL.bull.year5.tax_bn,True,3.54575238875 vs 3.54575238875
+MRVL.bull.year5.nopat_bn,True,18.6152000409 vs 18.6152000409
+MRVL.bull.year5.capex_bn,True,2.295954531 vs 2.295954531
+MRVL.bull.year5.da_bn,True,1.89665809083 vs 1.89665809083
+MRVL.bull.year5.nwc_bn,True,1.343973384 vs 1.343973384
+MRVL.bull.year5.reinvestment_bn,True,1.74326982417 vs 1.74326982417
+MRVL.bull.year5.fcff_bn,True,16.8719302167 vs 16.8719302167
+MRVL.bull.year5.pv_bn,True,9.22725930997 vs 9.22725930997
+MRVL.bull.year6.year,True,6 vs 6
+MRVL.bull.year6.revenue_bn,True,71.2744145711 vs 71.2744145711
+MRVL.bull.year6.growth,True,0.19 vs 0.19
+MRVL.bull.year6.margin,True,0.37 vs 0.37
+MRVL.bull.year6.ebit_bn,True,26.3715333913 vs 26.3715333913
+MRVL.bull.year6.tax_bn,True,4.21944534261 vs 4.21944534261
+MRVL.bull.year6.nopat_bn,True,22.1520880487 vs 22.1520880487
+MRVL.bull.year6.capex_bn,True,2.61339520094 vs 2.61339520094
+MRVL.bull.year6.da_bn,True,2.19762778261 vs 2.19762778261
+MRVL.bull.year6.nwc_bn,True,1.3655938254 vs 1.3655938254
+MRVL.bull.year6.reinvestment_bn,True,1.78136124373 vs 1.78136124373
+MRVL.bull.year6.fcff_bn,True,20.370726805 vs 20.370726805
+MRVL.bull.year6.pv_bn,True,9.87406701788 vs 9.87406701788
+MRVL.bull.year7.year,True,7 vs 7
+MRVL.bull.year7.revenue_bn,True,78.4018560282 vs 78.4018560282
+MRVL.bull.year7.growth,True,0.1 vs 0.1
+MRVL.bull.year7.margin,True,0.37 vs 0.37
+MRVL.bull.year7.ebit_bn,True,29.0086867304 vs 29.0086867304
+MRVL.bull.year7.tax_bn,True,4.64138987687 vs 4.64138987687
+MRVL.bull.year7.nopat_bn,True,24.3672968536 vs 24.3672968536
+MRVL.bull.year7.capex_bn,True,2.74406496099 vs 2.74406496099
+MRVL.bull.year7.da_bn,True,2.35205568085 vs 2.35205568085
+MRVL.bull.year7.nwc_bn,True,0.855292974853 vs 0.855292974853
+MRVL.bull.year7.reinvestment_bn,True,1.24730225499 vs 1.24730225499
+MRVL.bull.year7.fcff_bn,True,23.1199945986 vs 23.1199945986
+MRVL.bull.year7.pv_bn,True,9.93250667185 vs 9.93250667185
+MRVL.bull.year8.year,True,8 vs 8
+MRVL.bull.year8.revenue_bn,True,83.8899859501 vs 83.8899859501
+MRVL.bull.year8.growth,True,0.07 vs 0.07
+MRVL.bull.year8.margin,True,0.37 vs 0.37
+MRVL.bull.year8.ebit_bn,True,31.0392948016 vs 31.0392948016
+MRVL.bull.year8.tax_bn,True,4.96628716825 vs 4.96628716825
+MRVL.bull.year8.nopat_bn,True,26.0730076333 vs 26.0730076333
+MRVL.bull.year8.capex_bn,True,2.93614950825 vs 2.93614950825
+MRVL.bull.year8.da_bn,True,2.5166995785 vs 2.5166995785
+MRVL.bull.year8.nwc_bn,True,0.658575590637 vs 0.658575590637
+MRVL.bull.year8.reinvestment_bn,True,1.07802552039 vs 1.07802552039
+MRVL.bull.year8.fcff_bn,True,24.9949821129 vs 24.9949821129
+MRVL.bull.year8.pv_bn,True,9.51712028887 vs 9.51712028887
+MRVL.bull.year9.year,True,9 vs 9
+MRVL.bull.year9.revenue_bn,True,88.0844852476 vs 88.0844852476
+MRVL.bull.year9.growth,True,0.05 vs 0.05
+MRVL.bull.year9.margin,True,0.37 vs 0.37
+MRVL.bull.year9.ebit_bn,True,32.5912595416 vs 32.5912595416
+MRVL.bull.year9.tax_bn,True,5.21460152666 vs 5.21460152666
+MRVL.bull.year9.nopat_bn,True,27.376658015 vs 27.376658015
+MRVL.bull.year9.capex_bn,True,3.08295698367 vs 3.08295698367
+MRVL.bull.year9.da_bn,True,2.64253455743 vs 2.64253455743
+MRVL.bull.year9.nwc_bn,True,0.503339915701 vs 0.503339915701
+MRVL.bull.year9.reinvestment_bn,True,0.943762341939 vs 0.943762341939
+MRVL.bull.year9.fcff_bn,True,26.432895673 vs 26.432895673
+MRVL.bull.year9.pv_bn,True,8.92029179706 vs 8.92029179706
+MRVL.bull.year10.year,True,10 vs 10
+MRVL.bull.year10.revenue_bn,True,91.6078646576 vs 91.6078646576
+MRVL.bull.year10.growth,True,0.04 vs 0.04
+MRVL.bull.year10.margin,True,0.37 vs 0.37
+MRVL.bull.year10.ebit_bn,True,33.8949099233 vs 33.8949099233
+MRVL.bull.year10.tax_bn,True,5.42318558773 vs 5.42318558773
+MRVL.bull.year10.nopat_bn,True,28.4717243356 vs 28.4717243356
+MRVL.bull.year10.capex_bn,True,3.20627526301 vs 3.20627526301
+MRVL.bull.year10.da_bn,True,2.74823593973 vs 2.74823593973
+MRVL.bull.year10.nwc_bn,True,0.422805529189 vs 0.422805529189
+MRVL.bull.year10.reinvestment_bn,True,0.880844852476 vs 0.880844852476
+MRVL.bull.year10.fcff_bn,True,27.5908794831 vs 27.5908794831
+MRVL.bull.year10.pv_bn,True,8.25242249932 vs 8.25242249932
+MRVL.bull.price independence dcf,True,170.15997492 vs 170.15997492
+MRVL.bull.price independence earnings,True,292.640377116 vs 292.640377116
+INTC.snapshot date,True,
+INTC.snapshot.quote_price,True,51.28 vs 51.28
+INTC.snapshot.comparison_price,True,51.28 vs 51.28
+INTC.snapshot.revenue_ttm_bn,True,59.892 vs 59.892
+INTC.snapshot.revenue_ntm_bn,True,68.38322209 vs 68.38322209
+INTC.snapshot.fy1_revenue_bn,True,69.13247061 vs 69.13247061
+INTC.snapshot.forward_eps_vendor,True,1.79046 vs 1.79046
+INTC.bear.economic assumptions unchanged,True,
+INTC.bear.risk update,True,0.1543535866 vs 0.1543535866
+INTC.bear.fair,True,6.15748239387 vs 6.15748239387
+INTC.bear.multiple_fair,True,12.2165233262 vs 12.2165233262
+INTC.bear.enterprise_value_bn,True,33.7855208085 vs 33.7855208085
+INTC.bear.multiple_ev_bn,True,66.7891167668 vs 66.7891167668
+INTC.bear.pv_explicit_bn,True,18.3162988702 vs 18.3162988702
+INTC.bear.pv_terminal_bn,True,15.4692219383 vs 15.4692219383
+INTC.bear.terminal_share,True,0.457865427796 vs 0.457865427796
+INTC.bear.terminal_nopat_bn,True,10.1024187321 vs 10.1024187321
+INTC.bear.terminal_reinvestment_bn,True,2.02048374643 vs 2.02048374643
+INTC.bear.year1.year,True,1 vs 1
+INTC.bear.year1.revenue_bn,True,61.544899881 vs 61.544899881
+INTC.bear.year1.growth,True,0.027598007764 vs 0.027598007764
+INTC.bear.year1.margin,True,0.08 vs 0.08
+INTC.bear.year1.ebit_bn,True,4.92359199048 vs 4.92359199048
+INTC.bear.year1.tax_bn,True,1.033954318 vs 1.033954318
+INTC.bear.year1.nopat_bn,True,3.88963767248 vs 3.88963767248
+INTC.bear.year1.capex_bn,True,14.7707759714 vs 14.7707759714
+INTC.bear.year1.da_bn,True,11.0780819786 vs 11.0780819786
+INTC.bear.year1.nwc_bn,True,0.24793498215 vs 0.24793498215
+INTC.bear.year1.reinvestment_bn,True,3.94062897501 vs 3.94062897501
+INTC.bear.year1.fcff_bn,True,-0.0509913025308 vs -0.0509913025308
+INTC.bear.year1.pv_bn,True,-0.0441730359941 vs -0.0441730359941
+INTC.bear.year2.year,True,2 vs 2
+INTC.bear.year2.revenue_bn,True,62.7757978786 vs 62.7757978786
+INTC.bear.year2.growth,True,0.02 vs 0.02
+INTC.bear.year2.margin,True,0.1 vs 0.1
+INTC.bear.year2.ebit_bn,True,6.27757978786 vs 6.27757978786
+INTC.bear.year2.tax_bn,True,1.31829175545 vs 1.31829175545
+INTC.bear.year2.nopat_bn,True,4.95928803241 vs 4.95928803241
+INTC.bear.year2.capex_bn,True,14.5430598419 vs 14.5430598419
+INTC.bear.year2.da_bn,True,11.0903909586 vs 11.0903909586
+INTC.bear.year2.nwc_bn,True,0.184634699643 vs 0.184634699643
+INTC.bear.year2.reinvestment_bn,True,3.63730358297 vs 3.63730358297
+INTC.bear.year2.fcff_bn,True,1.32198444944 vs 1.32198444944
+INTC.bear.year2.pv_bn,True,0.992084428857 vs 0.992084428857
+INTC.bear.year3.year,True,3 vs 3
+INTC.bear.year3.revenue_bn,True,64.0313138362 vs 64.0313138362
+INTC.bear.year3.growth,True,0.02 vs 0.02
+INTC.bear.year3.margin,True,0.12 vs 0.12
+INTC.bear.year3.ebit_bn,True,7.68375766034 vs 7.68375766034
+INTC.bear.year3.tax_bn,True,1.61358910867 vs 1.61358910867
+INTC.bear.year3.nopat_bn,True,6.07016855167 vs 6.07016855167
+INTC.bear.year3.capex_bn,True,14.3003267567 vs 14.3003267567
+INTC.bear.year3.da_bn,True,11.0987610649 vs 11.0987610649
+INTC.bear.year3.nwc_bn,True,0.188327393636 vs 0.188327393636
+INTC.bear.year3.reinvestment_bn,True,3.38989308545 vs 3.38989308545
+INTC.bear.year3.fcff_bn,True,2.68027546623 vs 2.68027546623
+INTC.bear.year3.pv_bn,True,1.74246017637 vs 1.74246017637
+INTC.bear.year4.year,True,4 vs 4
+INTC.bear.year4.revenue_bn,True,65.3119401129 vs 65.3119401129
+INTC.bear.year4.growth,True,0.02 vs 0.02
+INTC.bear.year4.margin,True,0.14 vs 0.14
+INTC.bear.year4.ebit_bn,True,9.14367161581 vs 9.14367161581
+INTC.bear.year4.tax_bn,True,1.92017103932 vs 1.92017103932
+INTC.bear.year4.nopat_bn,True,7.22350057649 vs 7.22350057649
+INTC.bear.year4.capex_bn,True,14.0420671243 vs 14.0420671243
+INTC.bear.year4.da_bn,True,11.1030298192 vs 11.1030298192
+INTC.bear.year4.nwc_bn,True,0.192093941509 vs 0.192093941509
+INTC.bear.year4.reinvestment_bn,True,3.13113124659 vs 3.13113124659
+INTC.bear.year4.fcff_bn,True,4.0923693299 vs 4.0923693299
+INTC.bear.year4.pv_bn,True,2.30472649584 vs 2.30472649584
+INTC.bear.year5.year,True,5 vs 5
+INTC.bear.year5.revenue_bn,True,66.6181789152 vs 66.6181789152
+INTC.bear.year5.growth,True,0.02 vs 0.02
+INTC.bear.year5.margin,True,0.16 vs 0.16
+INTC.bear.year5.ebit_bn,True,10.6589086264 vs 10.6589086264
+INTC.bear.year5.tax_bn,True,2.23837081155 vs 2.23837081155
+INTC.bear.year5.nopat_bn,True,8.42053781488 vs 8.42053781488
+INTC.bear.year5.capex_bn,True,13.7677569758 vs 13.7677569758
+INTC.bear.year5.da_bn,True,11.1030298192 vs 11.1030298192
+INTC.bear.year5.nwc_bn,True,0.195935820339 vs 0.195935820339
+INTC.bear.year5.reinvestment_bn,True,2.86066297695 vs 2.86066297695
+INTC.bear.year5.fcff_bn,True,5.55987483793 vs 5.55987483793
+INTC.bear.year5.pv_bn,True,2.71250615161 vs 2.71250615161
+INTC.bear.year6.year,True,6 vs 6
+INTC.bear.year6.revenue_bn,True,67.9505424935 vs 67.9505424935
+INTC.bear.year6.growth,True,0.02 vs 0.02
+INTC.bear.year6.margin,True,0.16 vs 0.16
+INTC.bear.year6.ebit_bn,True,10.872086799 vs 10.872086799
+INTC.bear.year6.tax_bn,True,2.28313822778 vs 2.28313822778
+INTC.bear.year6.nopat_bn,True,8.58894857118 vs 8.58894857118
+INTC.bear.year6.capex_bn,True,13.4768575945 vs 13.4768575945
+INTC.bear.year6.da_bn,True,11.0985886073 vs 11.0985886073
+INTC.bear.year6.nwc_bn,True,0.199854536746 vs 0.199854536746
+INTC.bear.year6.reinvestment_bn,True,2.57812352402 vs 2.57812352402
+INTC.bear.year6.fcff_bn,True,6.01082504716 vs 6.01082504716
+INTC.bear.year6.pv_bn,True,2.54039323521 vs 2.54039323521
+INTC.bear.year7.year,True,7 vs 7
+INTC.bear.year7.revenue_bn,True,70.6685641932 vs 70.6685641932
+INTC.bear.year7.growth,True,0.04 vs 0.04
+INTC.bear.year7.margin,True,0.16 vs 0.16
+INTC.bear.year7.ebit_bn,True,11.3069702709 vs 11.3069702709
+INTC.bear.year7.tax_bn,True,2.37446375689 vs 2.37446375689
+INTC.bear.year7.nopat_bn,True,8.93250651402 vs 8.93250651402
+INTC.bear.year7.capex_bn,True,13.4270271967 vs 13.4270271967
+INTC.bear.year7.da_bn,True,11.3069702709 vs 11.3069702709
+INTC.bear.year7.nwc_bn,True,0.407703254961 vs 0.407703254961
+INTC.bear.year7.reinvestment_bn,True,2.52776018076 vs 2.52776018076
+INTC.bear.year7.fcff_bn,True,6.40474633327 vs 6.40474633327
+INTC.bear.year7.pv_bn,True,2.34493029364 vs 2.34493029364
+INTC.bear.year8.year,True,8 vs 8
+INTC.bear.year8.revenue_bn,True,73.14196394 vs 73.14196394
+INTC.bear.year8.growth,True,0.035 vs 0.035
+INTC.bear.year8.margin,True,0.16 vs 0.16
+INTC.bear.year8.ebit_bn,True,11.7027142304 vs 11.7027142304
+INTC.bear.year8.tax_bn,True,2.45756998838 vs 2.45756998838
+INTC.bear.year8.nopat_bn,True,9.24514424201 vs 9.24514424201
+INTC.bear.year8.capex_bn,True,13.8969731486 vs 13.8969731486
+INTC.bear.year8.da_bn,True,11.7027142304 vs 11.7027142304
+INTC.bear.year8.nwc_bn,True,0.371009962014 vs 0.371009962014
+INTC.bear.year8.reinvestment_bn,True,2.56526888021 vs 2.56526888021
+INTC.bear.year8.fcff_bn,True,6.6798753618 vs 6.6798753618
+INTC.bear.year8.pv_bn,True,2.11864165126 vs 2.11864165126
+INTC.bear.year9.year,True,9 vs 9
+INTC.bear.year9.revenue_bn,True,75.3362228582 vs 75.3362228582
+INTC.bear.year9.growth,True,0.03 vs 0.03
+INTC.bear.year9.margin,True,0.16 vs 0.16
+INTC.bear.year9.ebit_bn,True,12.0537956573 vs 12.0537956573
+INTC.bear.year9.tax_bn,True,2.53129708803 vs 2.53129708803
+INTC.bear.year9.nopat_bn,True,9.52249856927 vs 9.52249856927
+INTC.bear.year9.capex_bn,True,14.3138823431 vs 14.3138823431
+INTC.bear.year9.da_bn,True,12.0537956573 vs 12.0537956573
+INTC.bear.year9.nwc_bn,True,0.32913883773 vs 0.32913883773
+INTC.bear.year9.reinvestment_bn,True,2.58922552348 vs 2.58922552348
+INTC.bear.year9.fcff_bn,True,6.9332730458 vs 6.9332730458
+INTC.bear.year9.pv_bn,True,1.90497198892 vs 1.90497198892
+INTC.bear.year10.year,True,10 vs 10
+INTC.bear.year10.revenue_bn,True,77.5963095439 vs 77.5963095439
+INTC.bear.year10.growth,True,0.03 vs 0.03
+INTC.bear.year10.margin,True,0.16 vs 0.16
+INTC.bear.year10.ebit_bn,True,12.415409527 vs 12.415409527
+INTC.bear.year10.tax_bn,True,2.60723600068 vs 2.60723600068
+INTC.bear.year10.nopat_bn,True,9.80817352635 vs 9.80817352635
+INTC.bear.year10.capex_bn,True,14.7432988133 vs 14.7432988133
+INTC.bear.year10.da_bn,True,12.415409527 vs 12.415409527
+INTC.bear.year10.nwc_bn,True,0.339013002862 vs 0.339013002862
+INTC.bear.year10.reinvestment_bn,True,2.66690228918 vs 2.66690228918
+INTC.bear.year10.fcff_bn,True,7.14127123717 vs 7.14127123717
+INTC.bear.year10.pv_bn,True,1.69975748451 vs 1.69975748451
+INTC.bear.price independence dcf,True,6.15748239387 vs 6.15748239387
+INTC.bear.price independence earnings,True,12.2165233262 vs 12.2165233262
+INTC.base.economic assumptions unchanged,True,
+INTC.base.risk update,True,0.1343535866 vs 0.1343535866
+INTC.base.fair,True,16.5163383678 vs 16.5163383678
+INTC.base.multiple_fair,True,30.8862688708 vs 30.8862688708
+INTC.base.enterprise_value_bn,True,90.2102092987 vs 90.2102092987
+INTC.base.multiple_ev_bn,True,168.483220748 vs 168.483220748
+INTC.base.pv_explicit_bn,True,48.5999553785 vs 48.5999553785
+INTC.base.pv_terminal_bn,True,41.6102539202 vs 41.6102539202
+INTC.base.terminal_share,True,0.461258811433 vs 0.461258811433
+INTC.base.terminal_nopat_bn,True,18.0207684281 vs 18.0207684281
+INTC.base.terminal_reinvestment_bn,True,2.70311526422 vs 2.70311526422
+INTC.base.year1.year,True,1 vs 1
+INTC.base.year1.revenue_bn,True,68.38322209 vs 68.38322209
+INTC.base.year1.growth,True,0.141775564182 vs 0.141775564182
+INTC.base.year1.margin,True,0.12 vs 0.12
+INTC.base.year1.ebit_bn,True,8.2059866508 vs 8.2059866508
+INTC.base.year1.tax_bn,True,1.72325719667 vs 1.72325719667
+INTC.base.year1.nopat_bn,True,6.48272945413 vs 6.48272945413
+INTC.base.year1.capex_bn,True,15.0443088598 vs 15.0443088598
+INTC.base.year1.da_bn,True,12.3089799762 vs 12.3089799762
+INTC.base.year1.nwc_bn,True,1.0189466508 vs 1.0189466508
+INTC.base.year1.reinvestment_bn,True,3.7542755344 vs 3.7542755344
+INTC.base.year1.fcff_bn,True,2.72845391973 vs 2.72845391973
+INTC.base.year1.pv_bn,True,2.40529403879 vs 2.40529403879
+INTC.base.year2.year,True,2 vs 2
+INTC.base.year2.revenue_bn,True,73.8538798572 vs 73.8538798572
+INTC.base.year2.growth,True,0.08 vs 0.08
+INTC.base.year2.margin,True,0.1425 vs 0.1425
+INTC.base.year2.ebit_bn,True,10.5241778797 vs 10.5241778797
+INTC.base.year2.tax_bn,True,2.21007735473 vs 2.21007735473
+INTC.base.year2.nopat_bn,True,8.31410052492 vs 8.31410052492
+INTC.base.year2.capex_bn,True,15.7554943695 vs 15.7554943695
+INTC.base.year2.da_bn,True,13.0475187748 vs 13.0475187748
+INTC.base.year2.nwc_bn,True,0.656478932064 vs 0.656478932064
+INTC.base.year2.reinvestment_bn,True,3.36445452683 vs 3.36445452683
+INTC.base.year2.fcff_bn,True,4.9496459981 vs 4.9496459981
+INTC.base.year2.pv_bn,True,3.84660190143 vs 3.84660190143
+INTC.base.year3.year,True,3 vs 3
+INTC.base.year3.revenue_bn,True,79.0236514472 vs 79.0236514472
+INTC.base.year3.growth,True,0.07 vs 0.07
+INTC.base.year3.margin,True,0.165 vs 0.165
+INTC.base.year3.ebit_bn,True,13.0389024888 vs 13.0389024888
+INTC.base.year3.tax_bn,True,2.73816952265 vs 2.73816952265
+INTC.base.year3.nopat_bn,True,10.3007329661 vs 10.3007329661
+INTC.base.year3.capex_bn,True,16.3315546324 vs 16.3315546324
+INTC.base.year3.da_bn,True,13.6974329175 vs 13.6974329175
+INTC.base.year3.nwc_bn,True,0.6203725908 vs 0.6203725908
+INTC.base.year3.reinvestment_bn,True,3.25449430571 vs 3.25449430571
+INTC.base.year3.fcff_bn,True,7.04623866044 vs 7.04623866044
+INTC.base.year3.pv_bn,True,4.82738574113 vs 4.82738574113
+INTC.base.year4.year,True,4 vs 4
+INTC.base.year4.revenue_bn,True,83.765070534 vs 83.765070534
+INTC.base.year4.growth,True,0.06 vs 0.06
+INTC.base.year4.margin,True,0.1875 vs 0.1875
+INTC.base.year4.ebit_bn,True,15.7059507251 vs 15.7059507251
+INTC.base.year4.tax_bn,True,3.29824965228 vs 3.29824965228
+INTC.base.year4.nopat_bn,True,12.4077010729 vs 12.4077010729
+INTC.base.year4.capex_bn,True,16.7530141068 vs 16.7530141068
+INTC.base.year4.da_bn,True,14.2400619908 vs 14.2400619908
+INTC.base.year4.nwc_bn,True,0.56897029042 vs 0.56897029042
+INTC.base.year4.reinvestment_bn,True,3.08192240644 vs 3.08192240644
+INTC.base.year4.fcff_bn,True,9.32577866641 vs 9.32577866641
+INTC.base.year4.pv_bn,True,5.63237172665 vs 5.63237172665
+INTC.base.year5.year,True,5 vs 5
+INTC.base.year5.revenue_bn,True,87.9533240607 vs 87.9533240607
+INTC.base.year5.growth,True,0.05 vs 0.05
+INTC.base.year5.margin,True,0.21 vs 0.21
+INTC.base.year5.ebit_bn,True,18.4701980528 vs 18.4701980528
+INTC.base.year5.tax_bn,True,3.87874159108 vs 3.87874159108
+INTC.base.year5.nopat_bn,True,14.5914564617 vs 14.5914564617
+INTC.base.year5.capex_bn,True,17.0043093184 vs 17.0043093184
+INTC.base.year5.da_bn,True,14.6588873435 vs 14.6588873435
+INTC.base.year5.nwc_bn,True,0.502590423204 vs 0.502590423204
+INTC.base.year5.reinvestment_bn,True,2.84801239816 vs 2.84801239816
+INTC.base.year5.fcff_bn,True,11.7434440635 vs 11.7434440635
+INTC.base.year5.pv_bn,True,6.2524933832 vs 6.2524933832
+INTC.base.year6.year,True,6 vs 6
+INTC.base.year6.revenue_bn,True,92.3509902638 vs 92.3509902638
+INTC.base.year6.growth,True,0.05 vs 0.05
+INTC.base.year6.margin,True,0.21 vs 0.21
+INTC.base.year6.ebit_bn,True,19.3937079554 vs 19.3937079554
+INTC.base.year6.tax_bn,True,4.07267867063 vs 4.07267867063
+INTC.base.year6.nopat_bn,True,15.3210292848 vs 15.3210292848
+INTC.base.year6.capex_bn,True,17.2388515159 vs 17.2388515159
+INTC.base.year6.da_bn,True,15.0839950764 vs 15.0839950764
+INTC.base.year6.nwc_bn,True,0.527719944364 vs 0.527719944364
+INTC.base.year6.reinvestment_bn,True,2.68257638385 vs 2.68257638385
+INTC.base.year6.fcff_bn,True,12.6384529009 vs 12.6384529009
+INTC.base.year6.pv_bn,True,5.93202842071 vs 5.93202842071
+INTC.base.year7.year,True,7 vs 7
+INTC.base.year7.revenue_bn,True,96.0450298743 vs 96.0450298743
+INTC.base.year7.growth,True,0.04 vs 0.04
+INTC.base.year7.margin,True,0.21 vs 0.21
+INTC.base.year7.ebit_bn,True,20.1694562736 vs 20.1694562736
+INTC.base.year7.tax_bn,True,4.23558581746 vs 4.23558581746
+INTC.base.year7.nopat_bn,True,15.9338704562 vs 15.9338704562
+INTC.base.year7.capex_bn,True,17.2881053774 vs 17.2881053774
+INTC.base.year7.da_bn,True,15.3672047799 vs 15.3672047799
+INTC.base.year7.nwc_bn,True,0.443284753266 vs 0.443284753266
+INTC.base.year7.reinvestment_bn,True,2.36418535075 vs 2.36418535075
+INTC.base.year7.fcff_bn,True,13.5696851054 vs 13.5696851054
+INTC.base.year7.pv_bn,True,5.61475266424 vs 5.61475266424
+INTC.base.year8.year,True,8 vs 8
+INTC.base.year8.revenue_bn,True,99.4066059199 vs 99.4066059199
+INTC.base.year8.growth,True,0.035 vs 0.035
+INTC.base.year8.margin,True,0.21 vs 0.21
+INTC.base.year8.ebit_bn,True,20.8753872432 vs 20.8753872432
+INTC.base.year8.tax_bn,True,4.38383132107 vs 4.38383132107
+INTC.base.year8.nopat_bn,True,16.4915559221 vs 16.4915559221
+INTC.base.year8.capex_bn,True,17.8931890656 vs 17.8931890656
+INTC.base.year8.da_bn,True,15.9050569472 vs 15.9050569472
+INTC.base.year8.nwc_bn,True,0.403389125472 vs 0.403389125472
+INTC.base.year8.reinvestment_bn,True,2.39152124387 vs 2.39152124387
+INTC.base.year8.fcff_bn,True,14.1000346782 vs 14.1000346782
+INTC.base.year8.pv_bn,True,5.14319028581 vs 5.14319028581
+INTC.base.year9.year,True,9 vs 9
+INTC.base.year9.revenue_bn,True,102.388804098 vs 102.388804098
+INTC.base.year9.growth,True,0.03 vs 0.03
+INTC.base.year9.margin,True,0.21 vs 0.21
+INTC.base.year9.ebit_bn,True,21.5016488605 vs 21.5016488605
+INTC.base.year9.tax_bn,True,4.5153462607 vs 4.5153462607
+INTC.base.year9.nopat_bn,True,16.9863025998 vs 16.9863025998
+INTC.base.year9.capex_bn,True,18.4299847376 vs 18.4299847376
+INTC.base.year9.da_bn,True,16.3822086556 vs 16.3822086556
+INTC.base.year9.nwc_bn,True,0.357863781312 vs 0.357863781312
+INTC.base.year9.reinvestment_bn,True,2.40563986326 vs 2.40563986326
+INTC.base.year9.fcff_bn,True,14.5806627365 vs 14.5806627365
+INTC.base.year9.pv_bn,True,4.68857888773 vs 4.68857888773
+INTC.base.year10.year,True,10 vs 10
+INTC.base.year10.revenue_bn,True,105.46046822 vs 105.46046822
+INTC.base.year10.growth,True,0.03 vs 0.03
+INTC.base.year10.margin,True,0.21 vs 0.21
+INTC.base.year10.ebit_bn,True,22.1466983263 vs 22.1466983263
+INTC.base.year10.tax_bn,True,4.65080664852 vs 4.65080664852
+INTC.base.year10.nopat_bn,True,17.4958916778 vs 17.4958916778
+INTC.base.year10.capex_bn,True,18.9828842797 vs 18.9828842797
+INTC.base.year10.da_bn,True,16.8736749153 vs 16.8736749153
+INTC.base.year10.nwc_bn,True,0.368599694751 vs 0.368599694751
+INTC.base.year10.reinvestment_bn,True,2.47780905916 vs 2.47780905916
+INTC.base.year10.fcff_bn,True,15.0180826186 vs 15.0180826186
+INTC.base.year10.pv_bn,True,4.2572583288 vs 4.2572583288
+INTC.base.price independence dcf,True,16.5163383678 vs 16.5163383678
+INTC.base.price independence earnings,True,30.8862688708 vs 30.8862688708
+INTC.bull.economic assumptions unchanged,True,
+INTC.bull.risk update,True,0.1143535866 vs 0.1143535866
+INTC.bull.fair,True,40.3172825921 vs 40.3172825921
+INTC.bull.multiple_fair,True,67.1206647694 vs 67.1206647694
+INTC.bull.enterprise_value_bn,True,219.853952488 vs 219.853952488
+INTC.bull.multiple_ev_bn,True,365.851975208 vs 365.851975208
+INTC.bull.pv_explicit_bn,True,105.717521029 vs 105.717521029
+INTC.bull.pv_terminal_bn,True,114.136431459 vs 114.136431459
+INTC.bull.terminal_share,True,0.519146597854 vs 0.519146597854
+INTC.bull.terminal_nopat_bn,True,32.3054148779 vs 32.3054148779
+INTC.bull.terminal_reinvestment_bn,True,3.87664978534 vs 3.87664978534
+INTC.bull.year1.year,True,1 vs 1
+INTC.bull.year1.revenue_bn,True,75.221544299 vs 75.221544299
+INTC.bull.year1.growth,True,0.2559531206 vs 0.2559531206
+INTC.bull.year1.margin,True,0.16 vs 0.16
+INTC.bull.year1.ebit_bn,True,12.0354470878 vs 12.0354470878
+INTC.bull.year1.tax_bn,True,2.52744388845 vs 2.52744388845
+INTC.bull.year1.nopat_bn,True,9.50800319939 vs 9.50800319939
+INTC.bull.year1.capex_bn,True,15.0443088598 vs 15.0443088598
+INTC.bull.year1.da_bn,True,13.5398779738 vs 13.5398779738
+INTC.bull.year1.nwc_bn,True,1.37965898691 vs 1.37965898691
+INTC.bull.year1.reinvestment_bn,True,2.88408987289 vs 2.88408987289
+INTC.bull.year1.fcff_bn,True,6.6239133265 vs 6.6239133265
+INTC.bull.year1.pv_bn,True,5.94417553473 vs 5.94417553473
+INTC.bull.year2.year,True,2 vs 2
+INTC.bull.year2.revenue_bn,True,85.7525605009 vs 85.7525605009
+INTC.bull.year2.growth,True,0.14 vs 0.14
+INTC.bull.year2.margin,True,0.185 vs 0.185
+INTC.bull.year2.ebit_bn,True,15.8642236927 vs 15.8642236927
+INTC.bull.year2.tax_bn,True,3.33148697546 vs 3.33148697546
+INTC.bull.year2.nopat_bn,True,12.5327367172 vs 12.5327367172
+INTC.bull.year2.capex_bn,True,16.7217492977 vs 16.7217492977
+INTC.bull.year2.da_bn,True,15.1496190218 vs 15.1496190218
+INTC.bull.year2.nwc_bn,True,0.947791458167 vs 0.947791458167
+INTC.bull.year2.reinvestment_bn,True,2.51992173402 vs 2.51992173402
+INTC.bull.year2.fcff_bn,True,10.0128149832 vs 10.0128149832
+INTC.bull.year2.pv_bn,True,8.06325066256 vs 8.06325066256
+INTC.bull.year3.year,True,3 vs 3
+INTC.bull.year3.revenue_bn,True,96.900393366 vs 96.900393366
+INTC.bull.year3.growth,True,0.13 vs 0.13
+INTC.bull.year3.margin,True,0.21 vs 0.21
+INTC.bull.year3.ebit_bn,True,20.3490826069 vs 20.3490826069
+INTC.bull.year3.tax_bn,True,4.27330734744 vs 4.27330734744
+INTC.bull.year3.nopat_bn,True,16.0757752594 vs 16.0757752594
+INTC.bull.year3.capex_bn,True,18.4110747395 vs 18.4110747395
+INTC.bull.year3.da_bn,True,16.7960681834 vs 16.7960681834
+INTC.bull.year3.nwc_bn,True,1.00330495786 vs 1.00330495786
+INTC.bull.year3.reinvestment_bn,True,2.61831151396 vs 2.61831151396
+INTC.bull.year3.fcff_bn,True,13.4574637455 vs 13.4574637455
+INTC.bull.year3.pv_bn,True,9.72510217559 vs 9.72510217559
+INTC.bull.year4.year,True,4 vs 4
+INTC.bull.year4.revenue_bn,True,108.52844057 vs 108.52844057
+INTC.bull.year4.growth,True,0.12 vs 0.12
+INTC.bull.year4.margin,True,0.235 vs 0.235
+INTC.bull.year4.ebit_bn,True,25.5041835339 vs 25.5041835339
+INTC.bull.year4.tax_bn,True,5.35587854212 vs 5.35587854212
+INTC.bull.year4.nopat_bn,True,20.1483049918 vs 20.1483049918
+INTC.bull.year4.capex_bn,True,20.0777615054 vs 20.0777615054
+INTC.bull.year4.da_bn,True,18.4498348969 vs 18.4498348969
+INTC.bull.year4.nwc_bn,True,1.04652424835 vs 1.04652424835
+INTC.bull.year4.reinvestment_bn,True,2.6744508569 vs 2.6744508569
+INTC.bull.year4.fcff_bn,True,17.4738541349 vs 17.4738541349
+INTC.bull.year4.pv_bn,True,11.3317411458 vs 11.3317411458
+INTC.bull.year5.year,True,5 vs 5
+INTC.bull.year5.revenue_bn,True,120.466569033 vs 120.466569033
+INTC.bull.year5.growth,True,0.11 vs 0.11
+INTC.bull.year5.margin,True,0.26 vs 0.26
+INTC.bull.year5.ebit_bn,True,31.3213079485 vs 31.3213079485
+INTC.bull.year5.tax_bn,True,6.57747466918 vs 6.57747466918
+INTC.bull.year5.nopat_bn,True,24.7438332793 vs 24.7438332793
+INTC.bull.year5.capex_bn,True,21.6839824259 vs 21.6839824259
+INTC.bull.year5.da_bn,True,20.0777615054 vs 20.0777615054
+INTC.bull.year5.nwc_bn,True,1.07443156164 vs 1.07443156164
+INTC.bull.year5.reinvestment_bn,True,2.68065248208 vs 2.68065248208
+INTC.bull.year5.fcff_bn,True,22.0631807972 vs 22.0631807972
+INTC.bull.year5.pv_bn,True,12.8396459347 vs 12.8396459347
+INTC.bull.year6.year,True,6 vs 6
+INTC.bull.year6.revenue_bn,True,133.717891626 vs 133.717891626
+INTC.bull.year6.growth,True,0.11 vs 0.11
+INTC.bull.year6.margin,True,0.26 vs 0.26
+INTC.bull.year6.ebit_bn,True,34.7666518228 vs 34.7666518228
+INTC.bull.year6.tax_bn,True,7.30099688279 vs 7.30099688279
+INTC.bull.year6.nopat_bn,True,27.46565494 vs 27.46565494
+INTC.bull.year6.capex_bn,True,23.4006310346 vs 23.4006310346
+INTC.bull.year6.da_bn,True,21.8405889656 vs 21.8405889656
+INTC.bull.year6.nwc_bn,True,1.19261903342 vs 1.19261903342
+INTC.bull.year6.reinvestment_bn,True,2.75266110239 vs 2.75266110239
+INTC.bull.year6.fcff_bn,True,24.7129938376 vs 24.7129938376
+INTC.bull.year6.pv_bn,True,12.9058695091 vs 12.9058695091
+INTC.bull.year7.year,True,7 vs 7
+INTC.bull.year7.revenue_bn,True,139.066607291 vs 139.066607291
+INTC.bull.year7.growth,True,0.04 vs 0.04
+INTC.bull.year7.margin,True,0.26 vs 0.26
+INTC.bull.year7.ebit_bn,True,36.1573178957 vs 36.1573178957
+INTC.bull.year7.tax_bn,True,7.5930367581 vs 7.5930367581
+INTC.bull.year7.nopat_bn,True,28.5642811376 vs 28.5642811376
+INTC.bull.year7.capex_bn,True,23.6413232395 vs 23.6413232395
+INTC.bull.year7.da_bn,True,22.2506571666 vs 22.2506571666
+INTC.bull.year7.nwc_bn,True,0.481384409854 vs 0.481384409854
+INTC.bull.year7.reinvestment_bn,True,1.87205048277 vs 1.87205048277
+INTC.bull.year7.fcff_bn,True,26.6922306548 vs 26.6922306548
+INTC.bull.year7.pv_bn,True,12.5090337026 vs 12.5090337026
+INTC.bull.year8.year,True,8 vs 8
+INTC.bull.year8.revenue_bn,True,143.933938546 vs 143.933938546
+INTC.bull.year8.growth,True,0.035 vs 0.035
+INTC.bull.year8.margin,True,0.26 vs 0.26
+INTC.bull.year8.ebit_bn,True,37.4228240221 vs 37.4228240221
+INTC.bull.year8.tax_bn,True,7.85879304463 vs 7.85879304463
+INTC.bull.year8.nopat_bn,True,29.5640309774 vs 29.5640309774
+INTC.bull.year8.capex_bn,True,24.4687695529 vs 24.4687695529
+INTC.bull.year8.da_bn,True,23.0294301674 vs 23.0294301674
+INTC.bull.year8.nwc_bn,True,0.438059812967 vs 0.438059812967
+INTC.bull.year8.reinvestment_bn,True,1.87739919843 vs 1.87739919843
+INTC.bull.year8.fcff_bn,True,27.686631779 vs 27.686631779
+INTC.bull.year8.pv_bn,True,11.6435658367 vs 11.6435658367
+INTC.bull.year9.year,True,9 vs 9
+INTC.bull.year9.revenue_bn,True,148.251956703 vs 148.251956703
+INTC.bull.year9.growth,True,0.03 vs 0.03
+INTC.bull.year9.margin,True,0.26 vs 0.26
+INTC.bull.year9.ebit_bn,True,38.5455087427 vs 38.5455087427
+INTC.bull.year9.tax_bn,True,8.09455683597 vs 8.09455683597
+INTC.bull.year9.nopat_bn,True,30.4509519068 vs 30.4509519068
+INTC.bull.year9.capex_bn,True,25.2028326395 vs 25.2028326395
+INTC.bull.year9.da_bn,True,23.7203130724 vs 23.7203130724
+INTC.bull.year9.nwc_bn,True,0.388621634075 vs 0.388621634075
+INTC.bull.year9.reinvestment_bn,True,1.8711412011 vs 1.8711412011
+INTC.bull.year9.fcff_bn,True,28.5798107056 vs 28.5798107056
+INTC.bull.year9.pv_bn,True,10.7857962298 vs 10.7857962298
+INTC.bull.year10.year,True,10 vs 10
+INTC.bull.year10.revenue_bn,True,152.699515404 vs 152.699515404
+INTC.bull.year10.growth,True,0.03 vs 0.03
+INTC.bull.year10.margin,True,0.26 vs 0.26
+INTC.bull.year10.ebit_bn,True,39.701874005 vs 39.701874005
+INTC.bull.year10.tax_bn,True,8.33739354105 vs 8.33739354105
+INTC.bull.year10.nopat_bn,True,31.364480464 vs 31.364480464
+INTC.bull.year10.capex_bn,True,25.9589176187 vs 25.9589176187
+INTC.bull.year10.da_bn,True,24.4319224646 vs 24.4319224646
+INTC.bull.year10.nwc_bn,True,0.400280283098 vs 0.400280283098
+INTC.bull.year10.reinvestment_bn,True,1.92727543714 vs 1.92727543714
+INTC.bull.year10.fcff_bn,True,29.4372050268 vs 29.4372050268
+INTC.bull.year10.pv_bn,True,9.96934029763 vs 9.96934029763
+INTC.bull.price independence dcf,True,40.3172825921 vs 40.3172825921
+INTC.bull.price independence earnings,True,67.1206647694 vs 67.1206647694
+TEM.snapshot date,True,
+TEM.snapshot.quote_price,True,54.04 vs 54.04
+TEM.snapshot.comparison_price,True,54.04 vs 54.04
+TEM.snapshot.revenue_ttm_bn,True,1.50935 vs 1.50935
+TEM.snapshot.revenue_ntm_bn,True,1.94415654274 vs 1.94415654274
+TEM.snapshot.fy1_revenue_bn,True,1.9875347 vs 1.9875347
+TEM.snapshot.forward_eps_vendor,True,-0.03955 vs -0.03955
+TEM.bear.economic assumptions unchanged,True,
+TEM.bear.risk update,True,0.1602581691 vs 0.1602581691
+TEM.bear.fair,True,0 vs 0
+TEM.bear.multiple_fair,True,1.55246875789 vs 1.55246875789
+TEM.bear.enterprise_value_bn,True,0.732705431348 vs 0.732705431348
+TEM.bear.multiple_ev_bn,True,1.08184783303 vs 1.08184783303
+TEM.bear.pv_explicit_bn,True,-0.194875412262 vs -0.194875412262
+TEM.bear.pv_terminal_bn,True,0.92758084361 vs 0.92758084361
+TEM.bear.terminal_share,True,1.2659669274 vs 1.2659669274
+TEM.bear.terminal_nopat_bn,True,0.628469438435 vs 0.628469438435
+TEM.bear.terminal_reinvestment_bn,True,0.0942704157652 vs 0.0942704157652
+TEM.bear.year1.year,True,1 vs 1
+TEM.bear.year1.revenue_bn,True,1.74974088847 vs 1.74974088847
+TEM.bear.year1.growth,True,0.159267822881 vs 0.159267822881
+TEM.bear.year1.margin,True,-0.1 vs -0.1
+TEM.bear.year1.ebit_bn,True,-0.174974088847 vs -0.174974088847
+TEM.bear.year1.tax_bn,True,0 vs 0
+TEM.bear.year1.nopat_bn,True,-0.174974088847 vs -0.174974088847
+TEM.bear.year1.capex_bn,True,0.122481862193 vs 0.122481862193
+TEM.bear.year1.da_bn,True,0.0437435222116 vs 0.0437435222116
+TEM.bear.year1.nwc_bn,True,0.0432703599238 vs 0.0432703599238
+TEM.bear.year1.reinvestment_bn,True,0.122008699905 vs 0.122008699905
+TEM.bear.year1.fcff_bn,True,-0.296982788751 vs -0.296982788751
+TEM.bear.year1.pv_bn,True,-0.255962678532 vs -0.255962678532
+TEM.bear.year2.year,True,2 vs 2
+TEM.bear.year2.revenue_bn,True,2.0471968395 vs 2.0471968395
+TEM.bear.year2.growth,True,0.17 vs 0.17
+TEM.bear.year2.margin,True,-0.0614285714286 vs -0.0614285714286
+TEM.bear.year2.ebit_bn,True,-0.125756377284 vs -0.125756377284
+TEM.bear.year2.tax_bn,True,0 vs 0
+TEM.bear.year2.nopat_bn,True,-0.125756377284 vs -0.125756377284
+TEM.bear.year2.capex_bn,True,0.1364797893 vs 0.1364797893
+TEM.bear.year2.da_bn,True,0.0511799209876 vs 0.0511799209876
+TEM.bear.year2.nwc_bn,True,0.0535420711871 vs 0.0535420711871
+TEM.bear.year2.reinvestment_bn,True,0.1388419395 vs 0.1388419395
+TEM.bear.year2.fcff_bn,True,-0.264598316784 vs -0.264598316784
+TEM.bear.year2.pv_bn,True,-0.196552153921 vs -0.196552153921
+TEM.bear.year3.year,True,3 vs 3
+TEM.bear.year3.revenue_bn,True,2.37474833383 vs 2.37474833383
+TEM.bear.year3.growth,True,0.16 vs 0.16
+TEM.bear.year3.margin,True,-0.0228571428571 vs -0.0228571428571
+TEM.bear.year3.ebit_bn,True,-0.054279961916 vs -0.054279961916
+TEM.bear.year3.tax_bn,True,0 vs 0
+TEM.bear.year3.nopat_bn,True,-0.054279961916 vs -0.054279961916
+TEM.bear.year3.capex_bn,True,0.150400727809 vs 0.150400727809
+TEM.bear.year3.da_bn,True,0.0593687083456 vs 0.0593687083456
+TEM.bear.year3.nwc_bn,True,0.0589592689777 vs 0.0589592689777
+TEM.bear.year3.reinvestment_bn,True,0.149991288441 vs 0.149991288441
+TEM.bear.year3.fcff_bn,True,-0.204271250357 vs -0.204271250357
+TEM.bear.year3.pv_bn,True,-0.130780605165 vs -0.130780605165
+TEM.bear.year4.year,True,4 vs 4
+TEM.bear.year4.revenue_bn,True,2.70721310056 vs 2.70721310056
+TEM.bear.year4.growth,True,0.14 vs 0.14
+TEM.bear.year4.margin,True,0.0157142857143 vs 0.0157142857143
+TEM.bear.year4.ebit_bn,True,0.0425419201517 vs 0.0425419201517
+TEM.bear.year4.tax_bn,True,0 vs 0
+TEM.bear.year4.nopat_bn,True,0.0425419201517 vs 0.0425419201517
+TEM.bear.year4.capex_bn,True,0.162432786034 vs 0.162432786034
+TEM.bear.year4.da_bn,True,0.067680327514 vs 0.067680327514
+TEM.bear.year4.nwc_bn,True,0.0598436580124 vs 0.0598436580124
+TEM.bear.year4.reinvestment_bn,True,0.154596116532 vs 0.154596116532
+TEM.bear.year4.fcff_bn,True,-0.11205419638 vs -0.11205419638
+TEM.bear.year4.pv_bn,True,-0.0618314720192 vs -0.0618314720192
+TEM.bear.year5.year,True,5 vs 5
+TEM.bear.year5.revenue_bn,True,3.03207867263 vs 3.03207867263
+TEM.bear.year5.growth,True,0.12 vs 0.12
+TEM.bear.year5.margin,True,0.0542857142857 vs 0.0542857142857
+TEM.bear.year5.ebit_bn,True,0.164598556514 vs 0.164598556514
+TEM.bear.year5.tax_bn,True,0 vs 0
+TEM.bear.year5.nopat_bn,True,0.164598556514 vs 0.164598556514
+TEM.bear.year5.capex_bn,True,0.171817791449 vs 0.171817791449
+TEM.bear.year5.da_bn,True,0.0758019668157 vs 0.0758019668157
+TEM.bear.year5.nwc_bn,True,0.0584758029721 vs 0.0584758029721
+TEM.bear.year5.reinvestment_bn,True,0.154491627605 vs 0.154491627605
+TEM.bear.year5.fcff_bn,True,0.0101069289088 vs 0.0101069289088
+TEM.bear.year5.pv_bn,True,0.00480668914459 vs 0.00480668914459
+TEM.bear.year6.year,True,6 vs 6
+TEM.bear.year6.revenue_bn,True,3.30496575317 vs 3.30496575317
+TEM.bear.year6.growth,True,0.09 vs 0.09
+TEM.bear.year6.margin,True,0.0928571428571 vs 0.0928571428571
+TEM.bear.year6.ebit_bn,True,0.30688967708 vs 0.30688967708
+TEM.bear.year6.tax_bn,True,0.0365745369108 vs 0.0365745369108
+TEM.bear.year6.nopat_bn,True,0.270315140169 vs 0.270315140169
+TEM.bear.year6.capex_bn,True,0.176264840169 vs 0.176264840169
+TEM.bear.year6.da_bn,True,0.0826241438291 vs 0.0826241438291
+TEM.bear.year6.nwc_bn,True,0.0491196744966 vs 0.0491196744966
+TEM.bear.year6.reinvestment_bn,True,0.142760370836 vs 0.142760370836
+TEM.bear.year6.fcff_bn,True,0.127554769333 vs 0.127554769333
+TEM.bear.year6.pv_bn,True,0.0522840104194 vs 0.0522840104194
+TEM.bear.year7.year,True,7 vs 7
+TEM.bear.year7.revenue_bn,True,3.70156164355 vs 3.70156164355
+TEM.bear.year7.growth,True,0.12 vs 0.12
+TEM.bear.year7.margin,True,0.131428571429 vs 0.131428571429
+TEM.bear.year7.ebit_bn,True,0.486490958866 vs 0.486490958866
+TEM.bear.year7.tax_bn,True,0.111892920539 vs 0.111892920539
+TEM.bear.year7.nopat_bn,True,0.374598038327 vs 0.374598038327
+TEM.bear.year7.capex_bn,True,0.185078082177 vs 0.185078082177
+TEM.bear.year7.da_bn,True,0.0925390410886 vs 0.0925390410886
+TEM.bear.year7.nwc_bn,True,0.0713872602684 vs 0.0713872602684
+TEM.bear.year7.reinvestment_bn,True,0.163926301357 vs 0.163926301357
+TEM.bear.year7.fcff_bn,True,0.21067173697 vs 0.21067173697
+TEM.bear.year7.pv_bn,True,0.0744258549033 vs 0.0744258549033
+TEM.bear.year8.year,True,8 vs 8
+TEM.bear.year8.revenue_bn,True,4.0717178079 vs 4.0717178079
+TEM.bear.year8.growth,True,0.1 vs 0.1
+TEM.bear.year8.margin,True,0.17 vs 0.17
+TEM.bear.year8.ebit_bn,True,0.692192027343 vs 0.692192027343
+TEM.bear.year8.tax_bn,True,0.159204166289 vs 0.159204166289
+TEM.bear.year8.nopat_bn,True,0.532987861054 vs 0.532987861054
+TEM.bear.year8.capex_bn,True,0.203585890395 vs 0.203585890395
+TEM.bear.year8.da_bn,True,0.101792945197 vs 0.101792945197
+TEM.bear.year8.nwc_bn,True,0.0666281095838 vs 0.0666281095838
+TEM.bear.year8.reinvestment_bn,True,0.168421054781 vs 0.168421054781
+TEM.bear.year8.fcff_bn,True,0.364566806273 vs 0.364566806273
+TEM.bear.year8.pv_bn,True,0.111004361931 vs 0.111004361931
+TEM.bear.year9.year,True,9 vs 9
+TEM.bear.year9.revenue_bn,True,4.39745523253 vs 4.39745523253
+TEM.bear.year9.growth,True,0.08 vs 0.08
+TEM.bear.year9.margin,True,0.17 vs 0.17
+TEM.bear.year9.ebit_bn,True,0.74756738953 vs 0.74756738953
+TEM.bear.year9.tax_bn,True,0.171940499592 vs 0.171940499592
+TEM.bear.year9.nopat_bn,True,0.575626889938 vs 0.575626889938
+TEM.bear.year9.capex_bn,True,0.219872761627 vs 0.219872761627
+TEM.bear.year9.da_bn,True,0.109936380813 vs 0.109936380813
+TEM.bear.year9.nwc_bn,True,0.0586327364338 vs 0.0586327364338
+TEM.bear.year9.reinvestment_bn,True,0.168569117247 vs 0.168569117247
+TEM.bear.year9.fcff_bn,True,0.407057772691 vs 0.407057772691
+TEM.bear.year9.pv_bn,True,0.106822893663 vs 0.106822893663
+TEM.bear.year10.year,True,10 vs 10
+TEM.bear.year10.revenue_bn,True,4.66130254648 vs 4.66130254648
+TEM.bear.year10.growth,True,0.06 vs 0.06
+TEM.bear.year10.margin,True,0.17 vs 0.17
+TEM.bear.year10.ebit_bn,True,0.792421432902 vs 0.792421432902
+TEM.bear.year10.tax_bn,True,0.182256929568 vs 0.182256929568
+TEM.bear.year10.nopat_bn,True,0.610164503335 vs 0.610164503335
+TEM.bear.year10.capex_bn,True,0.233065127324 vs 0.233065127324
+TEM.bear.year10.da_bn,True,0.116532563662 vs 0.116532563662
+TEM.bear.year10.nwc_bn,True,0.0474925165113 vs 0.0474925165113
+TEM.bear.year10.reinvestment_bn,True,0.164025080173 vs 0.164025080173
+TEM.bear.year10.fcff_bn,True,0.446139423161 vs 0.446139423161
+TEM.bear.year10.pv_bn,True,0.100907687314 vs 0.100907687314
+TEM.bear.price independence dcf,True,0 vs 0
+TEM.bear.price independence earnings,True,1.55246875789 vs 1.55246875789
+TEM.base.economic assumptions unchanged,True,
+TEM.base.risk update,True,0.1402581691 vs 0.1402581691
+TEM.base.fair,True,13.8793019812 vs 13.8793019812
+TEM.base.multiple_fair,True,23.5944154594 vs 23.5944154594
+TEM.base.enterprise_value_bn,True,3.427275204 vs 3.427275204
+TEM.base.multiple_ev_bn,True,5.27577048669 vs 5.27577048669
+TEM.base.pv_explicit_bn,True,0.916035328784 vs 0.916035328784
+TEM.base.pv_terminal_bn,True,2.51123987521 vs 2.51123987521
+TEM.base.terminal_share,True,0.732721980506 vs 0.732721980506
+TEM.base.terminal_nopat_bn,True,1.16909075537 vs 1.16909075537
+TEM.base.terminal_reinvestment_bn,True,0.140290890644 vs 0.140290890644
+TEM.base.year1.year,True,1 vs 1
+TEM.base.year1.revenue_bn,True,1.94415654274 vs 1.94415654274
+TEM.base.year1.growth,True,0.288075358757 vs 0.288075358757
+TEM.base.year1.margin,True,-0.06 vs -0.06
+TEM.base.year1.ebit_bn,True,-0.116649392564 vs -0.116649392564
+TEM.base.year1.tax_bn,True,0 vs 0
+TEM.base.year1.nopat_bn,True,-0.116649392564 vs -0.116649392564
+TEM.base.year1.capex_bn,True,0.097207827137 vs 0.097207827137
+TEM.base.year1.da_bn,True,0.0486039135685 vs 0.0486039135685
+TEM.base.year1.nwc_bn,True,0.065220981411 vs 0.065220981411
+TEM.base.year1.reinvestment_bn,True,0.113824894979 vs 0.113824894979
+TEM.base.year1.fcff_bn,True,-0.230474287544 vs -0.230474287544
+TEM.base.year1.pv_bn,True,-0.202124653688 vs -0.202124653688
+TEM.base.year2.year,True,2 vs 2
+TEM.base.year2.revenue_bn,True,2.39131254757 vs 2.39131254757
+TEM.base.year2.growth,True,0.23 vs 0.23
+TEM.base.year2.margin,True,-0.02 vs -0.02
+TEM.base.year2.ebit_bn,True,-0.0478262509514 vs -0.0478262509514
+TEM.base.year2.tax_bn,True,0 vs 0
+TEM.base.year2.nopat_bn,True,-0.0478262509514 vs -0.0478262509514
+TEM.base.year2.capex_bn,True,0.115580106466 vs 0.115580106466
+TEM.base.year2.da_bn,True,0.0597828136892 vs 0.0597828136892
+TEM.base.year2.nwc_bn,True,0.0670734007245 vs 0.0670734007245
+TEM.base.year2.reinvestment_bn,True,0.122870693501 vs 0.122870693501
+TEM.base.year2.fcff_bn,True,-0.170696944453 vs -0.170696944453
+TEM.base.year2.pv_bn,True,-0.131286285965 vs -0.131286285965
+TEM.base.year3.year,True,3 vs 3
+TEM.base.year3.revenue_bn,True,2.91740130804 vs 2.91740130804
+TEM.base.year3.growth,True,0.22 vs 0.22
+TEM.base.year3.margin,True,0.02 vs 0.02
+TEM.base.year3.ebit_bn,True,0.0583480261607 vs 0.0583480261607
+TEM.base.year3.tax_bn,True,0 vs 0
+TEM.base.year3.nopat_bn,True,0.0583480261607 vs 0.0583480261607
+TEM.base.year3.capex_bn,True,0.136145394375 vs 0.136145394375
+TEM.base.year3.da_bn,True,0.0729350327009 vs 0.0729350327009
+TEM.base.year3.nwc_bn,True,0.0789133140698 vs 0.0789133140698
+TEM.base.year3.reinvestment_bn,True,0.142123675744 vs 0.142123675744
+TEM.base.year3.fcff_bn,True,-0.0837756495832 vs -0.0837756495832
+TEM.base.year3.pv_bn,True,-0.0565077775723 vs -0.0565077775723
+TEM.base.year4.year,True,4 vs 4
+TEM.base.year4.revenue_bn,True,3.50088156964 vs 3.50088156964
+TEM.base.year4.growth,True,0.2 vs 0.2
+TEM.base.year4.margin,True,0.06 vs 0.06
+TEM.base.year4.ebit_bn,True,0.210052894179 vs 0.210052894179
+TEM.base.year4.tax_bn,True,0.0239028136694 vs 0.0239028136694
+TEM.base.year4.nopat_bn,True,0.186150080509 vs 0.186150080509
+TEM.base.year4.capex_bn,True,0.157539670634 vs 0.157539670634
+TEM.base.year4.da_bn,True,0.0875220392411 vs 0.0875220392411
+TEM.base.year4.nwc_bn,True,0.0875220392411 vs 0.0875220392411
+TEM.base.year4.reinvestment_bn,True,0.157539670634 vs 0.157539670634
+TEM.base.year4.fcff_bn,True,0.0286104098752 vs 0.0286104098752
+TEM.base.year4.pv_bn,True,0.0169243231979 vs 0.0169243231979
+TEM.base.year5.year,True,5 vs 5
+TEM.base.year5.revenue_bn,True,4.13104025218 vs 4.13104025218
+TEM.base.year5.growth,True,0.18 vs 0.18
+TEM.base.year5.margin,True,0.1 vs 0.1
+TEM.base.year5.ebit_bn,True,0.413104025218 vs 0.413104025218
+TEM.base.year5.tax_bn,True,0.0950139258001 vs 0.0950139258001
+TEM.base.year5.nopat_bn,True,0.318090099418 vs 0.318090099418
+TEM.base.year5.capex_bn,True,0.179011744261 vs 0.179011744261
+TEM.base.year5.da_bn,True,0.103276006304 vs 0.103276006304
+TEM.base.year5.nwc_bn,True,0.0945238023803 vs 0.0945238023803
+TEM.base.year5.reinvestment_bn,True,0.170259540337 vs 0.170259540337
+TEM.base.year5.fcff_bn,True,0.147830559081 vs 0.147830559081
+TEM.base.year5.pv_bn,True,0.0766916811089 vs 0.0766916811089
+TEM.base.year6.year,True,6 vs 6
+TEM.base.year6.revenue_bn,True,4.75069629 vs 4.75069629
+TEM.base.year6.growth,True,0.15 vs 0.15
+TEM.base.year6.margin,True,0.14 vs 0.14
+TEM.base.year6.ebit_bn,True,0.665097480601 vs 0.665097480601
+TEM.base.year6.tax_bn,True,0.152972420538 vs 0.152972420538
+TEM.base.year6.nopat_bn,True,0.512125060062 vs 0.512125060062
+TEM.base.year6.capex_bn,True,0.19794567875 vs 0.19794567875
+TEM.base.year6.da_bn,True,0.11876740725 vs 0.11876740725
+TEM.base.year6.nwc_bn,True,0.092948405674 vs 0.092948405674
+TEM.base.year6.reinvestment_bn,True,0.172126677174 vs 0.172126677174
+TEM.base.year6.fcff_bn,True,0.339998382888 vs 0.339998382888
+TEM.base.year6.pv_bn,True,0.154688382229 vs 0.154688382229
+TEM.base.year7.year,True,7 vs 7
+TEM.base.year7.revenue_bn,True,5.32077984481 vs 5.32077984481
+TEM.base.year7.growth,True,0.12 vs 0.12
+TEM.base.year7.margin,True,0.18 vs 0.18
+TEM.base.year7.ebit_bn,True,0.957740372065 vs 0.957740372065
+TEM.base.year7.tax_bn,True,0.220280285575 vs 0.220280285575
+TEM.base.year7.nopat_bn,True,0.73746008649 vs 0.73746008649
+TEM.base.year7.capex_bn,True,0.212831193792 vs 0.212831193792
+TEM.base.year7.da_bn,True,0.13301949612 vs 0.13301949612
+TEM.base.year7.nwc_bn,True,0.0855125332201 vs 0.0855125332201
+TEM.base.year7.reinvestment_bn,True,0.165324230892 vs 0.165324230892
+TEM.base.year7.fcff_bn,True,0.572135855598 vs 0.572135855598
+TEM.base.year7.pv_bn,True,0.228284707426 vs 0.228284707426
+TEM.base.year8.year,True,8 vs 8
+TEM.base.year8.revenue_bn,True,5.85285782929 vs 5.85285782929
+TEM.base.year8.growth,True,0.1 vs 0.1
+TEM.base.year8.margin,True,0.22 vs 0.22
+TEM.base.year8.ebit_bn,True,1.28762872244 vs 1.28762872244
+TEM.base.year8.tax_bn,True,0.296154606162 vs 0.296154606162
+TEM.base.year8.nopat_bn,True,0.991474116281 vs 0.991474116281
+TEM.base.year8.capex_bn,True,0.234114313171 vs 0.234114313171
+TEM.base.year8.da_bn,True,0.146321445732 vs 0.146321445732
+TEM.base.year8.nwc_bn,True,0.0798116976721 vs 0.0798116976721
+TEM.base.year8.reinvestment_bn,True,0.167604565111 vs 0.167604565111
+TEM.base.year8.fcff_bn,True,0.82386955117 vs 0.82386955117
+TEM.base.year8.pv_bn,True,0.288292214254 vs 0.288292214254
+TEM.base.year9.year,True,9 vs 9
+TEM.base.year9.revenue_bn,True,6.32108645563 vs 6.32108645563
+TEM.base.year9.growth,True,0.08 vs 0.08
+TEM.base.year9.margin,True,0.22 vs 0.22
+TEM.base.year9.ebit_bn,True,1.39063902024 vs 1.39063902024
+TEM.base.year9.tax_bn,True,0.319846974655 vs 0.319846974655
+TEM.base.year9.nopat_bn,True,1.07079204558 vs 1.07079204558
+TEM.base.year9.capex_bn,True,0.252843458225 vs 0.252843458225
+TEM.base.year9.da_bn,True,0.158027161391 vs 0.158027161391
+TEM.base.year9.nwc_bn,True,0.0702342939514 vs 0.0702342939514
+TEM.base.year9.reinvestment_bn,True,0.165050590786 vs 0.165050590786
+TEM.base.year9.fcff_bn,True,0.905741454798 vs 0.905741454798
+TEM.base.year9.pv_bn,True,0.277955655208 vs 0.277955655208
+TEM.base.year10.year,True,10 vs 10
+TEM.base.year10.revenue_bn,True,6.70035164297 vs 6.70035164297
+TEM.base.year10.growth,True,0.06 vs 0.06
+TEM.base.year10.margin,True,0.22 vs 0.22
+TEM.base.year10.ebit_bn,True,1.47407736145 vs 1.47407736145
+TEM.base.year10.tax_bn,True,0.339037793134 vs 0.339037793134
+TEM.base.year10.nopat_bn,True,1.13503956832 vs 1.13503956832
+TEM.base.year10.capex_bn,True,0.268014065719 vs 0.268014065719
+TEM.base.year10.da_bn,True,0.167508791074 vs 0.167508791074
+TEM.base.year10.nwc_bn,True,0.0568897781007 vs 0.0568897781007
+TEM.base.year10.reinvestment_bn,True,0.157395052745 vs 0.157395052745
+TEM.base.year10.fcff_bn,True,0.977644515573 vs 0.977644515573
+TEM.base.year10.pv_bn,True,0.263117082586 vs 0.263117082586
+TEM.base.price independence dcf,True,13.8793019812 vs 13.8793019812
+TEM.base.price independence earnings,True,23.5944154594 vs 23.5944154594
+TEM.bull.economic assumptions unchanged,True,
+TEM.bull.risk update,True,0.1202581691 vs 0.1202581691
+TEM.bull.fair,True,46.0510790519 vs 46.0510790519
+TEM.bull.multiple_fair,True,69.3227155992 vs 69.3227155992
+TEM.bull.enterprise_value_bn,True,9.54860135057 vs 9.54860135057
+TEM.bull.multiple_ev_bn,True,13.9764971724 vs 13.9764971724
+TEM.bull.pv_explicit_bn,True,3.09045274687 vs 3.09045274687
+TEM.bull.pv_terminal_bn,True,6.4581486037 vs 6.4581486037
+TEM.bull.terminal_share,True,0.676344981489 vs 0.676344981489
+TEM.bull.terminal_nopat_bn,True,2.01619827827 vs 2.01619827827
+TEM.bull.terminal_reinvestment_bn,True,0.201619827827 vs 0.201619827827
+TEM.bull.year1.year,True,1 vs 1
+TEM.bull.year1.revenue_bn,True,2.13857219701 vs 2.13857219701
+TEM.bull.year1.growth,True,0.416882894633 vs 0.416882894633
+TEM.bull.year1.margin,True,-0.02 vs -0.02
+TEM.bull.year1.ebit_bn,True,-0.0427714439403 vs -0.0427714439403
+TEM.bull.year1.tax_bn,True,0 vs 0
+TEM.bull.year1.nopat_bn,True,-0.0427714439403 vs -0.0427714439403
+TEM.bull.year1.capex_bn,True,0.0641571659104 vs 0.0641571659104
+TEM.bull.year1.da_bn,True,0.0534643049253 vs 0.0534643049253
+TEM.bull.year1.nwc_bn,True,0.0755066636416 vs 0.0755066636416
+TEM.bull.year1.reinvestment_bn,True,0.0861995246267 vs 0.0861995246267
+TEM.bull.year1.fcff_bn,True,-0.128970968567 vs -0.128970968567
+TEM.bull.year1.pv_bn,True,-0.115126113002 vs -0.115126113002
+TEM.bull.year2.year,True,2 vs 2
+TEM.bull.year2.revenue_bn,True,2.75875813415 vs 2.75875813415
+TEM.bull.year2.growth,True,0.29 vs 0.29
+TEM.bull.year2.margin,True,0.0214285714286 vs 0.0214285714286
+TEM.bull.year2.ebit_bn,True,0.0591162457317 vs 0.0591162457317
+TEM.bull.year2.tax_bn,True,0.00375930441204 vs 0.00375930441204
+TEM.bull.year2.nopat_bn,True,0.0553569413197 vs 0.0553569413197
+TEM.bull.year2.capex_bn,True,0.0827627440244 vs 0.0827627440244
+TEM.bull.year2.da_bn,True,0.0689689533537 vs 0.0689689533537
+TEM.bull.year2.nwc_bn,True,0.0744223124561 vs 0.0744223124561
+TEM.bull.year2.reinvestment_bn,True,0.0882161031268 vs 0.0882161031268
+TEM.bull.year2.fcff_bn,True,-0.0328591618071 vs -0.0328591618071
+TEM.bull.year2.pv_bn,True,-0.0261830504112 vs -0.0261830504112
+TEM.bull.year3.year,True,3 vs 3
+TEM.bull.year3.revenue_bn,True,3.53121041171 vs 3.53121041171
+TEM.bull.year3.growth,True,0.28 vs 0.28
+TEM.bull.year3.margin,True,0.0628571428571 vs 0.0628571428571
+TEM.bull.year3.ebit_bn,True,0.221961797307 vs 0.221961797307
+TEM.bull.year3.tax_bn,True,0.0510512133807 vs 0.0510512133807
+TEM.bull.year3.nopat_bn,True,0.170910583927 vs 0.170910583927
+TEM.bull.year3.capex_bn,True,0.105936312351 vs 0.105936312351
+TEM.bull.year3.da_bn,True,0.0882802602927 vs 0.0882802602927
+TEM.bull.year3.nwc_bn,True,0.0926942733074 vs 0.0926942733074
+TEM.bull.year3.reinvestment_bn,True,0.110350325366 vs 0.110350325366
+TEM.bull.year3.fcff_bn,True,0.0605602585608 vs 0.0605602585608
+TEM.bull.year3.pv_bn,True,0.0430758010128 vs 0.0430758010128
+TEM.bull.year4.year,True,4 vs 4
+TEM.bull.year4.revenue_bn,True,4.44932511875 vs 4.44932511875
+TEM.bull.year4.growth,True,0.26 vs 0.26
+TEM.bull.year4.margin,True,0.104285714286 vs 0.104285714286
+TEM.bull.year4.ebit_bn,True,0.464001048099 vs 0.464001048099
+TEM.bull.year4.tax_bn,True,0.106720241063 vs 0.106720241063
+TEM.bull.year4.nopat_bn,True,0.357280807036 vs 0.357280807036
+TEM.bull.year4.capex_bn,True,0.133479753563 vs 0.133479753563
+TEM.bull.year4.da_bn,True,0.111233127969 vs 0.111233127969
+TEM.bull.year4.nwc_bn,True,0.110173764845 vs 0.110173764845
+TEM.bull.year4.reinvestment_bn,True,0.132420390439 vs 0.132420390439
+TEM.bull.year4.fcff_bn,True,0.224860416597 vs 0.224860416597
+TEM.bull.year4.pv_bn,True,0.142771174679 vs 0.142771174679
+TEM.bull.year5.year,True,5 vs 5
+TEM.bull.year5.revenue_bn,True,5.51716314725 vs 5.51716314725
+TEM.bull.year5.growth,True,0.24 vs 0.24
+TEM.bull.year5.margin,True,0.145714285714 vs 0.145714285714
+TEM.bull.year5.ebit_bn,True,0.803929487171 vs 0.803929487171
+TEM.bull.year5.tax_bn,True,0.184903782049 vs 0.184903782049
+TEM.bull.year5.nopat_bn,True,0.619025705122 vs 0.619025705122
+TEM.bull.year5.capex_bn,True,0.165514894418 vs 0.165514894418
+TEM.bull.year5.da_bn,True,0.137929078681 vs 0.137929078681
+TEM.bull.year5.nwc_bn,True,0.12814056342 vs 0.12814056342
+TEM.bull.year5.reinvestment_bn,True,0.155726379156 vs 0.155726379156
+TEM.bull.year5.fcff_bn,True,0.463299325966 vs 0.463299325966
+TEM.bull.year5.pv_bn,True,0.262585699548 vs 0.262585699548
+TEM.bull.year6.year,True,6 vs 6
+TEM.bull.year6.revenue_bn,True,6.67576740818 vs 6.67576740818
+TEM.bull.year6.growth,True,0.21 vs 0.21
+TEM.bull.year6.margin,True,0.187142857143 vs 0.187142857143
+TEM.bull.year6.ebit_bn,True,1.24932218639 vs 1.24932218639
+TEM.bull.year6.tax_bn,True,0.287344102869 vs 0.287344102869
+TEM.bull.year6.nopat_bn,True,0.961978083518 vs 0.961978083518
+TEM.bull.year6.capex_bn,True,0.200273022245 vs 0.200273022245
+TEM.bull.year6.da_bn,True,0.166894185204 vs 0.166894185204
+TEM.bull.year6.nwc_bn,True,0.139032511311 vs 0.139032511311
+TEM.bull.year6.reinvestment_bn,True,0.172411348352 vs 0.172411348352
+TEM.bull.year6.fcff_bn,True,0.789566735167 vs 0.789566735167
+TEM.bull.year6.pv_bn,True,0.399466280465 vs 0.399466280465
+TEM.bull.year7.year,True,7 vs 7
+TEM.bull.year7.revenue_bn,True,7.47685949716 vs 7.47685949716
+TEM.bull.year7.growth,True,0.12 vs 0.12
+TEM.bull.year7.margin,True,0.228571428571 vs 0.228571428571
+TEM.bull.year7.ebit_bn,True,1.70899645649 vs 1.70899645649
+TEM.bull.year7.tax_bn,True,0.393069184993 vs 0.393069184993
+TEM.bull.year7.nopat_bn,True,1.3159272715 vs 1.3159272715
+TEM.bull.year7.capex_bn,True,0.224305784915 vs 0.224305784915
+TEM.bull.year7.da_bn,True,0.186921487429 vs 0.186921487429
+TEM.bull.year7.nwc_bn,True,0.0961310506778 vs 0.0961310506778
+TEM.bull.year7.reinvestment_bn,True,0.133515348164 vs 0.133515348164
+TEM.bull.year7.fcff_bn,True,1.18241192334 vs 1.18241192334
+TEM.bull.year7.pv_bn,True,0.534000868878 vs 0.534000868878
+TEM.bull.year8.year,True,8 vs 8
+TEM.bull.year8.revenue_bn,True,8.22454544687 vs 8.22454544687
+TEM.bull.year8.growth,True,0.1 vs 0.1
+TEM.bull.year8.margin,True,0.27 vs 0.27
+TEM.bull.year8.ebit_bn,True,2.22062727066 vs 2.22062727066
+TEM.bull.year8.tax_bn,True,0.510744272251 vs 0.510744272251
+TEM.bull.year8.nopat_bn,True,1.70988299841 vs 1.70988299841
+TEM.bull.year8.capex_bn,True,0.246736363406 vs 0.246736363406
+TEM.bull.year8.da_bn,True,0.205613636172 vs 0.205613636172
+TEM.bull.year8.nwc_bn,True,0.0897223139659 vs 0.0897223139659
+TEM.bull.year8.reinvestment_bn,True,0.1308450412 vs 0.1308450412
+TEM.bull.year8.fcff_bn,True,1.5790379572 vs 1.5790379572
+TEM.bull.year8.pv_bn,True,0.636572119394 vs 0.636572119394
+TEM.bull.year9.year,True,9 vs 9
+TEM.bull.year9.revenue_bn,True,8.88250908262 vs 8.88250908262
+TEM.bull.year9.growth,True,0.08 vs 0.08
+TEM.bull.year9.margin,True,0.27 vs 0.27
+TEM.bull.year9.ebit_bn,True,2.39827745231 vs 2.39827745231
+TEM.bull.year9.tax_bn,True,0.551603814031 vs 0.551603814031
+TEM.bull.year9.nopat_bn,True,1.84667363828 vs 1.84667363828
+TEM.bull.year9.capex_bn,True,0.266475272479 vs 0.266475272479
+TEM.bull.year9.da_bn,True,0.222062727066 vs 0.222062727066
+TEM.bull.year9.nwc_bn,True,0.07895563629 vs 0.07895563629
+TEM.bull.year9.reinvestment_bn,True,0.123368181703 vs 0.123368181703
+TEM.bull.year9.fcff_bn,True,1.72330545657 vs 1.72330545657
+TEM.bull.year9.pv_bn,True,0.620153483114 vs 0.620153483114
+TEM.bull.year10.year,True,10 vs 10
+TEM.bull.year10.revenue_bn,True,9.41545962758 vs 9.41545962758
+TEM.bull.year10.growth,True,0.06 vs 0.06
+TEM.bull.year10.margin,True,0.27 vs 0.27
+TEM.bull.year10.ebit_bn,True,2.54217409945 vs 2.54217409945
+TEM.bull.year10.tax_bn,True,0.584700042873 vs 0.584700042873
+TEM.bull.year10.nopat_bn,True,1.95747405657 vs 1.95747405657
+TEM.bull.year10.capex_bn,True,0.282463788827 vs 0.282463788827
+TEM.bull.year10.da_bn,True,0.23538649069 vs 0.23538649069
+TEM.bull.year10.nwc_bn,True,0.0639540653949 vs 0.0639540653949
+TEM.bull.year10.reinvestment_bn,True,0.111031363533 vs 0.111031363533
+TEM.bull.year10.fcff_bn,True,1.84644269304 vs 1.84644269304
+TEM.bull.year10.pv_bn,True,0.593136483193 vs 0.593136483193
+TEM.bull.price independence dcf,True,46.0510790519 vs 46.0510790519
+TEM.bull.price independence earnings,True,69.3227155992 vs 69.3227155992
+six distinct summary rows,True,
+INTC.summary.comparison_price,True,51.28 vs 51.28
+INTC.summary.quote_price,True,51.28 vs 51.28
+INTC.summary.dcf,True,16.5163383678 vs 16.5163383678
+INTC.summary.earnings,True,30.8862688708 vs 30.8862688708
+INTC.summary.method_low,True,16.5163383678 vs 16.5163383678
+INTC.summary.method_high,True,30.8862688708 vs 30.8862688708
+INTC.summary.stop_dcf,True,18.1679722046 vs 18.1679722046
+INTC.summary.stop_earnings,True,33.9748957579 vs 33.9748957579
+INTC.summary.dcf_premium,True,2.1048043978 vs 2.1048043978
+INTC.summary.earnings_premium,True,0.660284711453 vs 0.660284711453
+INTC.method classifications,True,
+INTC.dynamic joint class,True,
+INTC.dynamic candidate,True,
+INTC.no average field,True,
+BE.summary.comparison_price,True,142.39 vs 142.39
+BE.summary.quote_price,True,142.39 vs 142.39
+BE.summary.dcf,True,55.3506538674 vs 55.3506538674
+BE.summary.earnings,True,132.201994036 vs 132.201994036
+BE.summary.method_low,True,55.3506538674 vs 55.3506538674
+BE.summary.method_high,True,132.201994036 vs 132.201994036
+BE.summary.stop_dcf,True,60.8857192542 vs 60.8857192542
+BE.summary.stop_earnings,True,145.42219344 vs 145.42219344
+BE.summary.dcf_premium,True,1.57250800218 vs 1.57250800218
+BE.summary.earnings_premium,True,0.0770639356677 vs 0.0770639356677
+BE.method classifications,True,
+BE.dynamic joint class,True,
+BE.dynamic candidate,True,
+BE.no average field,True,
+TEM.summary.comparison_price,True,54.04 vs 54.04
+TEM.summary.quote_price,True,54.04 vs 54.04
+TEM.summary.dcf,True,13.8793019812 vs 13.8793019812
+TEM.summary.earnings,True,23.5944154594 vs 23.5944154594
+TEM.summary.method_low,True,13.8793019812 vs 13.8793019812
+TEM.summary.method_high,True,23.5944154594 vs 23.5944154594
+TEM.summary.stop_dcf,True,15.2672321793 vs 15.2672321793
+TEM.summary.stop_earnings,True,25.9538570053 vs 25.9538570053
+TEM.summary.dcf_premium,True,2.89356756365 vs 2.89356756365
+TEM.summary.earnings_premium,True,1.29037248636 vs 1.29037248636
+TEM.method classifications,True,
+TEM.dynamic joint class,True,
+TEM.dynamic candidate,True,
+TEM.no average field,True,
+MRVL.summary.comparison_price,True,122.28 vs 122.28
+MRVL.summary.quote_price,True,122.28 vs 122.28
+MRVL.summary.dcf,True,81.3330424712 vs 81.3330424712
+MRVL.summary.earnings,True,175.78692981 vs 175.78692981
+MRVL.summary.method_low,True,81.3330424712 vs 81.3330424712
+MRVL.summary.method_high,True,175.78692981 vs 175.78692981
+MRVL.summary.stop_dcf,True,89.4663467183 vs 89.4663467183
+MRVL.summary.stop_earnings,True,193.365622792 vs 193.365622792
+MRVL.summary.dcf_premium,True,0.503447999543 vs 0.503447999543
+MRVL.summary.earnings_premium,True,-0.304385143242 vs -0.304385143242
+MRVL.method classifications,True,
+MRVL.dynamic joint class,True,
+MRVL.dynamic candidate,True,
+MRVL.no average field,True,
+LITE.summary.comparison_price,True,460.54 vs 460.54
+LITE.summary.quote_price,True,460.54 vs 460.54
+LITE.summary.dcf,True,367.364153511 vs 367.364153511
+LITE.summary.earnings,True,868.083099427 vs 868.083099427
+LITE.summary.method_low,True,367.364153511 vs 367.364153511
+LITE.summary.method_high,True,868.083099427 vs 868.083099427
+LITE.summary.stop_dcf,True,404.100568862 vs 404.100568862
+LITE.summary.stop_earnings,True,954.89140937 vs 954.89140937
+LITE.summary.dcf_premium,True,0.253633474029 vs 0.253633474029
+LITE.summary.earnings_premium,True,-0.469474753853 vs -0.469474753853
+LITE.method classifications,True,
+LITE.dynamic joint class,True,
+LITE.dynamic candidate,True,
+LITE.no average field,True,
+TSM.summary.comparison_price,True,302.788998549 vs 302.788998549
+TSM.summary.quote_price,True,318.71 vs 318.71
+TSM.summary.dcf,True,312.428961984 vs 312.428961984
+TSM.summary.earnings,True,493.382619431 vs 493.382619431
+TSM.summary.method_low,True,312.428961984 vs 312.428961984
+TSM.summary.method_high,True,493.382619431 vs 493.382619431
+TSM.summary.stop_dcf,True,343.671858182 vs 343.671858182
+TSM.summary.stop_earnings,True,542.720881374 vs 542.720881374
+TSM.summary.dcf_premium,True,-0.0308548969773 vs -0.0308548969773
+TSM.summary.earnings_premium,True,-0.386299827711 vs -0.386299827711
+TSM.method classifications,True,
+TSM.dynamic joint class,True,
+TSM.dynamic candidate,True,
+TSM.no average field,True,
+0001628280-26-074462.date after capital measurement,True,
+0001628280-26-074228.date after capital measurement,True,
+0001628280-26-074226.date after capital measurement,True,
+0001628280-26-074222.date after capital measurement,True,
+0001607990-26-000002.date after capital measurement,True,
+0001714910-26-000004.date after capital measurement,True,
+0001688179-26-000001.date after capital measurement,True,
+0001648231-26-000005.date after capital measurement,True,
+0001232019-26-000006.date after capital measurement,True,
+0001866503-26-000007.date after capital measurement,True,
+0001711035-26-000003.date after capital measurement,True,
+0001489550-26-000016.date after capital measurement,True,
+0001570465-26-000008.date after capital measurement,True,
+0001570465-26-000008.ESPP date after measurement,True,
+0001573338-26-000022.date after capital measurement,True,
+0001561100-26-000010.date after capital measurement,True,
+0001561100-26-000010.ESPP date after measurement,True,
+MRVL.amendment prior value,True,0.925665822 vs 0.925665822
+MRVL.amendment prior value,True,5.8494 vs 5.8494
+MRVL.amendment prior value,True,0.925665429 vs 0.925665429
+MRVL.amendment prior value,True,0.925666116 vs 0.925666116
+MRVL.amendment prior value,True,0.925666803 vs 0.925666803
+LITE.amendment prior value,True,0.096022391 vs 0.096022391
+LITE.amendment prior value,True,0.096022647 vs 0.096022647
+LITE.amendment prior value,True,0.096022903 vs 0.096022903
+LITE.amendment prior value,True,0.096023159 vs 0.096023159
+LITE.amendment prior value,True,0.096023415 vs 0.096023415
+LITE.amendment prior value,True,0.096023671 vs 0.096023671
+LITE.amendment prior value,True,0.096023927 vs 0.096023927
+LITE.amendment prior value,True,0.096024183 vs 0.096024183
+LITE.amendment prior value,True,0.3443 vs 0.3443
+LITE.amendment prior value,True,0.096021763 vs 0.096021763
+LITE.amendment prior value,True,0.3457438204 vs 0.3457438204
+LITE.amendment prior value,True,0.096019875 vs 0.096019875
+LITE.amendment prior value,True,0.3468833646 vs 0.3468833646
+LITE.amendment prior value,True,0.09601289 vs 0.09601289
+LITE.amendment prior value,True,0.3510507553 vs 0.3510507553
+MRVL.Form4 independent share bridge,True,0.92566749 vs 0.92566749
+MRVL.Form4 independent tax settlement claim,True,5.84946160668 vs 5.84946160668
+MRVL.Form4 no invented bank payment,True,3.4328 vs 3.4328
+LITE.Form4 independent share bridge,True,0.096010452 vs 0.096010452
+LITE.Form4 independent tax settlement claim,True,0.35252023036 vs 0.35252023036
+LITE.Form4 no invented bank payment,True,1.7296 vs 1.7296
+INTC.capital.shares_bn,True,5.447 vs 5.447
+INTC.capital.fixed_claims_bn,True,66.776 vs 66.776
+INTC.capital.nonoperating_assets_bn,True,66.5302857909 vs 66.5302857909
+INTC.capital.convertibles,True,
+INTC.capital.warrants,True,
+BE.capital.shares_bn,True,0.304976004 vs 0.304976004
+BE.capital.fixed_claims_bn,True,0.222797 vs 0.222797
+BE.capital.nonoperating_assets_bn,True,2.236702 vs 2.236702
+BE.capital.convertibles,True,
+BE.capital.warrants,True,
+TEM.capital.shares_bn,True,0.190270066 vs 0.190270066
+TEM.capital.fixed_claims_bn,True,0.261301 vs 0.261301
+TEM.capital.nonoperating_assets_bn,True,0.6848415 vs 0.6848415
+TEM.capital.convertibles,True,
+TEM.capital.warrants,True,
+MRVL.capital.shares_bn,True,0.92566749 vs 0.92566749
+MRVL.capital.fixed_claims_bn,True,5.84946160668 vs 5.84946160668
+MRVL.capital.nonoperating_assets_bn,True,3.4328 vs 3.4328
+MRVL.capital.convertibles,True,
+MRVL.capital.warrants,True,
+LITE.capital.shares_bn,True,0.096010452 vs 0.096010452
+LITE.capital.fixed_claims_bn,True,0.35252023036 vs 0.35252023036
+LITE.capital.nonoperating_assets_bn,True,1.7296 vs 1.7296
+LITE.capital.convertibles,True,
+LITE.capital.warrants,True,
+TSM.capital.shares_bn,True,5.1865049042 vs 5.1865049042
+TSM.capital.fixed_claims_bn,True,33.7630269441 vs 33.7630269441
+TSM.capital.nonoperating_assets_bn,True,113.621946407 vs 113.621946407
+TSM.capital.convertibles,True,
+TSM.capital.warrants,True,
+TSM local price,True,302.788998549 vs 302.788998549
+transaction.0.synergy,True,0 vs 0
+transaction.0.ratio,True,363.219521836 vs 363.219521836
+transaction.0.claims,True,117.911317957 vs 117.911317957
+transaction.1.synergy,True,0 vs 0
+transaction.1.ratio,True,813.483151831 vs 813.483151831
+transaction.1.claims,True,257.55021656 vs 257.55021656
+transaction.2.synergy,True,1.83886897371 vs 1.83886897371
+transaction.2.ratio,True,369.169672604 vs 369.169672604
+transaction.2.claims,True,119.75018693 vs 119.75018693
+transaction.3.synergy,True,1.83886897371 vs 1.83886897371
+transaction.3.ratio,True,819.411027429 vs 819.411027429
+transaction.3.claims,True,259.389085534 vs 259.389085534
+transaction.4.synergy,True,3.67773794743 vs 3.67773794743
+transaction.4.ratio,True,375.119823372 vs 375.119823372
+transaction.4.claims,True,121.589055904 vs 121.589055904
+transaction.5.synergy,True,3.67773794743 vs 3.67773794743
+transaction.5.ratio,True,825.338903028 vs 825.338903028
+transaction.5.claims,True,261.227954507 vs 261.227954507
+transaction.6.target value,True,1.70132588215 vs 1.70132588215
+transaction.6.TEM value,True,11.5989833712 vs 11.5989833712
+transaction.7.target value,True,1.70132588215 vs 1.70132588215
+transaction.7.TEM value,True,19.2708473384 vs 19.2708473384
+transaction.8.target value,True,1.70132588215 vs 1.70132588215
+transaction.8.TEM value,True,8.78468938498 vs 8.78468938498
+transaction.9.target value,True,1.70132588215 vs 1.70132588215
+transaction.9.TEM value,True,17.0429154165 vs 17.0429154165
+transaction.10.target value,True,1.70132588215 vs 1.70132588215
+transaction.10.TEM value,True,12.0348999557 vs 12.0348999557
+transaction.11.target value,True,1.70132588215 vs 1.70132588215
+transaction.11.TEM value,True,19.99509029 vs 19.99509029
+transaction.12.target value,True,1.70132588215 vs 1.70132588215
+transaction.12.TEM value,True,8.95934930343 vs 8.95934930343
+transaction.13.target value,True,1.70132588215 vs 1.70132588215
+transaction.13.TEM value,True,17.3817679457 vs 17.3817679457
+transaction.14.target value,True,1.70132588215 vs 1.70132588215
+transaction.14.TEM value,True,12.35395589 vs 12.35395589
+transaction.15.target value,True,1.70132588215 vs 1.70132588215
+transaction.15.TEM value,True,20.5251779714 vs 20.5251779714
+transaction.16.target value,True,1.70132588215 vs 1.70132588215
+transaction.16.TEM value,True,9.08345601678 vs 9.08345601678
+transaction.17.target value,True,1.70132588215 vs 1.70132588215
+transaction.17.TEM value,True,17.6225437006 vs 17.6225437006
+transaction.18.target value,True,1.70132588215 vs 1.70132588215
+transaction.18.TEM value,True,11.2252786882 vs 11.2252786882
+transaction.19.target value,True,1.70132588215 vs 1.70132588215
+transaction.19.TEM value,True,18.6499648296 vs 18.6499648296
+transaction.20.target value,True,1.70132588215 vs 1.70132588215
+transaction.20.TEM value,True,7.77773042211 vs 7.77773042211
+transaction.21.target value,True,1.70132588215 vs 1.70132588215
+transaction.21.TEM value,True,15.8905909707 vs 15.8905909707
+transaction.22.target value,True,1.70132588215 vs 1.70132588215
+transaction.22.TEM value,True,11.7329877707 vs 11.7329877707
+transaction.23.target value,True,1.70132588215 vs 1.70132588215
+transaction.23.TEM value,True,19.4934856717 vs 19.4934856717
+transaction.24.target value,True,1.70132588215 vs 1.70132588215
+transaction.24.TEM value,True,7.96605878765 vs 7.96605878765
+transaction.25.target value,True,1.70132588215 vs 1.70132588215
+transaction.25.TEM value,True,16.2753624737 vs 16.2753624737
+transaction.26.target value,True,1.70132588215 vs 1.70132588215
+transaction.26.TEM value,True,12.1093588674 vs 12.1093588674
+transaction.27.target value,True,1.70132588215 vs 1.70132588215
+transaction.27.TEM value,True,20.1187982284 vs 20.1187982284
+transaction.28.target value,True,1.70132588215 vs 1.70132588215
+transaction.28.TEM value,True,8.10085289616 vs 8.10085289616
+transaction.29.target value,True,1.70132588215 vs 1.70132588215
+transaction.29.TEM value,True,16.5507587561 vs 16.5507587561
+transaction.30.target value,True,1.4926942531 vs 1.4926942531
+transaction.30.TEM value,True,11.5989833712 vs 11.5989833712
+transaction.31.target value,True,1.4926942531 vs 1.4926942531
+transaction.31.TEM value,True,18.3300555159 vs 18.3300555159
+transaction.32.target value,True,1.4926942531 vs 1.4926942531
+transaction.32.TEM value,True,8.78468938498 vs 8.78468938498
+transaction.33.target value,True,1.4926942531 vs 1.4926942531
+transaction.33.TEM value,True,16.0302186909 vs 16.0302186909
+transaction.34.target value,True,1.4926942531 vs 1.4926942531
+transaction.34.TEM value,True,12.0348999557 vs 12.0348999557
+transaction.35.target value,True,1.4926942531 vs 1.4926942531
+transaction.35.TEM value,True,19.018941338 vs 19.018941338
+transaction.36.target value,True,1.4926942531 vs 1.4926942531
+transaction.36.TEM value,True,8.95934930343 vs 8.95934930343
+transaction.37.target value,True,1.4926942531 vs 1.4926942531
+transaction.37.TEM value,True,16.3489364698 vs 16.3489364698
+transaction.38.target value,True,1.4926942531 vs 1.4926942531
+transaction.38.TEM value,True,12.35395589 vs 12.35395589
+transaction.39.target value,True,1.4926942531 vs 1.4926942531
+transaction.39.TEM value,True,19.5231504398 vs 19.5231504398
+transaction.40.target value,True,1.4926942531 vs 1.4926942531
+transaction.40.TEM value,True,9.08345601678 vs 9.08345601678
+transaction.41.target value,True,1.4926942531 vs 1.4926942531
+transaction.41.TEM value,True,16.5754052348 vs 16.5754052348
+transaction.42.target value,True,1.4926942531 vs 1.4926942531
+transaction.42.TEM value,True,11.2252786882 vs 11.2252786882
+transaction.43.target value,True,1.4926942531 vs 1.4926942531
+transaction.43.TEM value,True,17.7394841386 vs 17.7394841386
+transaction.44.target value,True,1.4926942531 vs 1.4926942531
+transaction.44.TEM value,True,7.77773042211 vs 7.77773042211
+transaction.45.target value,True,1.4926942531 vs 1.4926942531
+transaction.45.TEM value,True,14.8957202465 vs 14.8957202465
+transaction.46.target value,True,1.4926942531 vs 1.4926942531
+transaction.46.TEM value,True,11.7329877707 vs 11.7329877707
+transaction.47.target value,True,1.4926942531 vs 1.4926942531
+transaction.47.TEM value,True,18.5418247722 vs 18.5418247722
+transaction.48.target value,True,1.4926942531 vs 1.4926942531
+transaction.48.TEM value,True,7.96605878765 vs 7.96605878765
+transaction.49.target value,True,1.4926942531 vs 1.4926942531
+transaction.49.TEM value,True,15.2564021543 vs 15.2564021543
+transaction.50.target value,True,1.4926942531 vs 1.4926942531
+transaction.50.TEM value,True,12.1093588674 vs 12.1093588674
+transaction.51.target value,True,1.4926942531 vs 1.4926942531
+transaction.51.TEM value,True,19.1366099251 vs 19.1366099251
+transaction.52.target value,True,1.4926942531 vs 1.4926942531
+transaction.52.TEM value,True,8.10085289616 vs 8.10085289616
+transaction.53.target value,True,1.4926942531 vs 1.4926942531
+transaction.53.TEM value,True,15.5145565544 vs 15.5145565544
+INTC.independent new accession coverage,True,
+INTC.independent companyfacts added,True,
+INTC.independent companyfacts removed,True,
+INTC.disclosure audit count,True,
+INTC.added facts count,True,
+INTC.removed facts count,True,
+BE.independent new accession coverage,True,
+BE.independent companyfacts added,True,
+BE.independent companyfacts removed,True,
+BE.disclosure audit count,True,
+BE.added facts count,True,
+BE.removed facts count,True,
+TEM.independent new accession coverage,True,
+TEM.independent companyfacts added,True,
+TEM.independent companyfacts removed,True,
+TEM.disclosure audit count,True,
+TEM.added facts count,True,
+TEM.removed facts count,True,
+MRVL.independent new accession coverage,True,
+MRVL.independent companyfacts added,True,
+MRVL.independent companyfacts removed,True,
+MRVL.disclosure audit count,True,
+MRVL.added facts count,True,
+MRVL.removed facts count,True,
+LITE.independent new accession coverage,True,
+LITE.independent companyfacts added,True,
+LITE.independent companyfacts removed,True,
+LITE.disclosure audit count,True,
+LITE.added facts count,True,
+LITE.removed facts count,True,
+TSM.independent new accession coverage,True,
+TSM.independent companyfacts added,True,
+TSM.independent companyfacts removed,True,
+TSM.disclosure audit count,True,
+TSM.added facts count,True,
+TSM.removed facts count,True,
+numeric registry unique keys,True,
+registry.INTC.comparison_price,True,51.28 vs 51.28
+registry.display.INTC.comparison_price,True,
+registry.INTC.quote_price,True,51.28 vs 51.28
+registry.display.INTC.quote_price,True,
+registry.INTC.dcf,True,16.5163383678 vs 16.5163383678
+registry.display.INTC.dcf,True,
+registry.INTC.earnings,True,30.8862688708 vs 30.8862688708
+registry.display.INTC.earnings,True,
+registry.INTC.method_low,True,16.5163383678 vs 16.5163383678
+registry.display.INTC.method_low,True,
+registry.INTC.method_high,True,30.8862688708 vs 30.8862688708
+registry.display.INTC.method_high,True,
+registry.INTC.stop_dcf,True,18.1679722046 vs 18.1679722046
+registry.display.INTC.stop_dcf,True,
+registry.INTC.stop_earnings,True,33.9748957579 vs 33.9748957579
+registry.display.INTC.stop_earnings,True,
+registry.INTC.dcf_premium,True,2.1048043978 vs 2.1048043978
+registry.display.INTC.dcf_premium,True,
+registry.INTC.earnings_premium,True,0.660284711453 vs 0.660284711453
+registry.display.INTC.earnings_premium,True,
+registry.INTC.multiple_exit_year,True,4 vs 4
+registry.display.INTC.multiple_exit_year,True,
+registry.INTC.exit_ebit_multiple,True,16 vs 16
+registry.display.INTC.exit_ebit_multiple,True,
+registry.INTC.discount,True,0.1343535866 vs 0.1343535866
+registry.display.INTC.discount,True,
+registry.INTC.terminal_growth,True,0.03 vs 0.03
+registry.display.INTC.terminal_growth,True,
+registry.INTC.margin_first,True,0.12 vs 0.12
+registry.display.INTC.margin_first,True,
+registry.INTC.margin_terminal,True,0.21 vs 0.21
+registry.display.INTC.margin_terminal,True,
+registry.INTC.new_rsu_shares,True,0 vs 0
+registry.display.INTC.new_rsu_shares,True,
+registry.INTC.withheld_shares,True,0 vs 0
+registry.display.INTC.withheld_shares,True,
+registry.INTC.tax_claim_proxy_usd,True,0 vs 0
+registry.display.INTC.tax_claim_proxy_usd,True,
+registry.INTC.espp_shares_price_unknown,True,0 vs 0
+registry.display.INTC.espp_shares_price_unknown,True,
+registry.INTC.net_economic_shares,True,0 vs 0
+registry.display.INTC.net_economic_shares,True,
+registry.BE.comparison_price,True,142.39 vs 142.39
+registry.display.BE.comparison_price,True,
+registry.BE.quote_price,True,142.39 vs 142.39
+registry.display.BE.quote_price,True,
+registry.BE.dcf,True,55.3506538674 vs 55.3506538674
+registry.display.BE.dcf,True,
+registry.BE.earnings,True,132.201994036 vs 132.201994036
+registry.display.BE.earnings,True,
+registry.BE.method_low,True,55.3506538674 vs 55.3506538674
+registry.display.BE.method_low,True,
+registry.BE.method_high,True,132.201994036 vs 132.201994036
+registry.display.BE.method_high,True,
+registry.BE.stop_dcf,True,60.8857192542 vs 60.8857192542
+registry.display.BE.stop_dcf,True,
+registry.BE.stop_earnings,True,145.42219344 vs 145.42219344
+registry.display.BE.stop_earnings,True,
+registry.BE.dcf_premium,True,1.57250800218 vs 1.57250800218
+registry.display.BE.dcf_premium,True,
+registry.BE.earnings_premium,True,0.0770639356677 vs 0.0770639356677
+registry.display.BE.earnings_premium,True,
+registry.BE.multiple_exit_year,True,4 vs 4
+registry.display.BE.multiple_exit_year,True,
+registry.BE.exit_ebit_multiple,True,22 vs 22
+registry.display.BE.exit_ebit_multiple,True,
+registry.BE.discount,True,0.1491200018 vs 0.1491200018
+registry.display.BE.discount,True,
+registry.BE.terminal_growth,True,0.03 vs 0.03
+registry.display.BE.terminal_growth,True,
+registry.BE.margin_first,True,0.19 vs 0.19
+registry.display.BE.margin_first,True,
+registry.BE.margin_terminal,True,0.24 vs 0.24
+registry.display.BE.margin_terminal,True,
+registry.BE.new_rsu_shares,True,0 vs 0
+registry.display.BE.new_rsu_shares,True,
+registry.BE.withheld_shares,True,0 vs 0
+registry.display.BE.withheld_shares,True,
+registry.BE.tax_claim_proxy_usd,True,0 vs 0
+registry.display.BE.tax_claim_proxy_usd,True,
+registry.BE.espp_shares_price_unknown,True,0 vs 0
+registry.display.BE.espp_shares_price_unknown,True,
+registry.BE.net_economic_shares,True,0 vs 0
+registry.display.BE.net_economic_shares,True,
+registry.TEM.comparison_price,True,54.04 vs 54.04
+registry.display.TEM.comparison_price,True,
+registry.TEM.quote_price,True,54.04 vs 54.04
+registry.display.TEM.quote_price,True,
+registry.TEM.dcf,True,13.8793019812 vs 13.8793019812
+registry.display.TEM.dcf,True,
+registry.TEM.earnings,True,23.5944154594 vs 23.5944154594
+registry.display.TEM.earnings,True,
+registry.TEM.method_low,True,13.8793019812 vs 13.8793019812
+registry.display.TEM.method_low,True,
+registry.TEM.method_high,True,23.5944154594 vs 23.5944154594
+registry.display.TEM.method_high,True,
+registry.TEM.stop_dcf,True,15.2672321793 vs 15.2672321793
+registry.display.TEM.stop_dcf,True,
+registry.TEM.stop_earnings,True,25.9538570053 vs 25.9538570053
+registry.display.TEM.stop_earnings,True,
+registry.TEM.dcf_premium,True,2.89356756365 vs 2.89356756365
+registry.display.TEM.dcf_premium,True,
+registry.TEM.earnings_premium,True,1.29037248636 vs 1.29037248636
+registry.display.TEM.earnings_premium,True,
+registry.TEM.multiple_exit_year,True,5 vs 5
+registry.display.TEM.multiple_exit_year,True,
+registry.TEM.exit_ebit_multiple,True,26 vs 26
+registry.display.TEM.exit_ebit_multiple,True,
+registry.TEM.discount,True,0.1402581691 vs 0.1402581691
+registry.display.TEM.discount,True,
+registry.TEM.terminal_growth,True,0.03 vs 0.03
+registry.display.TEM.terminal_growth,True,
+registry.TEM.margin_first,True,-0.06 vs -0.06
+registry.display.TEM.margin_first,True,
+registry.TEM.margin_terminal,True,0.22 vs 0.22
+registry.display.TEM.margin_terminal,True,
+registry.TEM.new_rsu_shares,True,0 vs 0
+registry.display.TEM.new_rsu_shares,True,
+registry.TEM.withheld_shares,True,0 vs 0
+registry.display.TEM.withheld_shares,True,
+registry.TEM.tax_claim_proxy_usd,True,0 vs 0
+registry.display.TEM.tax_claim_proxy_usd,True,
+registry.TEM.espp_shares_price_unknown,True,0 vs 0
+registry.display.TEM.espp_shares_price_unknown,True,
+registry.TEM.net_economic_shares,True,0 vs 0
+registry.display.TEM.net_economic_shares,True,
+registry.MRVL.comparison_price,True,122.28 vs 122.28
+registry.display.MRVL.comparison_price,True,
+registry.MRVL.quote_price,True,122.28 vs 122.28
+registry.display.MRVL.quote_price,True,
+registry.MRVL.dcf,True,81.3330424712 vs 81.3330424712
+registry.display.MRVL.dcf,True,
+registry.MRVL.earnings,True,175.78692981 vs 175.78692981
+registry.display.MRVL.earnings,True,
+registry.MRVL.method_low,True,81.3330424712 vs 81.3330424712
+registry.display.MRVL.method_low,True,
+registry.MRVL.method_high,True,175.78692981 vs 175.78692981
+registry.display.MRVL.method_high,True,
+registry.MRVL.stop_dcf,True,89.4663467183 vs 89.4663467183
+registry.display.MRVL.stop_dcf,True,
+registry.MRVL.stop_earnings,True,193.365622792 vs 193.365622792
+registry.display.MRVL.stop_earnings,True,
+registry.MRVL.dcf_premium,True,0.503447999543 vs 0.503447999543
+registry.display.MRVL.dcf_premium,True,
+registry.MRVL.earnings_premium,True,-0.304385143242 vs -0.304385143242
+registry.display.MRVL.earnings_premium,True,
+registry.MRVL.multiple_exit_year,True,3 vs 3
+registry.display.MRVL.multiple_exit_year,True,
+registry.MRVL.exit_ebit_multiple,True,24 vs 24
+registry.display.MRVL.exit_ebit_multiple,True,
+registry.MRVL.discount,True,0.1482839466 vs 0.1482839466
+registry.display.MRVL.discount,True,
+registry.MRVL.terminal_growth,True,0.03 vs 0.03
+registry.display.MRVL.terminal_growth,True,
+registry.MRVL.margin_first,True,0.3 vs 0.3
+registry.display.MRVL.margin_first,True,
+registry.MRVL.margin_terminal,True,0.32 vs 0.32
+registry.display.MRVL.margin_terminal,True,
+registry.MRVL.new_rsu_shares,True,2061 vs 2061
+registry.display.MRVL.new_rsu_shares,True,
+registry.MRVL.withheld_shares,True,393 vs 393
+registry.display.MRVL.withheld_shares,True,
+registry.MRVL.tax_claim_proxy_usd,True,61606.68 vs 61606.68
+registry.display.MRVL.tax_claim_proxy_usd,True,
+registry.MRVL.espp_shares_price_unknown,True,0 vs 0
+registry.display.MRVL.espp_shares_price_unknown,True,
+registry.MRVL.net_economic_shares,True,1668 vs 1668
+registry.display.MRVL.net_economic_shares,True,
+registry.LITE.comparison_price,True,460.54 vs 460.54
+registry.display.LITE.comparison_price,True,
+registry.LITE.quote_price,True,460.54 vs 460.54
+registry.display.LITE.quote_price,True,
+registry.LITE.dcf,True,367.364153511 vs 367.364153511
+registry.display.LITE.dcf,True,
+registry.LITE.earnings,True,868.083099427 vs 868.083099427
+registry.display.LITE.earnings,True,
+registry.LITE.method_low,True,367.364153511 vs 367.364153511
+registry.display.LITE.method_low,True,
+registry.LITE.method_high,True,868.083099427 vs 868.083099427
+registry.display.LITE.method_high,True,
+registry.LITE.stop_dcf,True,404.100568862 vs 404.100568862
+registry.display.LITE.stop_dcf,True,
+registry.LITE.stop_earnings,True,954.89140937 vs 954.89140937
+registry.display.LITE.stop_earnings,True,
+registry.LITE.dcf_premium,True,0.253633474029 vs 0.253633474029
+registry.display.LITE.dcf_premium,True,
+registry.LITE.earnings_premium,True,-0.469474753853 vs -0.469474753853
+registry.display.LITE.earnings_premium,True,
+registry.LITE.multiple_exit_year,True,3 vs 3
+registry.display.LITE.multiple_exit_year,True,
+registry.LITE.exit_ebit_multiple,True,24 vs 24
+registry.display.LITE.exit_ebit_multiple,True,
+registry.LITE.discount,True,0.1482167372 vs 0.1482167372
+registry.display.LITE.discount,True,
+registry.LITE.terminal_growth,True,0.03 vs 0.03
+registry.display.LITE.terminal_growth,True,
+registry.LITE.margin_first,True,0.38 vs 0.38
+registry.display.LITE.margin_first,True,
+registry.LITE.margin_terminal,True,0.34 vs 0.34
+registry.display.LITE.margin_terminal,True,
+registry.LITE.new_rsu_shares,True,1792 vs 1792
+registry.display.LITE.new_rsu_shares,True,
+registry.LITE.withheld_shares,True,13778 vs 13778
+registry.display.LITE.withheld_shares,True,
+registry.LITE.tax_claim_proxy_usd,True,8220230.36 vs 8220230.36
+registry.display.LITE.tax_claim_proxy_usd,True,
+registry.LITE.espp_shares_price_unknown,True,47 vs 47
+registry.display.LITE.espp_shares_price_unknown,True,
+registry.LITE.net_economic_shares,True,-11939 vs -11939
+registry.display.LITE.net_economic_shares,True,
+registry.TSM.comparison_price,True,302.788998549 vs 302.788998549
+registry.display.TSM.comparison_price,True,
+registry.TSM.quote_price,True,318.71 vs 318.71
+registry.display.TSM.quote_price,True,
+registry.TSM.dcf,True,312.428961984 vs 312.428961984
+registry.display.TSM.dcf,True,
+registry.TSM.earnings,True,493.382619431 vs 493.382619431
+registry.display.TSM.earnings,True,
+registry.TSM.method_low,True,312.428961984 vs 312.428961984
+registry.display.TSM.method_low,True,
+registry.TSM.method_high,True,493.382619431 vs 493.382619431
+registry.display.TSM.method_high,True,
+registry.TSM.stop_dcf,True,343.671858182 vs 343.671858182
+registry.display.TSM.stop_dcf,True,
+registry.TSM.stop_earnings,True,542.720881374 vs 542.720881374
+registry.display.TSM.stop_earnings,True,
+registry.TSM.dcf_premium,True,-0.0308548969773 vs -0.0308548969773
+registry.display.TSM.dcf_premium,True,
+registry.TSM.earnings_premium,True,-0.386299827711 vs -0.386299827711
+registry.display.TSM.earnings_premium,True,
+registry.TSM.multiple_exit_year,True,3 vs 3
+registry.display.TSM.multiple_exit_year,True,
+registry.TSM.exit_ebit_multiple,True,18 vs 18
+registry.display.TSM.exit_ebit_multiple,True,
+registry.TSM.discount,True,0.1208724325 vs 0.1208724325
+registry.display.TSM.discount,True,
+registry.TSM.terminal_growth,True,0.03 vs 0.03
+registry.display.TSM.terminal_growth,True,
+registry.TSM.margin_first,True,0.56 vs 0.56
+registry.display.TSM.margin_first,True,
+registry.TSM.margin_terminal,True,0.5 vs 0.5
+registry.display.TSM.margin_terminal,True,
+registry.TSM.new_rsu_shares,True,0 vs 0
+registry.display.TSM.new_rsu_shares,True,
+registry.TSM.withheld_shares,True,0 vs 0
+registry.display.TSM.withheld_shares,True,
+registry.TSM.tax_claim_proxy_usd,True,0 vs 0
+registry.display.TSM.tax_claim_proxy_usd,True,
+registry.TSM.espp_shares_price_unknown,True,0 vs 0
+registry.display.TSM.espp_shares_price_unknown,True,
+registry.TSM.net_economic_shares,True,0 vs 0
+registry.display.TSM.net_economic_shares,True,
+registry.TEM.total_commitment_usd_m,True,200 vs 200
+registry.display.TEM.total_commitment_usd_m,True,
+registry.TEM.annual_target_usd_m,True,40 vs 40
+registry.display.TEM.annual_target_usd_m,True,
+registry.TEM.annual_floor_usd_m,True,32 vs 32
+registry.display.TEM.annual_floor_usd_m,True,
+target pending vote evidence reviewed,True,

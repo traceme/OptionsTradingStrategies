@@ -1,0 +1,14 @@
+{
+ "status": "passed",
+ "manifest": "research/manifests/inputs_2026-09-28_snapshot-first.json",
+ "manifest_sha256": "8ef275120f35322450777df2d4f696b32927ddd50f5374887ea783175eaf309b",
+ "root": "/Users/mac/projects/InvestmentAround/OptionsTradingStrategies",
+ "n_checked": 13727,
+ "n_failures": 0,
+ "n_warnings": 0,
+ "expected_drift": [],
+ "n_expected_drift_seen": 0,
+ "failures": [],
+ "warnings": [],
+ "caveat": "只证明输入字节与冻结时一致；不证明数据正确，也不证明策略结论成立。"
+}

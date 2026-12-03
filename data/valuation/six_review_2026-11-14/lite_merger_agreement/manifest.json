@@ -1,0 +1,15 @@
+{
+ "schema": "cc_overvalued-sec-raw/1",
+ "user_agent": "OptionsTradingStrategies research <email from config/sec_contact.local, redacted>",
+ "rate_limit": "min interval 0.25s between requests (<= 4 req/s)",
+ "files": {
+  "d163169dex21.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1633978/000119312526442758/d163169dex21.htm",
+   "http_status": 200,
+   "content_type": "text/html",
+   "retrieved_at_utc": "2026-11-14T13:11:41+00:00",
+   "bytes": 807090,
+   "sha256": "724a14102f75cf1dc1112f09a0f7a7777aa877839611f692ebdbf9392acd618f"
+  }
+ }
+}

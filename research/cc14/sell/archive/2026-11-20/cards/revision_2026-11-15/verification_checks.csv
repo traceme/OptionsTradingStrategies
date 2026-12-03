@@ -1,0 +1,336 @@
+check,passed,detail
+market date,True,
+inputs:research/valuation/six_review_2026-11-14/summary.csv,True,
+inputs:research/valuation/six_review_2026-11-14/manifest.json,True,
+inputs:research/cc14/sell/user_band/user_band.csv,True,
+inputs:research/cc14/sell/plan/management.csv,True,
+inputs:data/cc14/refresh/2026-11-13/positions.csv,True,
+inputs:data/cc14/refresh/2026-11-13/event_calendar.csv,True,
+inputs:research/cc14/sell/options/run_manifest.json,True,
+inputs:research/cc14/sell/options/surface_INTC.csv,True,
+inputs:research/cc14/sell/options/surface_BE.csv,True,
+inputs:research/cc14/sell/options/surface_TEM.csv,True,
+inputs:data/cc14/chains/2026-11-13/INTC.parquet,True,
+inputs:data/cc14/chains/2026-11-13/BE.parquet,True,
+inputs:data/cc14/chains/2026-11-13/TEM.parquet,True,
+code:src/cc14/sell/revision_card.py,True,
+code:src/cc14/sell/verify_revision_card.py,True,
+code:src/cc14/sell/plan.py,True,
+code:src/cc14/sell/cards.py,True,
+outputs:research/cc14/sell/cards/revision_2026-11-15/summary.csv,True,
+outputs:research/cc14/sell/cards/revision_2026-11-15/contracts.csv,True,
+outputs:research/cc14/sell/cards/revision_2026-11-15/layout_check.json,True,
+outputs:research/cc14/sell/cards/revision_2026-11-15/other_valuations.csv,True,
+outputs:research/cc14/sell/cards/revision_2026-11-15/README.md,True,
+outputs:research/cc14/sell/cards/revision_2026-11-15/display_rows.csv,True,
+outputs:research/cc14/sell/cards/revision_2026-11-15/candidate_checks.csv,True,
+outputs:research/cc14/sell/cards/cards_2026-11-13-r2.html,True,
+outputs:research/cc14/sell/cards/cards_2026-11-13-r2.png,True,
+six unique names,True,
+18 names covered once,True,
+INTC.candidate,True,
+INTC.quote_price,True,59.66 vs 59.66
+INTC.comparison_price,True,59.66 vs 59.66
+INTC.dcf,True,15.745066211903662 vs 15.745066211903662
+INTC.earnings,True,30.38557765931403 vs 30.38557765931403
+INTC.gate,True,33.42413542524544 vs 33.42413542524544
+BE.candidate,True,
+BE.quote_price,True,191.99 vs 191.99
+BE.comparison_price,True,191.99 vs 191.99
+BE.dcf,True,53.40013494310982 vs 53.40013494310982
+BE.earnings,True,130.15052927825627 vs 130.15052927825627
+BE.gate,True,143.16558220608192 vs 143.16558220608192
+TEM.candidate,True,
+TEM.quote_price,True,71.6 vs 71.6
+TEM.comparison_price,True,71.6 vs 71.6
+TEM.dcf,True,14.44564097346494 vs 14.44564097346494
+TEM.earnings,True,23.774852070759454 vs 23.774852070759454
+TEM.gate,True,26.1523372778354 vs 26.1523372778354
+MRVL.candidate,True,
+MRVL.quote_price,True,156.76 vs 156.76
+MRVL.comparison_price,True,156.76 vs 156.76
+MRVL.dcf,True,79.86128415360733 vs 79.86128415360733
+MRVL.earnings,True,173.5961752039936 vs 173.5961752039936
+MRVL.gate,True,190.95579272439295 vs 190.95579272439298
+MRVL.no stale recommendation,True,
+LITE.candidate,True,
+LITE.quote_price,True,596.62 vs 596.62
+LITE.comparison_price,True,596.62 vs 596.62
+LITE.dcf,True,366.9864558486264 vs 366.9864558486264
+LITE.earnings,True,861.9969976456464 vs 861.9969976456464
+LITE.gate,True,948.1966974102112 vs 948.1966974102111
+LITE.no stale recommendation,True,
+TSM.candidate,True,
+TSM.quote_price,True,398.73 vs 398.73
+TSM.comparison_price,True,357.414448669202 vs 357.414448669202
+TSM.dcf,True,324.9078763656238 vs 324.9078763656238
+TSM.earnings,True,496.8518963352736 vs 496.8518963352736
+TSM.gate,True,546.537085968801 vs 546.537085968801
+TSM.no stale recommendation,True,
+candidate names,True,
+no duplicate contracts,True,
+INTC.sum20,True,2722 vs 2722
+INTC.sum30,True,4082 vs 4082
+INTC.cover20,True,0.2000061721228722 vs 0.20000617212287228
+INTC.same method candidate pool,True,
+INTC.selection,True,
+INTC.70.0.one raw quote,True,
+INTC.70.0.raw.bid,True,2.84 vs 2.84
+INTC.70.0.raw.ask,True,2.95 vs 2.95
+INTC.70.0.raw.volume,True,1888 vs 1888.0
+INTC.70.0.raw.oi,True,27522 vs 27522.0
+INTC.70.0.allocation,True,
+INTC.70.0.coverage,True,
+INTC.70.0.single tier share,True,
+INTC.70.0.no earnings cross,True,
+INTC.70.0.asof,True,
+INTC.70.0.daily cap,True,944 vs 944
+INTC.70.0.model fair,True,2.8807685589973095 vs 2.8807685589973095
+INTC.70.0.floor,True,2.9 vs 2.9
+INTC.70.0.start,True,2.9 vs 2.9
+INTC.70.0.lowest,True,2.9 vs 2.9
+INTC.70.0.price status,True,
+INTC.80.0.one raw quote,True,
+INTC.80.0.raw.bid,True,1.24 vs 1.24
+INTC.80.0.raw.ask,True,1.3 vs 1.3
+INTC.80.0.raw.volume,True,1438 vs 1438.0
+INTC.80.0.raw.oi,True,38334 vs 38334.0
+INTC.80.0.allocation,True,
+INTC.80.0.coverage,True,
+INTC.80.0.single tier share,True,
+INTC.80.0.no earnings cross,True,
+INTC.80.0.asof,True,
+INTC.80.0.daily cap,True,719 vs 719
+INTC.80.0.model fair,True,1.2265991620251528 vs 1.2265991620251528
+INTC.80.0.floor,True,1.24 vs 1.24
+INTC.80.0.start,True,1.27 vs 1.27
+INTC.80.0.lowest,True,1.24 vs 1.24
+INTC.80.0.price status,True,
+INTC.95.0.one raw quote,True,
+INTC.95.0.raw.bid,True,0.38 vs 0.38
+INTC.95.0.raw.ask,True,0.41 vs 0.41
+INTC.95.0.raw.volume,True,779 vs 779.0
+INTC.95.0.raw.oi,True,21424 vs 21424.0
+INTC.95.0.allocation,True,
+INTC.95.0.coverage,True,
+INTC.95.0.single tier share,True,
+INTC.95.0.no earnings cross,True,
+INTC.95.0.asof,True,
+INTC.95.0.daily cap,True,389 vs 389
+INTC.95.0.model fair,True,0.3073653172116928 vs 0.3073653172116928
+INTC.95.0.floor,True,0.32 vs 0.32
+INTC.95.0.start,True,0.4 vs 0.4
+INTC.95.0.lowest,True,0.38 vs 0.38
+INTC.95.0.price status,True,
+INTC.status,True,
+BE.sum20,True,6 vs 6
+BE.sum30,True,8 vs 8
+BE.cover20,True,0.2142857142857142 vs 0.21428571428571427
+BE.same method candidate pool,True,
+BE.selection,True,
+BE.260.0.one raw quote,True,
+BE.260.0.raw.bid,True,8.5 vs 8.5
+BE.260.0.raw.ask,True,9.3 vs 9.3
+BE.260.0.raw.volume,True,92 vs 92.0
+BE.260.0.raw.oi,True,5066 vs 5066.0
+BE.260.0.allocation,True,
+BE.260.0.coverage,True,
+BE.260.0.single tier share,True,
+BE.260.0.no earnings cross,True,
+BE.260.0.asof,True,
+BE.260.0.daily cap,True,46 vs 46
+BE.260.0.model fair,True,16.044532822533714 vs 16.044532822533714
+BE.260.0.floor,True,16.1 vs 16.1
+BE.260.0.start,True,16.1 vs 16.1
+BE.260.0.lowest,True,16.1 vs 16.1
+BE.260.0.price status,True,
+BE.270.0.one raw quote,True,
+BE.270.0.raw.bid,True,6.35 vs 6.35
+BE.270.0.raw.ask,True,7.85 vs 7.85
+BE.270.0.raw.volume,True,118 vs 118.0
+BE.270.0.raw.oi,True,5421 vs 5421.0
+BE.270.0.allocation,True,
+BE.270.0.coverage,True,
+BE.270.0.single tier share,True,
+BE.270.0.no earnings cross,True,
+BE.270.0.asof,True,
+BE.270.0.daily cap,True,59 vs 59
+BE.270.0.model fair,True,14.248231907647936 vs 14.248231907647915
+BE.270.0.floor,True,14.3 vs 14.3
+BE.270.0.start,True,14.3 vs 14.3
+BE.270.0.lowest,True,14.3 vs 14.3
+BE.270.0.price status,True,
+BE.310.0.one raw quote,True,
+BE.310.0.raw.bid,True,3.4 vs 3.4
+BE.310.0.raw.ask,True,3.95 vs 3.95
+BE.310.0.raw.volume,True,29 vs 29.0
+BE.310.0.raw.oi,True,9854 vs 9854.0
+BE.310.0.allocation,True,
+BE.310.0.coverage,True,
+BE.310.0.single tier share,True,
+BE.310.0.no earnings cross,True,
+BE.310.0.asof,True,
+BE.310.0.daily cap,True,14 vs 14
+BE.310.0.model fair,True,8.871187789402379 vs 8.871187789402372
+BE.310.0.floor,True,8.9 vs 8.9
+BE.310.0.start,True,8.9 vs 8.9
+BE.310.0.lowest,True,8.9 vs 8.9
+BE.310.0.price status,True,
+BE.status,True,
+TEM.sum20,True,54 vs 54
+TEM.sum30,True,80 vs 80
+TEM.cover20,True,0.2016354878458608 vs 0.20163548784586088
+TEM.same method candidate pool,True,
+TEM.selection,True,
+TEM.90.0.one raw quote,True,
+TEM.90.0.raw.bid,True,3.15 vs 3.15
+TEM.90.0.raw.ask,True,4.15 vs 4.15
+TEM.90.0.raw.volume,True,120 vs 120.0
+TEM.90.0.raw.oi,True,1979 vs 1979.0
+TEM.90.0.allocation,True,
+TEM.90.0.coverage,True,
+TEM.90.0.single tier share,True,
+TEM.90.0.no earnings cross,True,
+TEM.90.0.asof,True,
+TEM.90.0.daily cap,True,60 vs 60
+TEM.90.0.model fair,True,6.298713802850495 vs 6.298713802850495
+TEM.90.0.floor,True,6.35 vs 6.3500000000000005
+TEM.90.0.start,True,6.35 vs 6.3500000000000005
+TEM.90.0.lowest,True,6.35 vs 6.3500000000000005
+TEM.90.0.price status,True,
+TEM.100.0.one raw quote,True,
+TEM.100.0.raw.bid,True,2.16 vs 2.16
+TEM.100.0.raw.ask,True,2.31 vs 2.31
+TEM.100.0.raw.volume,True,189 vs 189.0
+TEM.100.0.raw.oi,True,17573 vs 17573.0
+TEM.100.0.allocation,True,
+TEM.100.0.coverage,True,
+TEM.100.0.single tier share,True,
+TEM.100.0.no earnings cross,True,
+TEM.100.0.asof,True,
+TEM.100.0.daily cap,True,94 vs 94
+TEM.100.0.model fair,True,4.3706322394259045 vs 4.3706322394259045
+TEM.100.0.floor,True,4.4 vs 4.4
+TEM.100.0.start,True,4.4 vs 4.4
+TEM.100.0.lowest,True,4.4 vs 4.4
+TEM.100.0.price status,True,
+TEM.115.0.one raw quote,True,
+TEM.115.0.raw.bid,True,0.84 vs 0.84
+TEM.115.0.raw.ask,True,1.37 vs 1.37
+TEM.115.0.raw.volume,True,76 vs 76.0
+TEM.115.0.raw.oi,True,4988 vs 4988.0
+TEM.115.0.allocation,True,
+TEM.115.0.coverage,True,
+TEM.115.0.single tier share,True,
+TEM.115.0.no earnings cross,True,
+TEM.115.0.asof,True,
+TEM.115.0.daily cap,True,38 vs 38
+TEM.115.0.model fair,True,2.516660405935132 vs 2.516660405935132
+TEM.115.0.floor,True,2.53 vs 2.5300000000000002
+TEM.115.0.start,True,2.53 vs 2.5300000000000002
+TEM.115.0.lowest,True,2.53 vs 2.5300000000000002
+TEM.115.0.price status,True,
+TEM.status,True,
+recorded candidate pools,True,
+MXL.other.price,True,55.78 vs 55.78
+MXL.other.fair,True,57.813713105000005 vs 57.813713105000005
+MXL.other.over,True,-0.0351770020601586 vs -0.0351770020601586
+MXL.other.class,True,
+ENTG.other.price,True,147.41 vs 147.41
+ENTG.other.fair,True,158.96866080129595 vs 158.96866080129595
+ENTG.other.over,True,-0.0727103112213028 vs -0.0727103112213028
+ENTG.other.class,True,
+FORM.other.price,True,87.529999 vs 87.529999
+FORM.other.fair,True,95.69983930286584 vs 95.69983930286584
+FORM.other.over,True,-0.0853694255118898 vs -0.0853694255118898
+FORM.other.class,True,
+CRWV.other.price,True,53.13 vs 53.13
+CRWV.other.fair,True,58.88101628117599 vs 58.88101628117599
+CRWV.other.over,True,-0.0976718243739716 vs -0.0976718243739716
+CRWV.other.class,True,
+GOOGL.other.price,True,295.77 vs 295.77
+GOOGL.other.fair,True,334.01011982499995 vs 334.01011982499995
+GOOGL.other.over,True,-0.1144879078664902 vs -0.1144879078664902
+GOOGL.other.class,True,
+HBM.other.price,True,21.379999 vs 21.379999
+HBM.other.fair,True,28.41396219 vs 28.41396219
+HBM.other.over,True,-0.2475530565911546 vs -0.2475530565911546
+HBM.other.class,True,
+WDC.other.price,True,295.65 vs 295.65
+WDC.other.fair,True,401.8235192 vs 401.8235192
+WDC.other.over,True,-0.2642292303133061 vs -0.2642292303133061
+WDC.other.class,True,
+NBIS.other.price,True,115.88 vs 115.88
+NBIS.other.fair,True,160.72659037913002 vs 160.72659037913002
+NBIS.other.over,True,-0.2790240885054776 vs -0.2790240885054776
+NBIS.other.class,True,
+AXTI.other.price,True,41.84 vs 41.84
+AXTI.other.fair,True,60.879431087499995 vs 60.879431087499995
+AXTI.other.over,True,-0.3127399640140402 vs -0.3127399640140402
+AXTI.other.class,True,
+NVDA.other.price,True,162.85 vs 162.85
+NVDA.other.fair,True,246.375903525 vs 246.375903525
+NVDA.other.over,True,-0.3390181520593572 vs -0.3390181520593572
+NVDA.other.class,True,
+MU.other.price,True,778.31 vs 778.31
+MU.other.fair,True,1311.591104275 vs 1311.591104275
+MU.other.over,True,-0.4065909737698157 vs -0.4065909737698157
+MU.other.class,True,
+CBRS.other.price,True,108.72 vs 108.72
+CBRS.other.fair,True,217.318175 vs 217.318175
+CBRS.other.over,True,-0.4997197082112437 vs -0.4997197082112437
+CBRS.other.class,True,
+correct date,True,
+no option abbreviations,True,
+no single-midpoint claim,True,
+no execution holdings claim,True,
+INTC.card exists,True,
+INTC.display.quote_price,True,
+INTC.display.dcf,True,
+INTC.display.earnings,True,
+BE.card exists,True,
+BE.display.quote_price,True,
+BE.display.dcf,True,
+BE.display.earnings,True,
+TEM.card exists,True,
+TEM.display.quote_price,True,
+TEM.display.dcf,True,
+TEM.display.earnings,True,
+MRVL.card exists,True,
+MRVL.display.quote_price,True,
+MRVL.display.dcf,True,
+MRVL.display.earnings,True,
+MRVL.no contracts in observation,True,
+LITE.card exists,True,
+LITE.display.quote_price,True,
+LITE.display.dcf,True,
+LITE.display.earnings,True,
+LITE.no contracts in observation,True,
+TSM.card exists,True,
+TSM.display.quote_price,True,
+TSM.display.dcf,True,
+TSM.display.earnings,True,
+TSM.no contracts in observation,True,
+rendered row INTC70 | 2.84／2.95 | 2.90 | 2.90→2.90 | 907,True,
+rendered row INTC80 | 1.24／1.30 | 1.24 | 1.27→1.24 | 907,True,
+rendered row INTC95 | 0.38／0.41 | 0.32 | 0.40→0.38 | 908,True,
+rendered row BE260 | 8.50／9.30 | 16.10 | 16.10→16.10 | 2,True,
+rendered row BE270 | 6.35／7.85 | 14.30 | 14.30→14.30 | 2,True,
+rendered row BE310 | 3.40／3.95 | 8.90 | 8.90→8.90 | 2,True,
+rendered row TEM90 | 3.15／4.15 | 6.35 | 6.35→6.35 | 18,True,
+rendered row TEM100 | 2.16／2.31 | 4.40 | 4.40→4.40 | 18,True,
+rendered row TEM115 | 0.84／1.37 | 2.53 | 2.53→2.53 | 18,True,
+rendered row MXLMXL | 55.78 | 57.81 | -3.5%,True,
+rendered row ENTGENTG | 147.41 | 158.97 | -7.3%,True,
+rendered row FORMFORM | 87.53 | 95.70 | -8.5%,True,
+rendered row CRWVCRWV | 53.13 | 58.88 | -9.8%,True,
+rendered row GOOGLGOOGL | 295.77 | 334.01 | -11.4%,True,
+rendered row HBMHBM | 21.38 | 28.41 | -24.8%,True,
+rendered row WDCWDC | 295.65 | 401.82 | -26.4%,True,
+rendered row NBISNBIS | 115.88 | 160.73 | -27.9%,True,
+rendered row AXTIAXTI | 41.84 | 60.88 | -31.3%,True,
+rendered row NVDANVDA | 162.85 | 246.38 | -33.9%,True,
+"rendered row MUMU | 778.31 | 1,311.59 | -40.7%",True,
+rendered row CBRSCBRS | 108.72 | 217.32 | -50.0%,True,
+no overflow,True,
+image dimensions,True,

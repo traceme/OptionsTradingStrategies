@@ -1,0 +1,40 @@
+https://www.cnn.com/markets/stocks/NVDA | retrieved 2026-09-28T05:42:37Z (UTC) via browser-act (rendered page) + page XHR JSON; Jina reader copy retrieved 2026-09-28T05:41:55Z (UTC) showed PT block 'temporarily unavailable'
+
+=== RENDERED PAGE: price header ===
++ 0.49
+0.22%
+Today
+Price at close
+USD · 4:00 PM ET · Sep 25, 2026 · Delayed
+225.00
+- 0.07
+0.03%
+After hours price
+USD · 7:59 PM ET · Sep 25, 2026 · Delayed
+1d5d1m6mYTD1y5y
+
+=== RENDERED PAGE: NVDA Forecasts section (verbatim) ===
+NVDA Forecasts
+--------------
+Facts
+### 68 analyst ratings
+* buy
+  96%
+* hold
+  3%
+* sell
+  1%
+We're sorry, but this  
+information is  
+temporarily unavailable.
+### 1-year stock price forecast
+High $710.29215.59%Median $318.2041.38%Low $180.0020.02%Current Price225.07past 12 monthsnext 12 months
+
+=== XHR https://production.dataviz.cnn.io/quote/forecast/NVDA (response body, verbatim; HTTP date Mon, 28 Sep 2026 05:42:33 GMT) ===
+[{"symbol": "NVDA", "current_stock_price": 225.07, "high_target_price": 710.29, "median_target_price": 318.2, "low_target_price": 180.0, "percent_high_price": 215.5862620518061, "percent_median_price": 41.37823788154796, "percent_low_price": -20.02488114808726, "last_updated": "2026-09-09T08:03:23.256059+00:00"}]
+
+=== XHR https://production.dataviz.cnn.io/quote/analystratings/NVDA (response body, verbatim) ===
+[{"symbol": "NVDA", "num_of_analysts": 68, "num_of_buys": 65, "percent_buys": 95.5882, "num_of_holds": 2, "percent_holds": 2.9412, "num_of_sells": 1, "percent_sells": 1.4706, "last_updated": "2026-09-02T08:07:13.131480+00:00"}]
+
+=== FOOTER attribution (verbatim excerpt) ===
+Most stock quote data provided by BATS. US market indices are shown in real time, except for the S&P 500 which is refreshed every two minutes. All times are ET. Factset: FactSet Research Systems Inc. All rights reserved. Chicago Mercantile: Certain market data

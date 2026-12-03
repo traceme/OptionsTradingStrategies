@@ -1,0 +1,1288 @@
+{
+ "schema": "cc14-sell-web-raw/1",
+ "user_agent": "OptionsTradingStrategies research (one-off archival of a public page; no login)",
+ "rate_limit": ">= 3.0s between requests",
+ "files": {
+  "ir/ir_WDC_events.xml": {
+   "url": "https://investor.wdc.com/rss/events.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:19+00:00",
+   "http_status": 403,
+   "final_url": "https://investor.wdc.com/rss/events.xml",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  "ir/ir_WDC_news.xml": {
+   "url": "https://investor.wdc.com/rss/news-releases.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:24+00:00",
+   "http_status": 403,
+   "final_url": "https://investor.wdc.com/rss/news-releases.xml",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  "ir/ir_TEM_events.xml": {
+   "url": "https://investors.tempus.com/rss/events.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:27+00:00",
+   "http_status": 404,
+   "final_url": "https://investors.tempus.com/rss/events.xml",
+   "content_type": "text/html; charset=utf-8",
+   "error": "HTTP 404"
+  },
+  "ir/ir_TEM_news.xml": {
+   "url": "https://investors.tempus.com/rss/news-releases.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:32+00:00",
+   "http_status": 404,
+   "final_url": "https://investors.tempus.com/rss/news-releases.xml",
+   "content_type": "text/html; charset=utf-8",
+   "error": "HTTP 404"
+  },
+  "ir/ir_FORM_events.xml": {
+   "url": "https://investors.formfactor.com/rss/events.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:36+00:00",
+   "http_status": 403,
+   "final_url": "https://investors.formfactor.com/rss/events.xml",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  "ir/ir_FORM_news.xml": {
+   "url": "https://investors.formfactor.com/rss/news-releases.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:40+00:00",
+   "http_status": 403,
+   "final_url": "https://investors.formfactor.com/rss/news-releases.xml",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  "ir/ir_CBRS_events.xml": {
+   "url": "https://investors.cerebras.ai/rss/events.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:43+00:00",
+   "http_status": 403,
+   "final_url": "https://investors.cerebras.ai/rss/events.xml",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  "ir/ir_CBRS_news.xml": {
+   "url": "https://investors.cerebras.ai/rss/news-releases.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:48+00:00",
+   "http_status": 403,
+   "final_url": "https://investors.cerebras.ai/rss/news-releases.xml",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  "ir/ir_MU_events_upcoming.json": {
+   "url": "https://investors.micron.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "retrieved_at_utc": "2026-11-21T10:34:52+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.micron.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 1125,
+   "sha256": "0a596c68322a5eaf5a792d4182a1150a51eacee126a54f11fef2524066b7d114"
+  },
+  "ir/ir_BE_events_upcoming.json": {
+   "url": "https://investor.bloomenergy.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "retrieved_at_utc": "2026-11-21T10:34:56+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.bloomenergy.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 25,
+   "sha256": "4484ebcb5a5e5095e5e283fe0e986de5de71db7fef11747998505402dad1f8bb"
+  },
+  "ir/ir_LITE_events_upcoming.json": {
+   "url": "https://investor.lumentum.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "retrieved_at_utc": "2026-11-21T10:35:00+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.lumentum.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 25,
+   "sha256": "4484ebcb5a5e5095e5e283fe0e986de5de71db7fef11747998505402dad1f8bb"
+  },
+  "ir/ir_HBM_events_upcoming.json": {
+   "url": "https://www.hudbayminerals.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "retrieved_at_utc": "2026-11-21T10:35:05+00:00",
+   "http_status": 200,
+   "final_url": "https://www.hudbayminerals.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 1442,
+   "sha256": "d5d08877894a9d6451f3a124e6cac7d63fde6960d7a2c97b09daee1956d31c00"
+  },
+  "ir/ir_NBIS_newsroom.html": {
+   "url": "https://nebius.com/newsroom",
+   "retrieved_at_utc": "2026-11-21T10:35:10+00:00",
+   "http_status": 200,
+   "final_url": "https://nebius.com/newsroom",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 380876,
+   "sha256": "46e13da8e89ff12340e8a4ea32f1da1c5abc4173d4a0774be992453cbe4e8640"
+  },
+  "ir/ir_TSM_financial_calendar.html": {
+   "url": "https://investor.tsmc.com/english/financial-calendar",
+   "retrieved_at_utc": "2026-11-21T10:35:15+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.tsmc.com/english/financial-calendar",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 302790,
+   "sha256": "a64906aeef03d2f3c00ab893d88440a9c00711090e3e09de9e37ebc58f3d4b99"
+  },
+  "ir/ir_NVDA_events_upcoming.json": {
+   "url": "https://investor.nvidia.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "retrieved_at_utc": "2026-11-21T10:35:19+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.nvidia.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 1149,
+   "sha256": "5389678373c6b26410193fdb71a623eaebd51ca888d984198a1643e2c5cacf31"
+  },
+  "ir/ir_CRWV_events_upcoming.json": {
+   "url": "https://investors.coreweave.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "retrieved_at_utc": "2026-11-21T10:35:23+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.coreweave.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 25,
+   "sha256": "4484ebcb5a5e5095e5e283fe0e986de5de71db7fef11747998505402dad1f8bb"
+  },
+  "ir/ir_TSM_news.html": {
+   "url": "https://pr.tsmc.com/english/latest-news",
+   "retrieved_at_utc": "2026-11-21T10:35:27+00:00",
+   "http_status": 200,
+   "final_url": "https://pr.tsmc.com/english/latest-news",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 187815,
+   "sha256": "9409954b6e6fa081611a5f9369c86ab0801c201999f42d59b3f04399fa3b1e6d"
+  },
+  "ir/ir_GOOGL_events_upcoming.json": {
+   "url": "https://abc.xyz/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "retrieved_at_utc": "2026-11-21T10:35:31+00:00",
+   "http_status": 200,
+   "final_url": "https://abc.xyz/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&pageSize=10&pageNumber=0",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 25,
+   "sha256": "4484ebcb5a5e5095e5e283fe0e986de5de71db7fef11747998505402dad1f8bb"
+  },
+  "ir/ir_MXL_news.xml": {
+   "url": "https://investors.maxlinear.com/rss",
+   "retrieved_at_utc": "2026-11-21T10:35:35+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.maxlinear.com/rss",
+   "content_type": "application/rss+xml; charset=utf-8",
+   "bytes": 998044,
+   "sha256": "f2bfae310f8c42a2dba392deec9a904c86c61ce1cd9995526f41ce41c5cf942e"
+  },
+  "ir/ir_INTC_news.xml": {
+   "url": "https://www.intc.com/news-events/press-releases/rss",
+   "retrieved_at_utc": "2026-11-21T10:35:40+00:00",
+   "http_status": 200,
+   "final_url": "https://www.intc.com/news-events/press-releases/rss",
+   "content_type": "text/xml;charset=UTF-8",
+   "bytes": 8711,
+   "sha256": "1f5db814dcc93388b53b391b7ce5bbed408cdfe1340c1d2345abb074da75fb2d"
+  },
+  "ir/ir_MRVL_news.xml": {
+   "url": "https://investor.marvell.com/news-events/press-releases/rss",
+   "retrieved_at_utc": "2026-11-21T10:35:44+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.marvell.com/news-events/press-releases/rss",
+   "content_type": "text/xml;charset=UTF-8",
+   "bytes": 8385,
+   "sha256": "1668db3b88301143dd53b093f9ad42bf508782ae71df46ae6dd04d4f2b03a44b"
+  },
+  "ir/ir_MU_news.json": {
+   "url": "https://investors.micron.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "retrieved_at_utc": "2026-11-21T10:35:48+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.micron.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 24677,
+   "sha256": "cbae148f176947ef72b09d875a6b7027b6fb2f965134f9685392f413f605d595"
+  },
+  "ir/ir_BE_news.json": {
+   "url": "https://investor.bloomenergy.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "retrieved_at_utc": "2026-11-21T10:35:52+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.bloomenergy.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 24158,
+   "sha256": "45e7dd243789aa707c1056b338d67acf7b5b2389dbcf8a43640c57b2e89dfe4d"
+  },
+  "ir/ir_LITE_news.json": {
+   "url": "https://investor.lumentum.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "retrieved_at_utc": "2026-11-21T10:35:56+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.lumentum.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 27541,
+   "sha256": "2fb551e8a16810f32917890fb239e3cbfd91ffb37d2d71139f30ff3f4cda790c"
+  },
+  "ir/ir_HBM_news.json": {
+   "url": "https://www.hudbayminerals.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "retrieved_at_utc": "2026-11-21T10:36:00+00:00",
+   "http_status": 200,
+   "final_url": "https://www.hudbayminerals.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 38892,
+   "sha256": "b0c97dc83e6bddf8fa3958830855e5b7c568cca28179bcadef1ce602770d3780"
+  },
+  "ir/ir_ENTG_news.json": {
+   "url": "https://investor.entegris.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "retrieved_at_utc": "2026-11-21T10:36:04+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.entegris.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 20729,
+   "sha256": "0162f06f15953be867a5d3f2616daa070b90e47cc487c583915bcfede792437b"
+  },
+  "ir/ir_AXTI_news.json": {
+   "url": "https://investors.axt.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "retrieved_at_utc": "2026-11-21T10:36:08+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.axt.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 20432,
+   "sha256": "3228aaa7d403f03bf6f4eeb151b7f21a82d2b8b3ef52e23969657ee6dbb20cca"
+  },
+  "ir/ir_NVDA_news.json": {
+   "url": "https://investor.nvidia.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "retrieved_at_utc": "2026-11-21T10:36:13+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.nvidia.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 27113,
+   "sha256": "50d8562af772bd1f030f878b07532594f98e04737be1bae51969365de4b5643a"
+  },
+  "ir/ir_CRWV_news.json": {
+   "url": "https://investors.coreweave.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "retrieved_at_utc": "2026-11-21T10:36:17+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.coreweave.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 22367,
+   "sha256": "6ed3701a8328897bc9dd8b31093faa3e2a0cf2201049ea1a209fb5125f294a05"
+  },
+  "ir/ir_GOOGL_news.json": {
+   "url": "https://abc.xyz/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "retrieved_at_utc": "2026-11-21T10:36:20+00:00",
+   "http_status": 200,
+   "final_url": "https://abc.xyz/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 23521,
+   "sha256": "54a5c7e1b06f36cf8108a73948dcc4aff0a0f05c6f6b337b6fa1a6e7997785ec"
+  },
+  "ir/ir_CRWV_p2_news.json": {
+   "url": "https://investors.coreweave.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=1&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "retrieved_at_utc": "2026-11-21T10:36:24+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.coreweave.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=00000000-0000-0000-0000-000000000000&pageSize=20&pageNumber=1&tagList=&includeTags=true&year=-1&excludeSelection=1",
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 21176,
+   "sha256": "595d0b65319474b480ccfb8bc08af3654fbb7b018fc9185cc9538056aeb5dcf2"
+  },
+  "feeds/yahoo_BE.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BE&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:36:28+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BE&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 14063,
+   "sha256": "ce4bc66a54a0ede3b2198b906745a7523b6eec9aa2c29d6aa3b5d33f3b13431f"
+  },
+  "feeds/nasdaq_BE.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=BE",
+   "retrieved_at_utc": "2026-11-21T10:36:33+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=BE",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 12868,
+   "sha256": "788b22c4df68ab35c92e0eccc71eed8b5233edd85e9be7f6479a4e3413dc5b56"
+  },
+  "feeds/yahoo_TEM.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=TEM&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:36:37+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=TEM&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 15766,
+   "sha256": "f3770bf9d22f64f3d5d9858938be55be5f3882b978874e7be2e8389f828a1374"
+  },
+  "feeds/nasdaq_TEM.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=TEM",
+   "retrieved_at_utc": "2026-11-21T10:36:41+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=TEM",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 15258,
+   "sha256": "fecae55d9b339c2c0c72802a3b4327ade04977a735b2af449881652d8cd9946a"
+  },
+  "feeds/yahoo_AXTI.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AXTI&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:36:45+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AXTI&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 13189,
+   "sha256": "ad2e4422753e8d264b60985e7ba75458aad4d67d0987ce2b6cd0abed93380dab"
+  },
+  "feeds/nasdaq_AXTI.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=AXTI",
+   "retrieved_at_utc": "2026-11-21T10:36:49+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=AXTI",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 15056,
+   "sha256": "4441b10562e11d62d6225377a5dcb46e1aaf099568c79906a37a83f5a6b80a71"
+  },
+  "feeds/yahoo_FORM.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=FORM&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:36:52+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=FORM&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 16006,
+   "sha256": "5b92de0abc983d3cd19755207f793f5a9d81e7ab7d896155e697036b2217b025"
+  },
+  "feeds/nasdaq_FORM.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=FORM",
+   "retrieved_at_utc": "2026-11-21T10:36:56+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=FORM",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 12482,
+   "sha256": "a024baea005da6c4d68dacbb5e0be50e093d311f9ce3cb41a7e2d12e878aa955"
+  },
+  "feeds/yahoo_WDC.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=WDC&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:37:00+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=WDC&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 14686,
+   "sha256": "a9998d52501faa68026020988d957f8cfadb7f90566a93d6f8e2acfe633214b6"
+  },
+  "feeds/nasdaq_WDC.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=WDC",
+   "retrieved_at_utc": "2026-11-21T10:37:04+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=WDC",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 16209,
+   "sha256": "d0d4981bd23d87048ee346545c78a99a1f0b804031e4c5f11a0ab81a5e9f066e"
+  },
+  "feeds/yahoo_ENTG.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=ENTG&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:37:08+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=ENTG&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 14672,
+   "sha256": "c37bfe573c4d3ae959df7493c7fba097054d5bd4cdcfd9098857e573260c36dc"
+  },
+  "feeds/nasdaq_ENTG.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=ENTG",
+   "retrieved_at_utc": "2026-11-21T10:37:12+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=ENTG",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 13478,
+   "sha256": "0a24424474e8757f3e7d51d5652d92a6c267ed063e66772f7739ffad63b2ad02"
+  },
+  "feeds/yahoo_MRVL.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MRVL&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:37:16+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MRVL&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 13528,
+   "sha256": "84c76adf5c1c93312c01750291fbbadc4bb0a9bb6b8f95a1558eaeef7213bef1"
+  },
+  "feeds/nasdaq_MRVL.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=MRVL",
+   "retrieved_at_utc": "2026-11-21T10:37:20+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=MRVL",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 14440,
+   "sha256": "637a7c2989a05b974179d4aabd80935f8281c0a2182906aa90c029089af81be2"
+  },
+  "feeds/yahoo_MXL.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MXL&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:37:24+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MXL&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 13339,
+   "sha256": "df8266ead1021fb951a7b41cd2d567886e699c53bc8db178eb6f93e5e0eedfe3"
+  },
+  "feeds/nasdaq_MXL.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=MXL",
+   "retrieved_at_utc": "2026-11-21T10:37:28+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=MXL",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 14967,
+   "sha256": "99fa5b05f8b2a3a663010d15c10dba9503e577779c65cfc8e08aa0047ee1f729"
+  },
+  "feeds/yahoo_MU.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MU&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:37:32+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MU&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 10334,
+   "sha256": "4e976ac5967b067ff88634b9b70bab69be38327cfe7bbda02503790ca212ca99"
+  },
+  "feeds/nasdaq_MU.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=MU",
+   "retrieved_at_utc": "2026-11-21T10:37:36+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=MU",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 13246,
+   "sha256": "be79ef8d17ffe1fca621e902bc9b97f17665ed834ad3ef016aaed874661f0783"
+  },
+  "feeds/yahoo_HBM.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=HBM&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:37:40+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=HBM&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 13285,
+   "sha256": "50e8b293f72f4937fc2f17b289ecddfbf98793360a8a2f19a3583992a369a625"
+  },
+  "feeds/nasdaq_HBM.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=HBM",
+   "retrieved_at_utc": "2026-11-21T10:37:44+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=HBM",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 14437,
+   "sha256": "6da492ed395f06b12f02e59ff042c0d2c7ee1cadf99d1c9916efb2ded7300d0f"
+  },
+  "feeds/yahoo_INTC.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=INTC&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:37:48+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=INTC&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 11712,
+   "sha256": "2a8b98682a0a3f4a38efae02149870fe58971e73df478312130f4e0c5de3b1f6"
+  },
+  "feeds/nasdaq_INTC.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=INTC",
+   "retrieved_at_utc": "2026-11-21T10:37:52+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=INTC",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 14338,
+   "sha256": "2dcd253e4bbbb145a508c2970494dc14b392a83f174c1a57177b4bdbce009303"
+  },
+  "feeds/yahoo_NBIS.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=NBIS&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:37:56+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=NBIS&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 12561,
+   "sha256": "1a692df0d6a4773aa4f1789f957172234580f0c2e46d4cd5afee9a79505e388e"
+  },
+  "feeds/nasdaq_NBIS.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=NBIS",
+   "retrieved_at_utc": "2026-11-21T10:38:00+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=NBIS",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 13403,
+   "sha256": "0e0eb42858d27b520d6616cfa9842eed8d7cef40b54af2cacc368e7eda12bd1c"
+  },
+  "feeds/yahoo_LITE.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=LITE&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:38:03+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=LITE&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 14265,
+   "sha256": "45c958dad48fac0723980dcf5a47ff0d2ac846a39e7465289ffda83bda1771cb"
+  },
+  "feeds/nasdaq_LITE.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=LITE",
+   "retrieved_at_utc": "2026-11-21T10:38:07+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=LITE",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 17137,
+   "sha256": "123e6cd8834c528b4310bc6c12a98fae02e0456f4c322dd17308a2db66485665"
+  },
+  "feeds/yahoo_CBRS.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=CBRS&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:38:11+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=CBRS&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 12896,
+   "sha256": "a8bc65eddaeb6e71641d9d113b0357f02ca22698d68c8834e62c41edca31cfcb"
+  },
+  "feeds/nasdaq_CBRS.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=CBRS",
+   "retrieved_at_utc": "2026-11-21T10:38:15+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=CBRS",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 13413,
+   "sha256": "f612f0a4337aa412e57f867f2f546c47e545ca1f9462fbc1d824a6dbb87d4de7"
+  },
+  "feeds/yahoo_TSM.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=TSM&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:38:19+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=TSM&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 14388,
+   "sha256": "1690a14b75727486b52787639373c5b662061c87fe90080139195b3d08ca22e3"
+  },
+  "feeds/nasdaq_TSM.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=TSM",
+   "retrieved_at_utc": "2026-11-21T10:38:23+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=TSM",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 12722,
+   "sha256": "b77f3b0a318f7feebb5be3a6d9a43234a16ebe27893e5920f76da3cdcf1c5ab9"
+  },
+  "feeds/yahoo_NVDA.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=NVDA&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:38:27+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=NVDA&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 11352,
+   "sha256": "da6716aa588d7f73bcc51422958fb17c0b16927a71c7d5e76a2d4c67e6b85f22"
+  },
+  "feeds/nasdaq_NVDA.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=NVDA",
+   "retrieved_at_utc": "2026-11-21T10:38:31+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=NVDA",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 13230,
+   "sha256": "55b3cb3e3f35f4bf82077b2dbaf12991741f4d92c90d8302983cd001086a5685"
+  },
+  "feeds/yahoo_GOOGL.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GOOGL&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:38:35+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GOOGL&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 11415,
+   "sha256": "034a920d541438a98887c741354ac5ca62977a2de645a8158faf2e6b0749901f"
+  },
+  "feeds/nasdaq_GOOGL.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=GOOGL",
+   "retrieved_at_utc": "2026-11-21T10:38:39+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=GOOGL",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 13160,
+   "sha256": "b5bdd399398d5fc82a38ea7d43adf025d40ead0d8295bcb10a98366db723c358"
+  },
+  "feeds/yahoo_CRWV.xml": {
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=CRWV&region=US&lang=en-US",
+   "retrieved_at_utc": "2026-11-21T10:38:43+00:00",
+   "http_status": 200,
+   "final_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=CRWV&region=US&lang=en-US",
+   "content_type": "application/xml",
+   "bytes": 12247,
+   "sha256": "26f570af85764089c0a0c8816ce09700993549700196c8edeecd56d153d41b4c"
+  },
+  "feeds/nasdaq_CRWV.xml": {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?symbol=CRWV",
+   "retrieved_at_utc": "2026-11-21T10:38:47+00:00",
+   "http_status": 200,
+   "final_url": "https://www.nasdaq.com/feed/rssoutbound?symbol=CRWV",
+   "content_type": "application/rss+xml; charset=UTF-8",
+   "bytes": 14102,
+   "sha256": "8e7b9fa12e27f934d54a03b00fa6bb3ec0127cc11a5e83f8afd3389ffcb7c046"
+  },
+  "articles/BE_finance-yahoo-com-m-e6810641-54d9-3e3f-9d08-c1caa9133bba-bloom-energy-2C-an-ai-winner-2C-html.html": {
+   "url": "https://finance.yahoo.com/m/e6810641-54d9-3e3f-9d08-c1caa9133bba/bloom-energy%2C-an-ai-winner%2C.html",
+   "retrieved_at_utc": "2026-11-21T10:38:51+00:00",
+   "http_status": 200,
+   "final_url": "https://finance.yahoo.com/m/e6810641-54d9-3e3f-9d08-c1caa9133bba/bloom-energy%2C-an-ai-winner%2C.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1067973,
+   "sha256": "970c517370b7cf1fd5b2a825da3c2a1b84da7e272cbfb9239e0c40ed89616fc3"
+  },
+  "articles/BE_www-fool-com-investing-2026-11-19-is-a-bloom-energy-stock-crash-coming-1-warning-sign-investors-shouldnt-ignore.html": {
+   "url": "https://www.fool.com/investing/2026/11/19/is-a-bloom-energy-stock-crash-coming-1-warning-sign-investors-shouldnt-ignore/",
+   "retrieved_at_utc": "2026-11-21T10:38:56+00:00",
+   "http_status": 200,
+   "final_url": "https://www.fool.com/investing/2026/11/19/is-a-bloom-energy-stock-crash-coming-1-warning-sign-investors-shouldnt-ignore/",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 361557,
+   "sha256": "c856d9dca8afc5eb74e313f5c2c13d030caa4f25dd2c8ab465b1b5324687878c"
+  },
+  "articles/BE_247wallst-com-investing-2026-11-20-bloom-energy-tumbles-10-despite-bmo-upgrade-with-230-target-fuelcell-energy-slides-7.html": {
+   "url": "https://247wallst.com/investing/2026/11/20/bloom-energy-tumbles-10-despite-bmo-upgrade-with-230-target-fuelcell-energy-slides-7-plug-power-drops-3/",
+   "retrieved_at_utc": "2026-11-21T10:39:00+00:00",
+   "http_status": 200,
+   "final_url": "https://247wallst.com/investing/2026/11/20/bloom-energy-tumbles-10-despite-bmo-upgrade-with-230-target-fuelcell-energy-slides-7-plug-power-drops-3/",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 342906,
+   "sha256": "16e24f8935b7e9b878bb83e108238b2d18658c95b2480403bf4161a3b495014b"
+  },
+  "articles/CBRS_www-nasdaq-com-articles-stock-market-today-nov-13-cerebras-surges-over-11-record-q3-revenue-and-raised-2026.html": {
+   "url": "https://www.nasdaq.com/articles/stock-market-today-nov-13-cerebras-surges-over-11-record-q3-revenue-and-raised-2026",
+   "retrieved_at_utc": "2026-11-21T10:39:04+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/stock-market-today-nov-13-cerebras-surges-over-11-record-q3-revenue-and-raised-2026",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  "articles/CBRS_www-barchart-com-story-news-8884311-what-it-will-take-for-cerebras-stock-to-stage-a-real-revival-after-q3-earnings-rally.html": {
+   "url": "https://www.barchart.com/story/news/8884311/what-it-will-take-for-cerebras-stock-to-stage-a-real-revival-after-q3-earnings-rally",
+   "retrieved_at_utc": "2026-11-21T10:39:08+00:00",
+   "http_status": 202,
+   "final_url": "https://www.barchart.com/story/news/8884311/what-it-will-take-for-cerebras-stock-to-stage-a-real-revival-after-q3-earnings-rally",
+   "content_type": "text/html; charset=UTF-8",
+   "error": "HTTP 202"
+  },
+  "articles/CBRS_finance-yahoo-com-markets-stocks-articles-cerebras-drops-20-month-stock-173100892-html.html": {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-drops-20-month-stock-173100892.html",
+   "retrieved_at_utc": "2026-11-21T10:39:12+00:00",
+   "http_status": 200,
+   "final_url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-drops-20-month-stock-173100892.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1089150,
+   "sha256": "d7e4217388cdf9bafb6ab6cbced0e29d8cd9e69f70005ba682fac45183bc5de9"
+  },
+  "articles/CBRS_www-fool-com-investing-2026-11-19-cerebras-targeting-3x-revenue-jump-2027-is-the-stock-a-buy.html": {
+   "url": "https://www.fool.com/investing/2026/11/19/cerebras-targeting-3x-revenue-jump-2027-is-the-stock-a-buy/",
+   "retrieved_at_utc": "2026-11-21T10:39:17+00:00",
+   "http_status": 200,
+   "final_url": "https://www.fool.com/investing/2026/11/19/cerebras-targeting-3x-revenue-jump-2027-is-the-stock-a-buy/",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 371321,
+   "sha256": "159957fe1e6a41d5eee5fd5e9110ceab120d43a7bec0106555883f3bdc2babef"
+  },
+  "articles/CRWV_www-nasdaq-com-articles-stock-market-today-nov-19-coreweave-falls-profit-taking-follows-anthropic-ipo-pricing.html": {
+   "url": "https://www.nasdaq.com/articles/stock-market-today-nov-19-coreweave-falls-profit-taking-follows-anthropic-ipo-pricing",
+   "retrieved_at_utc": "2026-11-21T10:39:21+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/stock-market-today-nov-19-coreweave-falls-profit-taking-follows-anthropic-ipo-pricing",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  "articles/CRWV_finance-yahoo-com-markets-stocks-articles-coreweave-stocks-fall-6-10-175147592-html.html": {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stocks-fall-6-10-175147592.html",
+   "retrieved_at_utc": "2026-11-21T10:39:25+00:00",
+   "http_status": 200,
+   "final_url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stocks-fall-6-10-175147592.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1064127,
+   "sha256": "0bb9caa9f07138289c9fb8363272d2199526e35e6ca2efc5e3940f80a8eec53d"
+  },
+  "articles/ENTG_finance-yahoo-com-markets-stocks-articles-wall-street-analysts-believe-entegris-135504710-html.html": {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-believe-entegris-135504710.html",
+   "retrieved_at_utc": "2026-11-21T10:39:30+00:00",
+   "http_status": 200,
+   "final_url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-believe-entegris-135504710.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1071770,
+   "sha256": "4bd6f80076103b12bce60b97526b10e6d1dbbcd5a66cbd2129007b64385b95d0"
+  },
+  "articles/ENTG_finance-yahoo-com-markets-stocks-articles-learn-why-bull-case-entegris-231724492-html.html": {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-entegris-231724492.html",
+   "retrieved_at_utc": "2026-11-21T10:39:34+00:00",
+   "http_status": 200,
+   "final_url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-entegris-231724492.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1079344,
+   "sha256": "61e267f05c9abe6e32bde60ca564dda26948582ec384ac4a56233e4736c3a038"
+  },
+  "articles/FORM_www-nasdaq-com-articles-nvts-gears-report-q3-earnings-buy-sell-or-hold-stock.html": {
+   "url": "https://www.nasdaq.com/articles/nvts-gears-report-q3-earnings-buy-sell-or-hold-stock",
+   "retrieved_at_utc": "2026-11-21T10:39:39+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/nvts-gears-report-q3-earnings-buy-sell-or-hold-stock",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  "articles/FORM_finance-yahoo-com-markets-stocks-articles-formfactor-form-dropped-behind-move-051120513-html.html": {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/formfactor-form-dropped-behind-move-051120513.html",
+   "retrieved_at_utc": "2026-11-21T10:39:43+00:00",
+   "http_status": 200,
+   "final_url": "https://finance.yahoo.com/markets/stocks/articles/formfactor-form-dropped-behind-move-051120513.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1086387,
+   "sha256": "7f4db878d46ec4f489b771aa5bbe3bbff0b0be4a61289022f5cdcf9c56d4e5b2"
+  },
+  "articles/GOOGL_www-nasdaq-com-articles-stock-market-today-nov-19-alphabet-shares-fall-anthropic-nasdaq-debut-puts-fresh-value.html": {
+   "url": "https://www.nasdaq.com/articles/stock-market-today-nov-19-alphabet-shares-fall-anthropic-nasdaq-debut-puts-fresh-value",
+   "retrieved_at_utc": "2026-11-21T10:39:48+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/stock-market-today-nov-19-alphabet-shares-fall-anthropic-nasdaq-debut-puts-fresh-value",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  "articles/GOOGL_finance-yahoo-com-markets-stocks-articles-alphabet-stocks-fall-3-46-214144947-html.html": {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-fall-3-46-214144947.html",
+   "retrieved_at_utc": "2026-11-21T10:39:51+00:00",
+   "http_status": 200,
+   "final_url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-fall-3-46-214144947.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1106539,
+   "sha256": "29dbc2de0536827477c61e857c16d670624cc82462ca81710d6ad883ff17a1b8"
+  },
+  "articles/LITE_247wallst-com-investing-2026-11-19-applied-optoelectronics-rallies-5-despite-550-million-share-sale-plan-coherent-jumps.html": {
+   "url": "https://247wallst.com/investing/2026/11/19/applied-optoelectronics-rallies-5-despite-550-million-share-sale-plan-coherent-jumps-8-lumentum-climbs-4/",
+   "retrieved_at_utc": "2026-11-21T10:39:56+00:00",
+   "http_status": 200,
+   "final_url": "https://247wallst.com/investing/2026/11/19/applied-optoelectronics-rallies-5-despite-550-million-share-sale-plan-coherent-jumps-8-lumentum-climbs-4/",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 342575,
+   "sha256": "047dde2be9f5b687f77096e67ad0915723626050167e42dd2fb0056591f3a5ec"
+  },
+  "articles/LITE_finance-yahoo-com-markets-stocks-articles-lumentum-sales-surged-137-why-202833709-html.html": {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-sales-surged-137-why-202833709.html",
+   "retrieved_at_utc": "2026-11-21T10:40:00+00:00",
+   "http_status": 200,
+   "final_url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-sales-surged-137-why-202833709.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1089421,
+   "sha256": "95bf9bd7b502e817231c8ff3fc46b9ce898e7f16f494ad0aa204452000a500ed"
+  },
+  "articles/LITE_247wallst-com-investing-2026-11-20-applied-optoelectronics-sinks-10-as-optics-stocks-reverse-thursdays-rally-coherent-tu.html": {
+   "url": "https://247wallst.com/investing/2026/11/20/applied-optoelectronics-sinks-10-as-optics-stocks-reverse-thursdays-rally-coherent-tumbles-8-lumentum-slides-7/",
+   "retrieved_at_utc": "2026-11-21T10:40:06+00:00",
+   "http_status": 200,
+   "final_url": "https://247wallst.com/investing/2026/11/20/applied-optoelectronics-sinks-10-as-optics-stocks-reverse-thursdays-rally-coherent-tumbles-8-lumentum-slides-7/",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 341473,
+   "sha256": "3ccf52f1989c20b3421658c229934fd15953c4be23be0cea3abd857f79506bfe"
+  },
+  "articles/LITE_finance-yahoo-com-markets-stocks-articles-lumentum-holdings-lite-stock-dropped-211217297-html.html": {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-holdings-lite-stock-dropped-211217297.html",
+   "retrieved_at_utc": "2026-11-21T10:40:10+00:00",
+   "http_status": 200,
+   "final_url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-holdings-lite-stock-dropped-211217297.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1085327,
+   "sha256": "fe2e4b4941c918596fe066a1c90a50abae87843e133b5bfcb9071c376b0e1b4c"
+  },
+  "articles/MU_www-nasdaq-com-articles-prediction-micron-stock-going-soar-after-its-december-earnings-report.html": {
+   "url": "https://www.nasdaq.com/articles/prediction-micron-stock-going-soar-after-its-december-earnings-report",
+   "retrieved_at_utc": "2026-11-21T10:40:16+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/prediction-micron-stock-going-soar-after-its-december-earnings-report",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  "articles/MU_www-nasdaq-com-articles-nvidia-and-micron-cant-make-ai-chips-without-growth-stock-heres-why-it-could-soar-0.html": {
+   "url": "https://www.nasdaq.com/articles/nvidia-and-micron-cant-make-ai-chips-without-growth-stock-heres-why-it-could-soar-0",
+   "retrieved_at_utc": "2026-11-21T10:40:20+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/nvidia-and-micron-cant-make-ai-chips-without-growth-stock-heres-why-it-could-soar-0",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  "articles/MU_www-nasdaq-com-articles-why-micron-stock-crashed-today.html": {
+   "url": "https://www.nasdaq.com/articles/why-micron-stock-crashed-today",
+   "retrieved_at_utc": "2026-11-21T10:40:23+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/why-micron-stock-crashed-today",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  "articles/MU_finance-yahoo-com-m-3cab338f-3845-34b9-9d7a-2c45977740d5-micron-keeps-falling-as-html.html": {
+   "url": "https://finance.yahoo.com/m/3cab338f-3845-34b9-9d7a-2c45977740d5/micron-keeps-falling-as.html",
+   "retrieved_at_utc": "2026-11-21T10:40:27+00:00",
+   "http_status": 200,
+   "final_url": "https://finance.yahoo.com/m/3cab338f-3845-34b9-9d7a-2c45977740d5/micron-keeps-falling-as.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1074379,
+   "sha256": "ddeb7ec46d847f7768c4c76524a8728d9b60814c32b0dd3681edcc5df2fc6087"
+  },
+  "articles/MU_finance-yahoo-com-technology-ai-articles-micron-shares-crash-despite-strong-213845047-html.html": {
+   "url": "https://finance.yahoo.com/technology/ai/articles/micron-shares-crash-despite-strong-213845047.html",
+   "retrieved_at_utc": "2026-11-21T10:40:33+00:00",
+   "http_status": 200,
+   "final_url": "https://finance.yahoo.com/technology/ai/articles/micron-shares-crash-despite-strong-213845047.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1075045,
+   "sha256": "dd1de467004b8a64310413d978f25e0c71b4560c6da92dbbda71865904b890fa"
+  },
+  "articles/NBIS_247wallst-com-investing-2026-11-20-nebius-drops-7-as-michael-burry-takes-a-victory-lap-on-neocloud-rout-iren-falls-5-ora.html": {
+   "url": "https://247wallst.com/investing/2026/11/20/nebius-drops-7-as-michael-burry-takes-a-victory-lap-on-neocloud-rout-iren-falls-5-oracle-slides-4/",
+   "retrieved_at_utc": "2026-11-21T10:40:38+00:00",
+   "http_status": 200,
+   "final_url": "https://247wallst.com/investing/2026/11/20/nebius-drops-7-as-michael-burry-takes-a-victory-lap-on-neocloud-rout-iren-falls-5-oracle-slides-4/",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 344581,
+   "sha256": "009352f0b05249315389ce122d8573978eaf805e4635ea2ee1a1185b2a2fd377"
+  },
+  "articles/NBIS_247wallst-com-investing-2026-11-20-michael-burry-says-he-tried-to-warn-you-about-nebius-the-stock-just-crashed-16-and-is.html": {
+   "url": "https://247wallst.com/investing/2026/11/20/michael-burry-says-he-tried-to-warn-you-about-nebius-the-stock-just-crashed-16-and-is-72-below-its-record/",
+   "retrieved_at_utc": "2026-11-21T10:40:42+00:00",
+   "http_status": 200,
+   "final_url": "https://247wallst.com/investing/2026/11/20/michael-burry-says-he-tried-to-warn-you-about-nebius-the-stock-just-crashed-16-and-is-72-below-its-record/",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 331605,
+   "sha256": "8b5c2a782073774c2ee878a7d071944201540a8fdbcc027f964d607132ccddc5"
+  },
+  "articles/NVDA_www-nasdaq-com-articles-heres-why-nvidia-stock-crashed-friday.html": {
+   "url": "https://www.nasdaq.com/articles/heres-why-nvidia-stock-crashed-friday",
+   "retrieved_at_utc": "2026-11-21T10:40:46+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/heres-why-nvidia-stock-crashed-friday",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  "articles/TSM_www-trefis-com-stock-tsm-articles-627206-holding-tsmc-near-352-past-drops-went-deeper-2026-11-20.html": {
+   "url": "https://www.trefis.com/stock/tsm/articles/627206/holding-tsmc-near-352-past-drops-went-deeper/2026-11-20",
+   "retrieved_at_utc": "2026-11-21T10:40:50+00:00",
+   "http_status": 200,
+   "final_url": "https://www.trefis.com/stock/tsm/articles/627206/holding-tsmc-near-352-past-drops-went-deeper/2026-11-20",
+   "content_type": "text/html;charset=UTF-8",
+   "bytes": 200456,
+   "sha256": "de3231dfa789af404f725ad202ec90e15289efb691ca22d28cfa1652ef02c39a"
+  },
+  "articles/TSM_247wallst-com-investing-2026-11-20-amd-stock-drops-another-7-0-before-the-bell-and-taiwan-semiconductor-slides-4-2-as-na.html": {
+   "url": "https://247wallst.com/investing/2026/11/20/amd-stock-drops-another-7-0-before-the-bell-and-taiwan-semiconductor-slides-4-2-as-nasdaq-futures-fall-1-6-after-asias-chip-selloff/",
+   "retrieved_at_utc": "2026-11-21T10:40:54+00:00",
+   "http_status": 200,
+   "final_url": "https://247wallst.com/investing/2026/11/20/amd-stock-drops-another-7-0-before-the-bell-and-taiwan-semiconductor-slides-4-2-as-nasdaq-futures-fall-1-6-after-asias-chip-selloff/",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 335034,
+   "sha256": "bed43413e5099aa386d76cf8d65ca11bb833bbb182879ba2644e7d5818c50482"
+  },
+  "articles/TSM_finance-yahoo-com-markets-stocks-articles-tsmc-stocks-fall-4-76-173926383-html.html": {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-4-76-173926383.html",
+   "retrieved_at_utc": "2026-11-21T10:40:58+00:00",
+   "http_status": 200,
+   "final_url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-4-76-173926383.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1064968,
+   "sha256": "40a1987ce87153311746dcc0e18602ab4aa0f1c96bcd1c27d00a10be492d2b32"
+  },
+  "articles/TSM_www-tikr-com-blog-tsmc-sinks-20-in-a-week-on-nvidia-jitters-and-new-us-chip-curbs-on-china-time-to-buy-ref-yahoofinance.html": {
+   "url": "https://www.tikr.com/blog/tsmc-sinks-20-in-a-week-on-nvidia-jitters-and-new-us-chip-curbs-on-china-time-to-buy?ref=yahoofinance&tlnk=yf-261121-mwhr248c&.tsrc=rss",
+   "retrieved_at_utc": "2026-11-21T10:41:03+00:00",
+   "http_status": 200,
+   "final_url": "https://www.tikr.com/blog/tsmc-sinks-20-in-a-week-on-nvidia-jitters-and-new-us-chip-curbs-on-china-time-to-buy?ref=yahoofinance&tlnk=yf-261121-mwhr248c&.tsrc=rss",
+   "content_type": "text/html;charset=utf-8",
+   "bytes": 162983,
+   "sha256": "a7fad19871d23ad7a6bb280bd49382a1152efe91b42ace9c9d93b2f9acf83a2b"
+  },
+  "articles/WDC_247wallst-com-investing-2026-11-19-seagate-and-western-digital-climb-4-despite-tech-profit-taking-after-anthropics-ipo-d.html": {
+   "url": "https://247wallst.com/investing/2026/11/19/seagate-and-western-digital-climb-4-despite-tech-profit-taking-after-anthropics-ipo-debut-sandisk-edges-higher/",
+   "retrieved_at_utc": "2026-11-21T10:41:07+00:00",
+   "http_status": 200,
+   "final_url": "https://247wallst.com/investing/2026/11/19/seagate-and-western-digital-climb-4-despite-tech-profit-taking-after-anthropics-ipo-debut-sandisk-edges-higher/",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 346992,
+   "sha256": "378ba3049a12e93733ee7232b239542389d78be6b3551cc929521bc846849b26"
+  },
+  "articles/WDC_finance-yahoo-com-markets-stocks-articles-western-digital-stocks-jump-8-183711787-html.html": {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stocks-jump-8-183711787.html",
+   "retrieved_at_utc": "2026-11-21T10:41:11+00:00",
+   "http_status": 200,
+   "final_url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stocks-jump-8-183711787.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1067741,
+   "sha256": "eb6398c45b02a40c9961b9587c40e3f57606ea2ccf6c87143b49e37ee6efdc54"
+  },
+  "articles/WDC_247wallst-com-investing-2026-11-20-micron-stock-plunges-13-as-barrons-calls-memory-stocks-agonizingly-cheap-western-digi.html": {
+   "url": "https://247wallst.com/investing/2026/11/20/micron-stock-plunges-13-as-barrons-calls-memory-stocks-agonizingly-cheap-western-digital-sandisk-and-seagate-sink-in-ai-chip-selloff/",
+   "retrieved_at_utc": "2026-11-21T10:41:16+00:00",
+   "http_status": 200,
+   "final_url": "https://247wallst.com/investing/2026/11/20/micron-stock-plunges-13-as-barrons-calls-memory-stocks-agonizingly-cheap-western-digital-sandisk-and-seagate-sink-in-ai-chip-selloff/",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 329303,
+   "sha256": "e4cf1e832d8a14b086e2d03d467ab4147af558dd4c5c8ded3171fc94131b136f"
+  },
+  "articles/WDC_247wallst-com-investing-2026-11-20-western-digital-stock-falls-12-in-the-memory-chip-selloff-it-spun-off-its-flash-busin.html": {
+   "url": "https://247wallst.com/investing/2026/11/20/western-digital-stock-falls-12-in-the-memory-chip-selloff-it-spun-off-its-flash-business-last-year-and-now-sits-65-below-its-record/",
+   "retrieved_at_utc": "2026-11-21T10:41:20+00:00",
+   "http_status": 200,
+   "final_url": "https://247wallst.com/investing/2026/11/20/western-digital-stock-falls-12-in-the-memory-chip-selloff-it-spun-off-its-flash-business-last-year-and-now-sits-65-below-its-record/",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 337132,
+   "sha256": "42dd453da8e6ef1897e8957231260d0b5c3bc0878b96bb53a792bdae2190b9a3"
+  },
+  "ir/release_BE_investor-bloomenergy-com-press-releases-press-release-details-2026-Bloom-Energy-to-Announce-Third-Quarter-2026-Financial.html": {
+   "url": "https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-to-Announce-Third-Quarter-2026-Financial-Results-on-October-22-2026/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:41:24+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-to-Announce-Third-Quarter-2026-Financial-Results-on-October-22-2026/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 44676,
+   "sha256": "13cc2df60eff5d2a4efefaaaf04ba7739a257831bd3fece0653422e3c97dcf73"
+  },
+  "ir/release_AXTI_investors-axt-com-Investors-news-news-details-2026-AXT-Inc-Schedules-Third-Quarter-2026-Earnings-Release-for-October-29.html": {
+   "url": "https://investors.axt.com/Investors/news/news-details/2026/AXT-Inc--Schedules-Third-Quarter-2026-Earnings-Release-for-October-29-2026/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:41:28+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.axt.com/Investors/news/news-details/2026/AXT-Inc--Schedules-Third-Quarter-2026-Earnings-Release-for-October-29-2026/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 58194,
+   "sha256": "53eebbce95326216546a459372bc3a613add00176c38532880d332d1f89cb5ec"
+  },
+  "ir/release_ENTG_investor-entegris-com-news-news-details-2026-Entegris-to-Report-Results-for-Third-Quarter-of-2026-on-Thursday-October-29.html": {
+   "url": "https://investor.entegris.com/news/news-details/2026/Entegris-to-Report-Results-for-Third-Quarter-of-2026-on-Thursday-October-29-2026/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:41:32+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.entegris.com/news/news-details/2026/Entegris-to-Report-Results-for-Third-Quarter-of-2026-on-Thursday-October-29-2026/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 58386,
+   "sha256": "43a2307870836e156622c8b5d37eb370becd564116b0875391432fb61000e44c"
+  },
+  "ir/release_MRVL_investor-marvell-com-news-events-press-releases-detail-1041-marvell-technology-inc-announces-conference-call-to-review-t.html": {
+   "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
+   "retrieved_at_utc": "2026-11-21T10:41:36+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 87974,
+   "sha256": "dd5415467054cfcb1963901e36fc56cb15492be9bb0b5c7730d243ebaa68f20c"
+  },
+  "ir/release_MXL_investors-maxlinear-com-news-detail-626-maxlinear-inc-announces-conference-call-to-review-third-quarter-2026-financial-r.html": {
+   "url": "https://investors.maxlinear.com/news/detail/626/maxlinear-inc-announces-conference-call-to-review-third-quarter-2026-financial-results-thursday-oct-22-2026-at-1-30-p-m-pacific-time-4-30-p-m-eastern-time",
+   "retrieved_at_utc": "2026-11-21T10:41:40+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.maxlinear.com/press-releases/detail/626/maxlinear-inc-announces-conference-call-to-review-third",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 52014,
+   "sha256": "032b19260d0b3514feeb87689a15499fed289bd2ee9e7106d8c5fa20c17d1de6"
+  },
+  "ir/release_MU_investors-micron-com-news-press-release-2026-Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-202.html": {
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:41:45+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 502854,
+   "sha256": "1b0b7a1ece60dc3de3c537c0cf22d95402b39b47729a5b97e0aa1491ce740177"
+  },
+  "ir/release_MU_investors-micron-com-news-press-release-2026-Micron-Technology-to-Report-Fiscal-Fourth-Quarter-Results-on-September-30-2.html": {
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-Fourth-Quarter-Results-on-September-30-2026/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:41:49+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-Fourth-Quarter-Results-on-September-30-2026/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 496957,
+   "sha256": "5c7584717cf3ab281e94e9179dbb1055bc7b4ca3e6c9d311b84211142cafa64a"
+  },
+  "ir/release_HBM_www-hudbayminerals-com-investors-press-releases-press-release-details-2026-Hudbay-to-Host-Conference-Call-for-Third-Quar.html": {
+   "url": "https://www.hudbayminerals.com/investors/press-releases/press-release-details/2026/Hudbay-to-Host-Conference-Call-for-Third-Quarter-2026-Results/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:41:53+00:00",
+   "http_status": 200,
+   "final_url": "https://www.hudbayminerals.com/investors/press-releases/press-release-details/2026/Hudbay-to-Host-Conference-Call-for-Third-Quarter-2026-Results/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 63248,
+   "sha256": "abebd1c63cdd863ccdbb38f15728323b366a8ddcdda82f5950f6587a04674694"
+  },
+  "ir/release_INTC_www-intc-com-news-events-press-releases-detail-1782-intel-to-report-third-quarter-2026-financial-results.html": {
+   "url": "https://www.intc.com/news-events/press-releases/detail/1782/intel-to-report-third-quarter-2026-financial-results",
+   "retrieved_at_utc": "2026-11-21T10:41:58+00:00",
+   "http_status": 200,
+   "final_url": "https://www.intc.com/news-events/press-releases/detail/1782/intel-to-report-third-quarter-2026-financial-results",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 29655,
+   "sha256": "75662fc7b689f4e63c052787c2bc715d760f0e811579e87f5cfb558a07d392d7"
+  },
+  "ir/release_NBIS_nebius-com-newsroom-nebius-group-announces-date-of-third-quarter-2026-results-and-conference-call.html": {
+   "url": "https://nebius.com/newsroom/nebius-group-announces-date-of-third-quarter-2026-results-and-conference-call",
+   "retrieved_at_utc": "2026-11-21T10:42:02+00:00",
+   "http_status": 200,
+   "final_url": "https://nebius.com/newsroom/nebius-group-announces-date-of-third-quarter-2026-results-and-conference-call",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 208763,
+   "sha256": "28873b3bc11b6869001542efec68661c11c0e88b5b62f4ccf782583effd69e0e"
+  },
+  "ir/release_LITE_investor-lumentum-com-financial-news-releases-news-details-2026-Lumentum-Announces-Reporting-Date-for-Fiscal-First-Quart.html": {
+   "url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-Reporting-Date-for-Fiscal-First-Quarter-2027-Financial-Results/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:42:07+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-Reporting-Date-for-Fiscal-First-Quarter-2027-Financial-Results/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 115986,
+   "sha256": "28cb124ff5de8eb96bdf966a2bae410f8577305078838f703f2bf4b9ebea0b54"
+  },
+  "ir/release_NVDA_investor-nvidia-com-news-press-release-details-2026-NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results-defa.html": {
+   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:42:11+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 107465,
+   "sha256": "ca0d925e14eb49746807a0ed7f067fad786e47763ace71893b3e24d070c98090"
+  },
+  "ir/release_GOOGL_abc-xyz-investor-news-news-details-2026-Alphabet-Announces-Date-of-Third-Quarter-2026-Financial-Results-Conference-Call.html": {
+   "url": "https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Date-of-Third-Quarter-2026-Financial-Results-Conference-Call-2026-8tpGZsLS6v/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:42:15+00:00",
+   "http_status": 200,
+   "final_url": "https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Date-of-Third-Quarter-2026-Financial-Results-Conference-Call-2026-8tpGZsLS6v/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 67247,
+   "sha256": "949a142ef521798dd531b7e15df7d1892875b39a398550434009f5fb7d5824e0"
+  },
+  "ir/release_CRWV_investors-coreweave-com-news-news-details-2026-CoreWeave-Announces-Date-of-Third-Quarter-2026-Financial-Results-and-Conf.html": {
+   "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Announces-Date-of-Third-Quarter-2026-Financial-Results-and-Conference-Call/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:42:19+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Announces-Date-of-Third-Quarter-2026-Financial-Results-and-Conference-Call/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 94631,
+   "sha256": "1545ed403b521cca4112b8891980d363012351c4fafaaa992e5e0c0442f07201"
+  },
+  "ir/release_AXTI_investors-axt-com-Investors-news-news-details-2026-AXT-Inc-Announces-Financial-Conference-Participation-for-the-Third-Qu.html": {
+   "url": "https://investors.axt.com/Investors/news/news-details/2026/AXT-Inc--Announces-Financial-Conference-Participation-for-the-Third-Quarter-2026/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:42:23+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.axt.com/Investors/news/news-details/2026/AXT-Inc--Announces-Financial-Conference-Participation-for-the-Third-Quarter-2026/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 57096,
+   "sha256": "be2df48ef8de0a4b6591b8066aa871df98d36651a3b6189f74c3093cae10d2c4"
+  },
+  "ir/release_CRWV_investors-coreweave-com-news-news-details-2026-CoreWeave-to-Participate-in-the-Goldman-Sachs-Communacopia-Technology-Con.html": {
+   "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-to-Participate-in-the-Goldman-Sachs-Communacopia--Technology-Conference/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:42:27+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-to-Participate-in-the-Goldman-Sachs-Communacopia--Technology-Conference/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 96371,
+   "sha256": "902b847badece7526d14475972bb126139fdb0ba24f8fc1bcf58fd84d6d87f98"
+  },
+  "ir/release_ENTG_investor-entegris-com-news-news-details-2026-Entegris-Details-Growth-Strategy-and-Long-Term-Financial-Model-at-2026-Capi.html": {
+   "url": "https://investor.entegris.com/news/news-details/2026/Entegris-Details-Growth-Strategy-and-Long-Term-Financial-Model-at-2026-Capital-Markets-Day/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:42:31+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.entegris.com/news/news-details/2026/Entegris-Details-Growth-Strategy-and-Long-Term-Financial-Model-at-2026-Capital-Markets-Day/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 68915,
+   "sha256": "7f49a78b55aa5e42c46f6bcc6be375bf7b8be4ec55d8d6915a317262d4b57143"
+  },
+  "ir/release_GOOGL_abc-xyz-investor-news-news-details-2026-Alphabet-to-Present-at-the-Goldman-Sachs-2026-Communacopia-Technology-Conference.html": {
+   "url": "https://abc.xyz/investor/news/news-details/2026/Alphabet-to-Present-at-the-Goldman-Sachs-2026-Communacopia--Technology-Conference-2026-9xibpppaLF/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:42:36+00:00",
+   "http_status": 200,
+   "final_url": "https://abc.xyz/investor/news/news-details/2026/Alphabet-to-Present-at-the-Goldman-Sachs-2026-Communacopia--Technology-Conference-2026-9xibpppaLF/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 67718,
+   "sha256": "f72c191791a64ddbb119a86d93644c8787f84bae8167abe0de4074ad37eb1ca5"
+  },
+  "ir/release_INTC_www-intc-com-news-events-press-releases-detail-1780-intel-corporation-to-participate-in-upcoming-investor.html": {
+   "url": "https://www.intc.com/news-events/press-releases/detail/1780/intel-corporation-to-participate-in-upcoming-investor",
+   "retrieved_at_utc": "2026-11-21T10:42:39+00:00",
+   "http_status": 200,
+   "final_url": "https://www.intc.com/news-events/press-releases/detail/1780/intel-corporation-to-participate-in-upcoming-investor",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 29903,
+   "sha256": "038743c5eecafde5280dd72777e78cf21ef8bb873a90a78cd95ebaaa78fa5493"
+  },
+  "ir/release_LITE_investor-lumentum-com-financial-news-releases-news-details-2026-Lumentum-Announces-Upcoming-Investor-Events-d0a26e82d-de.html": {
+   "url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-Upcoming-Investor-Events-d0a26e82d/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:42:43+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-Upcoming-Investor-Events-d0a26e82d/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 123026,
+   "sha256": "f0bfbd6d0b420b013465f5e9a0f598c4d0cb5049719af83a28d3e444860b6ad8"
+  },
+  "ir/release_MU_investors-micron-com-news-press-release-2026-Micron-Announces-Participation-in-Investor-Events-default-aspx.html": {
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-Announces-Participation-in-Investor-Events/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:42:47+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.micron.com/news/press-release/2026/Micron-Announces-Participation-in-Investor-Events/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 497225,
+   "sha256": "45f2d812b64f2cb37f4cb3b4e167a52da9530bd9b6cb13fe078280bc3c3c66be"
+  },
+  "ir/release_MXL_investors-maxlinear-com-news-detail-631-maxlinear-inc-announces-upcoming-financial-conference-participation.html": {
+   "url": "https://investors.maxlinear.com/news/detail/631/maxlinear-inc-announces-upcoming-financial-conference-participation",
+   "retrieved_at_utc": "2026-11-21T10:42:52+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.maxlinear.com/press-releases/detail/631/maxlinear-inc-announces-upcoming-financial-conference",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 50313,
+   "sha256": "2a107ecd14dc7a7929f65f8037b02c12838cd40c941e9870db2df126c92175d9"
+  },
+  "ir/release_NBIS_nebius-com-newsroom-nebius-to-participate-in-upcoming-investor-conferences.html": {
+   "url": "https://nebius.com/newsroom/nebius-to-participate-in-upcoming-investor-conferences",
+   "retrieved_at_utc": "2026-11-21T10:42:56+00:00",
+   "http_status": 200,
+   "final_url": "https://nebius.com/newsroom/nebius-to-participate-in-upcoming-investor-conferences",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 214676,
+   "sha256": "e587c6ed91926b1c7ec51a38db2fc16c480c4ccef440ff30d84ff71c3de511ea"
+  },
+  "ir/release_NVDA_investor-nvidia-com-news-press-release-details-2026-NVIDIA-Announces-Upcoming-Event-for-Financial-Community-5d06fa639-de.html": {
+   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Upcoming-Event-for-Financial-Community-5d06fa639/default.aspx",
+   "retrieved_at_utc": "2026-11-21T10:43:01+00:00",
+   "http_status": 200,
+   "final_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Upcoming-Event-for-Financial-Community-5d06fa639/default.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 105954,
+   "sha256": "7e787968c544da2bc97550d201429abfc5250242f734f2e2f0d9fccfed87c3ee"
+  },
+  "ir/release_MXL_investors-maxlinear-com-news-detail-624-maxlinear-inc-announces-upcoming-financial-conference-participation.html": {
+   "url": "https://investors.maxlinear.com/news/detail/624/maxlinear-inc-announces-upcoming-financial-conference-participation",
+   "retrieved_at_utc": "2026-11-21T11:24:48+00:00",
+   "http_status": 200,
+   "final_url": "https://investors.maxlinear.com/press-releases/detail/624/maxlinear-inc-announces-upcoming-financial-conference",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 49779,
+   "sha256": "3ae9b080d4b747b6123f2e34812a8b79f95742ed0642e99d7e4e900eb139fe0d"
+  }
+ },
+ "failed_fetches": [
+  {
+   "rel": "ir/ir_WDC_events.xml",
+   "url": "https://investor.wdc.com/rss/events.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:19+00:00",
+   "http_status": 403,
+   "final_url": "https://investor.wdc.com/rss/events.xml",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  {
+   "rel": "ir/ir_WDC_news.xml",
+   "url": "https://investor.wdc.com/rss/news-releases.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:24+00:00",
+   "http_status": 403,
+   "final_url": "https://investor.wdc.com/rss/news-releases.xml",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  {
+   "rel": "ir/ir_TEM_events.xml",
+   "url": "https://investors.tempus.com/rss/events.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:27+00:00",
+   "http_status": 404,
+   "final_url": "https://investors.tempus.com/rss/events.xml",
+   "content_type": "text/html; charset=utf-8",
+   "error": "HTTP 404"
+  },
+  {
+   "rel": "ir/ir_TEM_news.xml",
+   "url": "https://investors.tempus.com/rss/news-releases.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:32+00:00",
+   "http_status": 404,
+   "final_url": "https://investors.tempus.com/rss/news-releases.xml",
+   "content_type": "text/html; charset=utf-8",
+   "error": "HTTP 404"
+  },
+  {
+   "rel": "ir/ir_FORM_events.xml",
+   "url": "https://investors.formfactor.com/rss/events.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:36+00:00",
+   "http_status": 403,
+   "final_url": "https://investors.formfactor.com/rss/events.xml",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  {
+   "rel": "ir/ir_FORM_news.xml",
+   "url": "https://investors.formfactor.com/rss/news-releases.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:40+00:00",
+   "http_status": 403,
+   "final_url": "https://investors.formfactor.com/rss/news-releases.xml",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  {
+   "rel": "ir/ir_CBRS_events.xml",
+   "url": "https://investors.cerebras.ai/rss/events.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:43+00:00",
+   "http_status": 403,
+   "final_url": "https://investors.cerebras.ai/rss/events.xml",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  {
+   "rel": "ir/ir_CBRS_news.xml",
+   "url": "https://investors.cerebras.ai/rss/news-releases.xml",
+   "retrieved_at_utc": "2026-11-21T10:34:48+00:00",
+   "http_status": 403,
+   "final_url": "https://investors.cerebras.ai/rss/news-releases.xml",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  {
+   "rel": "articles/CBRS_www-nasdaq-com-articles-stock-market-today-nov-13-cerebras-surges-over-11-record-q3-revenue-and-raised-2026.html",
+   "url": "https://www.nasdaq.com/articles/stock-market-today-nov-13-cerebras-surges-over-11-record-q3-revenue-and-raised-2026",
+   "retrieved_at_utc": "2026-11-21T10:39:04+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/stock-market-today-nov-13-cerebras-surges-over-11-record-q3-revenue-and-raised-2026",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  {
+   "rel": "articles/CBRS_www-barchart-com-story-news-8884311-what-it-will-take-for-cerebras-stock-to-stage-a-real-revival-after-q3-earnings-rally.html",
+   "url": "https://www.barchart.com/story/news/8884311/what-it-will-take-for-cerebras-stock-to-stage-a-real-revival-after-q3-earnings-rally",
+   "retrieved_at_utc": "2026-11-21T10:39:08+00:00",
+   "http_status": 202,
+   "final_url": "https://www.barchart.com/story/news/8884311/what-it-will-take-for-cerebras-stock-to-stage-a-real-revival-after-q3-earnings-rally",
+   "content_type": "text/html; charset=UTF-8",
+   "error": "HTTP 202"
+  },
+  {
+   "rel": "articles/CRWV_www-nasdaq-com-articles-stock-market-today-nov-19-coreweave-falls-profit-taking-follows-anthropic-ipo-pricing.html",
+   "url": "https://www.nasdaq.com/articles/stock-market-today-nov-19-coreweave-falls-profit-taking-follows-anthropic-ipo-pricing",
+   "retrieved_at_utc": "2026-11-21T10:39:21+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/stock-market-today-nov-19-coreweave-falls-profit-taking-follows-anthropic-ipo-pricing",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  {
+   "rel": "articles/FORM_www-nasdaq-com-articles-nvts-gears-report-q3-earnings-buy-sell-or-hold-stock.html",
+   "url": "https://www.nasdaq.com/articles/nvts-gears-report-q3-earnings-buy-sell-or-hold-stock",
+   "retrieved_at_utc": "2026-11-21T10:39:39+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/nvts-gears-report-q3-earnings-buy-sell-or-hold-stock",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  {
+   "rel": "articles/GOOGL_www-nasdaq-com-articles-stock-market-today-nov-19-alphabet-shares-fall-anthropic-nasdaq-debut-puts-fresh-value.html",
+   "url": "https://www.nasdaq.com/articles/stock-market-today-nov-19-alphabet-shares-fall-anthropic-nasdaq-debut-puts-fresh-value",
+   "retrieved_at_utc": "2026-11-21T10:39:48+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/stock-market-today-nov-19-alphabet-shares-fall-anthropic-nasdaq-debut-puts-fresh-value",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  {
+   "rel": "articles/MU_www-nasdaq-com-articles-prediction-micron-stock-going-soar-after-its-december-earnings-report.html",
+   "url": "https://www.nasdaq.com/articles/prediction-micron-stock-going-soar-after-its-december-earnings-report",
+   "retrieved_at_utc": "2026-11-21T10:40:16+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/prediction-micron-stock-going-soar-after-its-december-earnings-report",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  {
+   "rel": "articles/MU_www-nasdaq-com-articles-nvidia-and-micron-cant-make-ai-chips-without-growth-stock-heres-why-it-could-soar-0.html",
+   "url": "https://www.nasdaq.com/articles/nvidia-and-micron-cant-make-ai-chips-without-growth-stock-heres-why-it-could-soar-0",
+   "retrieved_at_utc": "2026-11-21T10:40:20+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/nvidia-and-micron-cant-make-ai-chips-without-growth-stock-heres-why-it-could-soar-0",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  {
+   "rel": "articles/MU_www-nasdaq-com-articles-why-micron-stock-crashed-today.html",
+   "url": "https://www.nasdaq.com/articles/why-micron-stock-crashed-today",
+   "retrieved_at_utc": "2026-11-21T10:40:23+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/why-micron-stock-crashed-today",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  },
+  {
+   "rel": "articles/NVDA_www-nasdaq-com-articles-heres-why-nvidia-stock-crashed-friday.html",
+   "url": "https://www.nasdaq.com/articles/heres-why-nvidia-stock-crashed-friday",
+   "retrieved_at_utc": "2026-11-21T10:40:46+00:00",
+   "http_status": 403,
+   "final_url": "https://www.nasdaq.com/articles/heres-why-nvidia-stock-crashed-friday",
+   "content_type": "text/html",
+   "error": "HTTP 403"
+  }
+ ]
+}

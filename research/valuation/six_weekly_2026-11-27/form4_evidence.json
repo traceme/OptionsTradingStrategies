@@ -1,0 +1,1540 @@
+[
+  {
+    "ticker": "BE",
+    "accession": "0001193125-26-465823",
+    "path": "data/valuation/six_weekly_2026-11-20/BE_0001193125-26-465823/ownership.xml",
+    "sha256": "ebf649a6f9ceab3168358f84969857bc0a2274c6400ba289f37a73e0343e81f6",
+    "owner": "Joshi Aman",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-16",
+        "code": "S",
+        "shares": 5148.0,
+        "price": 178.53,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Sale of shares to cover tax withholding obligation incurred upon settlement of restricted stock units.",
+          "The price reported represents the weighted average sale price per share. The shares were sold in multiple transactions at prices ranging from $174.37 to $182.59. Upon request by the staff of the U.S. Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, the Reporting Person will provide full information regarding the number of shares sold at each separate price."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Sale of shares to cover tax withholding obligation incurred upon settlement of restricted stock units.",
+      "F2": "The price reported represents the weighted average sale price per share. The shares were sold in multiple transactions at prices ranging from $174.37 to $182.59. Upon request by the staff of the U.S. Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, the Reporting Person will provide full information regarding the number of shares sold at each separate price."
+    }
+  },
+  {
+    "ticker": "BE",
+    "accession": "0001193125-26-465821",
+    "path": "data/valuation/six_weekly_2026-11-20/BE_0001193125-26-465821/ownership.xml",
+    "sha256": "ac01fff98b58e55158866bd00966409d0f4e13dc32de1cddccec8f27b1516370",
+    "owner": "SODERBERG SHAWN MARIE",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-16",
+        "code": "S",
+        "shares": 3081.0,
+        "price": 178.39,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Sale of shares to cover tax withholding obligation incurred upon settlement of restricted stock units effected pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on November 26, 2025, as modified on May 22, 2026.",
+          "The price reported represents the weighted average sale price per share. The shares were sold in multiple transactions at prices ranging from $174.27 to $182.30. Upon request by the staff of the U.S. Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, the Reporting Person will provide full information regarding the number of shares sold at each separate price."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Sale of shares to cover tax withholding obligation incurred upon settlement of restricted stock units effected pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on November 26, 2025, as modified on May 22, 2026.",
+      "F2": "The price reported represents the weighted average sale price per share. The shares were sold in multiple transactions at prices ranging from $174.27 to $182.30. Upon request by the staff of the U.S. Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, the Reporting Person will provide full information regarding the number of shares sold at each separate price.",
+      "F3": "Held by The Shawn M. Soderberg 2005 Trust, of which the Reporting Person is the trustee."
+    }
+  },
+  {
+    "ticker": "BE",
+    "accession": "0001193125-26-465814",
+    "path": "data/valuation/six_weekly_2026-11-20/BE_0001193125-26-465814/ownership.xml",
+    "sha256": "88eba521d0833e396d7126c725460f3ab386aef86d1aa5c6f67886e694814412",
+    "owner": "Chitoori Satish",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-16",
+        "code": "S",
+        "shares": 2260.0,
+        "price": 178.38,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Sale of shares to cover tax withholding obligation incurred upon settlement of restricted stock units effected pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on November 28, 2025.",
+          "The price reported represents the weighted average sale price per share. The shares were sold in multiple transactions at prices ranging from $174.48 to $182.37. Upon request by the staff of the U.S. Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, the Reporting Person will provide full information regarding the number of shares sold at each separate price."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Sale of shares to cover tax withholding obligation incurred upon settlement of restricted stock units effected pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on November 28, 2025.",
+      "F2": "The price reported represents the weighted average sale price per share. The shares were sold in multiple transactions at prices ranging from $174.48 to $182.37. Upon request by the staff of the U.S. Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, the Reporting Person will provide full information regarding the number of shares sold at each separate price."
+    }
+  },
+  {
+    "ticker": "TEM",
+    "accession": "0002024169-26-000027",
+    "path": "data/valuation/six_weekly_2026-11-27/TEM_0002024169-26-000027/form4-11272026_041101.xml",
+    "sha256": "bcbd590ae580906a7542988d3ac1f6f2801be9bf1087420e8d068d0a466d7f56",
+    "owner": "Polovin Andrew",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-24",
+        "code": "S",
+        "shares": 2643.0,
+        "price": 56.07,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on August 25, 2026."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on August 25, 2026."
+    }
+  },
+  {
+    "ticker": "TEM",
+    "accession": "0001114357-26-000050",
+    "path": "data/valuation/six_weekly_2026-11-27/TEM_0001114357-26-000050/form4-11232026_091138.xml",
+    "sha256": "8433fd35e9769f4e321e18d6181c045bc08a984b413dd350a880fac6eb2be5b0",
+    "owner": "LEFKOFSKY ERIC P",
+    "transactions": [],
+    "footnotes": {
+      "F1": "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+    }
+  },
+  {
+    "ticker": "TEM",
+    "accession": "0001114357-26-000048",
+    "path": "data/valuation/six_weekly_2026-11-27/TEM_0001114357-26-000048/form4-11232026_091158.xml",
+    "sha256": "d0a46866314e869dff58da899316322408f97c3e4e9338789b69bd620099674d",
+    "owner": "LEFKOFSKY ERIC P",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 17827.0,
+        "price": 60.06,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $59.47 to $60.46 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 6398.0,
+        "price": 60.96,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $60.485 to $61.48 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 3802.0,
+        "price": 62.01,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $61.4918 to $62.4865 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 14094.0,
+        "price": 62.81,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $62.4913 to $63.49 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 9632.0,
+        "price": 64.01,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $63.4935 to $64.49 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 4958.0,
+        "price": 65.0,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $$64.50 to $65.46 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 789.0,
+        "price": 65.7,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $65.50 to $66.08 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 41686.0,
+        "price": 60.06,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $59.47 to $60.46 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 15078.0,
+        "price": 60.96,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $60.485 to $61.48 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 8958.0,
+        "price": 62.01,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $61.4918 to $62.4865 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 33157.0,
+        "price": 62.81,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $62.4913 to $63.49 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 22629.0,
+        "price": 64.01,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $63.4935 to $64.49 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-20",
+        "code": "S",
+        "shares": 11641.0,
+        "price": 65.0,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $$64.50 to $65.46 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 1851.0,
+        "price": 65.7,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $65.50 to $66.08 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 2350.0,
+        "price": 60.06,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $59.47 to $60.46 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 830.0,
+        "price": 60.96,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $60.485 to $61.48 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 486.0,
+        "price": 62.01,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $61.4918 to $62.4865 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 1834.0,
+        "price": 62.81,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $62.4913 to $63.49 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 1254.0,
+        "price": 64.01,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $63.4935 to $64.49 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 644.0,
+        "price": 65.0,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $$64.50 to $65.46 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 102.0,
+        "price": 65.7,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $65.50 to $66.08 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $65.50 to $66.08 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 15491.0,
+        "price": 60.06,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $59.47 to $60.46 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 5568.0,
+        "price": 60.96,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $60.485 to $61.48 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-12",
+        "code": "S",
+        "shares": 3307.0,
+        "price": 62.01,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $61.4918 to $62.4865 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 12262.0,
+        "price": 62.81,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $62.4913 to $63.49 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 8378.0,
+        "price": 64.01,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $63.4935 to $64.49 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 4309.0,
+        "price": 65.0,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $$64.50 to $65.46 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 685.0,
+        "price": 65.7,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $65.50 to $66.08 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+          "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on March 8, 2026.",
+      "F2": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $59.47 to $60.46 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F3": "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT.",
+      "F4": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $60.485 to $61.48 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F5": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $61.4918 to $62.4865 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F6": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $62.4913 to $63.49 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F7": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $63.4935 to $64.49 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F8": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $$64.50 to $65.46 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F9": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $65.50 to $66.08 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+    }
+  },
+  {
+    "ticker": "TEM",
+    "accession": "0002024169-26-000025",
+    "path": "data/valuation/six_weekly_2026-11-20/TEM_0002024169-26-000025/form4-11192026_111115.xml",
+    "sha256": "d798afef99492440d186babcf84667d412d6ff0bde09704589189bd8ade5dc2f",
+    "owner": "Polovin Andrew",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 2103.0,
+        "price": 62.33,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $61.86 to $62.79 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 4020.0,
+        "price": 63.23,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $62.86 to $63.82 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 581.0,
+        "price": 64.02,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $63.96 to $64.07 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+      "F2": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $61.86 to $62.79 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F3": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $62.86 to $63.82 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F4": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $63.96 to $64.07 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+    }
+  },
+  {
+    "ticker": "TEM",
+    "accession": "0001114357-26-000046",
+    "path": "data/valuation/six_weekly_2026-11-20/TEM_0001114357-26-000046/form4-11192026_111124.xml",
+    "sha256": "7b4172679d61716854f8db435f8916e0f054963c8b679491c9dddf921ee8c0ce",
+    "owner": "LEFKOFSKY ERIC P",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 5367.0,
+        "price": 62.33,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $61.86 to $62.79 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 10225.0,
+        "price": 63.23,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $62.86 to $63.82 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 1482.0,
+        "price": 64.02,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $63.96 to $64.07 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+      "F2": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $61.86 to $62.79 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F3": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $62.86 to $63.82 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F4": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $63.96 to $64.07 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F5": "The Reporting Person is (i) a member of, and controls a limited liability company that is a member of, 346 Long LLC, (ii) the sole manager of each of Black Media, LLC, Blue Media, LLC and Gray Media, LLC, (iii) a trustee of each of Lefkofsky Family Foundation and Vas.org Foundation. The Reporting Person's spouse is the trustee of the Lefkofsky Family 2025 GRAT and Lefkofsky Family 2026 GRAT."
+    }
+  },
+  {
+    "ticker": "TEM",
+    "accession": "0002024630-26-000029",
+    "path": "data/valuation/six_weekly_2026-11-20/TEM_0002024630-26-000029/form4-11192026_061107.xml",
+    "sha256": "996b7b8ec695a22f6c73487e9654b50602b2e803b2f564387011be95ef28f08a",
+    "owner": "Rogers James William",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 2225.0,
+        "price": 62.33,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $61.86 to $62.79 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 4240.0,
+        "price": 63.23,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $62.86 to $63.82 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 614.0,
+        "price": 64.02,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $63.96 to $64.07 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+      "F2": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $61.86 to $62.79 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F3": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $62.86 to $63.82 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F4": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $63.96 to $64.07 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+    }
+  },
+  {
+    "ticker": "TEM",
+    "accession": "0002024250-26-000044",
+    "path": "data/valuation/six_weekly_2026-11-20/TEM_0002024250-26-000044/form4-11192026_061105.xml",
+    "sha256": "f5307c5d47dd46651ce5856853ee01029af496f18351647d4ddb3e6443f31242",
+    "owner": "Fukushima Ryan",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 3223.0,
+        "price": 62.33,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $61.86 to $62.79 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 6134.0,
+        "price": 63.23,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $62.86 to $63.82 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 890.0,
+        "price": 64.02,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $63.96 to $64.07 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+      "F2": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $61.86 to $62.79 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F3": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $62.86 to $63.82 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F4": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $63.96 to $64.07 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+    }
+  },
+  {
+    "ticker": "TEM",
+    "accession": "0001754464-26-000023",
+    "path": "data/valuation/six_weekly_2026-11-20/TEM_0001754464-26-000023/form4-11192026_061102.xml",
+    "sha256": "ccdf9501c0fa45e0a5c49ce337a50a2d499e264304560eba09ae9bf91d7fc76d",
+    "owner": "Bartolucci Ryan M",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 482.0,
+        "price": 62.33,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $61.86 to $62.79 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 925.0,
+        "price": 63.23,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $62.86 to $63.82 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Class A Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 133.0,
+        "price": 64.02,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $63.96 to $64.07 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Represents the number of shares required to be sold to cover the statutory tax withholding obligations in connection with the vesting of the restricted stock units. This sale is mandated by the Issuer's election under its equity incentive plans to require the satisfaction of minimum statutory tax withholding obligations to be funded by a \"sell to cover\" transaction and does not represent a discretionary sale by the Reporting Person.",
+      "F2": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $61.86 to $62.79 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F3": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $62.86 to $63.82 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote.",
+      "F4": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices ranging from $63.96 to $64.07 inclusive. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+    }
+  },
+  {
+    "ticker": "MRVL",
+    "accession": "0001628280-26-075833",
+    "path": "data/valuation/six_weekly_2026-11-27/MRVL_0001628280-26-075833/wk-form4_1795563420.xml",
+    "sha256": "fa84b56b810a3d9b696a0fe609ccc95728d9259083dd9b0aecb07b08e4e315e2",
+    "owner": "MURPHY MATTHEW J",
+    "transactions": [
+      {
+        "table": "derivativeTransaction",
+        "title": "Restricted Stock Units",
+        "date": "2026-11-22",
+        "code": "A",
+        "shares": 77000.0,
+        "price": 0.0,
+        "acquired_disposed": "A",
+        "underlying_shares": 77000.0,
+        "footnotes": [
+          "Each restricted stock unit represents a contingent right to receive one share of Common Stock of Marvell Technology, Inc. upon vesting.",
+          "The restricted stock units shall vest in equal quarterly installments over a three-year period.",
+          "The restricted stock units shall vest in equal quarterly installments over a three-year period."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Each restricted stock unit represents a contingent right to receive one share of Common Stock of Marvell Technology, Inc. upon vesting.",
+      "F2": "The restricted stock units shall vest in equal quarterly installments over a three-year period."
+    }
+  },
+  {
+    "ticker": "MRVL",
+    "accession": "0001628280-26-074618",
+    "path": "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074618/wk-form4_1794960225.xml",
+    "sha256": "86154b247a2fa4ce1fa7470e76605a479643cdc72d69a94376bb264bfbe031e9",
+    "owner": "MURPHY MATTHEW J",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-16",
+        "code": "S",
+        "shares": 7500.0,
+        "price": 146.54,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Sales were made pursuant to a 10b5-1 Plan adopted by the Reporting Person on December 16, 2025.",
+          "The price reported is a weighted average price. These shares were sold in multiple transactions at prices rounded to the nearest cent and ranging from $144.38 to $148.75, inclusive. The reporting person undertakes to provide Marvell Technology, Inc. (\"Marvell\"), any security holder of Marvell, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote to this Form 4."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Sales were made pursuant to a 10b5-1 Plan adopted by the Reporting Person on December 16, 2025.",
+      "F2": "The price reported is a weighted average price. These shares were sold in multiple transactions at prices rounded to the nearest cent and ranging from $144.38 to $148.75, inclusive. The reporting person undertakes to provide Marvell Technology, Inc. (\"Marvell\"), any security holder of Marvell, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote to this Form 4."
+    }
+  },
+  {
+    "ticker": "MRVL",
+    "accession": "0001628280-26-074462",
+    "path": "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074462/wk-form4_1794947404.xml",
+    "sha256": "0f16b7850eb7ad16f6a62818a5ca77e6156a9906bf18c71ca5604a90206f2144",
+    "owner": "Scarpulla Justin",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-15",
+        "code": "M",
+        "shares": 791.0,
+        "price": 0.0,
+        "acquired_disposed": "A",
+        "underlying_shares": 0.0,
+        "footnotes": []
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-15",
+        "code": "F",
+        "shares": 393.0,
+        "price": 156.76,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Surrender of shares in payment of tax withholding due as a result of the vesting of restricted stock units."
+        ]
+      },
+      {
+        "table": "derivativeTransaction",
+        "title": "Restricted Stock Units",
+        "date": "2026-11-15",
+        "code": "M",
+        "shares": 791.0,
+        "price": 0.0,
+        "acquired_disposed": "D",
+        "underlying_shares": 791.0,
+        "footnotes": [
+          "Each restricted stock unit represents a contingent right to receive one share of Common Stock of Marvell Technology, Inc. upon vesting.",
+          "The remaining Restricted Stock Units shall vest on February 15, 2027, May 15, 2027, August 15, 2027, November 15, 2027, February 15, 2028, May 15, 2028, August 15, 2028, November 15, 2028, February 15, 2029, May 15, 2029 and August 15, 2029.",
+          "The remaining Restricted Stock Units shall vest on February 15, 2027, May 15, 2027, August 15, 2027, November 15, 2027, February 15, 2028, May 15, 2028, August 15, 2028, November 15, 2028, February 15, 2029, May 15, 2029 and August 15, 2029."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Surrender of shares in payment of tax withholding due as a result of the vesting of restricted stock units.",
+      "F2": "Each restricted stock unit represents a contingent right to receive one share of Common Stock of Marvell Technology, Inc. upon vesting.",
+      "F3": "The remaining Restricted Stock Units shall vest on February 15, 2027, May 15, 2027, August 15, 2027, November 15, 2027, February 15, 2028, May 15, 2028, August 15, 2028, November 15, 2028, February 15, 2029, May 15, 2029 and August 15, 2029."
+    }
+  },
+  {
+    "ticker": "MRVL",
+    "accession": "0001628280-26-074228",
+    "path": "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074228/wk-form4_1794865144.xml",
+    "sha256": "3f7df608839e9b497839029032c02d02b9fa72d70209234f6704c49178e28a3f",
+    "owner": "Bettinger Douglas R",
+    "transactions": [
+      {
+        "table": "derivativeTransaction",
+        "title": "Restricted Stock Units",
+        "date": "2026-11-12",
+        "code": "A",
+        "shares": 687.0,
+        "price": 0.0,
+        "acquired_disposed": "A",
+        "underlying_shares": 687.0,
+        "footnotes": [
+          "Each restricted stock unit represents a contingent right to receive one share of Common Stock of Marvell Technology, Inc. upon vesting.",
+          "Vests in full on the date of the next annual meeting of stockholders of Marvell Technology, Inc.",
+          "Vests in full on the date of the next annual meeting of stockholders of Marvell Technology, Inc."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Each restricted stock unit represents a contingent right to receive one share of Common Stock of Marvell Technology, Inc. upon vesting.",
+      "F2": "Vests in full on the date of the next annual meeting of stockholders of Marvell Technology, Inc."
+    }
+  },
+  {
+    "ticker": "MRVL",
+    "accession": "0001628280-26-074226",
+    "path": "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074226/wk-form4_1794865102.xml",
+    "sha256": "7e4e59220137ba043d076b70561350227d9fe2f7efe21c0d9ff71d23c6c21ce4",
+    "owner": "Morris Donna",
+    "transactions": [
+      {
+        "table": "derivativeTransaction",
+        "title": "Restricted Stock Units",
+        "date": "2026-11-12",
+        "code": "A",
+        "shares": 687.0,
+        "price": 0.0,
+        "acquired_disposed": "A",
+        "underlying_shares": 687.0,
+        "footnotes": [
+          "Each restricted stock unit represents a contingent right to receive one share of Common Stock of Marvell Technology, Inc. upon vesting.",
+          "Vests in full on the date of the next annual meeting of stockholders of Marvell Technology, Inc.",
+          "Vests in full on the date of the next annual meeting of stockholders of Marvell Technology, Inc."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Each restricted stock unit represents a contingent right to receive one share of Common Stock of Marvell Technology, Inc. upon vesting.",
+      "F2": "Vests in full on the date of the next annual meeting of stockholders of Marvell Technology, Inc."
+    }
+  },
+  {
+    "ticker": "MRVL",
+    "accession": "0001628280-26-074222",
+    "path": "data/valuation/six_weekly_2026-11-20/MRVL_0001628280-26-074222/wk-form4_1794865053.xml",
+    "sha256": "5a3926cb2fec64ad040b8f52b9e91553eed8eb28d9d5416c18a040e9cfdc4320",
+    "owner": "Goodarzi Sasan K",
+    "transactions": [
+      {
+        "table": "derivativeTransaction",
+        "title": "Restricted Stock Units",
+        "date": "2026-11-12",
+        "code": "A",
+        "shares": 687.0,
+        "price": 0.0,
+        "acquired_disposed": "A",
+        "underlying_shares": 687.0,
+        "footnotes": [
+          "Each restricted stock unit represents a contingent right to receive one share of Common Stock of Marvell Technology, Inc. upon vesting.",
+          "Vests in full on the date of the next annual meeting of stockholders of Marvell Technology, Inc.",
+          "Vests in full on the date of the next annual meeting of stockholders of Marvell Technology, Inc."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Each restricted stock unit represents a contingent right to receive one share of Common Stock of Marvell Technology, Inc. upon vesting.",
+      "F2": "Vests in full on the date of the next annual meeting of stockholders of Marvell Technology, Inc."
+    }
+  },
+  {
+    "ticker": "LITE",
+    "accession": "0001489550-26-000018",
+    "path": "data/valuation/six_weekly_2026-11-27/LITE_0001489550-26-000018/form4-11252026_111157.xml",
+    "sha256": "3e53b94b100a685501c320f7e613250adfa5a7fe9101ced34c562170894221cb",
+    "owner": "Wupen Yuen",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-23",
+        "code": "S",
+        "shares": 500.0,
+        "price": 563.07,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "These shares were sold pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 19, 2026."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-24",
+        "code": "S",
+        "shares": 500.0,
+        "price": 527.49,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "These shares were sold pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 19, 2026."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-25",
+        "code": "S",
+        "shares": 115.0,
+        "price": 447.65,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "These shares were sold pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 19, 2026."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "These shares were sold pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 19, 2026."
+    }
+  },
+  {
+    "ticker": "LITE",
+    "accession": "0001489550-26-000017",
+    "path": "data/valuation/six_weekly_2026-11-20/LITE_0001489550-26-000017/form4-11212026_121109.xml",
+    "sha256": "0500501e8e883ccded4635ecb898e8e51c91aec5ef36d23c99b2108903071198",
+    "owner": "Wupen Yuen",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-18",
+        "code": "S",
+        "shares": 500.0,
+        "price": 578.92,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "These shares were sold pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 19, 2026."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-19",
+        "code": "S",
+        "shares": 500.0,
+        "price": 573.86,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "These shares were sold pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 19, 2026."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-20",
+        "code": "S",
+        "shares": 500.0,
+        "price": 513.62,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "These shares were sold pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 19, 2026."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "These shares were sold pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 19, 2026."
+    }
+  },
+  {
+    "ticker": "LITE",
+    "accession": "0001607990-26-000002",
+    "path": "data/valuation/six_weekly_2026-11-20/LITE_0001607990-26-000002/form4-11212026_121148.xml",
+    "sha256": "f1c4c260c81508b47c12b72d99835ffbf9d8f9765afab33e4732693ce7ba0f54",
+    "owner": "Thad Trent",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-18",
+        "code": "A",
+        "shares": 256.0,
+        "price": 0.0,
+        "acquired_disposed": "A",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Each share is represented by a restricted stock unit (RSU). Each RSU represents the contingent right to receive, following vesting, one share of Common Stock of the Issuer. 100% of the RSUs shall vest on the earlier of November 18, 2027 or the day prior to the the date of the Issuer's next annual meeting of stockholders, subject to the Reporting Person continuing through such date as a Service Provider, as defined under the Issuer's 2025 Equity Incentive Plan."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Each share is represented by a restricted stock unit (RSU). Each RSU represents the contingent right to receive, following vesting, one share of Common Stock of the Issuer. 100% of the RSUs shall vest on the earlier of November 18, 2027 or the day prior to the the date of the Issuer's next annual meeting of stockholders, subject to the Reporting Person continuing through such date as a Service Provider, as defined under the Issuer's 2025 Equity Incentive Plan."
+    }
+  },
+  {
+    "ticker": "LITE",
+    "accession": "0001714910-26-000004",
+    "path": "data/valuation/six_weekly_2026-11-20/LITE_0001714910-26-000004/form4-11212026_121147.xml",
+    "sha256": "d484719448147ca6593b27f50bb6bdc6f65dac99342581929b71e865f1e0a702",
+    "owner": "Small Ian",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-18",
+        "code": "A",
+        "shares": 256.0,
+        "price": 0.0,
+        "acquired_disposed": "A",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Each share is represented by a restricted stock unit (RSU). Each RSU represents the contingent right to receive, following vesting, one share of Common Stock of the Issuer. 100% of the RSUs shall vest on the earlier of November 18, 2027 or the day prior to the the date of the Issuer's next annual meeting of stockholders, subject to the Reporting Person continuing through such date as a Service Provider, as defined under the Issuer's 2025 Equity Incentive Plan."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Each share is represented by a restricted stock unit (RSU). Each RSU represents the contingent right to receive, following vesting, one share of Common Stock of the Issuer. 100% of the RSUs shall vest on the earlier of November 18, 2027 or the day prior to the the date of the Issuer's next annual meeting of stockholders, subject to the Reporting Person continuing through such date as a Service Provider, as defined under the Issuer's 2025 Equity Incentive Plan."
+    }
+  },
+  {
+    "ticker": "LITE",
+    "accession": "0001688179-26-000001",
+    "path": "data/valuation/six_weekly_2026-11-20/LITE_0001688179-26-000001/form4-11212026_121146.xml",
+    "sha256": "701f7adb20af7f85732cc6b8f9cdc043bc771088382ab68467a5233b68471982",
+    "owner": "Lundstrom Paul",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-18",
+        "code": "S",
+        "shares": 1000.0,
+        "price": 578.92,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "These shares were sold pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on February 23, 2026."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-18",
+        "code": "A",
+        "shares": 256.0,
+        "price": 0.0,
+        "acquired_disposed": "A",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Each share is represented by a restricted stock unit (RSU). Each RSU represents the contingent right to receive, following vesting, one share of Common Stock of the Issuer. 100% of the RSUs shall vest on the earlier of November 18, 2027 or the day prior to the the date of the Issuer's next annual meeting of stockholders, subject to the Reporting Person continuing through such date as a Service Provider, as defined under the Issuer's 2025 Equity Incentive Plan."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "These shares were sold pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on February 23, 2026.",
+      "F2": "Each share is represented by a restricted stock unit (RSU). Each RSU represents the contingent right to receive, following vesting, one share of Common Stock of the Issuer. 100% of the RSUs shall vest on the earlier of November 18, 2027 or the day prior to the the date of the Issuer's next annual meeting of stockholders, subject to the Reporting Person continuing through such date as a Service Provider, as defined under the Issuer's 2025 Equity Incentive Plan."
+    }
+  },
+  {
+    "ticker": "LITE",
+    "accession": "0001648231-26-000005",
+    "path": "data/valuation/six_weekly_2026-11-20/LITE_0001648231-26-000005/form4-11212026_121133.xml",
+    "sha256": "e32b213e5e4f51e0c229aaa2f8b98b050b3b6ddc287b0e5dfef99d7672b4e61f",
+    "owner": "Lillie Brian",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-18",
+        "code": "A",
+        "shares": 256.0,
+        "price": 0.0,
+        "acquired_disposed": "A",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Each share is represented by a restricted stock unit (RSU). Each RSU represents the contingent right to receive, following vesting, one share of Common Stock of the Issuer. 100% of the RSUs shall vest on the earlier of November 18, 2027 or the day prior to the the date of the Issuer's next annual meeting of stockholders, subject to the Reporting Person continuing through such date as a Service Provider, as defined under the Issuer's 2025 Equity Incentive Plan."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Each share is represented by a restricted stock unit (RSU). Each RSU represents the contingent right to receive, following vesting, one share of Common Stock of the Issuer. 100% of the RSUs shall vest on the earlier of November 18, 2027 or the day prior to the the date of the Issuer's next annual meeting of stockholders, subject to the Reporting Person continuing through such date as a Service Provider, as defined under the Issuer's 2025 Equity Incentive Plan."
+    }
+  },
+  {
+    "ticker": "LITE",
+    "accession": "0001232019-26-000006",
+    "path": "data/valuation/six_weekly_2026-11-20/LITE_0001232019-26-000006/form4-11212026_121107.xml",
+    "sha256": "b3fa2bb98952671830fb1007e328727f1b0dabb1507de4a593df4f590421c117",
+    "owner": "HERSCHER PENNY",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-18",
+        "code": "A",
+        "shares": 256.0,
+        "price": 0.0,
+        "acquired_disposed": "A",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Each share is represented by a restricted stock unit (RSU). Each RSU represents the contingent right to receive, following vesting, one share of Common Stock of the Issuer. 100% of the RSUs shall vest on the earlier of November 18, 2027 or the day prior to the the date of the Issuer's next annual meeting of stockholders, subject to the Reporting Person continuing through such date as a Service Provider, as defined under the Issuer's 2025 Equity Incentive Plan."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Each share is represented by a restricted stock unit (RSU). Each RSU represents the contingent right to receive, following vesting, one share of Common Stock of the Issuer. 100% of the RSUs shall vest on the earlier of November 18, 2027 or the day prior to the the date of the Issuer's next annual meeting of stockholders, subject to the Reporting Person continuing through such date as a Service Provider, as defined under the Issuer's 2025 Equity Incentive Plan.",
+      "F2": "These shares are held by Bret Anders Herscher and Penelope Ann Herscher TTEES 2001 Herscher Family Trust U/A/D 6/14/2001."
+    }
+  },
+  {
+    "ticker": "LITE",
+    "accession": "0001866503-26-000007",
+    "path": "data/valuation/six_weekly_2026-11-20/LITE_0001866503-26-000007/form4-11212026_121149.xml",
+    "sha256": "87da8bf38ccbad278d737eb172b4ca8959652e62b403b6e12c8fad0457f63a3c",
+    "owner": "Harris Isaac Hosojiro",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-18",
+        "code": "A",
+        "shares": 256.0,
+        "price": 0.0,
+        "acquired_disposed": "A",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Each share is represented by a restricted stock unit (RSU). Each RSU represents the contingent right to receive, following vesting, one share of Common Stock of the Issuer. 100% of the RSUs shall vest on the earlier of November 18, 2027 or the day prior to the the date of the Issuer's next annual meeting of stockholders, subject to the Reporting Person continuing through such date as a Service Provider, as defined under the Issuer's 2025 Equity Incentive Plan."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Each share is represented by a restricted stock unit (RSU). Each RSU represents the contingent right to receive, following vesting, one share of Common Stock of the Issuer. 100% of the RSUs shall vest on the earlier of November 18, 2027 or the day prior to the the date of the Issuer's next annual meeting of stockholders, subject to the Reporting Person continuing through such date as a Service Provider, as defined under the Issuer's 2025 Equity Incentive Plan."
+    }
+  },
+  {
+    "ticker": "LITE",
+    "accession": "0001711035-26-000003",
+    "path": "data/valuation/six_weekly_2026-11-20/LITE_0001711035-26-000003/form4-11212026_121142.xml",
+    "sha256": "951ac79081227d9e6d68c3eba8336b811a5c12202c43c012747ace08d0e8aaa4",
+    "owner": "Fletcher Pamela",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-18",
+        "code": "A",
+        "shares": 256.0,
+        "price": 0.0,
+        "acquired_disposed": "A",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Each share is represented by a restricted stock unit (RSU). Each RSU represents the contingent right to receive, following vesting, one share of Common Stock of the Issuer. 100% of the RSUs shall vest on the earlier of November 18, 2027 or the day prior to the the date of the Issuer's next annual meeting of stockholders, subject to the Reporting Person continuing through such date as a Service Provider, as defined under the Issuer's 2025 Equity Incentive Plan."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Each share is represented by a restricted stock unit (RSU). Each RSU represents the contingent right to receive, following vesting, one share of Common Stock of the Issuer. 100% of the RSUs shall vest on the earlier of November 18, 2027 or the day prior to the the date of the Issuer's next annual meeting of stockholders, subject to the Reporting Person continuing through such date as a Service Provider, as defined under the Issuer's 2025 Equity Incentive Plan."
+    }
+  },
+  {
+    "ticker": "LITE",
+    "accession": "0001489550-26-000016",
+    "path": "data/valuation/six_weekly_2026-11-20/LITE_0001489550-26-000016/form4-11172026_101146.xml",
+    "sha256": "5ed3789a899e6d7f213b7cb1db85ef13e7eefc7ea031f047d03084352b14ed87",
+    "owner": "Wupen Yuen",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-15",
+        "code": "F",
+        "shares": 2420.0,
+        "price": 596.62,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents shares that have been withheld by the Issuer to satisfy income tax withholding and remittance obligations in connection with the vesting of restricted stock units."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-16",
+        "code": "S",
+        "shares": 500.0,
+        "price": 553.93,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "These shares were sold pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 19, 2026."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 500.0,
+        "price": 566.38,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "These shares were sold pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 19, 2026."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Represents shares that have been withheld by the Issuer to satisfy income tax withholding and remittance obligations in connection with the vesting of restricted stock units.",
+      "F2": "These shares were sold pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 19, 2026."
+    }
+  },
+  {
+    "ticker": "LITE",
+    "accession": "0001570465-26-000008",
+    "path": "data/valuation/six_weekly_2026-11-20/LITE_0001570465-26-000008/form4-11172026_101121.xml",
+    "sha256": "3c13fafb404ef235ff4d35e73612a157789babaf6fb2101c0dc74191ade3db4b",
+    "owner": "Kim Jae",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-15",
+        "code": "F",
+        "shares": 1910.0,
+        "price": 596.62,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents shares that have been withheld by the Issuer to satisfy income tax withholding and remittance obligations in connection with the vesting of restricted stock units.",
+          "Includes 22 shares acquired pursuant to the Issuer's Employee Stock Purchase Plan on November 13, 2026."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Represents shares that have been withheld by the Issuer to satisfy income tax withholding and remittance obligations in connection with the vesting of restricted stock units.",
+      "F2": "Includes 22 shares acquired pursuant to the Issuer's Employee Stock Purchase Plan on November 13, 2026."
+    }
+  },
+  {
+    "ticker": "LITE",
+    "accession": "0001573338-26-000022",
+    "path": "data/valuation/six_weekly_2026-11-20/LITE_0001573338-26-000022/form4-11172026_101159.xml",
+    "sha256": "60720b6c1381c709219da81be39ec8b1128291e2b80c6d28774d84657f7bf192",
+    "owner": "HURLSTON MICHAEL E.",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-15",
+        "code": "F",
+        "shares": 6985.0,
+        "price": 596.62,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents shares that have been withheld by the Issuer to satisfy income tax withholding and remittance obligations in connection with the vesting of restricted stock units."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-17",
+        "code": "S",
+        "shares": 548.0,
+        "price": 566.38,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "These shares were sold pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 28, 2026."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Represents shares that have been withheld by the Issuer to satisfy income tax withholding and remittance obligations in connection with the vesting of restricted stock units.",
+      "F2": "These shares were sold pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 28, 2026."
+    }
+  },
+  {
+    "ticker": "LITE",
+    "accession": "0001561100-26-000010",
+    "path": "data/valuation/six_weekly_2026-11-20/LITE_0001561100-26-000010/form4-11172026_101119.xml",
+    "sha256": "f62c38efec4833e2b2c913705e2becef13832f3706d470c49daae3ce77bd83a2",
+    "owner": "Ali Wajid",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Stock",
+        "date": "2026-11-15",
+        "code": "F",
+        "shares": 2463.0,
+        "price": 596.62,
+        "acquired_disposed": "D",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Represents shares that have been withheld by the Issuer to satisfy income tax withholding and remittance obligations in connection with the vesting of restricted stock units.",
+          "Includes 25 shares acquired pursuant to the Issuer's Employee Stock Purchase Plan on November 13, 2026"
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Represents shares that have been withheld by the Issuer to satisfy income tax withholding and remittance obligations in connection with the vesting of restricted stock units.",
+      "F2": "Includes 25 shares acquired pursuant to the Issuer's Employee Stock Purchase Plan on November 13, 2026"
+    }
+  },
+  {
+    "ticker": "TSM",
+    "accession": "0002114032-26-000002",
+    "path": "data/valuation/six_weekly_2026-11-20/TSM_0002114032-26-000002/wk-form4_1795172790.xml",
+    "sha256": "819fd89de0dbfbf10a020f32a413ad4d690dc10f9b07631b5b51bb5f263ede77",
+    "owner": "Lu Lee-Chung",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Shares (2330.TW)",
+        "date": "2026-11-20",
+        "code": "P",
+        "shares": 2000.0,
+        "price": 60.57,
+        "acquired_disposed": "A",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "The price per share was translated from New Taiwan dollars, NT$1,995, at the rate of NT$32.936 to US$1."
+        ]
+      },
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "Common Shares (2330.TW)",
+        "date": "2026-11-20",
+        "code": "P",
+        "shares": 3000.0,
+        "price": 60.57,
+        "acquired_disposed": "A",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "The price per share was translated from New Taiwan dollars, NT$1,995, at the rate of NT$32.936 to US$1."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Common Shares purchased and held under the issuer's Employee Stock Purchase Plan (\"ESPP\").",
+      "F2": "Represents Common Shares purchased by a trust with cash received under the issuer's Long-Term Incentive (\"LTI\") Bonus Plan, over which the filer has obtained investment control.",
+      "F3": "The price per share was translated from New Taiwan dollars, NT$1,995, at the rate of NT$32.936 to US$1."
+    }
+  },
+  {
+    "ticker": "TSM",
+    "accession": "0001046179-26-000803",
+    "path": "data/cc14/refresh/2026-11-20/raw/sec/filings/TSM_000104617926000803_wk-form4_1794999834.xml",
+    "sha256": "b83d3795829b282e867e20be21a7e94fff73687e8e13197f648720acb1e58d9f",
+    "owner": "BURNS URSULA M",
+    "transactions": [
+      {
+        "table": "nonDerivativeTransaction",
+        "title": "American Depositary Shares (TSM)",
+        "date": "2026-11-17",
+        "code": "P",
+        "shares": 1375.0,
+        "price": 363.665,
+        "acquired_disposed": "A",
+        "underlying_shares": 0.0,
+        "footnotes": [
+          "Each American Depositary Share represents five (5) Common Shares."
+        ]
+      }
+    ],
+    "footnotes": {
+      "F1": "Each American Depositary Share represents five (5) Common Shares.",
+      "F2": "The shares reported are owned by the Malcolm Bean Irrevocable Trust, for which the reporting person serves as investment advisor and exercises investing authority over such shares."
+    }
+  }
+]

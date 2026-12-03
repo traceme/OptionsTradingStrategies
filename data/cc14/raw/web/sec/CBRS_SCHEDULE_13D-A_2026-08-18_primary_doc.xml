@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/schedule13D" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <schemaVersion>X0202</schemaVersion>
+<headerData>
+    <submissionType>SCHEDULE 13D/A</submissionType>
+    <filerInfo>
+      <filer>
+        <filerCredentials>
+          <cik>0001675124</cik>
+          <ccc>XXXXXXXX</ccc>
+        </filerCredentials>
+      </filer>
+      <liveTestFlag>LIVE</liveTestFlag>
+
+
+
+    </filerInfo>
+  </headerData>
+  <formData>
+    <coverPageHeader>
+      <amendmentNo>2</amendmentNo>
+      <securitiesClassTitle>Class A common stock, $0.00001 par value per share</securitiesClassTitle>
+      <dateOfEvent>08/14/2026</dateOfEvent>
+      <previouslyFiledFlag>false</previouslyFiledFlag>
+      <issuerInfo>
+        <issuerCIK>0002021728</issuerCIK>
+        <issuerCusips>
+          <issuerCusipNumber>US15675D1037</issuerCusipNumber>
+        </issuerCusips>
+        <issuerName>Cerebras Systems, Inc.</issuerName>
+        <address>
+          <street1 xmlns="http://www.sec.gov/edgar/common">1237 E. Arques Avenue</street1>
+          <city xmlns="http://www.sec.gov/edgar/common">Sunnyvale</city>
+          <stateOrCountry xmlns="http://www.sec.gov/edgar/common">CA</stateOrCountry>
+          <zipCode xmlns="http://www.sec.gov/edgar/common">94085</zipCode>
+        </address>
+      </issuerInfo>
+      <authorizedPersons>
+        <notificationInfo>
+          <personName>Lior Susan, Managing Member</personName>
+          <personPhoneNum>(650) 720-4667</personPhoneNum>
+          <personAddress>
+            <street1 xmlns="http://www.sec.gov/edgar/common">Eclipse Ventures</street1>
+            <street2 xmlns="http://www.sec.gov/edgar/common">541 High Street, Suite 4</street2>
+            <city xmlns="http://www.sec.gov/edgar/common">Palo Alto</city>
+            <stateOrCountry xmlns="http://www.sec.gov/edgar/common">CA</stateOrCountry>
+            <zipCode xmlns="http://www.sec.gov/edgar/common">94301</zipCode>
+          </personAddress>
+        </notificationInfo>
+      </authorizedPersons>
+    </coverPageHeader>
+    <reportingPersons>
+      <reportingPersonInfo>
+        <reportingPersonCIK>0001675124</reportingPersonCIK>
+        <reportingPersonNoCIK>N</reportingPersonNoCIK>
+        <reportingPersonName>Eclipse Continuity GP I, LLC</reportingPersonName>
+        <memberOfGroup>b</memberOfGroup>
+        <fundType>AF</fundType>
+        <legalProceedings>N</legalProceedings>
+        <citizenshipOrOrganization>DE</citizenshipOrOrganization>
+        <soleVotingPower>0</soleVotingPower>
+        <sharedVotingPower>546645</sharedVotingPower>
+        <soleDispositivePower>0</soleDispositivePower>
+        <sharedDispositivePower>546645</sharedDispositivePower>
+        <aggregateAmountOwned>546645</aggregateAmountOwned>
+        <isAggregateExcludeShares>N</isAggregateExcludeShares>
+        <percentOfClass>0.2</percentOfClass>
+        <typeOfReportingPerson>OO</typeOfReportingPerson>
+        <commentContent>Represents 546,645 shares of Class A common stock (as defined in Item 1(a)). All shares are held by Eclipse Continuity I (as defined in Item 2(a)). Eclipse Continuity GP (as defined in Item 2(a)) is the general partner of Eclipse Continuity I and may be deemed to have voting and dispositive power over the shares held by Eclipse Continuity I. Mr. Susan (as defined in Item 2(a)), a member of the Issuer's Board (as defined in Item 2(a)), is the sole managing member of Eclipse Continuity GP and may be deemed to have voting and dispositive power with respect to these securities.
+
+Based on 223,848,533 shares of common stock outstanding, consisting of (i) 112,247,109 shares of Class A common stock outstanding as of August 5, 2026, as reported by the Issuer (as defined in Item 1(a) below) in its quarterly report on Form 10-Q filed with the Securities and Exchange Commission (the Commission) on August 12, 2026 (the Form 10-Q), plus (ii) 111,601,424 shares of Class B common stock (the Class B common stock) outstanding as of August 5, 2026, as reported by the Issuer in the Form 10-Q. The shares of Class A common stock and Class B common stock have the same rights, privileges, preferences, and powers, rank equally (including as to dividends and distributions, and upon any liquidation, dissolution, distribution of assets, or winding up of the Issuer), share ratably and are identical in all respects and as to all matters, except that the holders of shares of Class A common stock are entitled to one vote per share of Class A common stock and the holders of Class B common stock are entitled to twenty votes per share of Class B common stock.</commentContent>
+      </reportingPersonInfo>
+      <reportingPersonInfo>
+        <reportingPersonCIK>0001675126</reportingPersonCIK>
+        <reportingPersonNoCIK>N</reportingPersonNoCIK>
+        <reportingPersonName>Eclipse Continuity Fund I, L.P.</reportingPersonName>
+        <memberOfGroup>b</memberOfGroup>
+        <fundType>WC</fundType>
+        <legalProceedings>N</legalProceedings>
+        <citizenshipOrOrganization>DE</citizenshipOrOrganization>
+        <soleVotingPower>0</soleVotingPower>
+        <sharedVotingPower>546645</sharedVotingPower>
+        <soleDispositivePower>0</soleDispositivePower>
+        <sharedDispositivePower>546645</sharedDispositivePower>
+        <aggregateAmountOwned>546645</aggregateAmountOwned>
+        <isAggregateExcludeShares>N</isAggregateExcludeShares>
+        <percentOfClass>0.2</percentOfClass>
+        <typeOfReportingPerson>PN</typeOfReportingPerson>
+        <commentContent>Represents 546,645 shares of Class A common stock. All shares are held by Eclipse Continuity I. Eclipse Continuity GP is the general partner of Eclipse Continuity I and may be deemed to have voting and dispositive power over the shares held by Eclipse Continuity I. Mr. Susan, a member of the Issuer's Board, is the sole managing member of Eclipse Continuity GP and may be deemed to have voting and dispositive power with respect to these securities.
+
+Based on 223,848,533 shares of common stock outstanding, consisting of (i) 112,247,109 shares of Class A common stock, plus (ii) 111,601,424 shares of Class B common stock outstanding as of August 5, 2026, as reported by the Issuer in the Form 10-Q. The shares of Class A common stock and Class B common stock have the same rights, privileges, preferences, and powers, rank equally (including as to dividends and distributions, and upon any liquidation, dissolution, distribution of assets, or winding up of the Issuer), share ratably and are identical in all respects and as to all matters, except that the holders of shares of Class A common stock are entitled to one vote per share of Class A common stock and the holders of Class B common stock are entitled to twenty votes per share of Class B common stock.</commentContent>
+      </reportingPersonInfo>
+      <reportingPersonInfo>
+        <reportingPersonCIK>0001843678</reportingPersonCIK>
+        <reportingPersonNoCIK>N</reportingPersonNoCIK>
+        <reportingPersonName>Eclipse Ventures GP I, LLC</reportingPersonName>
+        <memberOfGroup>b</memberOfGroup>
+        <fundType>AF</fundType>
+        <legalProceedings>N</legalProceedings>
+        <citizenshipOrOrganization>DE</citizenshipOrOrganization>
+        <soleVotingPower>0</soleVotingPower>
+        <sharedVotingPower>3768448</sharedVotingPower>
+        <soleDispositivePower>0</soleDispositivePower>
+        <sharedDispositivePower>3768448</sharedDispositivePower>
+        <aggregateAmountOwned>3768448</aggregateAmountOwned>
+        <isAggregateExcludeShares>N</isAggregateExcludeShares>
+        <percentOfClass>1.7</percentOfClass>
+        <typeOfReportingPerson>OO</typeOfReportingPerson>
+        <commentContent>Represents 3,768,448 shares of Class A common stock. All shares are held by Eclipse I (as defined in Item 2(a)). Eclipse I GP (as defined in Item 2(a)) is the general partner of Eclipse I and may be deemed to have voting and dispositive power over the shares held by Eclipse I. Mr. Susan, a member of the Issuer's Board, is the sole managing member of Eclipse I GP and may be deemed to have voting and dispositive power with respect to these securities.
+
+Based on 223,848,533 shares of common stock outstanding, consisting of (i) 112,247,109 shares of Class A common stock, plus (ii) 111,601,424 shares of Class B common stock outstanding as of August 5, 2026, as reported by the Issuer in the Form 10-Q. The shares of Class A common stock and Class B common stock have the same rights, privileges, preferences, and powers, rank equally (including as to dividends and distributions, and upon any liquidation, dissolution, distribution of assets, or winding up of the Issuer), share ratably and are identical in all respects and as to all matters, except that the holders of shares of Class A common stock are entitled to one vote per share of Class A common stock and the holders of Class B common stock are entitled to twenty votes per share of Class B common stock.</commentContent>
+      </reportingPersonInfo>
+      <reportingPersonInfo>
+        <reportingPersonCIK>0001641394</reportingPersonCIK>
+        <reportingPersonNoCIK>N</reportingPersonNoCIK>
+        <reportingPersonName>Eclipse Ventures Fund I, L.P.</reportingPersonName>
+        <memberOfGroup>b</memberOfGroup>
+        <fundType>WC</fundType>
+        <legalProceedings>N</legalProceedings>
+        <citizenshipOrOrganization>DE</citizenshipOrOrganization>
+        <soleVotingPower>0</soleVotingPower>
+        <sharedVotingPower>3768448</sharedVotingPower>
+        <soleDispositivePower>0</soleDispositivePower>
+        <sharedDispositivePower>3768448</sharedDispositivePower>
+        <aggregateAmountOwned>3768448</aggregateAmountOwned>
+        <isAggregateExcludeShares>N</isAggregateExcludeShares>
+        <percentOfClass>1.7</percentOfClass>
+        <typeOfReportingPerson>PN</typeOfReportingPerson>
+        <commentContent>Represents 3,768,448 shares of Class A common stock. All shares are held by Eclipse I. Eclipse I GP is the general partner of Eclipse I and may be deemed to have voting and dispositive power over the shares held by Eclipse I. Mr. Susan, a member of the Issuer's Board, is the sole managing member of Eclipse I GP and may be deemed to have voting and dispositive power with respect to these securities.
+
+Based on 223,848,533 shares of common stock outstanding, consisting of (i) 112,247,109 shares of Class A common stock, plus (ii) 111,601,424 shares of Class B common stock outstanding as of August 5, 2026, as reported by the Issuer in the Form 10-Q. The shares of Class A common stock and Class B common stock have the same rights, privileges, preferences, and powers, rank equally (including as to dividends and distributions, and upon any liquidation, dissolution, distribution of assets, or winding up of the Issuer), share ratably and are identical in all respects and as to all matters, except that the holders of shares of Class A common stock are entitled to one vote per share of Class A common stock and the holders of Class B common stock are entitled to twenty votes per share of Class B common stock.</commentContent>
+      </reportingPersonInfo>
+      <reportingPersonInfo>
+        <reportingPersonNoCIK>Y</reportingPersonNoCIK>
+        <reportingPersonName>Eclipse SPV II GP, LLC</reportingPersonName>
+        <memberOfGroup>b</memberOfGroup>
+        <fundType>AF</fundType>
+        <legalProceedings>N</legalProceedings>
+        <citizenshipOrOrganization>DE</citizenshipOrOrganization>
+        <soleVotingPower>0</soleVotingPower>
+        <sharedVotingPower>4472603</sharedVotingPower>
+        <soleDispositivePower>0</soleDispositivePower>
+        <sharedDispositivePower>4472603</sharedDispositivePower>
+        <aggregateAmountOwned>4472603</aggregateAmountOwned>
+        <isAggregateExcludeShares>N</isAggregateExcludeShares>
+        <percentOfClass>2.0</percentOfClass>
+        <typeOfReportingPerson>OO</typeOfReportingPerson>
+        <commentContent>Represents 4,472,603 shares of Class A common stock. All shares are held by Eclipse SPV II (as defined in Item 2(a)). Eclipse SPV II GP (as defined in Item 2(a)) is the general partner of Eclipse SPV II and may be deemed to have voting and dispositive power over the shares held by Eclipse SPV II. Mr. Susan, a member of the Issuer's Board, is the sole managing member of Eclipse SPV II GP and may be deemed to have voting and dispositive power with respect to these securities.
+
+Based on 223,848,533 shares of common stock outstanding, consisting of (i) 112,247,109 shares of Class A common stock, plus (ii) 111,601,424 shares of Class B common stock outstanding as of August 5, 2026, as reported by the Issuer in the Form 10-Q. The shares of Class A common stock and Class B common stock have the same rights, privileges, preferences, and powers, rank equally (including as to dividends and distributions, and upon any liquidation, dissolution, distribution of assets, or winding up of the Issuer), share ratably and are identical in all respects and as to all matters, except that the holders of shares of Class A common stock are entitled to one vote per share of Class A common stock and the holders of Class B common stock are entitled to twenty votes per share of Class B common stock.</commentContent>
+      </reportingPersonInfo>
+      <reportingPersonInfo>
+        <reportingPersonCIK>0001791665</reportingPersonCIK>
+        <reportingPersonNoCIK>N</reportingPersonNoCIK>
+        <reportingPersonName>Eclipse SPV II, L.P.</reportingPersonName>
+        <memberOfGroup>b</memberOfGroup>
+        <fundType>WC</fundType>
+        <legalProceedings>N</legalProceedings>
+        <citizenshipOrOrganization>DE</citizenshipOrOrganization>
+        <soleVotingPower>0</soleVotingPower>
+        <sharedVotingPower>4472603</sharedVotingPower>
+        <soleDispositivePower>0</soleDispositivePower>
+        <sharedDispositivePower>4472603</sharedDispositivePower>
+        <aggregateAmountOwned>4472603</aggregateAmountOwned>
+        <isAggregateExcludeShares>N</isAggregateExcludeShares>
+        <percentOfClass>2.0</percentOfClass>
+        <typeOfReportingPerson>PN</typeOfReportingPerson>
+        <commentContent>Represents 4,472,603 shares of Class A common stock. All shares are held by Eclipse SPV II. Eclipse SPV II GP is the general partner of Eclipse SPV II and may be deemed to have voting and dispositive power over the shares held by Eclipse SPV II. Mr. Susan, a member of the Issuer's Board, is the sole managing member of Eclipse SPV II GP and may be deemed to have voting and dispositive power with respect to these securities.
+
+Based on 223,848,533 shares of common stock outstanding, consisting of (i) 112,247,109 shares of Class A common stock, plus (ii) 111,601,424 shares of Class B common stock outstanding as of August 5, 2026, as reported by the Issuer in the Form 10-Q. The shares of Class A common stock and Class B common stock have the same rights, privileges, preferences, and powers, rank equally (including as to dividends and distributions, and upon any liquidation, dissolution, distribution of assets, or winding up of the Issuer), share ratably and are identical in all respects and as to all matters, except that the holders of shares of Class A common stock are entitled to one vote per share of Class A common stock and the holders of Class B common stock are entitled to twenty votes per share of Class B common stock.</commentContent>
+      </reportingPersonInfo>
+      <reportingPersonInfo>
+        <reportingPersonNoCIK>Y</reportingPersonNoCIK>
+        <reportingPersonName>Eclipse SPV XIII GP, LLC</reportingPersonName>
+        <memberOfGroup>b</memberOfGroup>
+        <fundType>AF</fundType>
+        <legalProceedings>N</legalProceedings>
+        <citizenshipOrOrganization>DE</citizenshipOrOrganization>
+        <soleVotingPower>0</soleVotingPower>
+        <sharedVotingPower>409719</sharedVotingPower>
+        <soleDispositivePower>0</soleDispositivePower>
+        <sharedDispositivePower>409719</sharedDispositivePower>
+        <aggregateAmountOwned>409719</aggregateAmountOwned>
+        <isAggregateExcludeShares>N</isAggregateExcludeShares>
+        <percentOfClass>0.2</percentOfClass>
+        <typeOfReportingPerson>OO</typeOfReportingPerson>
+        <commentContent>Represents 409,719 shares of Class A common stock. All shares are held by Eclipse SPV XIII (as defined in Item 2(a)). Eclipse SPV XIII GP (as defined in Item 2(a)) is the general partner of Eclipse SPV XIII and may be deemed to have voting and dispositive power over the shares held by Eclipse SPV XIII. Mr. Susan, a member of the Issuer's Board, is the sole managing member of Eclipse SPV XIII GP and may be deemed to have voting and dispositive power with respect to these securities.
+
+Based on 223,848,533 shares of common stock outstanding, consisting of (i) 112,247,109 shares of Class A common stock, plus (ii) 111,601,424 shares of Class B common stock outstanding as of August 5, 2026, as reported by the Issuer in the Form 10-Q. The shares of Class A common stock and Class B common stock have the same rights, privileges, preferences, and powers, rank equally (including as to dividends and distributions, and upon any liquidation, dissolution, distribution of assets, or winding up of the Issuer), share ratably and are identical in all respects and as to all matters, except that the holders of shares of Class A common stock are entitled to one vote per share of Class A common stock and the holders of Class B common stock are entitled to twenty votes per share of Class B common stock.</commentContent>
+      </reportingPersonInfo>
+      <reportingPersonInfo>
+        <reportingPersonCIK>0001943130</reportingPersonCIK>
+        <reportingPersonNoCIK>N</reportingPersonNoCIK>
+        <reportingPersonName>Eclipse SPV XIII, L.P.</reportingPersonName>
+        <memberOfGroup>b</memberOfGroup>
+        <fundType>WC</fundType>
+        <legalProceedings>N</legalProceedings>
+        <citizenshipOrOrganization>DE</citizenshipOrOrganization>
+        <soleVotingPower>0</soleVotingPower>
+        <sharedVotingPower>409719</sharedVotingPower>
+        <soleDispositivePower>0</soleDispositivePower>
+        <sharedDispositivePower>409719</sharedDispositivePower>
+        <aggregateAmountOwned>409719</aggregateAmountOwned>
+        <isAggregateExcludeShares>N</isAggregateExcludeShares>
+        <percentOfClass>0.2</percentOfClass>
+        <typeOfReportingPerson>PN</typeOfReportingPerson>
+        <commentContent>Represents 409,719 shares of Class A common stock. All shares are held by Eclipse SPV XIII. Eclipse SPV XIII GP is the general partner of Eclipse SPV XIII and may be deemed to have voting and dispositive power over the shares held by Eclipse SPV XIII. Mr. Susan, a member of the Issuer's Board, is the sole managing member of Eclipse SPV XIII GP and may be deemed to have voting and dispositive power with respect to these securities.
+
+Based on 223,848,533 shares of common stock outstanding, consisting of (i) 112,247,109 shares of Class A common stock, plus (ii) 111,601,424 shares of Class B common stock outstanding as of August 5, 2026, as reported by the Issuer in the Form 10-Q. The shares of Class A common stock and Class B common stock have the same rights, privileges, preferences, and powers, rank equally (including as to dividends and distributions, and upon any liquidation, dissolution, distribution of assets, or winding up of the Issuer), share ratably and are identical in all respects and as to all matters, except that the holders of shares of Class A common stock are entitled to one vote per share of Class A common stock and the holders of Class B common stock are entitled to twenty votes per share of Class B common stock.</commentContent>
+      </reportingPersonInfo>
+      <reportingPersonInfo>
+        <reportingPersonCIK>0001832895</reportingPersonCIK>
+        <reportingPersonNoCIK>N</reportingPersonNoCIK>
+        <reportingPersonName>Lior Susan</reportingPersonName>
+        <memberOfGroup>b</memberOfGroup>
+        <fundType>AF</fundType>
+        <legalProceedings>N</legalProceedings>
+        <citizenshipOrOrganization>X1</citizenshipOrOrganization>
+        <soleVotingPower>358575</soleVotingPower>
+        <sharedVotingPower>9197415</sharedVotingPower>
+        <soleDispositivePower>358575</soleDispositivePower>
+        <sharedDispositivePower>9197415</sharedDispositivePower>
+        <aggregateAmountOwned>9555990</aggregateAmountOwned>
+        <isAggregateExcludeShares>N</isAggregateExcludeShares>
+        <percentOfClass>4.3</percentOfClass>
+        <typeOfReportingPerson>IN</typeOfReportingPerson>
+        <commentContent>Consists of (i) an aggregate of 197,784 shares of Class A common stock held by Mr. Susan, (ii) 160,791 shares of Class A common stock held by an estate-planning vehicle controlled by Mr. Susan, (iii) 546,645 shares of Class A common stock held by Eclipse Continuity I, (iv) 3,768,448 shares of Class A common stock held by Eclipse I, (v) 4,472,603 shares of Class A common stock held by Eclipse SPV II, and (vi) 409,719 shares of Class A common stock held by Eclipse SPV XIII. Eclipse Continuity GP is the general partner of Eclipse Continuity I and may be deemed to have voting and dispositive power over the shares held by Eclipse Continuity I. Eclipse I GP is the general partner of Eclipse I and may be deemed to have voting and dispositive power over the shares held by Eclipse I. Eclipse SPV II GP is the general partner of Eclipse SPV II and may be deemed to have voting and dispositive power over the shares held by Eclipse SPV II. Eclipse SPV XIII GP is the general partner of Eclipse SPV XIII and may be deemed to have voting and dispositive power over the shares held by Eclipse SPV XIII. Mr. Susan, a member of the Issuer's Board, is the sole managing member of each of Eclipse Continuity GP, Eclipse I GP, Eclipse SPV II GP, and Eclipse SPV XIII GP and may be deemed to have voting and dispositive power with respect to the shares held by each of Eclipse Continuity I, Eclipse I, Eclipse SPV II, and Eclipse SPV XIII.
+
+Based on 223,848,533 shares of common stock outstanding, consisting of (i) 112,247,109 shares of Class A common stock, plus (ii) 111,601,424 shares of Class B common stock outstanding as of August 5, 2026, as reported by the Issuer in the Form 10-Q. The shares of Class A common stock and Class B common stock have the same rights, privileges, preferences, and powers, rank equally (including as to dividends and distributions, and upon any liquidation, dissolution, distribution of assets, or winding up of the Issuer), share ratably and are identical in all respects and as to all matters, except that the holders of shares of Class A common stock are entitled to one vote per share of Class A common stock and the holders of Class B common stock are entitled to twenty votes per share of Class B common stock.</commentContent>
+      </reportingPersonInfo>
+    </reportingPersons>
+    <items1To7>
+      <item1>
+        <securityTitle>Class A common stock, $0.00001 par value per share</securityTitle>
+        <issuerName>Cerebras Systems, Inc.</issuerName>
+        <issuerPrincipalAddress>
+          <street1 xmlns="http://www.sec.gov/edgar/common">1237 E. Arques Avenue</street1>
+          <city xmlns="http://www.sec.gov/edgar/common">Sunnyvale</city>
+          <stateOrCountry xmlns="http://www.sec.gov/edgar/common">CA</stateOrCountry>
+          <zipCode xmlns="http://www.sec.gov/edgar/common">94085</zipCode>
+        </issuerPrincipalAddress>
+        <commentText>Explanatory Note:
+
+This Amendment No. 2 amends and supplements the Schedule 13D originally filed with the Commission on May 22, 2026, as amended by Amendment No. 1 filed with the Commission on June 26, 2026 (the Original Schedule 13D) and is being filed by Eclipse Ventures Fund I, L.P. (Eclipse I), Eclipse Ventures GP I, LLC (Eclipse I GP), Eclipse Continuity Fund I, L.P. (Eclipse Continuity I), Eclipse Continuity GP I, LLC (Eclipse Continuity GP), Eclipse SPV II, L.P. (Eclipse SPV II), Eclipse SPV II GP, LLC (Eclipse SPV II GP), Eclipse SPV XIII, L.P. (Eclipse SPV XIII), Eclipse SPV XIII GP, LLC (Eclipse SPV XIII GP, and together with Eclipse I, Eclipse I GP, Eclipse Continuity I, Eclipse SPV II, Eclipse SPV II GP, Eclipse SPV XIII, the Reporting Entities) and Lior Susan (Mr. Susan), a member of the Issuer's board of directors (the Board). The Reporting Entities and Mr. Susan are collectively referred to as the Reporting Persons. The Reporting Persons expressly disclaim status as a group for purposes of this Schedule 13D. The agreement among the Reporting Persons to file jointly in accordance with the provisions of Rule 13d-1(k)(1) under the Act is attached to the Original Schedule 13D as Exhibit 1. Each Reporting Person disclaims beneficial ownership of all securities reported in this Statement except to the extent of such Reporting Person's pecuniary interest therein, other than those securities reported herein as being held directly by such Reporting Person. Only those items that are hereby reported are amended; all other items reported in the Original Schedule 13D remain unchanged. Information given in response to each item shall be deemed incorporated by reference in all other items, as applicable. Capitalized terms not defined in this Statement have the meanings ascribed to them in the Original Schedule 13D.</commentText>
+      </item1>
+      <item2>
+        <filingPersonName>The information set forth in Item 2(a) of the Original Schedule 13D is incorporated herein by reference.</filingPersonName>
+        <principalBusinessAddress>The information set forth in Item 2(b) of the Original Schedule 13D is incorporated herein by reference.</principalBusinessAddress>
+        <principalJob>The information set forth in Item 2(c) of the Original Schedule 13D is incorporated herein by reference.</principalJob>
+        <hasBeenConvicted>The information set forth in Item 2(d) of the Original Schedule 13D is incorporated herein by reference.</hasBeenConvicted>
+        <convictionDescription>The information set forth in Item 2(e) of the Original Schedule 13D is incorporated herein by reference.</convictionDescription>
+        <citizenship>The information set forth in Item 2(f) of the Original Schedule 13D is incorporated herein by reference.</citizenship>
+      </item2>
+      <item3>
+        <fundsSource>Item 3 of the Original Schedule 13D is hereby amended by the addition of the following information:
+
+On August 14, 2026, each of Eclipse Continuity I, Eclipse I, Eclipse SPV II, and Eclipse SPV XIII engaged in a pro rata, in-kind distribution of (i) 133,660 shares of Class A common stock, (ii) 921,422 shares of Class A common stock, (iii) 1,093,594 shares of Class A common stock and (iv) 100,179 shares of Class A common stock, respectively, to their respective limited and general partners for no consideration (the "August 2026 Distribution").  Mr. Susan acquired an aggregate of 104,811 shares of Class A common stock from the Reporting Entities in the August 2026 Distribution and an estate-planning vehicle controlled by Mr. Susan received 119,816 shares of Class A common stock from the Reporting Entities in the August 2026 Distribution.  Following the August 2026 Distribution, each Reporting Entity and Mr. Susan held the number of shares and percentages reported in Items 7-11 of the cover pages of this Amendment No. 2.</fundsSource>
+      </item3>
+      <item4>
+        <transactionPurpose>The information set forth in Item 4 of the Original Schedule 13D is incorporated herein by reference.</transactionPurpose>
+      </item4>
+      <item5>
+        <percentageOfClassSecurities>See Items 7-11 of the cover pages of this Statement and Item 2 above. Except to the extent of his or its pecuniary interest therein, each Reporting Person disclaims beneficial ownership of such shares of common stock, except for the shares, if any, such Reporting Person holds of record.</percentageOfClassSecurities>
+        <numberOfShares>See Items 7-11 of the cover pages of this Statement and Item 2 above. Except to the extent of his or its pecuniary interest therein, each Reporting Person disclaims beneficial ownership of such shares of common stock, except for the shares, if any, such Reporting Person holds of record.</numberOfShares>
+        <transactionDesc>Except as reported in this Statement, none of the Reporting Persons has effected any transactions in the Issuer's securities within the past 60 days.</transactionDesc>
+        <listOfShareholders>The information set forth in Item 5(d) of the Original Schedule 13D is incorporated herein by reference.</listOfShareholders>
+        <date5PercentOwnership>On August 14, 2026, the Reporting Persons ceased to be the beneficial owner of more than five percent of the outstanding shares of the Issuer. </date5PercentOwnership>
+      </item5>
+      <item6>
+        <contractDescription>The information set forth in Item 6 of the Original Schedule 13D is incorporated herein by reference.</contractDescription>
+      </item6>
+    </items1To7>
+    <signatureInfo>
+      <signaturePerson>
+        <signatureReportingPerson>Eclipse Continuity GP I, LLC</signatureReportingPerson>
+        <signatureDetails>
+          <signature>/s/ Lior Susan</signature>
+          <title>Lior Susan, Managing Member</title>
+          <date>08/18/2026</date>
+        </signatureDetails>
+      </signaturePerson>
+      <signaturePerson>
+        <signatureReportingPerson>Eclipse Continuity Fund I, L.P.</signatureReportingPerson>
+        <signatureDetails>
+          <signature>/s/ Lior Susan</signature>
+          <title>Lior Susan, Managing Member</title>
+          <date>08/18/2026</date>
+        </signatureDetails>
+      </signaturePerson>
+      <signaturePerson>
+        <signatureReportingPerson>Eclipse Ventures GP I, LLC</signatureReportingPerson>
+        <signatureDetails>
+          <signature>/s/ Lior Susan</signature>
+          <title>Lior Susan, Managing Member</title>
+          <date>08/18/2026</date>
+        </signatureDetails>
+      </signaturePerson>
+      <signaturePerson>
+        <signatureReportingPerson>Eclipse Ventures Fund I, L.P.</signatureReportingPerson>
+        <signatureDetails>
+          <signature>/s/ Lior Susan</signature>
+          <title>Lior Susan, Managing Member</title>
+          <date>08/18/2026</date>
+        </signatureDetails>
+      </signaturePerson>
+      <signaturePerson>
+        <signatureReportingPerson>Eclipse SPV II GP, LLC</signatureReportingPerson>
+        <signatureDetails>
+          <signature>/s/ Lior Susan</signature>
+          <title>Lior Susan, Managing Member</title>
+          <date>08/18/2026</date>
+        </signatureDetails>
+      </signaturePerson>
+      <signaturePerson>
+        <signatureReportingPerson>Eclipse SPV II, L.P.</signatureReportingPerson>
+        <signatureDetails>
+          <signature>/s/ Lior Susan</signature>
+          <title>Lior Susan, Managing Member</title>
+          <date>08/18/2026</date>
+        </signatureDetails>
+      </signaturePerson>
+      <signaturePerson>
+        <signatureReportingPerson>Eclipse SPV XIII GP, LLC</signatureReportingPerson>
+        <signatureDetails>
+          <signature>/s/ Lior Susan</signature>
+          <title>Lior Susan, Managing Member</title>
+          <date>08/18/2026</date>
+        </signatureDetails>
+      </signaturePerson>
+      <signaturePerson>
+        <signatureReportingPerson>Eclipse SPV XIII, L.P.</signatureReportingPerson>
+        <signatureDetails>
+          <signature>/s/ Lior Susan</signature>
+          <title>Lior Susan, Managing Member</title>
+          <date>08/18/2026</date>
+        </signatureDetails>
+      </signaturePerson>
+      <signaturePerson>
+        <signatureReportingPerson>Lior Susan</signatureReportingPerson>
+        <signatureDetails>
+          <signature>/s/ Lior Susan</signature>
+          <title>Lior Susan</title>
+          <date>08/18/2026</date>
+        </signatureDetails>
+      </signaturePerson>
+    </signatureInfo>
+  </formData>
+</edgarSubmission>

@@ -1,0 +1,541 @@
+check,passed
+weekly_2026-11-20.inputs.research/valuation/six_weekly_2026-11-20/summary.csv,True
+weekly_2026-11-20.inputs.research/valuation/six_weekly_2026-11-20/manifest.json,True
+weekly_2026-11-20.inputs.research/valuation/six_weekly_2026-11-20/assumptions.json,True
+weekly_2026-11-20.inputs.research/cc14/sell/user_band/user_band.csv,True
+weekly_2026-11-20.inputs.research/cc14/sell/data/next_earnings.csv,True
+weekly_2026-11-20.inputs.data/cc14/refresh/2026-11-20/positions.csv,True
+weekly_2026-11-20.inputs.data/cc14/refresh/2026-11-20/event_calendar.csv,True
+weekly_2026-11-20.inputs.data/cc14/refresh/2026-11-20/prices_daily.csv,True
+weekly_2026-11-20.inputs.data/cc14/refresh/2026-11-20/dtb3_daily.csv,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/run_manifest.json,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/_yahoo_fetch_log.json,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_BE.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/BE.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_TEM.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/TEM.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_AXTI.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/AXTI.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_FORM.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/FORM.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_WDC.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/WDC.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_ENTG.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/ENTG.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_MRVL.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/MRVL.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_MXL.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/MXL.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_MU.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/MU.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_HBM.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/HBM.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_INTC.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/INTC.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_NBIS.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/NBIS.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_LITE.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/LITE.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_CBRS.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/CBRS.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_TSM.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/TSM.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_NVDA.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/NVDA.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_GOOGL.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/GOOGL.parquet,True
+weekly_2026-11-20.inputs.research/cc14/sell/options/surface_CRWV.csv,True
+weekly_2026-11-20.inputs.data/cc14/chains/2026-11-20/CRWV.parquet,True
+weekly_2026-11-20.inputs.research/valuation/six_weekly_2026-11-20/facts.json,True
+weekly_2026-11-20.inputs.src/valuation/six_review/model.py,True
+weekly_2026-11-20.inputs.data/cc14/refresh/2026-11-20/raw/sec/filings/NVDA_000104581026000088_q3fy27pr.htm,True
+weekly_2026-11-20.code.src/cc14/sell/weekly_card.py,True
+weekly_2026-11-20.code.src/cc14/sell/verify_weekly_card.py,True
+weekly_2026-11-20.code.src/cc14/sell/plan.py,True
+weekly_2026-11-20.code.src/cc14/sell/options.py,True
+weekly_2026-11-20.code.src/cc14/sell/data.py,True
+weekly_2026-11-20.code.src/cc14/sell/classic_card.py,True
+weekly_2026-11-20.code.src/cc14/sell/card_methods.py,True
+weekly_2026-11-20.code.src/cc14/sell/cards.py,True
+weekly_2026-11-20.code.src/cc14/sell/fetch_yahoo_chains.py,True
+weekly_2026-11-20.outputs.research/cc14/sell/cards/weekly_2026-11-20/summary.csv,True
+weekly_2026-11-20.outputs.research/cc14/sell/cards/weekly_2026-11-20/methods.csv,True
+weekly_2026-11-20.outputs.research/cc14/sell/cards/weekly_2026-11-20/contracts.csv,True
+weekly_2026-11-20.outputs.research/cc14/sell/cards/weekly_2026-11-20/layout_check.json,True
+weekly_2026-11-20.outputs.research/cc14/sell/cards/weekly_2026-11-20/other_valuations.csv,True
+weekly_2026-11-20.outputs.research/cc14/sell/cards/weekly_2026-11-20/palette_check.json,True
+weekly_2026-11-20.outputs.research/cc14/sell/cards/weekly_2026-11-20/README.md,True
+weekly_2026-11-20.outputs.research/cc14/sell/cards/weekly_2026-11-20/cards_data.json,True
+weekly_2026-11-20.outputs.research/cc14/sell/cards/weekly_2026-11-20/display_lines.csv,True
+weekly_2026-11-20.outputs.research/cc14/sell/cards/weekly_2026-11-20/selection_audit.json,True
+weekly_2026-11-20.outputs.research/cc14/sell/cards/cards_2026-11-20-final.html,True
+weekly_2026-11-20.outputs.research/cc14/sell/cards/cards_2026-11-20-final.png,True
+weekly_2026-11-20.outputs.research/cc14/sell/ACTION_CARD.md,True
+reassessment_2026-11-22.inputs.research/valuation/reassessment_2026-11-22/inputs/dual.csv,True
+reassessment_2026-11-22.inputs.research/valuation/reassessment_2026-11-22/inputs/user_band.csv,True
+reassessment_2026-11-22.inputs.research/valuation/reassessment_2026-11-22/inputs/recheck.csv,True
+reassessment_2026-11-22.inputs.research/valuation/reassessment_2026-11-22/inputs/freshness.json,True
+reassessment_2026-11-22.inputs.research/valuation/reassessment_2026-11-22/inputs/quotes.json,True
+reassessment_2026-11-22.inputs.research/valuation/reassessment_2026-11-22/inputs/snapshot.csv,True
+reassessment_2026-11-22.inputs.research/valuation/reassessment_2026-11-22/inputs/reverse_dcf.csv,True
+reassessment_2026-11-22.inputs.research/valuation/reassessment_2026-11-22/inputs/previous_user_band.csv,True
+reassessment_2026-11-22.inputs.research/valuation/reassessment_2026-11-22/inputs/fair_values.csv,True
+reassessment_2026-11-22.inputs.research/valuation/reassessment_2026-11-22/inputs/user_band_model.py,True
+reassessment_2026-11-22.inputs.research/valuation/reassessment_2026-11-22/inputs/valuation_model.py,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/freshness.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/NBIS_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/MRVL_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/TSM_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/GOOGL_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/FORM_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/LITE_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/WDC_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/NVDA_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/MU_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/NVDA_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/CBRS_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/AXTI_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/AXTI_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/TEM_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/GOOGL_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/INTC_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/MXL_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/TSM_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/HBM_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/INTC_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/MU_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/LITE_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/CRWV_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/NBIS_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/CRWV_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/ENTG_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/manifest.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/WDC_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/MRVL_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/FORM_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/CBRS_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/ENTG_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/TEM_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/MXL_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/BE_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/HBM_submissions.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/sec/BE_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/valuation/reassessment_2026-11-22/raw/stockanalysis/quotes.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/TSM_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/TSM_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/NVDA_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/NVDA_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/GOOGL_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/GOOGL_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/MU_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/MU_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/INTC_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/INTC_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/CRWV_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/CRWV_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/NBIS_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/NBIS_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/LITE_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/LITE_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/CBRS_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/CBRS_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/HBM_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/HBM_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/BE_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/BE_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/TEM_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/TEM_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/AXTI_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/AXTI_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/FORM_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/FORM_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/WDC_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/WDC_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/ENTG_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/ENTG_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/MRVL_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/MRVL_companyfacts.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/MXL_submissions.json,True
+reassessment_2026-11-22.inputs.data/cc14/valuation/raw/sec/snap/2026-11-20/MXL_companyfacts.json,True
+reassessment_2026-11-22.code.src/valuation/reassessment/build.py,True
+reassessment_2026-11-22.code.src/valuation/reassessment/fetch.py,True
+reassessment_2026-11-22.code.src/valuation/reassessment/verify.py,True
+reassessment_2026-11-22.outputs.research/valuation/reassessment_2026-11-22/summary.csv,True
+reassessment_2026-11-22.outputs.research/valuation/reassessment_2026-11-22/method_readings.csv,True
+reassessment_2026-11-22.outputs.research/valuation/reassessment_2026-11-22/REPORT.md,True
+reassessment_2026-11-22.outputs.research/valuation/reassessment_2026-11-22/family_sensitivity.csv,True
+reassessment_2026-11-22.outputs.research/valuation/reassessment_2026-11-22/display_lines.csv,True
+reassessed_2026-11-22.inputs.research/cc14/sell/cards/cards_2026-11-20-final.html,True
+reassessed_2026-11-22.inputs.research/cc14/sell/cards/cards_2026-11-20-final.png,True
+reassessed_2026-11-22.inputs.research/cc14/sell/cards/weekly_2026-11-20/run_manifest.json,True
+reassessed_2026-11-22.inputs.research/cc14/sell/cards/weekly_2026-11-20/cards_data.json,True
+reassessed_2026-11-22.inputs.research/cc14/sell/cards/weekly_2026-11-20/contracts.csv,True
+reassessed_2026-11-22.inputs.research/cc14/sell/cards/weekly_2026-11-20/methods.csv,True
+reassessed_2026-11-22.inputs.research/valuation/reassessment_2026-11-22/manifest.json,True
+reassessed_2026-11-22.inputs.research/valuation/reassessment_2026-11-22/summary.csv,True
+reassessed_2026-11-22.inputs.research/valuation/reassessment_2026-11-22/REPORT.md,True
+reassessed_2026-11-22.code.src/cc14/sell/reassessed_card.py,True
+reassessed_2026-11-22.code.src/cc14/sell/verify_reassessed_card.py,True
+reassessed_2026-11-22.code.src/cc14/sell/test_reassessed_card.py,True
+reassessed_2026-11-22.code.src/cc14/sell/classic_card.py,True
+reassessed_2026-11-22.code.src/cc14/sell/cards.py,True
+reassessed_2026-11-22.outputs.research/cc14/sell/cards/reassessed_2026-11-22/layout_check.json,True
+reassessed_2026-11-22.outputs.research/cc14/sell/cards/reassessed_2026-11-22/palette_check.json,True
+reassessed_2026-11-22.outputs.research/cc14/sell/cards/reassessed_2026-11-22/README.md,True
+reassessed_2026-11-22.outputs.research/cc14/sell/cards/reassessed_2026-11-22/other_assessments.csv,True
+reassessed_2026-11-22.outputs.research/cc14/sell/cards/reassessed_2026-11-22/display_lines.csv,True
+reassessed_2026-11-22.outputs.research/cc14/sell/cards/cards_2026-11-20-r2.html,True
+reassessed_2026-11-22.outputs.research/cc14/sell/cards/cards_2026-11-20-r2.png,True
+V_status_weekly_card.json,True
+V_status_reassessment.json,True
+all eighteen exactly once,True
+review dates,True
+six featured cards,True
+INTC.status and icon unchanged,True
+INTC.contract unchanged,True
+INTC.notes unchanged,True
+INTC.act unchanged,True
+INTC.original valuation retained,True
+INTC.assessment,True
+INTC.price,True
+BE.status and icon unchanged,True
+BE.contract unchanged,True
+BE.notes unchanged,True
+BE.act unchanged,True
+BE.original valuation retained,True
+BE.assessment,True
+BE.price,True
+TEM.status and icon unchanged,True
+TEM.contract unchanged,True
+TEM.notes unchanged,True
+TEM.act unchanged,True
+TEM.original valuation retained,True
+TEM.assessment,True
+TEM.price,True
+MRVL.status and icon unchanged,True
+MRVL.contract unchanged,True
+MRVL.notes unchanged,True
+MRVL.act unchanged,True
+MRVL.original valuation retained,True
+MRVL.assessment,True
+MRVL.price,True
+LITE.status and icon unchanged,True
+LITE.contract unchanged,True
+LITE.notes unchanged,True
+LITE.act unchanged,True
+LITE.original valuation retained,True
+LITE.assessment,True
+LITE.price,True
+TSM.status and icon unchanged,True
+TSM.contract unchanged,True
+TSM.notes unchanged,True
+TSM.act unchanged,True
+TSM.original valuation retained,True
+TSM.assessment,True
+TSM.price,True
+other table rows,True
+NVDA.table source,True
+NVDA.csv source,True
+MU.table source,True
+MU.csv source,True
+WDC.table source,True
+WDC.csv source,True
+AXTI.table source,True
+AXTI.csv source,True
+NBIS.table source,True
+NBIS.csv source,True
+CRWV.table source,True
+CRWV.csv source,True
+GOOGL.table source,True
+GOOGL.csv source,True
+FORM.table source,True
+FORM.csv source,True
+ENTG.table source,True
+ENTG.csv source,True
+MXL.table source,True
+MXL.csv source,True
+HBM.table source,True
+HBM.csv source,True
+HBM.no implied target,True
+CBRS.table source,True
+CBRS.csv source,True
+CBRS.no implied target,True
+two methods,True
+method.0.source,True
+method.0.length,True
+method.1.source,True
+method.1.length,True
+one snapshot date,True
+snapshot date label,True
+disclosure.2026-11-22,True
+disclosure.2026-11-20,True
+disclosure.本次未重抓,True
+disclosure.无逐档买卖报时,True
+disclosure.开盘必须复核,True
+disclosure.距到期天数按行情日,True
+disclosure.数值门槛未变,True
+disclosure.不等于全部确认低估,True
+disclosure.原版保留,True
+disclosure.模型,True
+disclosure.实时报价,True
+disclosure.执行账户,True
+disclosure.未下单,True
+no old blanket heading,True
+chinese option terminology,True
+readme.0,True
+display.0,True
+readme.1,True
+display.1,True
+readme.2,True
+display.2,True
+readme.3,True
+display.3,True
+readme.4,True
+display.4,True
+readme.5,True
+display.5,True
+readme.6,True
+display.6,True
+readme.7,True
+display.7,True
+readme.8,True
+display.8,True
+readme.9,True
+display.9,True
+readme.10,True
+display.10,True
+readme.11,True
+display.11,True
+readme.12,True
+display.12,True
+readme.13,True
+display.13,True
+readme.14,True
+display.14,True
+readme.15,True
+display.15,True
+readme.16,True
+display.16,True
+readme.17,True
+display.17,True
+readme.18,True
+display.18,True
+readme.19,True
+display.19,True
+readme.20,True
+display.20,True
+readme.21,True
+display.21,True
+readme.22,True
+display.22,True
+readme.23,True
+display.23,True
+readme.24,True
+display.24,True
+readme.25,True
+display.25,True
+readme.26,True
+display.26,True
+readme.27,True
+display.27,True
+readme.28,True
+display.28,True
+readme.29,True
+display.29,True
+readme.30,True
+display.30,True
+readme.31,True
+display.31,True
+readme.32,True
+display.32,True
+readme.33,True
+display.33,True
+readme.34,True
+display.34,True
+readme.35,True
+display.35,True
+readme.36,True
+display.36,True
+readme.37,True
+display.37,True
+readme.38,True
+display.38,True
+readme.39,True
+display.39,True
+readme.40,True
+display.40,True
+readme.41,True
+display.41,True
+readme.42,True
+display.42,True
+readme.43,True
+display.43,True
+readme.44,True
+display.44,True
+readme.45,True
+display.45,True
+readme.46,True
+display.46,True
+readme.47,True
+display.47,True
+readme.48,True
+display.48,True
+readme.49,True
+display.49,True
+readme.50,True
+display.50,True
+readme.51,True
+display.51,True
+readme.52,True
+display.52,True
+readme.53,True
+display.53,True
+readme.54,True
+display.54,True
+readme.55,True
+display.55,True
+readme.56,True
+display.56,True
+readme.57,True
+display.57,True
+readme.58,True
+display.58,True
+readme.59,True
+display.59,True
+readme.60,True
+display.60,True
+readme.61,True
+display.61,True
+readme.62,True
+display.62,True
+readme.63,True
+display.63,True
+readme.64,True
+display.64,True
+readme.65,True
+display.65,True
+readme.66,True
+display.66,True
+readme.67,True
+display.67,True
+readme.68,True
+display.68,True
+readme.69,True
+display.69,True
+readme.70,True
+display.70,True
+readme.71,True
+display.71,True
+readme.72,True
+display.72,True
+readme.73,True
+display.73,True
+readme.74,True
+display.74,True
+readme.75,True
+display.75,True
+readme.76,True
+display.76,True
+readme.77,True
+display.77,True
+readme.78,True
+display.78,True
+readme.79,True
+display.79,True
+readme.80,True
+display.80,True
+readme.81,True
+display.81,True
+readme.82,True
+display.82,True
+readme.83,True
+display.83,True
+readme.84,True
+display.84,True
+readme.85,True
+display.85,True
+readme.86,True
+display.86,True
+readme.87,True
+display.87,True
+readme.88,True
+display.88,True
+readme.89,True
+display.89,True
+readme.90,True
+display.90,True
+readme.91,True
+display.91,True
+readme.92,True
+display.92,True
+readme.93,True
+display.93,True
+readme.94,True
+display.94,True
+readme.95,True
+display.95,True
+readme.96,True
+display.96,True
+readme.97,True
+display.97,True
+readme.98,True
+display.98,True
+readme.99,True
+display.99,True
+readme.100,True
+display.100,True
+readme.101,True
+display.101,True
+readme.102,True
+display.102,True
+readme.103,True
+display.103,True
+readme.104,True
+display.104,True
+readme.105,True
+display.105,True
+readme.106,True
+display.106,True
+readme.107,True
+display.107,True
+readme.108,True
+display.108,True
+readme.109,True
+display.109,True
+readme.110,True
+display.110,True
+readme.111,True
+display.111,True
+readme.112,True
+display.112,True
+readme.113,True
+display.113,True
+readme.114,True
+display.114,True
+readme.115,True
+display.115,True
+readme.116,True
+display.116,True
+readme.117,True
+display.117,True
+readme.118,True
+display.118,True
+readme.119,True
+display.119,True
+readme.120,True
+display.120,True
+readme.121,True
+display.121,True
+readme.122,True
+display.122,True
+readme.123,True
+display.123,True
+readme.124,True
+display.124,True
+all added assessments registered,True
+all table rows registered,True
+layout,True
+image dimensions,True
+status contrast,True
+text contrast,True
+neutral research groups,True

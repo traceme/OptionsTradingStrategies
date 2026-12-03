@@ -1,0 +1,19 @@
+URL: https://www.aboutamazon.com/news/aws/trainium-3-ultraserver-faster-ai-training-lower-cost | Published: 2025-12-02 | Retrieved: 2026-09-28T05:48:37Z
+Title: Trainium3 UltraServer delivers faster AI training at lower cost
+Verbatim excerpt(s) of page text (line numbers refer to extracted page text):
+
+[lines 9-17]
+Trainium3 UltraServers now available: Enabling customers to train and deploy AI models faster at lower cost
+Amazon EC2 Trn3 UltraServers powered by AWS's first 3nm AI chip help organizations of all sizes run their most ambitious AI training and inference workloads.
+Share
+Written by
+Amazon Staff
+4 min read
+Key takeaways
+Trainium3 UltraServers deliver high performance for AI workloads with up to 4.4x more compute performance, 4x greater energy efficiency, and almost 4x more memory bandwidth than Trainium2 UltraServers—enabling faster AI development with lower operational costs.
+Trn3 UltraServers scale up to 144 Trainium3 chips, delivering up to 362 FP8 PFLOPs with 4x lower latency to train larger models faster and serve inference at scale.
+
+[lines 38-40]
+We are already working on Trainium4, which is being designed to bring significant performance improvements across all dimensions, including at least 6x the processing performance (FP4), 3x the FP8 performance, and 4x more memory bandwidth to support the next generation of frontier training and inference. Combined with continued hardware and software optimizations, you can expect performance gains that scale well beyond baseline improvements. The 3x FP8 performance improvement in Trainium4 represents a foundational leap—you can train AI models at least three times faster or run at least three times more inference requests, with additional gains realized through ongoing software enhancements and workload-specific optimizations. FP8 is the industry-standard precision format that balances model accuracy with computational efficiency for modern AI workloads.
+To deliver even greater scale-up performance, Trainium4 is being designed to support NVIDIA NVLink Fusion high-speed chip interconnect technology. This integration will enable Trainium4, Graviton, and Elastic Fabric Adapter (EFA) to work together seamlessly within common MGX racks, providing you with a cost-effective, rack-scale AI infrastructure that supports both GPU and Trainium servers. The result is a flexible, high-performance platform optimized for demanding AI model training and inference workloads.
+Amazon EC2 Trn3 UltraServers are now generally available. Learn more and

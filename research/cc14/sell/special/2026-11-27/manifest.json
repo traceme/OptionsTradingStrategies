@@ -1,0 +1,238 @@
+{
+  "asof": "2026-11-27",
+  "generated_utc": "2026-11-28T00:22:50.026950+00:00",
+  "inputs": {
+    "research/valuation/neocloud_2026-11-12/facts.json": "6e512c9c5935876b99123cd58f61aa9a1dcdff771dd0d7e635a876b16be43754",
+    "research/valuation/neocloud_2026-11-12/assumptions.json": "3997e18be3029018c86cce3bc00126750c8663691d7e582665c6f593393ca88d",
+    "research/valuation/crwv_alt_2026-11-13/facts.json": "a482b009858a188ebdea404ad2b13e199a938d909612a48b43a35242cc6d2da6",
+    "research/valuation/crwv_alt_2026-11-13/assumptions.json": "2e2d63d128421bf1ae4e55638cc3e6e0ae2533e8c0e33323430787fc5e2779ff",
+    "src/valuation/neocloud/model.py": "ed71736b150e15fbf49bdfd67e8981d25c747e3e5b65f30b224d464d870b8aa1",
+    "src/valuation/crwv_alt/model.py": "8ed141963999deefa5a9af2fcfe111b9a05e5fecaf869ca42047c82d5562ea78",
+    "src/cc14/sell/special_values.py": "bad38d44bd0e36b49ddff2cb1d598627007abd5ed48b79ea5c37e1998b9bf4c3",
+    "data/cc14/valuation/snapshot.csv": "82bf9c51aef46986b2b021b6b273bd52a398d8c3ceba2c3ea080fd9b00616fe1",
+    "data/cc14/valuation/raw/sec/snap/2026-11-27/NBIS_submissions.json": "a0a24d29f39aa57be79513257a59a2332d114cf98bd3b7b3b664daaebfbf49d3",
+    "data/cc14/valuation/raw/sec/snap/2026-11-27/CRWV_submissions.json": "59b0888017353609680ee522e41417b2c2666372fe2906b4078987938449411e",
+    "data/cc14/refresh/2026-11-13/raw/sec/filings/NBIS_000110465926126238_nbis-ex99d2.htm": "400cc7a6130e2e11317e0a2f015c86cb78afc6abd2b9cc7765cba23c344c90c4"
+  },
+  "checks": [
+    {
+      "ticker": "NBIS",
+      "check": "专项之后缓存未见新增财务/融资类申报",
+      "passed": true,
+      "latest_filings": [
+        {
+          "form": "4",
+          "filingDate": "2026-11-20",
+          "accessionNumber": "0001513845-26-000156"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-17",
+          "accessionNumber": "0001513845-26-000151"
+        },
+        {
+          "form": "SCHEDULE 13G/A",
+          "filingDate": "2026-11-16",
+          "accessionNumber": "0000935836-26-000604"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-13",
+          "accessionNumber": "0001513845-26-000149"
+        },
+        {
+          "form": "144",
+          "filingDate": "2026-11-13",
+          "accessionNumber": "0001950047-26-011076"
+        },
+        {
+          "form": "6-K",
+          "filingDate": "2026-11-12",
+          "accessionNumber": "0001104659-26-126238"
+        },
+        {
+          "form": "6-K",
+          "filingDate": "2026-11-12",
+          "accessionNumber": "0001104659-26-126008"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "check": "专项之后缓存未见新增财务/融资类申报",
+      "passed": true,
+      "latest_filings": [
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000482"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000480"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000478"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000476"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000474"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000472"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000470"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000468"
+        },
+        {
+          "form": "144",
+          "filingDate": "2026-11-20",
+          "accessionNumber": "0001950047-26-011418"
+        },
+        {
+          "form": "144",
+          "filingDate": "2026-11-20",
+          "accessionNumber": "0001950047-26-011417"
+        },
+        {
+          "form": "144",
+          "filingDate": "2026-11-20",
+          "accessionNumber": "0001950047-26-011410"
+        },
+        {
+          "form": "144",
+          "filingDate": "2026-11-20",
+          "accessionNumber": "0001950047-26-011403"
+        },
+        {
+          "form": "144",
+          "filingDate": "2026-11-20",
+          "accessionNumber": "0001950047-26-011402"
+        },
+        {
+          "form": "144",
+          "filingDate": "2026-11-20",
+          "accessionNumber": "0001950047-26-011401"
+        },
+        {
+          "form": "144",
+          "filingDate": "2026-11-20",
+          "accessionNumber": "0001950047-26-011397"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-13",
+          "accessionNumber": "0001769628-26-000466"
+        },
+        {
+          "form": "10-Q",
+          "filingDate": "2026-11-12",
+          "accessionNumber": "0001769628-26-000465"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "check": "Form4交易正文与完整资本桥",
+      "status": "incomplete",
+      "filings": [
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000482"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000480"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000478"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000476"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000474"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000472"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000470"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-24",
+          "accessionNumber": "0001769628-26-000468"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-13",
+          "accessionNumber": "0001769628-26-000466"
+        }
+      ],
+      "note": "现有缓存只有申报索引，缺交易正文；未凭内部人士持仓变动调整公司股数，也不确认股数精确不变。"
+    },
+    {
+      "ticker": "NBIS",
+      "check": "预融资权证",
+      "passed": true,
+      "excerpt": "Pre-Funded Warrants to purchase 21,065,936 Class A"
+    },
+    {
+      "ticker": "NBIS",
+      "check": "现金",
+      "passed": true,
+      "excerpt": "Cash and cash equivalents 4 3,678.1 ​ 7,425.6"
+    },
+    {
+      "ticker": "NBIS",
+      "check": "完整附注期后事项已审阅",
+      "passed": true,
+      "source": "data/cc14/refresh/2026-11-13/raw/sec/filings/NBIS_000110465926126238_nbis-ex99d2.htm",
+      "excerpt": "SUBSEQUENT EVENTS Acquisition of Inferize On October 1, 2026, the Group acquired a 100% ownership interest in Inferize Ltd., an inference optimization company whose technology shortens the time needed to launch and scale large AI models, to strengthen the production inference capabilities of Nebius Token Factory. The Group is in the process of determining the fair value of the consideration transferred and of the assets acquired and liabilities assumed, and accordingly the disclosures required by ASC 805 regarding the initial accounting for the business combination have not been completed as of the date these unaudited condensed consolidated financial statements were issued. Senior secured financing facility with Citi On October 22, 2026, the Group entered into a senior secured facility agreement with Citi in an aggregate principal amount of $3.5 billion (the “Citi Facility”). The Citi Facility has a maturity of 364 days and initially bears interest at Term SOFR plus 2.75% per annum, increasing up to a maximum of 3.50% per annum, and subject to other adjustments. The Group intends to use the proceeds for data center development and GPU procurement, as well as for general corporate purposes. F-41"
+    }
+  ],
+  "outputs": {
+    "REPORT.md": "cad9442518376a3b85ce5d770754023abcdac42cb95dc1b1f35a634e9721c0cb",
+    "checks.json": "151354b48301d612063f5d3dacc9e2f969012066325d30a59b3e33a5b9f70f50",
+    "crwv_assumptions.json": "7dcbfe992632e6b1db2d3e885a817831b936a10013a815e257a840d1520d2dc2",
+    "crwv_facts.json": "8258854389c105911572dbd3c2e51c273c0669193dfa84fc6a5ba6da212bf213",
+    "crwv_main.csv": "8828d1f9b4c2f7444f7f8d6a0522571b6b7fef2ac64dfe98b7939892a29d1893",
+    "crwv_scenarios.csv": "83cd4a7eb84ca1bad48e9b77f33d721e7b2f564de5ac0dad0c52b57fe1121192",
+    "nbis_assumptions.json": "0f9f770b49a01c942fea96cb8fb4ca13e3582d95baa3413e5c9eb7877431221a",
+    "nbis_facts.json": "96fa40599c991d396190de57da13c3f4ada1d6785a65ac2d5ee7f0a7cc87b7b8",
+    "nbis_flows.csv": "fc46e5392c2b5bbaf5a41f7ae6ba1dcbf3882190dc0bdf1af5936aadb6f66470",
+    "nbis_scenarios.csv": "3f1b97f459009da83d902946935d1e31e31798949a3fd6699c454b881c8a84bf",
+    "summary.csv": "a37f6b953922918cf48eca37daf468fb4e1b823dcda33617127be56c249a37fe"
+  }
+}

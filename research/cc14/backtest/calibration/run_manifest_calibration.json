@@ -1,0 +1,181 @@
+{
+ "script": "src/cc14/backtest/calibration.py",
+ "spec": "research/cc14/MODEL_SPEC.md v0.3 §13.4 (a)–(f)",
+ "run_utc": "2026-09-28T23:32:42+00:00",
+ "runtime_sec": 19.2,
+ "inputs_sha256": {
+  "data/cc14/backtest/panel.parquet": "9ab176a8e44c6e7a8f419d4be77355ad4c87e82de6073dba48344b9f67717204",
+  "data/cc14/backtest/stamps.parquet": "18e4de68171b0a2d6a7007c038011a25043f361668ca57fe33acaf6cdf8f7c21",
+  "research/cc14/vol/selection.json": "be7181f678bdaae63aed46d2f80a2ea001962e727c51b45b5efb361d581dca61",
+  "research/cc14/backtest/ghat.csv": "634ec704f999255afad0c5584c72e1a297ac541533f56991f3fbbf77bb56eefd",
+  "data/cc14/prices_daily.csv": "5e12830acb6658db5f22c1cd8eadcc611473db1ca6a8999518411ce98e10bfc5",
+  "data/cc14/earnings_dates.csv": "7e05bc71fae7cc3f31566b7cee09ed6464862f3bfd8c0273ba796f4c81fe0ae3",
+  "research/cc14/screen/selection.csv": "917487bd3ffc2a44c7dae827e5ea6e37021a3369c4a454d5bdbc778318cca3ef",
+  "research/cc_overvalued/options/strat_picks.csv": "0277b21af6bcd7ec169bad74f7783ccc005161b11389dd9c0c873ffc1173c83a",
+  "research/cc14/screen/candidates_AXTI.csv": "a5ce2bd07b35db8707910ae04a3d6bd2e7eccf960a3b73d701cebb1923fb9ff3",
+  "research/cc14/screen/candidates_INTC.csv": "ca920e2d8d115195cfccca9233013a5b573923120f680cd285d5edd9e71f985f",
+  "research/cc14/screen/candidates_LITE.csv": "a3bab9fcdc3936b7339859c713f2017f2ea3cb15b3e0017b8e8568a7420c8047",
+  "research/cc14/screen/candidates_MRVL.csv": "a11e60d8bc60977c639b25631c44370323f73f93a00961a083c63b6030e9b425",
+  "research/cc14/screen/candidates_MU.csv": "f746319022d6df76f311564cb21a68f60f148a9ce747f8cf2366ff5a5807241e",
+  "research/cc14/screen/candidates_MXL.csv": "6487c77e39869e742b1f0adef802d4d33bd82f42b57123c57f3c22f729f82c11",
+  "research/cc14/screen/candidates_WDC.csv": "41aeacbda24caec05f524d384220670ef897b8656423d35122f66d71dcd456d7"
+ },
+ "code_sha256": {
+  "src/cc14/backtest/calibration.py": "78b7c53cc8f643faa953da29651bb5364c82b99c7d8a63a521d89ac03d3debff",
+  "src/cc14/backtest/panel.py": "2b00fc9ccfe678f12b8806744c592dcef6920f877450eaedc857959c1ba5accd",
+  "src/cc14/backtest/strategies.py": "805a12422f3065b1127427aa0c2aeb115ece6580bba4d15b24bccf484604e9cd"
+ },
+ "parameters": {
+  "n_boot": 10000,
+  "seed": 20260928,
+  "blocks_min_for_ci": 8,
+  "n_decile": 10,
+  "n_pgroup": 5,
+  "min_within_stamp": 5,
+  "sigmas": {
+   "sel": "F5",
+   "F1": "F1"
+  },
+  "mus": [
+   "mu1",
+   "ghat"
+  ],
+  "groups": {
+   "holding": [
+    "MU",
+    "INTC",
+    "LITE",
+    "FORM",
+    "WDC",
+    "MXL",
+    "ENTG"
+   ],
+   "control": [
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AVGO",
+    "KLAC",
+    "LRCX",
+    "MCHP",
+    "NXPI",
+    "ON",
+    "QCOM",
+    "TXN",
+    "NVDA",
+    "GOOGL",
+    "TSM"
+   ],
+   "pooled": [
+    "MU",
+    "INTC",
+    "LITE",
+    "FORM",
+    "WDC",
+    "MXL",
+    "ENTG",
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AVGO",
+    "KLAC",
+    "LRCX",
+    "MCHP",
+    "NXPI",
+    "ON",
+    "QCOM",
+    "TXN",
+    "NVDA",
+    "GOOGL",
+    "TSM"
+   ]
+  },
+  "periods": [
+   "all",
+   "P1",
+   "P2",
+   "P3",
+   "ex2526"
+  ],
+  "subsets": [
+   "all",
+   "nocross",
+   "cross"
+  ],
+  "delta_primary": [
+   "pooled",
+   "all"
+  ],
+  "phi_primary": "holding",
+  "pit_strategy": "U-δ0.20",
+  "pit_z_clip": 0.001,
+  "pit_z_clip_introduced": "第二版中与 sd Φ⁻¹(u) 一同加入的（首版只看上尾，没有 Φ⁻¹(u)），阈值不是预先规定的",
+  "pit_noclip_reported": true,
+  "phi_strategy": {
+   "sel": "M-μ1[sel]",
+   "F1": "M-μ1[F1]"
+  },
+  "cutoff_sequences": "2026-08-04",
+  "moneyness": {
+   "mny_edges": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.25,
+    Infinity
+   ],
+   "delta_edges": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    Infinity
+   ],
+   "ivr_edges": [
+    0.0,
+    1.0,
+    1.2,
+    Infinity
+   ],
+   "ivr_min_moneyness": 0.15,
+   "periods": [
+    "all",
+    "ex2526"
+   ],
+   "bucket_round": 10,
+   "thin_min_eff_assigned": 10,
+   "sigma_for_text": "sel"
+  }
+ },
+ "counts": {
+  "rows_realised": 41876,
+  "rows_span_split_dropped": 376,
+  "rows_mrvl_dropped": 141,
+  "sequence_trades": 20857
+ },
+ "outputs": {
+  "research/cc14/backtest/calibration/decile_F1.csv": "e7e9d7bda8497d11ca3400c4139e6875d1197a1e2f8b2786463978c91f2e7294",
+  "research/cc14/backtest/calibration/decile_sel.csv": "e9b18043501fc82cb99fa1d68468ac5123f0e28f02a2a7b69cf718a8d13b6805",
+  "research/cc14/backtest/calibration/delta.json": "1ab60d6017fe70007b016c0602f7ce7b7a8970b2c41438766c20a4b3c66af07a",
+  "research/cc14/backtest/calibration/delta_table.csv": "bd7910aa7ac0b0187e387ab93a4ef6df0a8dfe348e800e85dd55e88d72f9987e",
+  "research/cc14/backtest/calibration/drift.csv": "693c9a60219b3fa8571943a88c12b0423144325935b074e34eb29085a9fd62a6",
+  "research/cc14/backtest/calibration/ghat_event_split.csv": "29b0524cd7819589dfb3b5bec4bf7702515aece247a8c14af238c3039a92e968",
+  "research/cc14/backtest/calibration/moneyness.csv": "9ecfa43f421ac21cb307a3d5d7b1de6bce04ab679d5bb172901413745777bf6b",
+  "research/cc14/backtest/calibration/moneyness_favourable.csv": "3b5d3eb8fb04043c92ee403a6a9d2547ad1f462bbeee5ea0820645448a438ca7",
+  "research/cc14/backtest/calibration/moneyness_picks.csv": "a357addd21fd6e30f2cf26e9b3d2a68bda20eaad26daafd48b08d66ad6358a55",
+  "research/cc14/backtest/calibration/phi.json": "671b0a8b4bb8fdc17d89d62c33d26c041193ea5888d31b227411e042ec6e80b7",
+  "research/cc14/backtest/calibration/phi_detail.csv": "d2151b5de5476bd66a48c0a57d4562c388204485718f915475711aaf384fef8f",
+  "research/cc14/backtest/calibration/phi_z_period.csv": "2be15532ebc202bb4ec8c0e33d0ade843ae3878b218f80fcae23196fbb84cc0f",
+  "research/cc14/backtest/calibration/pit_F1.csv": "b7f530ad7c1724758e70849a7087f4a2f2563d08e30581a29d3ea1a9d4536fd1",
+  "research/cc14/backtest/calibration/pit_sel.csv": "1ab5184e6b6068500ec5f6f82ca0966192f6981cc885761282c8f039262bfcb3",
+  "research/cc14/backtest/calibration/reliability_F1.csv": "278cca29ade2485c0db6139c418720ead3377909f809398890b1b1960f5bb281",
+  "research/cc14/backtest/calibration/reliability_sel.csv": "b870201080b564c119e1ecba70e2b2735f15547282b6fabc7cf02ae820d1adfe",
+  "research/cc14/backtest/calibration/sigma_compare.csv": "7fe65f7aa9566dfdcb5c6adb4dc2bebfda10539189d6e18e9606fc67d8ed30e4",
+  "research/cc14/backtest/calibration/signal_quality.csv": "320a3b7a052fde2f26a3b423ccccf6877c0d8909b7d3e6885ce9f13b8917887f",
+  "research/cc14/backtest/calibration/stamp_density.csv": "4a723e5d4b22794441ae8fb6be9c0a44eae1fafea0150b90f398d49e64dd0ef4",
+  "research/cc14/backtest/calibration/summary.csv": "3be67f8776f6ad517d1e06ad65fef43afc2658964c29a91406df100c13751f5d",
+  "research/cc14/backtest/calibration/CALIBRATION.md": "0901732d2d9ed982b4ffb8b9e5209e10ce23a73688a5c3bb662d7b68c1facff3"
+ }
+}

@@ -1,0 +1,38 @@
+{
+  "call_2026q3": {
+    "url": "https://s205.q4cdn.com/133937190/files/content_files/CoreWeave-3Q26-Transcript-_1_.pdf",
+    "retrieved_utc": "2026-11-13T13:58:54.812741+00:00",
+    "path": "research/valuation/crwv_alt_2026-11-13/raw/call_2026q3/source.pdf",
+    "sha256": "b418b74ffafc53c38ce17bd6ad661d069a296c5b9372de3a227e36e3a89cba7e",
+    "text_path": "research/valuation/crwv_alt_2026-11-13/raw/call_2026q3/source.txt",
+    "text_sha256": "027228dae8f6788c5c57a6e23c2c56be54fb1ffb6e1549bc88d3735baffa7e4d"
+  },
+  "slides_2026q3": {
+    "url": "https://s205.q4cdn.com/133937190/files/content_files/CoreWeave-3Q26-Earnings-Presentation-Final.pdf",
+    "retrieved_utc": "2026-11-13T13:58:58.329563+00:00",
+    "path": "research/valuation/crwv_alt_2026-11-13/raw/slides_2026q3/source.pdf",
+    "sha256": "a452b469c6b892bd7b3173309abad21b96e57a59f736b5415d1e8cea5d86b012",
+    "text_path": "research/valuation/crwv_alt_2026-11-13/raw/slides_2026q3/source.txt",
+    "text_sha256": "9abda54895000546c3084592f85b606949a852c49d33610bf614088ebd567597"
+  },
+  "proxy_2025": {
+    "url": "https://materials.proxyvote.com/Approved/21874A/20250919/NPS_617842.PDF",
+    "retrieved_utc": "2026-11-13T13:59:09.186236+00:00",
+    "path": "research/valuation/crwv_alt_2026-11-13/raw/proxy_2025/source.pdf",
+    "sha256": "e570db966c592b5c38a7f79fd523683ecbd72636c18daf2ef899d706775d9807",
+    "text_path": "research/valuation/crwv_alt_2026-11-13/raw/proxy_2025/source.txt",
+    "text_sha256": "7900a09c9f33bae32ef5bb9a69bfeddfc0834ea6027d161284f91bc9418b03e0"
+  },
+  "bofa_20261111": {
+    "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/11/63150854/coreweave-crwv-stock-bank-of-america-price-target",
+    "error": "403 Client Error: Forbidden for url: https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/11/63150854/coreweave-crwv-stock-bank-of-america-price-target"
+  },
+  "bofa_yahoo_20261112": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/could-coreweave-actually-climb-130-125641706.html",
+    "retrieved_utc": "2026-11-13T13:59:12.108077+00:00",
+    "path": "research/valuation/crwv_alt_2026-11-13/raw/bofa_yahoo_20261112/source.html",
+    "sha256": "9d7d50a887004a4271199c5c9695f0c625983eda695846d623d6df4e1e105cd5",
+    "text_path": "research/valuation/crwv_alt_2026-11-13/raw/bofa_yahoo_20261112/source.txt",
+    "text_sha256": "f77703e0fb0ddf587688fec4718e0713c13cf6bd21f7e54884b5bd4b5062b79a"
+  }
+}

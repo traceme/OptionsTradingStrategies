@@ -1,0 +1,147 @@
+================================================================================
+1. R0/R1 与 B 报告一致性（全部 ticker×x×T 交集）
+[OK ] max|R0 rel_mean_all − B rel_pnl_mean| (n=48 combos): reported=0.0 recomputed=0.00e+00
+[OK ] max|R1 rel_mean_all − B rel_imm_mean|: reported=0.0 recomputed=0.00e+00
+[OK ] max|n_pnl − n_pnl_B|: reported=0 recomputed=0
+[OK ] NVDA x=10% T=21 R0 BE 月化(非重叠) vs B no_breakeven_monthly: reported=0.238672 recomputed=0.238672
+[OK ] NVDA x=10% T=21 R0 BE 月化(重叠) = 23.86%: reported=0.2386 recomputed=0.2386386494943382
+[OK ] NVDA x=10% T=21 R1 BE 月化 = 6.66%: reported=0.0666 recomputed=0.0666220430990112
+================================================================================
+2. 随机行权事件独立重算（R0/R1/R3/R5，另加 R6），对照 detail csv（csv 保留 6 位小数）
+   OK  NVDA 2021-06-07 x=0.1 T=21 R3: rel 0.019484 vs 0.019484, cash 6 vs 6, hit 1 vs 1
+   OK  NVDA 2021-06-07 x=0.1 T=21 R5: rel -0.023822 vs -0.023822, cash 1 vs 1, hit 1 vs 1
+   OK  NVDA 2019-06-18 x=0.1 T=21 R3: rel 0.052714 vs 0.052714, cash 10 vs 10, hit 1 vs 1
+   OK  NVDA 2019-06-18 x=0.1 T=21 R5: rel -0.031644 vs -0.031644, cash 0 vs 0, hit 1 vs 1
+   OK  NVDA 2021-06-01 x=0.1 T=21 R3: rel -0.197412 vs -0.197412, cash 42 vs 42, hit 0 vs 0
+   OK  NVDA 2021-06-01 x=0.1 T=21 R5: rel -0.014082 vs -0.014082, cash 11 vs 11, hit 1 vs 1
+   OK  NVDA 2022-10-17 x=0.1 T=21 R3: rel -1.031426 vs -1.031426, cash 42 vs 42, hit 0 vs 0
+   OK  NVDA 2022-10-17 x=0.1 T=21 R5: rel -1.690072 vs -1.690072, cash 63 vs 63, hit 0 vs 0
+   OK  MU 2018-02-02 x=0.15 T=21 R3: rel 0.019410 vs 0.019410, cash 38 vs 38, hit 1 vs 1
+   OK  MU 2018-02-02 x=0.15 T=21 R5: rel -0.029011 vs -0.029011, cash 22 vs 22, hit 1 vs 1
+   OK  MU 2025-05-13 x=0.15 T=21 R3: rel 0.220933 vs 0.220933, cash 26 vs 26, hit 1 vs 1
+   OK  MU 2025-05-13 x=0.15 T=21 R5: rel -0.456186 vs -0.456186, cash 0 vs 0, hit 1 vs 1
+   OK  TSM 2022-11-11 x=0.1 T=42 R3: rel -0.143486 vs -0.143486, cash 42 vs 42, hit 0 vs 0
+   OK  TSM 2022-11-11 x=0.1 T=42 R5: rel -0.124338 vs -0.124338, cash 63 vs 63, hit 0 vs 0
+   OK  TSM 2025-03-17 x=0.1 T=42 R3: rel 0.016094 vs 0.016094, cash 4 vs 4, hit 1 vs 1
+   OK  TSM 2025-03-17 x=0.1 T=42 R5: rel -0.013030 vs -0.013030, cash 0 vs 0, hit 1 vs 1
+   OK  INTC 2023-12-06 x=0.12 T=21 R3: rel 0.001721 vs 0.001721, cash 6 vs 6, hit 1 vs 1
+   OK  INTC 2023-12-06 x=0.12 T=21 R5: rel -0.022444 vs -0.022444, cash 0 vs 0, hit 1 vs 1
+   OK  INTC 2024-08-29 x=0.12 T=21 R3: rel 0.012877 vs 0.012877, cash 2 vs 2, hit 1 vs 1
+   OK  INTC 2024-08-29 x=0.12 T=21 R5: rel -0.072223 vs -0.072223, cash 0 vs 0, hit 1 vs 1
+   OK  GOOGL 2020-04-02 x=0.15 T=42 R3: rel -0.280889 vs -0.280889, cash 42 vs 42, hit 0 vs 0
+   OK  GOOGL 2020-04-02 x=0.15 T=42 R5: rel -0.470456 vs -0.470456, cash 63 vs 63, hit 0 vs 0
+[OK ] 随机 11 个行权事件 × 5 规则 逐位一致 (|diff|≤1.5e-6, cash/hit 相等): reported=55 recomputed=55
+================================================================================
+3. 独立重算两个组合的全部规则汇总
+[OK ] NVDA x=0.1 T=21 R0 rel_mean_all: reported=-0.238639 recomputed=-0.238639
+[OK ] NVDA x=0.1 T=21 R0 BE_monthly: reported=0.238672 recomputed=0.238672
+[OK ] NVDA x=0.1 T=21 R0 BE_over_BS: reported=10.744158 recomputed=10.744158
+[OK ] NVDA x=0.1 T=21 R0 f_cash: reported=0.670866 recomputed=0.670866
+[OK ] NVDA x=0.1 T=21 R0 P_hit: reported=0.577211 recomputed=0.577211
+[OK ] NVDA x=0.1 T=21 R1 rel_mean_all: reported=-0.066629 recomputed=-0.066629
+[OK ] NVDA x=0.1 T=21 R1 BE_monthly: reported=0.066622 recomputed=0.066622
+[OK ] NVDA x=0.1 T=21 R1 BE_over_BS: reported=2.999083 recomputed=2.999083
+[OK ] NVDA x=0.1 T=21 R1 f_cash: reported=0.000000 recomputed=0.000000
+[OK ] NVDA x=0.1 T=21 R2 rel_mean_all: reported=-0.092912 recomputed=-0.092912
+[OK ] NVDA x=0.1 T=21 R2 BE_monthly: reported=0.092908 recomputed=0.092908
+[OK ] NVDA x=0.1 T=21 R2 BE_over_BS: reported=4.182395 recomputed=4.182395
+[OK ] NVDA x=0.1 T=21 R2 f_cash: reported=0.206191 recomputed=0.206191
+[OK ] NVDA x=0.1 T=21 R2 P_hit: reported=0.374813 recomputed=0.374813
+[OK ] NVDA x=0.1 T=21 R3 rel_mean_all: reported=-0.114886 recomputed=-0.114886
+[OK ] NVDA x=0.1 T=21 R3 BE_monthly: reported=0.114907 recomputed=0.114907
+[OK ] NVDA x=0.1 T=21 R3 BE_over_BS: reported=5.172700 recomputed=5.172700
+[OK ] NVDA x=0.1 T=21 R3 f_cash: reported=0.314201 recomputed=0.314201
+[OK ] NVDA x=0.1 T=21 R3 P_hit: reported=0.469265 recomputed=0.469265
+[OK ] NVDA x=0.1 T=21 R4 rel_mean_all: reported=-0.136663 recomputed=-0.136663
+[OK ] NVDA x=0.1 T=21 R4 BE_monthly: reported=0.136680 recomputed=0.136680
+[OK ] NVDA x=0.1 T=21 R4 BE_over_BS: reported=6.152833 recomputed=6.152833
+[OK ] NVDA x=0.1 T=21 R4 f_cash: reported=0.387926 recomputed=0.387926
+[OK ] NVDA x=0.1 T=21 R4 P_hit: reported=0.515742 recomputed=0.515742
+[OK ] NVDA x=0.1 T=21 R5 rel_mean_all: reported=-0.106740 recomputed=-0.106740
+[OK ] NVDA x=0.1 T=21 R5 BE_monthly: reported=0.106755 recomputed=0.106755
+[OK ] NVDA x=0.1 T=21 R5 BE_over_BS: reported=4.805704 recomputed=4.805704
+[OK ] NVDA x=0.1 T=21 R5 f_cash: reported=0.264876 recomputed=0.264876
+[OK ] NVDA x=0.1 T=21 R5 P_hit: reported=0.725637 recomputed=0.725637
+[OK ] NVDA x=0.1 T=21 R6 rel_mean_all: reported=-0.087213 recomputed=-0.087213
+[OK ] NVDA x=0.1 T=21 R6 BE_monthly: reported=0.087228 recomputed=0.087228
+[OK ] NVDA x=0.1 T=21 R6 BE_over_BS: reported=3.926683 recomputed=3.926683
+[OK ] NVDA x=0.1 T=21 R6 f_cash: reported=0.182724 recomputed=0.182724
+[OK ] NVDA x=0.1 T=21 R6 P_hit: reported=0.842579 recomputed=0.842579
+[OK ] NVDA x=0.1 T=21 n_pnl / n_assigned_pnl: reported=1922/667 recomputed=1922/667
+[OK ] TSM x=0.15 T=42 R0 rel_mean_all: reported=-0.087788 recomputed=-0.087788
+[OK ] TSM x=0.15 T=42 R0 BE_monthly: reported=0.043898 recomputed=0.043898
+[OK ] TSM x=0.15 T=42 R0 BE_over_BS: reported=6.063592 recomputed=6.063592
+[OK ] TSM x=0.15 T=42 R0 f_cash: reported=0.421653 recomputed=0.421653
+[OK ] TSM x=0.15 T=42 R0 P_hit: reported=0.564378 recomputed=0.564378
+[OK ] TSM x=0.15 T=42 R1 rel_mean_all: reported=-0.035494 recomputed=-0.035494
+[OK ] TSM x=0.15 T=42 R1 BE_monthly: reported=0.017755 recomputed=0.017755
+[OK ] TSM x=0.15 T=42 R1 BE_over_BS: reported=2.452517 recomputed=2.452517
+[OK ] TSM x=0.15 T=42 R1 f_cash: reported=0.000000 recomputed=0.000000
+[OK ] TSM x=0.15 T=42 R2 rel_mean_all: reported=-0.046709 recomputed=-0.046709
+[OK ] TSM x=0.15 T=42 R2 BE_monthly: reported=0.023361 recomputed=0.023361
+[OK ] TSM x=0.15 T=42 R2 BE_over_BS: reported=3.226824 recomputed=3.226824
+[OK ] TSM x=0.15 T=42 R2 f_cash: reported=0.085293 recomputed=0.085293
+[OK ] TSM x=0.15 T=42 R2 P_hit: reported=0.360515 recomputed=0.360515
+[OK ] TSM x=0.15 T=42 R3 rel_mean_all: reported=-0.052006 recomputed=-0.052006
+[OK ] TSM x=0.15 T=42 R3 BE_monthly: reported=0.026009 recomputed=0.026009
+[OK ] TSM x=0.15 T=42 R3 BE_over_BS: reported=3.592623 recomputed=3.592623
+[OK ] TSM x=0.15 T=42 R3 f_cash: reported=0.141114 recomputed=0.141114
+[OK ] TSM x=0.15 T=42 R3 P_hit: reported=0.457082 recomputed=0.457082
+[OK ] TSM x=0.15 T=42 R4 rel_mean_all: reported=-0.062388 recomputed=-0.062388
+[OK ] TSM x=0.15 T=42 R4 BE_monthly: reported=0.031190 recomputed=0.031190
+[OK ] TSM x=0.15 T=42 R4 BE_over_BS: reported=4.308335 recomputed=4.308335
+[OK ] TSM x=0.15 T=42 R4 f_cash: reported=0.187077 recomputed=0.187077
+[OK ] TSM x=0.15 T=42 R4 P_hit: reported=0.463519 recomputed=0.463519
+[OK ] TSM x=0.15 T=42 R5 rel_mean_all: reported=-0.051652 recomputed=-0.051652
+[OK ] TSM x=0.15 T=42 R5 BE_monthly: reported=0.025842 recomputed=0.025842
+[OK ] TSM x=0.15 T=42 R5 BE_over_BS: reported=3.569511 recomputed=3.569511
+[OK ] TSM x=0.15 T=42 R5 f_cash: reported=0.111346 recomputed=0.111346
+[OK ] TSM x=0.15 T=42 R5 P_hit: reported=0.701717 recomputed=0.701717
+[OK ] TSM x=0.15 T=42 R6 rel_mean_all: reported=-0.046478 recomputed=-0.046478
+[OK ] TSM x=0.15 T=42 R6 BE_monthly: reported=0.023262 recomputed=0.023262
+[OK ] TSM x=0.15 T=42 R6 BE_over_BS: reported=3.213216 recomputed=3.213216
+[OK ] TSM x=0.15 T=42 R6 f_cash: reported=0.068170 recomputed=0.068170
+[OK ] TSM x=0.15 T=42 R6 P_hit: reported=0.832618 recomputed=0.832618
+[OK ] TSM x=0.15 T=42 n_pnl / n_assigned_pnl: reported=1901/466 recomputed=1901/466
+================================================================================
+4. 报告引用数字
+[OK ] MU x=10% T=21 R0 BE 月化 2018–2024: reported=0.004965 recomputed=0.004965
+[OK ] MU x=10% T=21 R1 BE/BS 2018–2024: reported=1.0995 recomputed=1.0995
+[OK ] NVDA 2023-2024 R1 BE 月化(重叠): reported=0.128884 recomputed=0.128884
+[OK ] NVDA 2023-2024 R3 BE 月化(重叠): reported=0.235382 recomputed=0.235382
+[OK ] MU 2025-今 R1 BE 月化 censored: reported=0.449698 (n=412) recomputed=0.449698 (n=412)
+[OK ] MU 2025-今 R3 BE 月化 censored: reported=0.727902 (n=412) recomputed=0.727902 (n=412)
+[OK ] NVDA R3−R1 胜率: reported=0.5127 recomputed=0.5127
+[OK ] NVDA R3−R1 中位差: reported=0.009033 recomputed=0.009033
+[OK ] NVDA R3−R1 均值差: reported=-0.139053 recomputed=-0.139053
+[OK ] NVDA R3−R1 P10: reported=-0.605145 recomputed=-0.605145
+[OK ] R6 到期当天触发比例范围（报告 65%–95%）: reported=0.65–0.95 recomputed=0.648–0.953
+   R6 day-e share: {'NVDA': np.float64(0.648), 'GOOGL': np.float64(0.953), 'TSM': np.float64(0.806), 'MU': np.float64(0.682), 'INTC': np.float64(0.846)}
+   R1 在 BE/BS 下输掉的组合: ['GOOGL T=21 x=10%→R6 (gap 0.030)', 'GOOGL T=21 x=12%→R2 (gap 0.075)', 'GOOGL T=21 x=15%→R2 (gap 0.250)', 'MU T=42 x=12%→R2 (gap 0.027)', 'MU T=42 x=15%→R2 (gap 0.013)', 'INTC T=21 x=15%→R6 (gap 0.001)', 'INTC T=42 x=10%→R4 (gap 0.253)', 'INTC T=42 x=12%→R4 (gap 0.199)', 'INTC T=42 x=15%→R4 (gap 0.137)']
+   旧文字'都在 GOOGL T=21 与 INTC T=42' 成立？False（修复前报告文字错误，已改为程序生成列表）
+[OK ] 结论1 现文字列出的 R1 输掉组合 = csv 中全部 9 个: reported=9 个 recomputed=全部命名
+================================================================================
+5. 敏感性：R5/R6 价位检查从 e+1 起（当前脚本从 e 起）—— x=10%, T=21
+           R1     R4  R5(e)  R5(e+1)  R6(e)  R6(e+1)  R6 f_cash(e)  R6 f_cash(e+1)
+ticker                                                                            
+NVDA    2.999  6.153  4.806    4.981  3.927    4.089         0.183           0.198
+GOOGL   1.132  2.571  1.534    1.560  1.101    1.106         0.003           0.012
+TSM     1.968  4.148  2.779    2.845  2.193    2.280         0.056           0.067
+MU      2.642  4.568  3.928    4.245  3.748    4.021         0.104           0.124
+INTC    0.720  0.902  1.183    1.131  0.927    0.891         0.026           0.034
+[OK ] R6 从 e+1 起后 NVDA/TSM/MU/INTC 仍高于 R1（结论 4 稳健）: reported=True recomputed=True
+================================================================================
+6. BE_adj = BE/(1−f_cash) 概念检验（零漂移 GBM，σ=40%，T=21，x=10%，10 年 × 600 条路径）
+   零漂移下任何有界买回停时 j 都有 E[K·cv[E]/cv[j]] = K，所以 R1 / W42（固定等 42 日）/ R3（≤K 或第 42 日）的每期期望损失相同，f_cash 不同。
+   串联执行（一份 slice 连续卖 call，权利金按 S_t 的 p 收现金、不计息，终点与持有不动比）：真实每期盈亏平衡 p* = Σ缺口/ΣS_t。
+   若 BE_adj 正确，p*(等待规则)/p*(R1) 应 ≈ BE_adj 比值 = 1/(1−f_cash)；若 BE 已是正确的每期口径，应 ≈ 1。
+   R1  : 每期 BE=0.0138  f_cash=0.000  BE_adj=BE/(1−f)=0.0138  串联真实 p*=0.0124
+   W42 : 每期 BE=0.0139  f_cash=0.273  BE_adj=BE/(1−f)=0.0191  串联真实 p*=0.0122
+   R3  : 每期 BE=0.0138  f_cash=0.158  BE_adj=BE/(1−f)=0.0163  串联真实 p*=0.0121
+   W42/R1 比值：每期 BE 1.006；BE_adj 1.384；串联真实 p* 0.985
+[OK ] 零漂移 GBM：串联真实 p*(W42)/p*(R1) 接近 BE 比值(≈1) 而非 BE_adj 比值: reported=BE_adj 比值 1.384 recomputed=串联 0.985（BE 比值 1.006）
+   R3/R1 比值：每期 BE 0.996；BE_adj 1.183；串联真实 p* 0.980
+[OK ] 零漂移 GBM：串联真实 p*(R3)/p*(R1) 接近 BE 比值(≈1) 而非 BE_adj 比值: reported=BE_adj 比值 1.183 recomputed=串联 0.980（BE 比值 0.996）
+================================================================================
+共 92 项核对，0 项不一致。写入 research/phaseA/B2_verify_spotchecks.csv
+[V_status] passed: phaseA_B2_verify 92/92 checks -> research/phaseA/V_status_phaseA_B2_verify.json

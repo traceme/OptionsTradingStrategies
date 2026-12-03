@@ -1,0 +1,11 @@
+ticker,as_of,market_cap_usd,price_csv,close_2026_09_25,price_matches_close,shares_column,shares_in_column,implied_shares,ratio_implied_to_column,warn,primary_shares,implied_vs_primary,primary_note,primary_source
+NVDA,2026-09-27,5434765213696,225.07,225.07,True,shares_outstanding,24147000000,24146999661,1.0,False,,,,
+GOOGL,2026-09-27,4206119354368,343.92,343.92,True,shares_outstanding,5867155790,12229935317,2.0845,True,,,,
+TSM,2026-09-27,2337076936704,450.61,450.61,True,shares_outstanding,5186474013,5186473750,1.0,False,,,,
+MU,2026-09-27,1222319669248,1082.28,1082.28,True,shares_outstanding,1129393151,1129393197,1.0,False,,,,
+INTC,2026-09-27,650190913536,123.0,123.0,True,shares_outstanding,5286105262,5286104988,1.0,False,5286105262.0,-0.0,"10-Q 封面 2026-07-17 流通 5,044M + 8 月发行 210,526,315 + 超额配售 31,578,947",/Users/mac/projects/InvestmentAround/OptionsTradingStrategies-codex/work/raw/2026-09-27-intc-followup/intc-q2-10q.txt L62; intc-offering-close.txt L79/L124
+CRWV,2026-09-27,48309088256,87.59,87.59,True,shares_outstanding,458871690,551536571,1.2019,True,,,,
+NBIS,2026-09-27,64519401472,237.33,237.33,True,shares_outstanding,238400165,271855229,1.1403,True,,,,
+LITE,2026-09-27,84466008064,941.65,941.65,True,shares_outstanding,89700000,89700003,1.0,False,,,,
+CBRS,2026-09-27,49116368896,206.75,206.75,True,shares_outstanding,112247109,237564058,2.1164,True,237564041.0,0.0,"10-Q 封面 2026-08-05：A 112,247,109 + B 111,601,424 + N 13,715,508",/Users/mac/projects/InvestmentAround/OptionsTradingStrategies-codex/work/raw/2026-09-27-intc-followup/CBRS-10q.txt L96
+HBM,2026-09-27,11827574784,26.63,26.63,True,shares_outstanding,444144760,444144753,1.0,False,,,,

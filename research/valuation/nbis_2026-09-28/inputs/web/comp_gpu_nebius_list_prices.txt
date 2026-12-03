@@ -1,0 +1,311 @@
+https://nebius.com/prices | published live page, shows current on-demand and 'Effective October 1, 2026' columns; retrieved as of 2026-09-28 | retrieved 2026-09-28T06:53:14Z
+Skip to main content
+Products
+Solutions
+Why Nebius
+Resources
+Pricing
+Company
+Investors
+Contact sales
+Log in
+AI Cloud pricing
+With vertical integration and continuous optimization of operational costs, we provide predictable, competitive pricing that maximizes value for your AI workloads.
+Contact usGet started
+Commitment discounts
+Pay up to 35% less than on-demand rates by reserving large-scale clusters for multiple months.
+Flexible pricing strategy
+Benefit from combining discounts on commitment usage and scalability-friendly, on-demand rates.
+Convenient payment methods
+Choose the payment method that best suits your needs: credit cards or bank transfers.
+NVIDIA GPU Instances
+Item
+vCPUs
+RAM, GB
+On-demand, GPU-hour
+GPU-hour (Effective October 1, 2026)
+NVIDIA GB300 NVL72
+112
+800
+Contact us
+Contact us
+NVIDIA HGX B300
+24
+346
+$7.85
+$9.50
+NVIDIA GB200 NVL72
+112
+800
+Contact us
+Contact us
+NVIDIA HGX B200
+20
+224
+$7.15
+$8.50
+NVIDIA HGX H200
+16
+200
+$4.50
+$5.40
+NVIDIA HGX H100
+16
+200
+$3.85
+$4.50
+NVIDIA RTX PRO 6000
+24
+218
+$1.80
+$1.80
+NVIDIA L40S with Intel CPU
+8-40
+32-160
+from $1.55
+from $1.55
+NVIDIA L40S with AMD CPU
+16-192
+96-1152
+from $1.82
+from $1.82
+Preemptible NVIDIA GPU Instances
+Item
+vCPUs
+RAM, GB
+Spot price, GPU-hour*
+NVIDIA HGX B300
+24
+346
+from $0.99
+NVIDIA HGX B200
+20
+224
+from $0.99
+NVIDIA HGX H200
+16
+200
+from $0.79
+NVIDIA HGX H100
+16
+200
+from $0.79
+NVIDIA RTX PRO 6000
+24
+218
+from $0.79
+NVIDIA L40S with Intel CPU
+8-40
+32-160
+from $0.74**
+NVIDIA L40S with AMD CPU
+16-192
+96-1152
+from $0.90**
+CPU-only instances
+Item
+vCPUs
+RAM, GB
+Price per hour
+Price per hour (Effective October 1, 2026)
+AMD EPYC Genoa
+4-64
+16-256
+from $0.10
+from $0.13
+Intel Ice Lake
+2-80
+8-320
+from $0.05
+from $0.06
+Storage
+Item
+Price
+Unit
+Shared Filesystem (by Nebius)
+$0.0800
+GiB/month
+WEKA filesystem
+$0.1000
+GiB/month
+Object storage — Standard (volume)
+$0.0147
+GiB/month
+Object storage — Standard (egress traffic)
+$0.0150
+GiB
+Object storage — Intelligent, Warm Tier (volume)
+$0.030
+GiB/month
+Object storage — Intelligent, Cold Tier (volume)
+$0.010
+GiB/month
+Object storage — Intelligent (egress traffic)
+Free***
+GiB/month
+Object storage — Enhanced (volume)
+$0.1100
+GiB/month
+Object storage — Enhanced (egress traffic)
+Free
+GiB
+Block volumes without data replication
+$0.0530
+GiB/month
+Block volumes with erasure coding
+$0.0710
+GiB/month
+Block volumes with 3x mirroring
+$0.1180
+GiB/month
+Block volumes — local SSD disk
+$0.065
+GiB/month
+Other services
+Item
+Price
+Managed Service for Kubernetes
+Free
+Managed Soperator (Slurm on Kubernetes)****
+Free
+Networking: Egress/Ingress traffic
+Free
+Networking: Public IP address
+Free
+Take your AI further with Nebius
+Contact us to request large-scale GPU clusters, or sign up in the cloud console to get started right away.
+Contact usGet started
+Select a service to see full pricing and policies
+Service group
+Infrastructure & network
+Managed services
+Infrastructure & network
+Compute
+AI-optimized NVIDIA GPU instances
+Virtual Networks
+Cloud network management
+AI Storage
+Scalable AI storage solutions
+Managed Service for Kubernetes®
+Container orchestrator for AI needs
+Container Registry
+Docker image management
+Managed services
+Managed Service for Kubernetes®
+Container orchestrator for AI needs
+Managed Service for PostgreSQL
+PostgreSQL database management
+Managed Service for MLflow
+ML lifecycle management
+Service group
+Infrastructure & network
+Managed services
+Pricing for Standalone applications
+Learn how charges and prices work for Applications in the Standalone Applications service.
+Go to Docs
+Questions and answers about payments
+How can I get a discount?
+If you plan to run long-term, stable workloads in Nebius, usage commitments can help you save money. To request commitments, sign up for Nebius as a company and contact the sales team.
+What payment methods are available?
+Individuals and companies can pay for resources using a bank card. Companies can also make payments via bank transfers.
+How can I change my payment method?
+Individuals can only update their bank card details in the web console. Companies can also change their payment method by contacting support.
+What cards are accepted?
+Payments are processed through Stripe, and we accept the cards listed in the Stripe documentation.
+What currency do you accept?
+We accept USD.
+Is there a minimum payment amount?
+Yes, there is a minimum amount for the first payment, which is $25.
+How will I receive invoices?
+Nebius sends invoices with usage details to your email address in PDF format.
+How to use a promo code?
+A promo code grants you free credits for using Nebius AI Cloud resources. You can receive a promo code from Nebius as part of a special offer.
+Learn how to apply promo codes.
+Start your AI journey today
+Contact usGet started
+Explore Nebius
+Token Factory prices
+Technical documentation
+* Spot prices are dynamic and may increase or decrease based on available capacity, cluster utilization, customer demand and customer pricing preferences. Current spot prices are displayed in the price calculator in the Nebius console and may vary during the active use, including as frequently as every 15 minutes. The highest PVM rate is always one cent below the current on-demand rate for that capacity. Historical pricing information is available through the spot-price graph in Nebius console.
+** NVIDIA L40S preemptible instances are excluded from spot pricing and billed at the current flat rate.
+*** Check the documentation for details.
+**** Free software, consumption-based pricing.
+The provided information and prices do not constitute an offer or invitation to make offers or invitation to buy, sell or otherwise use any services, products and/or resources referred to on this website and may be changed by Nebius at any time.
+All prices are shown without any applicable taxes, including VAT. Due to rounding errors, usage costs shown in the web console and final charges may slightly differ from calculations based on the prices on the page.
+(opens in a new tab)
+(opens in a new tab)
+(opens in a new tab)
+(opens in a new tab)
+Subscribe to updates
+First nameLast name
+EmailSubscription topics
+Nebius AI CloudNebius Token Factory
+Nebius Group news
+I agree to receive marketing communications from Nebius, subject to the Privacy Policy. (opens in a new tab)
+Subscribe
+(opens in a new tab)
+(opens in a new tab)
+(opens in a new tab)
+(opens in a new tab)
+Products
+Managed Inference
+Agentic Search
+Human Validation
+AI Orchestration
+Serverless AI
+DataOps
+ModelOps
+Compute
+Networking
+AI Storage
+Service status
+Solutions
+Scientific AI and Healthcare
+Media & Entertainment
+Retail & Commerce
+Physical AI & Robotics
+Agents & Copilots
+Vision AI
+Pre-Training
+Post-Training
+Inference
+Simulation
+Pricing
+AI Cloud pricing
+Token Factory pricing
+Programs
+Partner program
+Startup program
+Research grants
+Nebius Fellows
+Resources
+Blog
+Events & webinars
+Customer stories
+Feature requests
+Nebius for AI Builders
+Tech docs
+Nebius AI Cloud
+Nebius Token Factory
+Legal
+Legal documents
+Report abuse
+DMCA notice
+Security and compliance
+Trust center
+Company
+About
+Investor Hub
+Sustainability
+Nebius Academy
+Newsroom
+Careers
+Contacts
+Corporate policies
+Terms of use
+Manage cookies
+Cookie policy
+(opens in a new tab)
+Privacy policy
+(opens in a new tab)
+© 2026 Nebius B.V.

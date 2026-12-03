@@ -1,0 +1,21 @@
+{
+ "script": "src/cc14/rich/tests/test_panel.py",
+ "run_utc": "2026-09-29T15:02:30+00:00",
+ "code_sha256": {
+  "src/cc14/rich/tests/test_panel.py": "16a1b577c8df08208afe8b613dbffe9c61afb781a97e2af64cff1a91e85402a4",
+  "src/cc14/rich/signals.py": "ce68625d0730e6244a004231af3442321f8a7a5b7af09b5623b7c50aab301d00",
+  "src/cc14/rich/panel.py": "0c83e5e921849f2be140f7ca018980f3c8a3a438bc39400d1fd0a2f2f645f597"
+ },
+ "inputs_sha256": {
+  "data/cc14/rich/panel.parquet": "87efdcfdd578d481c8f1066a0be948e8c442bc6fb5f4cdd28a342942198d4c25",
+  "data/cc14/rich/alldays.parquet": "9c80f12552304dfc3a658c9f1a829a50355d17f8db1f50e5dc461da7a0b4f28d",
+  "data/cc14/rich/chainday.parquet": "87e7c983d5508a56c6f2492e79706d797951cffc0df460e290773dd9e56f87f4",
+  "research/cc14/rich/panel/run_manifest_panel.json": "364247e5fe38a4ee3f5a5271b2900940c018b8e97e3e344a8abe81d0607778e8",
+  "research/strategy/T_trim_detail.csv": "d8560c1956d00e3a0e340dce7f9eb35a15417c7017e2301fe62208473f3d0dee",
+  "research/cc14/rich/panel/qc_vs_T_trim.csv": "0dd68c4cedf2f1b176efd87bcdba1f7052002d2bc24341cbf0f4a7a5e551d8b6"
+ },
+ "tests_run": 21,
+ "failures": 0,
+ "errors": 0,
+ "passed": true
+}

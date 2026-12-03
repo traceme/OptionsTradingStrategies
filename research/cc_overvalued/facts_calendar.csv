@@ -1,0 +1,54 @@
+date,ticker,event,status,basis,source
+,CBRS,除息：无（从未派息或无派息计划）,事实,公司最新年报或季报原文，见 facts_external_sources.csv；data/aux/dividends.csv 无该代码,facts_external_sources.csv id=cbrs_div、cbrs_div2
+,INTC,除息：无（2024 年第四季度起暂停）,事实,最后一次除息 2024-08-07，每股 0.125；8-K 2024-08-01：Suspending dividend starting in the fourth quarter of 2024；FY2025 现金流量表股息支付为 0,data/aux/dividends.csv:28；facts_external_sources.csv id=intc_suspend、intc_last_div、intc_10k_cf、intc_xbrl
+,LITE,除息：无（从未派息或无派息计划）,事实,公司最新年报或季报原文，见 facts_external_sources.csv；data/aux/dividends.csv 无该代码,facts_external_sources.csv id=lite_div
+,NBIS,除息：无（从未派息或无派息计划）,事实,公司最新年报或季报原文，见 facts_external_sources.csv；data/aux/dividends.csv 无该代码,facts_external_sources.csv id=nbis_div、nbis_div2
+2026-09-30,CBRS,"提前解禁约 1,940 万股（6:00 a.m. ET）",招股书,"19.4 百万 ÷ 237,564,041 = 8.17%",424B4 第 190、193、203 页；research/STRATEGY_OPTION_SELLING.md:915
+2026-10-14,CBRS,"提前解禁约 1,940 万股（6:00 a.m. ET）",招股书,"19.4 百万 ÷ 237,564,041 = 8.17%",424B4 第 190、193、203 页；research/STRATEGY_OPTION_SELLING.md:917
+2026-10-16,ALL,标准月度期权到期（第三个周五）,规则,第三个周五规则；09-25 链中列出该到期的代码：INTC、NBIS、LITE、CBRS,research/STRATEGY_OPTION_SELLING.md:1250；data/options/chains/<T>_2026-09-27.parquet
+2026-10-22,INTC,下一次财报（AMC；反应日 2026-10-23）,估算,"data/earnings_dates.csv:111 标注 “yfinance(estimate, unconfirmed)”，confirmed=False；去年同季 2025-10-23 + 364 天 = 2026-10-22（STRATEGY 附录 F.2 第 4 条的第五个来源）；此前同季公布日：2023-10-26、2024-10-31、2025-10-23",data/earnings_dates.csv:111
+2026-10-28,ALL,FOMC 会议 October 27-28（第二天为声明日）,美联储公布,美联储 FOMC 日历页存档,data/sources/2026-09-28/federalreserve_fomccalendars.htm
+2026-10-28,CBRS,"提前解禁约 1,940 万股（6:00 a.m. ET）",招股书,"19.4 百万 ÷ 237,564,041 = 8.17%",424B4 第 190、193、203 页；research/STRATEGY_OPTION_SELLING.md:922
+2026-11-01,ALL,美国夏令时结束（新加坡时间 = 美东 + 13 小时，至 2027-03-13）,规则,转引,research/STRATEGY_OPTION_SELLING.md:924
+2026-11-05,LITE,下一次财报（AMC；反应日 2026-11-06）,估算,"data/earnings_dates.csv:157 标注 “yfinance(estimate, unconfirmed)”，confirmed=False；去年同季 2025-11-04 + 364 天 = 2026-11-03（STRATEGY 附录 F.2 第 4 条的第五个来源）；此前同季公布日：2023-11-08、2024-11-07、2025-11-04",data/earnings_dates.csv:157
+2026-11-10,CBRS,下一次财报（AMC；反应日 2026-11-11）,估算,"data/earnings_dates.csv:4 标注 “yfinance(estimate, unconfirmed)”，confirmed=False；无去年同季（上市后只有 2 次财报：2026-06-23, 2026-08-12）",data/earnings_dates.csv:4
+2026-11-10,CBRS,剩余锁定股解禁（锁定期结束；Q3 财报后第 2 个交易日 6:00 a.m. ET 若更早则提前）,招股书（日期为推算）,"招股书日期 2026-05-13（Prospectus dated May 13, 2026）+ 180 天 = 2026-11-09（周一）；表格写明锁定期含第 180 天，所以第 180 天后的首个交易日为 2026-11-10",424B4 第 190、201 页；S-1/A 附件 1.1 Exhibit A；research/STRATEGY_OPTION_SELLING.md:926
+2026-11-10,NBIS,下一次财报（BMO；反应日 2026-11-10）,估算,"data/earnings_dates.csv:215 标注 “yfinance(estimate, unconfirmed)”，confirmed=False；去年同季 2025-11-11 + 364 天 = 2026-11-10（STRATEGY 附录 F.2 第 4 条的第五个来源）；此前同季公布日：2025-11-11",data/earnings_dates.csv:215
+2026-11-20,ALL,标准月度期权到期（第三个周五）,规则,第三个周五规则；09-25 链中列出该到期的代码：INTC、NBIS、LITE、CBRS,research/STRATEGY_OPTION_SELLING.md:1250；data/options/chains/<T>_2026-09-27.parquet
+2026-11-26,ALL,美股休市：Thanksgiving Day,交易所公布,NYSE Holidays 表,https://www.nyse.com/markets/hours-calendars（取回 2026-09-28T07:15:36+00:00，本地 data/cc_overvalued/raw/web/nyse_hours-calendars.html）
+2026-11-27,ALL,美股半日交易：股票 13:00 ET 收盘，合格期权 13:15 ET,交易所公布,"*** Each market will close early at 1:00 p.m. (1:15 p.m. for eligible options) on Friday, November 27, 2026, Friday, November 26, 2027, and Friday, November 24,",https://www.nyse.com/markets/hours-calendars（取回 2026-09-28T07:15:36+00:00）
+2026-12-09,ALL,FOMC 会议 December 8-9（第二天为声明日）,美联储公布,美联储 FOMC 日历页存档,data/sources/2026-09-28/federalreserve_fomccalendars.htm
+2026-12-18,ALL,标准月度期权到期（第三个周五）,规则,第三个周五规则；09-25 链中列出该到期的代码：INTC、NBIS、LITE,research/STRATEGY_OPTION_SELLING.md:1250；data/options/chains/<T>_2026-09-27.parquet
+2026-12-24,ALL,美股半日交易：股票 13:00 ET 收盘，合格期权 13:15 ET,交易所公布,"**** Each market will close early at 1:00 p.m. (1:15 p.m. for eligible options) on Thursday, December 24, 2026.",https://www.nyse.com/markets/hours-calendars（取回 2026-09-28T07:15:36+00:00）
+2026-12-25,ALL,美股休市：Christmas Day,交易所公布,NYSE Holidays 表,https://www.nyse.com/markets/hours-calendars（取回 2026-09-28T07:15:36+00:00，本地 data/cc_overvalued/raw/web/nyse_hours-calendars.html）
+2027-01-01,ALL,美股休市：New Year’s Day,交易所公布,NYSE Holidays 表,https://www.nyse.com/markets/hours-calendars（取回 2026-09-28T07:15:36+00:00，本地 data/cc_overvalued/raw/web/nyse_hours-calendars.html）
+2027-01-15,ALL,标准月度期权到期（第三个周五）,规则,第三个周五规则；09-25 链中列出该到期的代码：INTC、NBIS、LITE、CBRS,research/STRATEGY_OPTION_SELLING.md:1250；data/options/chains/<T>_2026-09-27.parquet
+2027-01-18,ALL,"美股休市：Martin Luther King, Jr. Day",交易所公布,NYSE Holidays 表,https://www.nyse.com/markets/hours-calendars（取回 2026-09-28T07:15:36+00:00，本地 data/cc_overvalued/raw/web/nyse_hours-calendars.html）
+2027-01-27,ALL,FOMC 会议 January 26-27（第二天为声明日）,美联储公布（暂定）,美联储 FOMC 日历页存档；页面注明 Each meeting date is tentative until confirmed at the meeting immediately preceding it,data/sources/2026-09-28/federalreserve_fomccalendars.htm
+2027-02-15,ALL,美股休市：Washington's Birthday,交易所公布,NYSE Holidays 表,https://www.nyse.com/markets/hours-calendars（取回 2026-09-28T07:15:36+00:00，本地 data/cc_overvalued/raw/web/nyse_hours-calendars.html）
+2027-02-19,ALL,标准月度期权到期（第三个周五）,规则,第三个周五规则；09-25 链中列出该到期的代码：INTC、NBIS、LITE,research/STRATEGY_OPTION_SELLING.md:1250；data/options/chains/<T>_2026-09-27.parquet
+2027-03-17,ALL,FOMC 会议 March 16-17（第二天为声明日）,美联储公布（暂定）,美联储 FOMC 日历页存档；页面注明 Each meeting date is tentative until confirmed at the meeting immediately preceding it,data/sources/2026-09-28/federalreserve_fomccalendars.htm
+2027-03-19,ALL,标准月度期权到期（第三个周五）,规则,第三个周五规则；09-25 链中列出该到期的代码：INTC、NBIS、LITE、CBRS,research/STRATEGY_OPTION_SELLING.md:1250；data/options/chains/<T>_2026-09-27.parquet
+2027-03-26,ALL,美股休市：Good Friday,交易所公布,NYSE Holidays 表,https://www.nyse.com/markets/hours-calendars（取回 2026-09-28T07:15:36+00:00，本地 data/cc_overvalued/raw/web/nyse_hours-calendars.html）
+2027-04-16,ALL,标准月度期权到期（第三个周五）,规则,第三个周五规则；09-25 链中列出该到期的代码：INTC、NBIS、LITE、CBRS,research/STRATEGY_OPTION_SELLING.md:1250；data/options/chains/<T>_2026-09-27.parquet
+2027-04-28,ALL,FOMC 会议 April 27-28（第二天为声明日）,美联储公布（暂定）,美联储 FOMC 日历页存档；页面注明 Each meeting date is tentative until confirmed at the meeting immediately preceding it,data/sources/2026-09-28/federalreserve_fomccalendars.htm
+2027-05-21,ALL,标准月度期权到期（第三个周五）,规则,第三个周五规则；09-25 链中列出该到期的代码：NBIS,research/STRATEGY_OPTION_SELLING.md:1250；data/options/chains/<T>_2026-09-27.parquet
+2027-05-31,ALL,美股休市：Memorial Day,交易所公布,NYSE Holidays 表,https://www.nyse.com/markets/hours-calendars（取回 2026-09-28T07:15:36+00:00，本地 data/cc_overvalued/raw/web/nyse_hours-calendars.html）
+2027-06-09,ALL,FOMC 会议 June 8-9（第二天为声明日）,美联储公布（暂定）,美联储 FOMC 日历页存档；页面注明 Each meeting date is tentative until confirmed at the meeting immediately preceding it,data/sources/2026-09-28/federalreserve_fomccalendars.htm
+2027-06-17,ALL,标准月度期权到期（第三个周五 2027-06-18 为假日 Juneteenth National Independence Day，提前到周四）,规则,第三个周五规则；09-25 链中列出该到期的代码：INTC、NBIS、LITE、CBRS,research/STRATEGY_OPTION_SELLING.md:1250；data/options/chains/<T>_2026-09-27.parquet
+2027-06-18,ALL,美股休市：Juneteenth National Independence Day,交易所公布,NYSE Holidays 表,https://www.nyse.com/markets/hours-calendars（取回 2026-09-28T07:15:36+00:00，本地 data/cc_overvalued/raw/web/nyse_hours-calendars.html）
+2027-07-05,ALL,美股休市：Independence Day,交易所公布,NYSE Holidays 表,https://www.nyse.com/markets/hours-calendars（取回 2026-09-28T07:15:36+00:00，本地 data/cc_overvalued/raw/web/nyse_hours-calendars.html）
+2027-07-16,ALL,标准月度期权到期（第三个周五）,规则,第三个周五规则；09-25 链中列出该到期的代码：LITE,research/STRATEGY_OPTION_SELLING.md:1250；data/options/chains/<T>_2026-09-27.parquet
+2027-07-28,ALL,FOMC 会议 July 27-28（第二天为声明日）,美联储公布（暂定）,美联储 FOMC 日历页存档；页面注明 Each meeting date is tentative until confirmed at the meeting immediately preceding it,data/sources/2026-09-28/federalreserve_fomccalendars.htm
+2027-08-20,ALL,标准月度期权到期（第三个周五）,规则,第三个周五规则；09-25 链中列出该到期的代码：无,research/STRATEGY_OPTION_SELLING.md:1250；data/options/chains/<T>_2026-09-27.parquet
+2027-09-06,ALL,美股休市：Labor Day,交易所公布,NYSE Holidays 表,https://www.nyse.com/markets/hours-calendars（取回 2026-09-28T07:15:36+00:00，本地 data/cc_overvalued/raw/web/nyse_hours-calendars.html）
+2027-09-15,ALL,FOMC 会议 September 14-15（第二天为声明日）,美联储公布（暂定）,美联储 FOMC 日历页存档；页面注明 Each meeting date is tentative until confirmed at the meeting immediately preceding it,data/sources/2026-09-28/federalreserve_fomccalendars.htm
+2027-09-17,ALL,标准月度期权到期（第三个周五）,规则,第三个周五规则；09-25 链中列出该到期的代码：INTC、NBIS,research/STRATEGY_OPTION_SELLING.md:1250；data/options/chains/<T>_2026-09-27.parquet
+2027-10-15,ALL,标准月度期权到期（第三个周五）,规则,第三个周五规则；09-25 链中列出该到期的代码：无,research/STRATEGY_OPTION_SELLING.md:1250；data/options/chains/<T>_2026-09-27.parquet
+2027-10-27,ALL,FOMC 会议 October 26-27（第二天为声明日）,美联储公布（暂定）,美联储 FOMC 日历页存档；页面注明 Each meeting date is tentative until confirmed at the meeting immediately preceding it,data/sources/2026-09-28/federalreserve_fomccalendars.htm
+2027-11-19,ALL,标准月度期权到期（第三个周五）,规则,第三个周五规则；09-25 链中列出该到期的代码：无,research/STRATEGY_OPTION_SELLING.md:1250；data/options/chains/<T>_2026-09-27.parquet
+2027-11-25,ALL,美股休市：Thanksgiving Day,交易所公布,NYSE Holidays 表,https://www.nyse.com/markets/hours-calendars（取回 2026-09-28T07:15:36+00:00，本地 data/cc_overvalued/raw/web/nyse_hours-calendars.html）
+2027-11-26,ALL,美股半日交易：股票 13:00 ET 收盘，合格期权 13:15 ET,交易所公布,"*** Each market will close early at 1:00 p.m. (1:15 p.m. for eligible options) on Friday, November 27, 2026, Friday, November 26, 2027, and Friday, November 24,",https://www.nyse.com/markets/hours-calendars（取回 2026-09-28T07:15:36+00:00）
+2027-12-08,ALL,FOMC 会议 December 7-8（第二天为声明日）,美联储公布（暂定）,美联储 FOMC 日历页存档；页面注明 Each meeting date is tentative until confirmed at the meeting immediately preceding it,data/sources/2026-09-28/federalreserve_fomccalendars.htm
+2027-12-17,ALL,标准月度期权到期（第三个周五）,规则,第三个周五规则；09-25 链中列出该到期的代码：INTC、NBIS,research/STRATEGY_OPTION_SELLING.md:1250；data/options/chains/<T>_2026-09-27.parquet
+2027-12-24,ALL,美股休市：Christmas Day,交易所公布,NYSE Holidays 表,https://www.nyse.com/markets/hours-calendars（取回 2026-09-28T07:15:36+00:00，本地 data/cc_overvalued/raw/web/nyse_hours-calendars.html）

@@ -1,0 +1,95 @@
+{
+  "asof": "2026-11-13",
+  "generated_utc": "2026-11-14T00:57:57.012424+00:00",
+  "inputs": {
+    "research/valuation/neocloud_2026-11-12/facts.json": "6e512c9c5935876b99123cd58f61aa9a1dcdff771dd0d7e635a876b16be43754",
+    "research/valuation/neocloud_2026-11-12/assumptions.json": "3997e18be3029018c86cce3bc00126750c8663691d7e582665c6f593393ca88d",
+    "research/valuation/crwv_alt_2026-11-13/facts.json": "a482b009858a188ebdea404ad2b13e199a938d909612a48b43a35242cc6d2da6",
+    "research/valuation/crwv_alt_2026-11-13/assumptions.json": "2e2d63d128421bf1ae4e55638cc3e6e0ae2533e8c0e33323430787fc5e2779ff",
+    "src/valuation/neocloud/model.py": "ed71736b150e15fbf49bdfd67e8981d25c747e3e5b65f30b224d464d870b8aa1",
+    "src/valuation/crwv_alt/model.py": "8ed141963999deefa5a9af2fcfe111b9a05e5fecaf869ca42047c82d5562ea78",
+    "src/cc14/sell/special_values.py": "b974db0ec2d83127dcc25a3504f95bea4529c3b26b0afa07c8f8c3fc077792bd",
+    "data/cc14/valuation/snapshot.csv": "54b2737a9cc39b3750028aec83bfd386d3af75858220fa3fa117148f99b66682",
+    "data/cc14/valuation/raw/sec/snap/2026-11-13/NBIS_submissions.json": "71ef776ed058e0442bbb7c2921b33d0b9dacf73711b3e12b46d63f68cb102cf2",
+    "data/cc14/valuation/raw/sec/snap/2026-11-13/CRWV_submissions.json": "a203884e785a2a3ee4a51b050fa6352f36f0bac0876034226796ef418e9b1bef",
+    "data/cc14/refresh/2026-11-13/raw/sec/filings/NBIS_000110465926126238_nbis-ex99d2.htm": "400cc7a6130e2e11317e0a2f015c86cb78afc6abd2b9cc7765cba23c344c90c4"
+  },
+  "checks": [
+    {
+      "ticker": "NBIS",
+      "check": "专项之后无新增财务/融资申报",
+      "passed": true,
+      "latest_filings": [
+        {
+          "form": "4",
+          "filingDate": "2026-11-13",
+          "accessionNumber": "0001513845-26-000149"
+        },
+        {
+          "form": "144",
+          "filingDate": "2026-11-13",
+          "accessionNumber": "0001950047-26-011076"
+        },
+        {
+          "form": "6-K",
+          "filingDate": "2026-11-12",
+          "accessionNumber": "0001104659-26-126238"
+        },
+        {
+          "form": "6-K",
+          "filingDate": "2026-11-12",
+          "accessionNumber": "0001104659-26-126008"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "check": "专项之后无新增财务/融资申报",
+      "passed": true,
+      "latest_filings": [
+        {
+          "form": "4",
+          "filingDate": "2026-11-13",
+          "accessionNumber": "0001769628-26-000466"
+        },
+        {
+          "form": "10-Q",
+          "filingDate": "2026-11-12",
+          "accessionNumber": "0001769628-26-000465"
+        }
+      ]
+    },
+    {
+      "ticker": "NBIS",
+      "check": "预融资权证",
+      "passed": true,
+      "excerpt": "Pre-Funded Warrants to purchase 21,065,936 Class A"
+    },
+    {
+      "ticker": "NBIS",
+      "check": "现金",
+      "passed": true,
+      "excerpt": "Cash and cash equivalents 4 3,678.1 ​ 7,425.6"
+    },
+    {
+      "ticker": "NBIS",
+      "check": "完整附注期后事项已审阅",
+      "passed": true,
+      "source": "data/cc14/refresh/2026-11-13/raw/sec/filings/NBIS_000110465926126238_nbis-ex99d2.htm",
+      "excerpt": "SUBSEQUENT EVENTS Acquisition of Inferize On October 1, 2026, the Group acquired a 100% ownership interest in Inferize Ltd., an inference optimization company whose technology shortens the time needed to launch and scale large AI models, to strengthen the production inference capabilities of Nebius Token Factory. The Group is in the process of determining the fair value of the consideration transferred and of the assets acquired and liabilities assumed, and accordingly the disclosures required by ASC 805 regarding the initial accounting for the business combination have not been completed as of the date these unaudited condensed consolidated financial statements were issued. Senior secured financing facility with Citi On October 22, 2026, the Group entered into a senior secured facility agreement with Citi in an aggregate principal amount of $3.5 billion (the “Citi Facility”). The Citi Facility has a maturity of 364 days and initially bears interest at Term SOFR plus 2.75% per annum, increasing up to a maximum of 3.50% per annum, and subject to other adjustments. The Group intends to use the proceeds for data center development and GPU procurement, as well as for general corporate purposes. F-41"
+    }
+  ],
+  "outputs": {
+    "REPORT.md": "fcde7c4f658d60893c4638d2a582d59eb8c6466801657d394be4e6e89b8ee253",
+    "checks.json": "3560bd4abcb3693d74e15ee77690d2c3fb0a22439365b36cbd4d40c1a618eab9",
+    "crwv_assumptions.json": "4defd4835083128f6e4f7772fbb03f149ab5ac730c50137e9b8884eedfd066e6",
+    "crwv_facts.json": "47e56c84bdff126d69877793aee30dc8bb54d097b894513af874d7e773c3d044",
+    "crwv_main.csv": "352247c6e25ab848b6291fa074f2d72cc7121ad9238cbb57c8a4cdbd8a2e9cbf",
+    "crwv_scenarios.csv": "792c17f768c652eadee7da7c46c1f3539accd2fd7efafba0ef18a99289568f09",
+    "nbis_assumptions.json": "56aad256ee25ce0778804ad20360f77df154a7ada8e88a319f778aa1c442034d",
+    "nbis_facts.json": "df97abef726eb32a73eb66aee1b3915cafaa6b5f7ed286611f21d155bb88c7e8",
+    "nbis_flows.csv": "456e94843ab33ee089a9d918af96d833d85a838b227487da2b2775ae63ad6f66",
+    "nbis_scenarios.csv": "a4375f26a962f1a5479d21f6a73c48d1eb8eb56f649619c1abdb8d535987e214",
+    "summary.csv": "c83dcd400183d000205422a181fe5ec888a0f9149ab3d87666073dec075ea2cb"
+  }
+}

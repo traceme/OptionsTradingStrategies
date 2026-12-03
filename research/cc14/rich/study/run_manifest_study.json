@@ -1,0 +1,249 @@
+{
+ "script": "src/cc14/rich/study.py",
+ "spec": "research/cc14/rich/SPEC.md v0.3 §1 §4 A1 A2 A4 A5、§6",
+ "run_utc": "2026-09-29T12:15:49+00:00",
+ "inputs_sha256": {
+  "data/cc14/rich/panel.parquet": "87efdcfdd578d481c8f1066a0be948e8c442bc6fb5f4cdd28a342942198d4c25",
+  "data/cc14/rich/alldays.parquet": "9c80f12552304dfc3a658c9f1a829a50355d17f8db1f50e5dc461da7a0b4f28d",
+  "data/cc14/rich/columns.csv": "04f381ad7c78a659020950cd53c433103836d110c6ecbc72fa264f772aed0a54",
+  "research/cc14/rich/SPEC.md": "6bf6f7a5277c8063eb93eaeed5dcb0b30f6c3c57101f6adfc35fc9d05e14fead",
+  "research/RESEARCH_FINDINGS.md": "380d5b81e72388bb828eb6bff86bdb9e8874e92f39012bbf1e7dddee26a163b0",
+  "research/strategy/T_trim_execution.md": "ef825b1337927cd1f6757b18d8ac699a3ce92dca17deddedb2520d91f595b443"
+ },
+ "code_sha256": {
+  "src/cc14/rich/study.py": "3d0ae68acab2d9090c7225c96f1ad08647a0f8aa9b6232901f54628324cb727f",
+  "src/cc14/rich/panel.py": "0c83e5e921849f2be140f7ca018980f3c8a3a438bc39400d1fd0a2f2f645f597",
+  "src/cc14/rich/signals.py": "ce68625d0730e6244a004231af3442321f8a7a5b7af09b5623b7c50aab301d00"
+ },
+ "parameters": {
+  "n_boot": 2000,
+  "seed": 20260929,
+  "min_blocks": 8,
+  "min_ne_period": 30,
+  "min_events": 30,
+  "min_ne_name": 60,
+  "alpha": 0.05,
+  "ci_q": [
+   2.5,
+   97.5
+  ],
+  "min_units_spearman": 10,
+  "n_quint": 5,
+  "min_ne_cell_sens": 10,
+  "near_band": [
+   0.02,
+   0.1
+  ],
+  "b_high": 50000,
+  "seed_high": 20261429,
+  "z_mc": 2.0,
+  "r_mc": 0.4,
+  "name_rule_scopes": [
+   "仅 FORM ENTG"
+  ],
+  "seeds_sens": [
+   20261929,
+   20262929,
+   20263929,
+   20264929,
+   20265929,
+   20266929,
+   20267929,
+   20268929,
+   20269929,
+   20270929,
+   20271929,
+   20272929,
+   20273929,
+   20274929,
+   20275929,
+   20276929,
+   20277929,
+   20278929,
+   20279929,
+   20280929
+  ],
+  "x_days": [
+   16,
+   25
+  ],
+  "y_days": [
+   1,
+   5
+  ],
+  "pair_dte": [
+   25,
+   52
+  ],
+  "scopes": {
+   "合并": [
+    "MU",
+    "INTC",
+    "LITE",
+    "FORM",
+    "WDC",
+    "ENTG",
+    "MXL",
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AVGO",
+    "KLAC",
+    "LRCX",
+    "MCHP",
+    "NXPI",
+    "ON",
+    "QCOM",
+    "TXN",
+    "NVDA",
+    "GOOGL",
+    "TSM"
+   ],
+   "持仓组": [
+    "MU",
+    "INTC",
+    "LITE",
+    "FORM",
+    "WDC",
+    "ENTG"
+   ],
+   "对照组": [
+    "MXL",
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AVGO",
+    "KLAC",
+    "LRCX",
+    "MCHP",
+    "NXPI",
+    "ON",
+    "QCOM",
+    "TXN",
+    "NVDA",
+    "GOOGL",
+    "TSM"
+   ],
+   "持仓组去掉 INTC": [
+    "MU",
+    "LITE",
+    "FORM",
+    "WDC",
+    "ENTG"
+   ],
+   "仅 FORM ENTG": [
+    "FORM",
+    "ENTG"
+   ]
+  },
+  "otm_bins": [
+   "[0,5%)",
+   "[5,10%)",
+   "[10,15%)",
+   "[15,25%)",
+   "[25,40%]"
+  ],
+  "dte_bins": [
+   "7–20",
+   "21–35",
+   "36–52"
+  ],
+  "hypotheses": [
+   {
+    "id": "H1",
+    "signal": "G3_pct",
+    "label": "G3 IV 对预测（剔除财报事件）高",
+    "restrict": null
+   },
+   {
+    "id": "H2",
+    "signal": "G4_pct",
+    "label": "G4 模型溢价高",
+    "restrict": null
+   },
+   {
+    "id": "H3",
+    "signal": "G1_pct",
+    "label": "G2 IV 分位高",
+    "restrict": null
+   },
+   {
+    "id": "H4",
+    "signal": "G7_evratio",
+    "label": "跨财报且事件波动比 σ_E/s 高",
+    "restrict": "cross"
+   },
+   {
+    "id": "H5",
+    "signal": "G6_pct",
+    "label": "G6 call 偏度高（只看虚值 ≥ 5%）",
+    "restrict": "otm5"
+   }
+  ],
+  "explore": [
+   "G3_inc_pct",
+   "G5_pct",
+   "G8_ret5_pct",
+   "G8_ret21_pct",
+   "G8_dd252_pct",
+   "G9_pct",
+   "G10_pct"
+  ],
+  "a4_bins": [
+   "财报前 0–5",
+   "财报前 6–15",
+   "财报前 16+",
+   "财报后 1–5"
+  ]
+ },
+ "counts": {
+  "panel_realised_pooled": 106284,
+  "alldays_realised_pooled": 252743,
+  "panel_quarters": 31,
+  "alldays_quarters": 31
+ },
+ "deviations": [
+  "T1_vol 按 SPEC v0.3 §1：每名 Σ(T1/S_t)/Σvega_S（每 1 元股价口径，与股价水平无关），与 panel.t1_vol_pooled 同法。v0.2 的 ΣT1/Σ(vega_S·S_t) 在同一（名字, 戳）内与之相同，跨戳按美元 vega 加权（股价涨得多的名字把权重放在高价时期），作为 A1 一族与 H1–H5 的敏感性另报，不参与主判定。",
+  "名字等权的实现：每名 Σ(T1/S_t)/Σvega_S，再对名字取算术平均；评审 R1(4) 的“权重 = 1/（戳, 格）数”未采用，因为它会让每名内部变成逐单元比值的均值，与“格内之和的比值”冲突。",
+  "A1“贵”的一族 = 合并组与持仓组各 15 格（mid 口径，月度与周度合并、全期），各自 Holm；“三段同号”取三段中至少两段 T1_vol > 0。bid 口径按同一规则另报，结论写作“bid 口径为正”，不写“贵”。",
+  "A2 的 H1–H5 以 mid 口径判定（§4 A1：“哪里最贵”看 T1_mid），bid 口径的 Holm 结果另报；Q5 − Q1 = 同时有 Q1 与 Q5 的名字的差的等权平均（名字内配对，避免名字构成随分组变化）。",
+  "A2 五分组在合并 21 只的已实现候选上、（虚值档 × 期限档）格内按名字内分位排序（并列同组，组号 = ⌈5·平均秩/n⌉），各组别、各段沿用同一组号。",
+  "H4 取“跨财报”（时点一致版 G7_cross_eff_asof，含“不确定”按跨处理）的候选，按原始比值 G7_evratio 五分组（§3：G7 用原始比值，不做分位）。",
+  "H5 只用虚值 ≥ 5% 的候选（G6 是 10% 虚值处的偏度，§4 H5 的对象是虚值 call）。",
+  "A2 段条件中的“同号”取与假设方向相同（> 0）；对照组条件取对照组全期 Q5 − Q1 > 0（只看符号，不要求 CI）。",
+  "Spearman 稳健性的单元 = （名字, 戳, 虚值档, 期限档）：y = 单元内 Σ(T1/S_t)/Σvega_S，x = 单元内信号均值；每季度在各格内算截面 Spearman（单元 ≥ 10），按单元数加权成季度值。",
+  "A4 分档：t 在上一次财报后 1–5 个交易日（earn_days_since，t = 反应首日记 1）优先记“财报后 1–5”；其余按时点一致的earn_days_to_asof 分档，距离 0（t 为公布日、盘后公布）并入“财报前 0–5”。事件数按实际财报日计。",
+  "A4 配对：X 用时点一致版（earn_days_to_asof ∈ [16, 25] 且 G7_cross_eff_asof），Y 用 earn_days_since ∈ [1, 5] 且 G7_state_asof = 不跨；实际日版作敏感性。每次财报取两边共有的虚值档，档内年化后相减，再对档取等权平均；以财报为单位等权（不再按名字等权），自助按财报日所在季度整块抽取；判定用双侧 p（两个度量 Holm）、段条件（每段 ≥ 30 次财报）与对照组同号。",
+  "持有年数取 DTE/365（§4 A5）；T4 年化列用 Σ(b/S_t)/Σ(DTE/365)，只在 T3 旁边出现。",
+  "季度块 < 8 时不报 CI 与 p（P3 = 2025–26 只有 7 个季度，段内只报点估计）。",
+  "A1 敏感性的“名字门槛”取格内 ≥ 10 个不同（名字, 到期）（规格未给数值；取 10 使每名在格内至少有约一个季度的独立到期）；名字集合按全期确定，三段沿用同一集合。",
+  "种子敏感性（规格未规定）：触发复核的检验另取 20 个种子重算整族；主结果仍用固定种子 20260929。",
+  "Holm 校正时原始自助 p = 0 以分辨率（单侧 1/N_BOOT，双侧 2/N_BOOT）代入，得到上界；判定按上界做，比按 0 做更保守。",
+  "触发复核（规格未规定）：Holm p 落在 0.02–0.1，或 Holm p 的蒙特卡罗半宽（全族原始 p 换成精确二项区间上 / 下限后再做 Holm，取朝阈值一侧）≥ 0.4 × |Holm p − 0.05|。第二条针对原始 p 只来自极少次越过的情形（半宽与距离之比的算例见 §2）。触发后以 50000 次自助（种子 20261429）重算整族原始 p 再做 Holm；原始 p 的精确二项（Clopper–Pearson，置信度 1 − 2Φ(−2)）区间上下限各做一次 Holm，区间整体 < 0.05 记 p 条件满足，整体 ≥ 0.05 记不满足，跨过 0.05 记“不确定（随自助抽样变化）”，此时 A1 不写“贵”或“bid 口径为正”，A2、A4 不写“成立”。2000 次仍是 CI 与表中主 p 的口径。",
+  "A1 通过或“不确定”的格另报名字构成：逐名 T1_vol、对名字等权估计的贡献（= 该名 T1_vol ÷ 名字数，贡献之和 = 格内估计）与不同到期数；“驱动名字”= 按贡献从大到小累加、贡献之和首次不小于格内估计的最少几只名字（其余名字合计贡献不为正）；另报去掉贡献最大的一只后的名字等权估计（点估计，不做自助）。",
+  "A2 信号覆盖（§4.5）：候选因信号为 NaN 不进五分组，按组别 × 时期报剔除比例，并拆出“原始值有、名字内分位不足”的部分；被剔除的候选不回填（§3），A2 的结论只适用于有信号的候选。",
+  "前视：G3（由 G1_ex 算出）、G4（cross_J、n_ex）、G1_ex 与 G7 事件波动比用实际财报公布日（SPEC v0.3 已知局限），未改为时点一致版；前视通常只会让 H 更容易成立，所以 H 判定为“不成立”时方向是保守的，判定为“成立”时须复核。",
+  "§0 的 A1 结论句中，每格先写同格 T3（每张均值与年化，名字等权，均带季度块 CI），权利金（(b − f)/S_t）只在其后并列（§1 PR1）。",
+  "§2（R7）的“只列数字”：仅 FORM ENTG 的成员中有名字全期不同（名字, 到期）< 60 时，§3.3 中该组各行标“只列数字”（CI 照列，不作结论）；名单与计数从 a1_names 现场读取。"
+ ],
+ "outputs": {
+  "research/cc14/rich/study/a1_cells.csv": "a44e284d2e230aa4a374e028416a7591e198d6c269f1fe8c3e3b81e039b2eaae",
+  "research/cc14/rich/study/a1_family.csv": "769cd213c676e9cee74684824fce902abe3dbe955a8bfb6811089bea784d5223",
+  "research/cc14/rich/study/a1_names.csv": "fa8eb53c53e39e14ef009e2f9250218aa5e4be09899034fdf61a4d759e07fd31",
+  "research/cc14/rich/study/a1_tercile.csv": "afd36ff055bee028eaafadbf51d26c627d78ed63d466825121e473e5aafcc7d8",
+  "research/cc14/rich/study/a2_quintiles.csv": "fbaa148bb848eb60c00afa28e7d77086243b1f26435eb9d39ca1f2739be7db10",
+  "research/cc14/rich/study/a2_q5q1.csv": "9fd1aac969b0febee783975fcedbf30089c7c93998e56829ea9fd0a1a3617842",
+  "research/cc14/rich/study/a2_hypotheses.csv": "b4abd7cf24578f324aa948e4809e89cc505624c85f23348d3182aadd8a7e1fa6",
+  "research/cc14/rich/study/a2_spearman.csv": "6fd7741c5b48d9f927acec89e7a0d9cd4841b40cb4c192161a1949ab450eae2c",
+  "research/cc14/rich/study/a2_lookahead.csv": "cc4898aab61f8e1e56afb59905e344262eef49771dc630da8c6b3013528cd756",
+  "research/cc14/rich/study/a2_coverage.csv": "ace619cf87020d426c48f56b01c076f3d4143a47d270794b6cd2615673c8b5f5",
+  "research/cc14/rich/study/a4_cross.csv": "fcd99d28ab484119a94ddd08a3c14f174798318035e16e9b767550fac9a7f667",
+  "research/cc14/rich/study/a4_bins.csv": "2d9ebf700d62885c75fb5f3e21d1706e97fafe3ec29a9fbf505630e68ceedb4e",
+  "research/cc14/rich/study/a4_paired_events.csv": "e5ebf634399eb1a40d2b98ab9aee0754c58ed2b378b99b31c03b10dd7d4ab3bc",
+  "research/cc14/rich/study/a4_paired.csv": "aba0cd411def9cb81ce8b8c9211b6d17b396f6b3c885d11e7262fe26ccd4ee72",
+  "research/cc14/rich/study/a5_tenor.csv": "0e701472bd7bb72a5b23ee63ba1b6a81a4d28f6159907edf0b6ed2d42b792bc7",
+  "research/cc14/rich/study/a5_names.csv": "98ae270a8086d604bfaf244c57b29cb893df169bad9b56e6b8c9a4b167f82f6d",
+  "research/cc14/rich/study/STUDY.md": "9b3df4d2bb680732647193f98a417bd8df57bf55fc835b90e034834876a0044e"
+ },
+ "runtime_sec": 48.5
+}

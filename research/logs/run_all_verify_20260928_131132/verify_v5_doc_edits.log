@@ -1,0 +1,66 @@
+== A. 结构与措辞（STRATEGY v5） ==
+  [OK] A | 交叉引用全部有效（§x.y、附录 X、F.n） — 330 处引用，0 处无效；指向其他文档、不在本文检查范围的 0 处：[]
+  [OK] A | "继续上涨"不再是可用 call 的条件 — 共 11 处；违规 0 处 []
+      · L54: …①来源 a、有条件减仓、每个决定一轮；判断会继续上涨时必须用 LOC，判断会回落也不构成用 call 的理由（§2.5） ②决定在上…
+      · L183: …射原理两者期望近似相等，这正是执行研究"到期时持平"的原因。相对 GTD，触及后继续上涨时 call 占优，触及后回落或跳空越过 K 时 GTD 占优；而在"继续上涨"…
+      · L183: …后继续上涨时 call 占优，触及后回落或跳空越过 K 时 GTD 占优；而在"继续上涨"这一状态，LOC 按收盘价卖出，相对 call 多得 (S_T − K) − …
+      · L478: … | 来源 a 的有条件腿；来源 b、c 与触及即卖腿一律不用 call。判断会继续上涨时必须用 LOC（CC − LOC = p − (S_T − K)^+，涨得越多…
+      · L654: … 股价短期大涨后"趁热卖 call"（同上适用范围） | 一个月涨超 20% 后继续上涨的概率更高（+15.3 个百分点，p < 0.05） |…
+      · L668: …| 用 call 执行触及即卖腿、判断会继续上涨的有条件腿、跨财报的减仓、INTC 的减仓、来源 b 或 c 的减仓 | §6.…
+      · L985: …- 规则检查：条件①：若决定单判断触及 P* 后会继续上涨，必须用 LOC（§2.5）；判断会回落也不构成用 call 的理由。条件②：1…
+      · L1045: …| 备兑 call 准入 | ①来源 a 有条件腿、每个决定一轮，判断继续上涨时须用 LOC，判断回落不作为用 call 的理由 ②财报后第 11 个交易日或…
+      · L1134: ….md`（OPT-01 至 OPT-12）；结论不变 | ①条件①改正为"判断会继续上涨时必须用 LOC"（v4 沿用 GTD 对照的方向，与 LOC 恒等式相反）；§…
+      · L1157: …| 对触及 P* 之后走势的判断及依据 | 继续上涨 / 回落 / 无判断；判断继续上涨时，执行方式不得选 call；"回落"或"无…
+      · L1157: …| 对触及 P* 之后走势的判断及依据 | 继续上涨 / 回落 / 无判断；判断继续上涨时，执行方式不得选 call；"回落"或"无判断"也不作为选 call 的理由（…
+  [OK] A | 全文不再出现"按原参数重下" — 命中 0 处
+  [OK] A | "期权不贵"（全文）与 §12 的"不贵"都带口径 — 全文"期权不贵" 1 处；无口径 0 处 []
+  [OK] A | OPT-01 §2.5 新增恒等式结论句
+  [OK] A | OPT-01 §0.2 第 3 行写有两条理由
+  [OK] A | OPT-01 §6.4① 为"判断会继续上涨时必须用 LOC"
+  [OK] A | OPT-01 §0.4、附录 A、F.1、§13.2 例 3 同步
+  [OK] A | 独立复核："判断会回落"不构成用 call 的理由（§0.4、§2.5、§6.4①、§8、§13.2、附录 A、F.1），§6.3 统一原则与规则 3 不矛盾
+  [OK] A | OPT-02 §6.2 与 F.2 都有"在途"定义
+  [OK] A | OPT-02 F.9"未核实"行不再有 OCC 门槛；新增已核实行 — 未核实行：['| LOC 截止时间与撤单规则、特别股息调整阈值、TSM 交割 ADR、IB 是否拒绝造成 call 失去覆盖的股票卖单 | 未核实，使用前人工确认 | — |']
+  [OK] A | OPT-02 F.5 改原单、§9.4 断线、F.7 pin 锁定、F.7⑦ 已核实
+  [OK] A | OPT-03 §11.4 第 7 条改为推断、待合规确认
+  [OK] A | OPT-04 §7.3、§10.4 命令改为 data/forward/<D>/ 并先 verify_inputs
+  [OK] A | OPT-10 §7.4 有新条件与恒等式理由
+  [OK] A | OPT-10 §7.1 外部时间证据与提议登记
+  [OK] A | OPT-10 F.1 字段与 §10.3 指标
+  [OK] A | OPT-10 附录 A 每一行都有性质 — 22 行，缺性质 []
+  [OK] A | OPT-10 §0.6 七个事实都有证据等级 — 7 条，缺等级 []
+  [OK] A | OPT-10 篇幅增加 ≤ 40 行（相对 drafts/STRATEGY_v4.md） — v4 1239 行 → v5 1271 行，+32
+  [OK] A | OPT-11 §6.1 第 1、5 条；OPT-08 P/E 口径句
+  [OK] A | OPT-11 F.1 引用模板、§0.2 挂模板
+  [OK] A | 版本 v5、状态仍为草案、证据基础含 research/codex_review/
+  [OK] A | 附录 E 有 v5 行（学习 Codex 研究后的修改）
+  [OK] A | OPT-09 §3.5 消融矩阵 6 行，双贵 AND 标"未检验"
+  [OK] A | OPT-09 附录 C delta 定义
+  [OK] A | OPT-07 §12.4 CBRS 解禁改为约 8.2%
+  [OK] A | RESEARCH_FINDINGS 本轮修订行的 § 引用有效 — []
+
+== B. 数字锚点（文档 ↔ 上游 CSV） ==
+  [OK] B | STRATEGY §3.2 含删失列与注（be_R0_cens_nonoverlap / be_R0_cens） — []
+  [OK] B | STRATEGY §3.2 B-1 删失注（B1_censor_km E_tot_R0_bid_cens，x=10%、30 天） — []
+  [OK] B | STRATEGY §2.3 R0 行 KM（complete-case） — 不符 []
+  [OK] B | STRATEGY §0.6 事实 5 两种口径倍数 — 3.6–5.2 倍（INTC 2.2 倍；3.4–4.5 倍（INTC 2.3 倍
+  [OK] B | STRATEGY §3.3 删失倍数 — 删失口径 3.4–4.5 倍、INTC 2.3 倍
+  [OK] B | STRATEGY §3.1/§8 等回落份额删失口径 — 删失口径 70–78% 出现 2 次
+  [OK] B | STRATEGY §6.3 按年等权 — 不符 []；GOOGL 只有 4/8 年为正、剔除 2025 年即为 −0.26%
+  [OK] B | STRATEGY §3.5 DoltHub 逐年覆盖率（coverage_raw，五只主名） — 2020–23 年约 52–57%，2024 年约 66%，2025 年约 96%，2026 年约 94–95%
+  [OK] B | STRATEGY §12.1 RV20、IV/RV20、IV/RV63、含财报（snapshot_windows） — 不符 []；IV/RV20>1 共 7/10
+  [OK] B | STRATEGY "7/10 偏贵"与 CSV 计数一致
+  [OK] B | STRATEGY §12.3 含财报名单 — TSM, INTC, MU, GOOGL
+  [OK] B | STRATEGY §12.4 CBRS 解禁 ~19.4M ÷ 237,564,041 — 8.17%（分母取 E_fact_checks.csv）
+  [OK] B | 各阶段 SUMMARY 页首的清单 sha256 与清单文件一致 — e90be723299b37f8
+
+== B. 数字锚点（RESEARCH_FINDINGS） ==
+  [OK] B | RESEARCH_FINDINGS §8.2 bid、IV/RV20、删失 BE 与覆盖判定 — []
+  [OK] B | RESEARCH_FINDINGS §8.2 标题日期改为 09-25
+  [OK] B | RESEARCH_FINDINGS §4.2.2 删失口径分级区间 — 不符 []；删失可达（除 CRWV/CBRS）：['GOOGL']
+  [OK] B | RESEARCH_FINDINGS §4.2.3 删失份额与 R1 BE/BS — []
+  [OK] B | RESEARCH_FINDINGS §2 INTC T42 7.49%（BS 1.80%，0.36 → 4.16）
+  [OK] B | RESEARCH_FINDINGS §7 INTC KM 区间与风险集
+  [OK] B | RESEARCH_FINDINGS §10 交叉复现（codex_intc_replay_replication / filecount_compare） — 主变体 -9741.0，-19.116492660334405%
+
+结果：48 项，失败 0 项 → research/strategy/V_v5_doc_edits.json

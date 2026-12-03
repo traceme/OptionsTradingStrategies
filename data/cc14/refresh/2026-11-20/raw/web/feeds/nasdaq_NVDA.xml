@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>NVDA Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic NVDA</description>
+  <language>en</language>
+  <item>
+   <title>Stocks Meltdown as AI Trade Unravels</title>
+   <link>https://www.nasdaq.com/articles/stocks-meltdown-ai-trade-unravels</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -3.70% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -1.93%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -5.61%.  December E-mini S&amp;P futures (ESZ26 ) fell -3.34%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Sat, 21 Nov 2026 10:00:21 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-meltdown-ai-trade-unravels?time=1795255221</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,AAPL,ANET,HRL,SNDK,HL,GPN,CDE,ADI,KHC,LITE,ELV,CRWV,TSLA,STX,WDC,AMD,SCCO,SPY,META,UHS,HCA,MU,ORCL,CAH,TSN,HSY,QQQ,GIS,AU,GAP,ZS,FCX,ARM,MRVL,AMAT,CVS,MDLZ,B,AVGO,INTU,ANT,TXN,UNH,MSFT,S,QCOM,SJM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,MKC,CI,OKTA,INTC,NEM,ROST,APLD,SOXX,NBIS,NET,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>AMD vs. Nvidia: Which AI Chip Stock Is the Better Buy on the Dip? </title>
+   <link>https://www.nasdaq.com/articles/amd-vs-nvidia-which-ai-chip-stock-better-buy-dip</link>
+   <description>
+        Key PointsAMD&amp;rsquo;s short-seller report carries little weight compared to its booming financial results.
+    </description>
+   <pubDate>Sat, 21 Nov 2026 08:50:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/amd-vs-nvidia-which-ai-chip-stock-better-buy-dip?time=1795251002</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA,AMD</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Here’s My Top AI Stock to Buy With Nvidia in Uncertain Territory</title>
+   <link>https://www.nasdaq.com/articles/heres-my-top-ai-stock-buy-nvidia-uncertain-territory</link>
+   <description>
+        Key PointsBroadcom's custom AI chips are becoming a popular option.
+    </description>
+   <pubDate>Sat, 21 Nov 2026 07:51:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/heres-my-top-ai-stock-buy-nvidia-uncertain-territory?time=1795247462</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>AVGO,AVGO,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>After Its Worst Week in 18 Years, Nvidia Now Faces an SEC Investigation. What It Means for Investors</title>
+   <link>https://www.nasdaq.com/articles/after-its-worst-week-18-years-nvidia-now-faces-sec-investigation-what-it-means-investors</link>
+   <description>
+        Key PointsNvidia fell 14% on Friday as Reuters reported that the SEC had opened an accounting probe into the company.
+    </description>
+   <pubDate>Sat, 21 Nov 2026 06:30:05 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/after-its-worst-week-18-years-nvidia-now-faces-sec-investigation-what-it-means-investors?time=1795242605</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Follow the Smart Money: 4 AI Stocks Billionaire Dan Loeb Just Bought</title>
+   <link>https://www.nasdaq.com/articles/follow-smart-money-4-ai-stocks-billionaire-dan-loeb-just-bought</link>
+   <description>
+        Key PointsNvidia is still in the AI infrastructure pole position even with Jensen Huang out as CEO.
+    </description>
+   <pubDate>Sat, 21 Nov 2026 05:20:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/follow-smart-money-4-ai-stocks-billionaire-dan-loeb-just-bought?time=1795238402</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA,MSFT,META</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Here's Why Nvidia Stock Crashed on Friday</title>
+   <link>https://www.nasdaq.com/articles/heres-why-nvidia-stock-crashed-friday</link>
+   <description>
+        Key PointsNvidia has shed more than $2 trillion in market value in recent weeks.
+    </description>
+   <pubDate>Sat, 21 Nov 2026 01:45:33 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/heres-why-nvidia-stock-crashed-friday?time=1795225533</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Here's How Much Nvidia Stock Is Worth Without Jensen Huang, According to Dan Ives</title>
+   <link>https://www.nasdaq.com/articles/heres-how-much-nvidia-stock-worth-without-jensen-huang-according-dan-ives</link>
+   <description>
+        Key PointsJensen Huang resigned as CEO from Nvidia following a flurry of scandals.
+    </description>
+   <pubDate>Sat, 21 Nov 2026 00:30:04 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/heres-how-much-nvidia-stock-worth-without-jensen-huang-according-dan-ives?time=1795221004</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Sink as Tech Rout Deepens</title>
+   <link>https://www.nasdaq.com/articles/stocks-sink-tech-rout-deepens</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -1.52% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.19%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -2.85%.  December E-mini S&amp;P futures (ESZ26 ) are down -1.47%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Sat, 21 Nov 2026 00:10:36 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-sink-tech-rout-deepens?time=1795219836</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ANET,HRL,SNDK,HL,CDE,KHC,ADM,LITE,ELV,CRWV,STX,WDC,AMD,SCCO,SPY,UHS,HCA,MU,ORCL,CAH,TSN,HSY,QQQ,GIS,TOL,AU,GAP,ZS,FCX,ARM,MRVL,AMAT,CVS,MDLZ,B,AVGO,DHI,INTU,BLDR,ANT,UNH,KBH,S,PHM,SJM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,MKC,CI,OKTA,LEN,NEM,ROST,APLD,NBIS,NET,HD</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Prediction: Nvidia Stock Will Do This in the 6 Months After a New CEO Takes Over, According to History</title>
+   <link>https://www.nasdaq.com/articles/prediction-nvidia-stock-will-do-6-months-after-new-ceo-takes-over-according-history</link>
+   <description>
+        Key PointsNvidia co-founder Jensen Huang resigned as CEO amid scandals involving extramarital affairs and potential relationships with Chinese intelligence.
+    </description>
+   <pubDate>Sat, 21 Nov 2026 00:02:51 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/prediction-nvidia-stock-will-do-6-months-after-new-ceo-takes-over-according-history?time=1795219371</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Target Shines, Walmart Merely Fine: Two Retail Giants Split on Q3 Results</title>
+   <link>https://www.nasdaq.com/articles/target-shines-walmart-merely-fine-two-retail-giants-split-q3-results</link>
+   <description>
+        Walmart and Target helped headline the reporting docket for Retail this week. Target's results were notably impressive, though big-box retailers in general face a difficult operating environment due to elevated fuel costs adding to consumers' financial burdens and increasing retailers' expenses.
+    </description>
+   <pubDate>Fri, 20 Nov 2026 22:49:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/target-shines-walmart-merely-fine-two-retail-giants-split-q3-results?time=1795214940</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Earnings,Investing,Stocks</category>
+   <nasdaq:tickers>AMZN,TGT,WMT,MU,NVDA,GOOGL,ANT</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stock Market Today, Nov. 20: Stocks Plunge as AI Trade Unwinds</title>
+   <link>https://www.nasdaq.com/articles/stock-market-today-nov-20-stocks-plunge-ai-trade-unwinds</link>
+   <description>
+        Falling 3.70% to 6,910, the S&amp;amp;P 500 (SNPINDEX:^GSPC) entered a technical correction after a seven-day losing streak, while the Nasdaq Composite (NASDAQINDEX:^IXIC) dropped 5.28% to 22,618, erasing its annual gains. The Dow Jones Industrial Average (DJINDICES:^DJI) fell 1.93%
+    </description>
+   <pubDate>Fri, 20 Nov 2026 22:35:13 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-market-today-nov-20-stocks-plunge-ai-trade-unwinds?time=1795214113</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>QQQ,QQQ,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Chartstopper: November 20, 2026</title>
+   <link>https://www.nasdaq.com/economic-institute/chartstopper-112026</link>
+   <description>
+        This week saw the historic Anthropic IPO (✓), mega-cap earnings beats (✓), and positive economic data (✓), so naturally the stock market is [checks notes] down 8% this week. So what gives?
+    </description>
+   <pubDate>Fri, 20 Nov 2026 22:00:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/economic-institute/chartstopper-112026?time=1795212000</guid>
+   <dc:creator>Michael Normyle</dc:creator>
+   <category>Economy,Stocks,IPOs</category>
+   <nasdaq:tickers>ANT,NVDA,WMT</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stock Market Today, Nov. 20: Nvidia's $2.5 Trillion Rout Deepens as SEC Accounting Probe Adds to Wall Street's AI Sell-Off</title>
+   <link>https://www.nasdaq.com/articles/stock-market-today-nov-20-nvidias-25-trillion-rout-deepens-sec-accounting-probe-adds-wall</link>
+   <description>
+        Nvidia (NASDAQ:NVDA) plunged 14.01% on Friday, November 20, closing at $125.53 as Wall Street's sell-off intensified. Reports of a Securities and Exchange Commission (SEC) accounting investigation added to mounting concerns surrounding the company's regulatory exposure, while gro
+    </description>
+   <pubDate>Fri, 20 Nov 2026 21:55:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-market-today-nov-20-nvidias-25-trillion-rout-deepens-sec-accounting-probe-adds-wall?time=1795211702</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Global Stocks Retreat on Unwind of the AI Trade</title>
+   <link>https://www.nasdaq.com/articles/global-stocks-retreat-unwind-ai-trade</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.24% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.56%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.22%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.31%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 20 Nov 2026 21:54:41 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/global-stocks-retreat-unwind-ai-trade?time=1795211681</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ANET,HRL,SNDK,HL,CDE,KHC,LITE,ELV,CRWV,STX,AMD,SCCO,SPY,UHS,HCA,MU,ORCL,CAH,HSY,QQQ,GIS,AU,GAP,ZS,CNC,FCX,ARM,MRVL,AMAT,CVS,MDLZ,B,INTU,ANT,UNH,S,SJM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,MKC,CI,MOH,OKTA,NEM,ROST,APLD,NBIS,NET</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stock Indices Plunge Amid Broad Market Weakness</title>
+   <link>https://www.nasdaq.com/articles/stock-indices-plunge-amid-broad-market-weakness</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -2.02% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -2.19%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -2.21%.  December E-mini S&amp;P futures (ESZ26 ) fell -2.03%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 20 Nov 2026 19:21:29 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-indices-plunge-amid-broad-market-weakness?time=1795202489</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,AAPL,ANET,SNDK,UTI,LITE,ELV,CRWV,TSLA,AMD,SPY,META,UHS,HCA,ORCL,CAH,DKS,QQQ,CNC,ZS,ARM,MRVL,AMAT,CVS,AVGO,EXPD,UNH,ASML,MSFT,P,PDD,S,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,CI,MOH,OKTA,WSM,APLD,NBIS,NET,AMZN</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

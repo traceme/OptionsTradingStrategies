@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>NBIS Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic NBIS</description>
+  <language>en</language>
+  <item>
+   <title>Stocks Meltdown as AI Trade Unravels</title>
+   <link>https://www.nasdaq.com/articles/stocks-meltdown-ai-trade-unravels</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -3.70% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -1.93%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -5.61%.  December E-mini S&amp;P futures (ESZ26 ) fell -3.34%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Sat, 21 Nov 2026 10:00:21 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-meltdown-ai-trade-unravels?time=1795255221</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,AAPL,ANET,HRL,SNDK,HL,GPN,CDE,ADI,KHC,LITE,ELV,CRWV,TSLA,STX,WDC,AMD,SCCO,SPY,META,UHS,HCA,MU,ORCL,CAH,TSN,HSY,QQQ,GIS,AU,GAP,ZS,FCX,ARM,MRVL,AMAT,CVS,MDLZ,B,AVGO,INTU,ANT,TXN,UNH,MSFT,S,QCOM,SJM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,MKC,CI,OKTA,INTC,NEM,ROST,APLD,SOXX,NBIS,NET,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Sink as Tech Rout Deepens</title>
+   <link>https://www.nasdaq.com/articles/stocks-sink-tech-rout-deepens</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -1.52% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.19%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -2.85%.  December E-mini S&amp;P futures (ESZ26 ) are down -1.47%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Sat, 21 Nov 2026 00:10:36 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-sink-tech-rout-deepens?time=1795219836</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ANET,HRL,SNDK,HL,CDE,KHC,ADM,LITE,ELV,CRWV,STX,WDC,AMD,SCCO,SPY,UHS,HCA,MU,ORCL,CAH,TSN,HSY,QQQ,GIS,TOL,AU,GAP,ZS,FCX,ARM,MRVL,AMAT,CVS,MDLZ,B,AVGO,DHI,INTU,BLDR,ANT,UNH,KBH,S,PHM,SJM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,MKC,CI,OKTA,LEN,NEM,ROST,APLD,NBIS,NET,HD</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Global Stocks Retreat on Unwind of the AI Trade</title>
+   <link>https://www.nasdaq.com/articles/global-stocks-retreat-unwind-ai-trade</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.24% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.56%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.22%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.31%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 20 Nov 2026 21:54:41 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/global-stocks-retreat-unwind-ai-trade?time=1795211681</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>ANET,HRL,SNDK,HL,CDE,KHC,LITE,ELV,CRWV,STX,AMD,SCCO,SPY,UHS,HCA,MU,ORCL,CAH,HSY,QQQ,GIS,AU,GAP,ZS,CNC,FCX,ARM,MRVL,AMAT,CVS,MDLZ,B,INTU,ANT,UNH,S,SJM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,MKC,CI,MOH,OKTA,NEM,ROST,APLD,NBIS,NET</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stock Indices Plunge Amid Broad Market Weakness</title>
+   <link>https://www.nasdaq.com/articles/stock-indices-plunge-amid-broad-market-weakness</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down -2.02% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -2.19%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -2.21%.  December E-mini S&amp;P futures (ESZ26 ) fell -2.03%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 20 Nov 2026 19:21:29 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stock-indices-plunge-amid-broad-market-weakness?time=1795202489</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,AAPL,ANET,SNDK,UTI,LITE,ELV,CRWV,TSLA,AMD,SPY,META,UHS,HCA,ORCL,CAH,DKS,QQQ,CNC,ZS,ARM,MRVL,AMAT,CVS,AVGO,EXPD,UNH,ASML,MSFT,P,PDD,S,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,CI,MOH,OKTA,WSM,APLD,NBIS,NET,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Nebius vs. SoundHound AI: Which AI Tech Stock Is a Better Buy for 2027?</title>
+   <link>https://www.nasdaq.com/articles/nebius-vs-soundhound-ai-which-ai-tech-stock-better-buy-2027</link>
+   <description>
+        Key PointsNebius operates a high-growth AI cloud platform with a focus on full-stack infrastructure and model training.
+    </description>
+   <pubDate>Fri, 20 Nov 2026 17:50:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nebius-vs-soundhound-ai-which-ai-tech-stock-better-buy-2027?time=1795197002</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NBIS,NBIS,SOUN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>The Zacks Analyst Blog Highlights Nebius, CoreWeave, Microsoft and Amazon </title>
+   <link>https://www.nasdaq.com/articles/zacks-analyst-blog-highlights-nebius-coreweave-microsoft-and-amazon</link>
+   <description>
+        Nebius, CoreWeave, Microsoft and Amazon are included in this Analyst Blog.
+    </description>
+   <pubDate>Fri, 20 Nov 2026 13:45:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/zacks-analyst-blog-highlights-nebius-coreweave-microsoft-and-amazon?time=1795182300</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>AMZN,MSFT,NBIS,CRWV</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Zacks Investment Ideas feature highlights: Nasdaq, Nvidia, Advanced Micro Devices, SanDisk, Nebius Arm Holdings and Anthropic </title>
+   <link>https://www.nasdaq.com/articles/zacks-investment-ideas-feature-highlights-nasdaq-nvidia-advanced-micro-devices-sandisk</link>
+   <description>
+        Zacks Investment Ideas feature highlights: Nasdaq, Nvidia, Advanced Micro Devices, SanDisk, Nebius Arm Holdings and Anthropic 
+    </description>
+   <pubDate>Fri, 20 Nov 2026 13:07:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/zacks-investment-ideas-feature-highlights-nasdaq-nvidia-advanced-micro-devices-sandisk?time=1795180020</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>AMD,NVDA,SNDK,ARM,QQQ,NBIS,ANT</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Michael Burry Says He Tried to Warn You About Nvidia, CoreWeave and Nebius. Here's What the 'Big Short' Investor Saw</title>
+   <link>https://www.nasdaq.com/articles/michael-burry-says-he-tried-warn-you-about-nvidia-coreweave-and-nebius-heres-what-big</link>
+   <description>
+        Key PointsMichael Burry posted on X on Thursday that he "tried to warn" investors about CoreWeave, Nebius, Nvidia, and chip stocks.
+    </description>
+   <pubDate>Fri, 20 Nov 2026 01:03:36 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/michael-burry-says-he-tried-warn-you-about-nvidia-coreweave-and-nebius-heres-what-big?time=1795136616</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NVDA,NVDA,CRWV,NBIS,SMH</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Climb on AI Optimism After Strong Debut for Anthropic</title>
+   <link>https://www.nasdaq.com/articles/stocks-climb-ai-optimism-after-strong-debut-anthropic</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up +1.13% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.30%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +2.00%.  December E-mini S&amp;P futures (ESZ26 ) are up +0.85%, and December E-mini Nasdaq futures...
+    </description>
+   <pubDate>Fri, 20 Nov 2026 00:14:30 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-climb-ai-optimism-after-strong-debut-anthropic?time=1795133670</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>GOOGL,AAPL,ANET,SNDK,UTI,LITE,ELV,CRWV,TSLA,STX,AMD,SPY,META,UHS,HCA,MU,ORCL,DKS,ASTS,QQQ,FTNT,ZS,CNC,MCHP,MRVL,AMAT,AVGO,BE,ANT,UNH,ASML,MSFT,P,S,QCOM,LRCX,DIA,PANW,KLAC,NVDA,HUM,CRWD,CI,MOH,OKTA,WSM,INTC,APLD,NBIS,NET,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>After the Huang Shock &amp; Anthropic, Can Tech Find a Floor?</title>
+   <link>https://www.nasdaq.com/articles/after-huang-shock-anthropic-can-tech-find-floor</link>
+   <description>
+        For now, the name of the game is capital preservation. That said, investors should stay positive and open-minded as markets can change on a dime.
+    </description>
+   <pubDate>Thu, 19 Nov 2026 23:04:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/after-huang-shock-anthropic-can-tech-find-floor?time=1795129440</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Investing,How to Invest,Stocks</category>
+   <nasdaq:tickers>AMD,NVDA,SNDK,ARM,QQQ,NBIS,ANT</nasdaq:tickers>
+  </item>
+  <item>
+   <title>CoreWeave vs. Nebius: Which Artificial Intelligence (AI) Stock Will Deliver Bigger Gains by 2028?</title>
+   <link>https://www.nasdaq.com/articles/coreweave-vs-nebius-which-artificial-intelligence-ai-stock-will-deliver-bigger-gains-2028</link>
+   <description>
+        Key PointsNebius and CoreWeave are capitalizing on the strong demand for AI computing capacity.
+    </description>
+   <pubDate>Thu, 19 Nov 2026 19:50:03 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/coreweave-vs-nebius-which-artificial-intelligence-ai-stock-will-deliver-bigger-gains-2028?time=1795117803</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CRWV,CRWV,NBIS</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Nebius Lifts 2026 CapEx View to $27B: Can Funding Keep Pace?</title>
+   <link>https://www.nasdaq.com/articles/nebius-lifts-2026-capex-view-27b-can-funding-keep-pace</link>
+   <description>
+        NBIS raises its 2026 capex outlook to $27B, betting on customer prepayments and diversified financing to fund AI expansion amid mounting investment risks.
+    </description>
+   <pubDate>Thu, 19 Nov 2026 15:11:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/nebius-lifts-2026-capex-view-27b-can-funding-keep-pace?time=1795101060</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>NBIS,MSFT,CRWV</nasdaq:tickers>
+  </item>
+  <item>
+   <title>IREN Limited's Backlog Hits $20B: Can Revenues Catch Up?</title>
+   <link>https://www.nasdaq.com/articles/iren-limiteds-backlog-hits-20b-can-revenues-catch</link>
+   <description>
+        IREN's $20.3 billion backlog and surging AI Cloud revenues strengthen its growth outlook, but execution challenges and capital demands remain key risks.
+    </description>
+   <pubDate>Thu, 19 Nov 2026 13:22:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/iren-limiteds-backlog-hits-20b-can-revenues-catch?time=1795094520</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>IREN,NBIS,CRWV</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Better AI Stock to Buy: Coreweave vs. IREN vs. Nebius</title>
+   <link>https://www.nasdaq.com/articles/better-ai-stock-buy-coreweave-vs-iren-vs-nebius</link>
+   <description>
+        Should you buy stock in CoreWeave right now?
+Before you buy stock in CoreWeave, consider this:Missed AI&amp;rsquo;s "Act 1"? Act 2 Could Be 15x Bigger. Most investors think they missed the AI boat because they didn't buy Nvidia in 2005. But according to our analysts, we&amp;rsquo;re only at the end
+    </description>
+   <pubDate>Thu, 19 Nov 2026 11:05:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/better-ai-stock-buy-coreweave-vs-iren-vs-nebius?time=1795086302</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>CRWV,CRWV,NBIS,IREN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Prediction: Nebius Stock Will Trade At This Price at the End of 2027</title>
+   <link>https://www.nasdaq.com/articles/prediction-nebius-stock-will-trade-price-end-2027</link>
+   <description>
+        Key PointsNebius' revenue pipeline grew significantly last quarter, suggesting that its top-line growth will be phenomenal in 2027.
+    </description>
+   <pubDate>Thu, 19 Nov 2026 09:34:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/prediction-nebius-stock-will-trade-price-end-2027?time=1795080842</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>NBIS,NBIS</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

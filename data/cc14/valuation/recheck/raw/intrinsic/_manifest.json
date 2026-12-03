@@ -1,0 +1,355 @@
+{
+ "schema": "cc14-recheck-intrinsic-raw/1",
+ "user_agent_sec": "OptionsTradingStrategies research <email from config/sec_contact.local, redacted>",
+ "files": {
+  "sec/FORM_8K_2026-07-29_ex9901_Q2FY26.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000030/ex9901-earningsreleasexq226.htm",
+   "purpose": "FORM 2026 Q2 业绩与 Q3 指引",
+   "retrieved_at_utc": "2026-10-03T23:03:31+00:00",
+   "http_status": 200,
+   "content_type": "text/html",
+   "bytes": 330591,
+   "sha256": "e58f396bddf9771b168d2b117b9f7a9f38cea27a4e08d32806157cbf7392ae74"
+  },
+  "sec/FORM_8K_2026-04-29_ex9901_Q1FY26.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000020/ex9901-earningsreleasexq126.htm",
+   "purpose": "FORM 2026 Q1：季度年化已超过目标模型",
+   "retrieved_at_utc": "2026-10-03T23:03:32+00:00",
+   "http_status": 200,
+   "content_type": "text/html",
+   "bytes": 254043,
+   "sha256": "a866c98d0cd1b5b470b09ea21fc2820567a9e2a6a1fe06f4c346563994d79060"
+  },
+  "sec/FORM_8K_2026-02-04_ex9901_Q4FY25.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000004/ex9901-earningsreleasexq425.htm",
+   "purpose": "FORM 宣布 5 月 11 日分析师日更新目标模型",
+   "retrieved_at_utc": "2026-10-03T23:03:33+00:00",
+   "http_status": 200,
+   "content_type": "text/html",
+   "bytes": 330499,
+   "sha256": "b683a9f45394a0b28cb1ee329c43c8bd03daa52a85f1908b5c725f7fdc20561e"
+  },
+  "sec/FORM_8K_2022-04-27_ex9901_Q1FY22.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939922000017/q122exhibit9901.htm",
+   "purpose": "FORM 目标财务模型：8.5 亿美元营收对应 2 美元非 GAAP EPS",
+   "retrieved_at_utc": "2026-10-03T23:03:33+00:00",
+   "http_status": 200,
+   "content_type": "text/html",
+   "bytes": 250877,
+   "sha256": "2b4e9e918e850906a6a50c5e327c1b5c4b6779e6bfd364dd669c45b257bf4728"
+  },
+  "sec/FORM_8K_2026-01-09_restructuring.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000002/form-20260105.htm",
+   "purpose": "FORM 重组：向目标财务模型改善毛利率",
+   "retrieved_at_utc": "2026-10-03T23:03:34+00:00",
+   "http_status": 200,
+   "content_type": "text/html",
+   "bytes": 28730,
+   "sha256": "be50058d380fff889994e7327df84d5dee11ef4e5ee541324dafc9eb22b4ae24"
+  },
+  "sec/ENTG_8K_2026-08-04_ex991_Q2FY26.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/entgq22026ex991.htm",
+   "purpose": "ENTG 2026 Q2 业绩与 Q3 指引",
+   "retrieved_at_utc": "2026-10-03T23:03:34+00:00",
+   "http_status": 200,
+   "content_type": "text/html",
+   "bytes": 311822,
+   "sha256": "710267ef5f8479d259d33e8f72ad301e5b99ce0028bbdfd38a76f86d328cab11"
+  },
+  "sec/ENTG_8K_2026-08-04_ex992_slide03.jpg": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/entgq22026ex992003.jpg",
+   "purpose": "ENTG Q2 幻灯片：GAAP 损益",
+   "retrieved_at_utc": "2026-10-03T23:03:35+00:00",
+   "http_status": 200,
+   "content_type": "image/jpeg",
+   "bytes": 71526,
+   "sha256": "19de2c862ae1da97831cdf235f263371c26f21a43bcb2a27fb65a6227778a2ac"
+  },
+  "sec/ENTG_8K_2026-08-04_ex992_slide04.jpg": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/entgq22026ex992004.jpg",
+   "purpose": "ENTG Q2 幻灯片：非 GAAP 损益",
+   "retrieved_at_utc": "2026-10-03T23:03:36+00:00",
+   "http_status": 200,
+   "content_type": "image/jpeg",
+   "bytes": 94398,
+   "sha256": "f369c3ee002b1aaa386372da80597b64b0f92a1914635b1b480a68e648f8b2dd"
+  },
+  "sec/ENTG_8K_2026-08-04_ex992_slide06.jpg": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/entgq22026ex992006.jpg",
+   "purpose": "ENTG Q2 幻灯片：资产负债表",
+   "retrieved_at_utc": "2026-10-03T23:03:36+00:00",
+   "http_status": 200,
+   "content_type": "image/jpeg",
+   "bytes": 87440,
+   "sha256": "9c0cbc1601bc0cdc9f328a5b38b565f2d7208ce74e9f69571fef0fc8c3e7ea96"
+  },
+  "sec/ENTG_8K_2026-08-04_ex992_slide07.jpg": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/entgq22026ex992007.jpg",
+   "purpose": "ENTG Q2 幻灯片：现金流",
+   "retrieved_at_utc": "2026-10-03T23:03:37+00:00",
+   "http_status": 200,
+   "content_type": "image/jpeg",
+   "bytes": 74557,
+   "sha256": "e447b423dc453e83dea5470add4315ce0a441ae59aea760a2131cb42593013c1"
+  },
+  "sec/ENTG_8K_2026-08-04_ex992_slide10.jpg": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/entgq22026ex992010.jpg",
+   "purpose": "ENTG Q2 幻灯片：2025 至 2026 Q2 非 GAAP 汇总",
+   "retrieved_at_utc": "2026-10-03T23:03:37+00:00",
+   "http_status": 200,
+   "content_type": "image/jpeg",
+   "bytes": 81516,
+   "sha256": "9184f99f7efd5785de131960f68e3ff0cf6125843f9cfb36031f25b699827e1f"
+  },
+  "sec/ENTG_8K_2026-08-04_ex992_slide15.jpg": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/entgq22026ex992015.jpg",
+   "purpose": "ENTG Q2 幻灯片：调整后营业利润与 EBITDA 调节",
+   "retrieved_at_utc": "2026-10-03T23:03:38+00:00",
+   "http_status": 200,
+   "content_type": "image/jpeg",
+   "bytes": 128578,
+   "sha256": "ad77514afa00f9a1d67fab0bef26efce782faaddf1259054108a90070841e4eb"
+  },
+  "sec/ENTG_8K_2022-04-04_ex991_proforma.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036122012788/ny20003000x2_ex99-1.htm",
+   "purpose": "ENTG 并购 CMC 后备考：调整后 EBITDA 率 31.4%，调整后营业利润率 26.8%",
+   "retrieved_at_utc": "2026-10-03T23:03:38+00:00",
+   "http_status": 200,
+   "content_type": "text/html",
+   "bytes": 176090,
+   "sha256": "09b45fe9f3a8619c241f308c33ff72c0e79b4b6d5a938b2601557bb592734ef3"
+  },
+  "sec/ENTG_DEF14A_2026-03-23.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000054/entg-20260323.htm",
+   "purpose": "ENTG 2026 委托书：2025 FCF 利润率 12.7%，2026–2028 PSU 加入 FCF 利润率",
+   "retrieved_at_utc": "2026-10-03T23:03:39+00:00",
+   "http_status": 200,
+   "content_type": "text/html",
+   "bytes": 2305995,
+   "sha256": "dafe518c840e07d2b2165322f8c9975261b5349950dbca9eb73729bd231709f6"
+  },
+  "sec/FTS_FORM_target_financial_model.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22target%20financial%20model%22&ciks=0001039399&dateRange=custom&startdt=2019-01-01&enddt=2026-10-03",
+   "purpose": "EDGAR 全文检索：寻找已申报的目标模型数字",
+   "retrieved_at_utc": "2026-10-03T23:03:40+00:00",
+   "http_status": 200,
+   "content_type": "application/json",
+   "bytes": 8877,
+   "sha256": "9043ccc488728a9361557078dde873bc54d669dac223003b487b97a22c4c7338"
+  },
+  "sec/FTS_FORM_target_model.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22target%20model%22&ciks=0001039399&dateRange=custom&startdt=2019-01-01&enddt=2026-10-03",
+   "purpose": "EDGAR 全文检索：寻找已申报的目标模型数字",
+   "retrieved_at_utc": "2026-10-03T23:05:18+00:00",
+   "http_status": 200,
+   "content_type": "application/json",
+   "bytes": 3951,
+   "sha256": "135a84626cd5b7dcde6f67cf3b87e8b1db64541e5d3fd058cc11a17fbee58d9f"
+  },
+  "sec/FTS_FORM_investor_day.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22investor%20day%22&ciks=0001039399&dateRange=custom&startdt=2019-01-01&enddt=2026-10-03",
+   "purpose": "EDGAR 全文检索：寻找已申报的目标模型数字",
+   "retrieved_at_utc": "2026-10-03T23:05:20+00:00",
+   "http_status": 200,
+   "content_type": "application/json",
+   "bytes": 1054,
+   "sha256": "bdc0fa751a16a689acb51f7b13ae1ebd4073abeac8331b9a5eb8a143fb414eaa"
+  },
+  "sec/FTS_ENTG_target_model.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22target%20model%22&ciks=0001101302&dateRange=custom&startdt=2019-01-01&enddt=2026-10-03",
+   "purpose": "EDGAR 全文检索：寻找已申报的目标模型数字",
+   "retrieved_at_utc": "2026-10-03T23:05:21+00:00",
+   "http_status": 200,
+   "content_type": "application/json",
+   "bytes": 8491,
+   "sha256": "9c31349d693ea041f75b05da77363629da7c8402031348f38390b6e692859e4c"
+  },
+  "sec/FTS_ENTG_investor_day.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22investor%20day%22&ciks=0001101302&dateRange=custom&startdt=2019-01-01&enddt=2026-10-03",
+   "purpose": "EDGAR 全文检索：寻找已申报的目标模型数字",
+   "retrieved_at_utc": "2026-10-03T23:03:43+00:00",
+   "http_status": 200,
+   "content_type": "application/json",
+   "bytes": 1054,
+   "sha256": "7692e8766472e510e763115e3897dfa2023232df833968942d9f924cb8735d6f"
+  },
+  "sec/FTS_ENTG_long_term_targets.json": {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22long-term%20targets%22&ciks=0001101302&dateRange=custom&startdt=2019-01-01&enddt=2026-10-03",
+   "purpose": "EDGAR 全文检索：寻找已申报的目标模型数字",
+   "retrieved_at_utc": "2026-10-03T23:03:44+00:00",
+   "http_status": 200,
+   "content_type": "application/json",
+   "bytes": 1059,
+   "sha256": "4a98ad9c3b76d6d21f312553442d7bf18c1eda98d7ac126fc41ef9eedbf50c46"
+  },
+  "web/WSTS_Historical_Billings_Jul_2026.xlsx": {
+   "url": "https://www.wsts.org/esraCMS/extension/media/f/WST/7771/WSTS-Historical-Billings-Report-Jul_2026.xlsx",
+   "purpose": "WSTS 全球半导体月度营收（1986 起）",
+   "retrieved_at_utc": "2026-10-03T23:03:45+00:00",
+   "http_status": 200,
+   "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "bytes": 154505,
+   "sha256": "03b4cf0eca77d0e77e675d5ca251af413c047b2121f3ed998d8c92f0f4bdcad8"
+  },
+  "web/WSTS_FC_Release_2026_May.pdf": {
+   "url": "https://www.wsts.org/esraCMS/extension/media/f/WST/7618/WSTS_FC-Release-2026-May.pdf",
+   "purpose": "WSTS 2026 春季预测",
+   "retrieved_at_utc": "2026-10-03T23:03:48+00:00",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "bytes": 256449,
+   "sha256": "41927174bea81823652742c1ed0f8ea5c33dcdfbeaef9af698466e9a3004d32b"
+  },
+  "web/WSTS_recent_news_release.html": {
+   "url": "https://www.wsts.org/76/Recent-News-Release",
+   "purpose": "WSTS 2026 春季预测新闻稿",
+   "retrieved_at_utc": "2026-10-03T23:03:50+00:00",
+   "http_status": 200,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 17476,
+   "sha256": "1bf9b1d8d1658622b2b7e2529b289bc591ff616e254ede53c0654ca0d1dd6036"
+  },
+  "web/Damodaran_ERPbymonth.xlsx": {
+   "url": "https://pages.stern.nyu.edu/~adamodar/pc/implprem/ERPbymonth.xlsx",
+   "purpose": "Damodaran 月度隐含股权风险溢价",
+   "retrieved_at_utc": "2026-10-03T23:03:51+00:00",
+   "http_status": 200,
+   "content_type": "application/vnd.openxmlformats",
+   "bytes": 47357,
+   "sha256": "762bee964f6f77e893dd6bbdce05521bee97fbfe4f93875cb378eef0537e8ea2"
+  },
+  "web/Damodaran_histimpl.xls": {
+   "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/histimpl.xls",
+   "purpose": "Damodaran 年度隐含股权风险溢价",
+   "retrieved_at_utc": "2026-10-03T23:03:54+00:00",
+   "http_status": 200,
+   "content_type": "application/vnd.ms-excel",
+   "bytes": 113152,
+   "sha256": "bb4d8da0a371a00af06172ec41dcef35a9ae30d6ab9c03d58ab5d2187e1e406f"
+  },
+  "web/Damodaran_Betas_US.html": {
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html",
+   "purpose": "Damodaran 美国行业 β",
+   "retrieved_at_utc": "2026-10-03T23:03:59+00:00",
+   "http_status": 200,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 464334,
+   "sha256": "10993bab71504e2449ccdd9e3d67fa4da983bed380b2f4486e5200a7b258616b"
+  },
+  "web/FORM_IR_events.probe": {
+   "url": "https://investors.formfactor.com/events-and-presentations",
+   "purpose": "公司 IR 页面（投资者日材料）",
+   "retrieved_at_utc": "2026-10-03T23:04:13+00:00",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='investors.formfactor.com', port=443): Read timed out. (read timeout=20)"
+  },
+  "web/ENTG_IR_home.probe": {
+   "url": "https://investor.entegris.com/",
+   "purpose": "公司 IR 页面（投资者日材料）",
+   "retrieved_at_utc": "2026-10-03T23:04:34+00:00",
+   "http_status": 200,
+   "bytes": 91881
+  },
+  "yf/20261003T230435Z/_complete.json": {
+   "retrieved_at_utc": "2026-10-03T23:05:09+00:00",
+   "n_files": 32
+  },
+  "sec/FORM_10Q_2026-08-04_Q2FY26.htm": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000033/form-20260627.htm",
+   "purpose": "FORM 2026 Q2 10-Q：HBM 对 DRAM 增量的贡献",
+   "retrieved_at_utc": "2026-10-03T23:22:48+00:00",
+   "http_status": 200,
+   "content_type": "text/html",
+   "bytes": 1806519,
+   "sha256": "d6f6fa400fa7072a29e0da902dd8c717fa3d65d40fcc983d76955cac0f1cc87b"
+  },
+  "web/ENTG_IR_events.json": {
+   "url": "https://investor.entegris.com/feed/Event.svc/GetEventList?LanguageId=1&pageSize=50&pageNumber=0&includeTags=true&year=-1&bodyType=0&excludeSelection=1&tagList=&sortOperator=1",
+   "purpose": "ENTG IR 活动列表（查找投资者日）",
+   "retrieved_at_utc": "2026-10-03T23:22:49+00:00",
+   "http_status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 54299,
+   "sha256": "eb422482c74199d4ce9a6baf9b97dab4904eb1b10ee3639ffbfd8f7bfbd0fe72"
+  },
+  "web/2026-10-09/ENTG_IR_events.json": {
+   "url": "https://investor.entegris.com/feed/Event.svc/GetEventList?LanguageId=1&pageSize=50&pageNumber=0&includeTags=true&year=-1&bodyType=0&excludeSelection=1&tagList=&sortOperator=1",
+   "purpose": "ENTG IR 活动列表（查找投资者日）",
+   "retrieved_at_utc": "2026-10-10T06:59:00+00:00",
+   "http_status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 54299,
+   "sha256": "eb422482c74199d4ce9a6baf9b97dab4904eb1b10ee3639ffbfd8f7bfbd0fe72"
+  },
+  "web/2026-10-09/Damodaran_ERPbymonth.xlsx": {
+   "url": "https://pages.stern.nyu.edu/~adamodar/pc/implprem/ERPbymonth.xlsx",
+   "purpose": "Damodaran 月度隐含股权风险溢价",
+   "retrieved_at_utc": "2026-10-10T06:59:02+00:00",
+   "http_status": 200,
+   "content_type": "application/vnd.openxmlformats",
+   "bytes": 47530,
+   "sha256": "56605b608bad9fb49b24206954b3b38eedb364ebee0cc2663e5020e28449cc9f"
+  },
+  "web/2026-10-09/Damodaran_histimpl.xls": {
+   "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/histimpl.xls",
+   "purpose": "Damodaran 年度隐含股权风险溢价",
+   "retrieved_at_utc": "2026-10-10T06:59:06+00:00",
+   "http_status": 200,
+   "content_type": "application/vnd.ms-excel",
+   "bytes": 113152,
+   "sha256": "bb4d8da0a371a00af06172ec41dcef35a9ae30d6ab9c03d58ab5d2187e1e406f"
+  },
+  "web/2026-10-09/Damodaran_Betas_US.html": {
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html",
+   "purpose": "Damodaran 美国行业 β",
+   "retrieved_at_utc": "2026-10-10T06:59:10+00:00",
+   "http_status": 200,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 464334,
+   "sha256": "10993bab71504e2449ccdd9e3d67fa4da983bed380b2f4486e5200a7b258616b"
+  },
+  "yf/20261010T065927Z/_complete.json": {
+   "retrieved_at_utc": "2026-10-10T07:00:01+00:00",
+   "n_files": 32
+  },
+  "web/2026-10-14/ENTG_IR_events.json": {
+   "url": "https://investor.entegris.com/feed/Event.svc/GetEventList?LanguageId=1&pageSize=50&pageNumber=0&includeTags=true&year=-1&bodyType=0&excludeSelection=1&tagList=&sortOperator=1",
+   "purpose": "ENTG IR 活动列表（查找投资者日）",
+   "retrieved_at_utc": "2026-10-15T08:03:30+00:00",
+   "http_status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 54299,
+   "sha256": "eb422482c74199d4ce9a6baf9b97dab4904eb1b10ee3639ffbfd8f7bfbd0fe72"
+  },
+  "web/2026-10-14/Damodaran_ERPbymonth.xlsx": {
+   "url": "https://pages.stern.nyu.edu/~adamodar/pc/implprem/ERPbymonth.xlsx",
+   "purpose": "Damodaran 月度隐含股权风险溢价",
+   "retrieved_at_utc": "2026-10-15T08:03:32+00:00",
+   "http_status": 200,
+   "content_type": "application/vnd.openxmlformats",
+   "bytes": 47530,
+   "sha256": "56605b608bad9fb49b24206954b3b38eedb364ebee0cc2663e5020e28449cc9f"
+  },
+  "web/2026-10-14/Damodaran_histimpl.xls": {
+   "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/histimpl.xls",
+   "purpose": "Damodaran 年度隐含股权风险溢价",
+   "retrieved_at_utc": "2026-10-15T08:03:37+00:00",
+   "http_status": 200,
+   "content_type": "application/vnd.ms-excel",
+   "bytes": 113152,
+   "sha256": "bb4d8da0a371a00af06172ec41dcef35a9ae30d6ab9c03d58ab5d2187e1e406f"
+  },
+  "web/2026-10-14/Damodaran_Betas_US.html": {
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html",
+   "purpose": "Damodaran 美国行业 β",
+   "retrieved_at_utc": "2026-10-15T08:03:43+00:00",
+   "http_status": 200,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 464334,
+   "sha256": "10993bab71504e2449ccdd9e3d67fa4da983bed380b2f4486e5200a7b258616b"
+  },
+  "yf/20261015T080357Z/_complete.json": {
+   "retrieved_at_utc": "2026-10-15T08:04:32+00:00",
+   "n_files": 32
+  }
+ }
+}

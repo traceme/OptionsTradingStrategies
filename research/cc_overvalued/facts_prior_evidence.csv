@@ -1,0 +1,156 @@
+ticker,study,metric,value,basis,source,kind
+INTC,Phase A 盈亏平衡,T=21 起点数,2174,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:43（x=0.10，T=21）,转引
+INTC,Phase A 盈亏平衡,T=21 被行权概率,19.04%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:43（x=0.10，T=21）,转引
+INTC,Phase A 盈亏平衡,T=21 R0 BE（cc，非重叠）,3.07%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:43（x=0.10，T=21）,转引
+INTC,Phase A 盈亏平衡,T=21 R0 BE（删失，非重叠）,9.43%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:43（x=0.10，T=21）,转引
+INTC,Phase A 盈亏平衡,T=21 R1 BE（cc）,1.37%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:43（x=0.10，T=21）,转引
+INTC,Phase A 盈亏平衡,T=21 R1 BE（删失）,4.11%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:43（x=0.10，T=21）,转引
+INTC,Phase A 盈亏平衡,T=21 BS(RV63) 参考权利金,1.90%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:43（x=0.10，T=21）,转引
+INTC,Phase A 盈亏平衡,T=21 一年内回到 K（cc）,93.14%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:43（x=0.10，T=21）,转引
+INTC,Phase A 盈亏平衡,T=21 一年内回到 K（KM）,80.90%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:43（x=0.10，T=21）,转引
+INTC,Phase A 盈亏平衡,T=21 可达性（cc）,不可达,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:43（x=0.10，T=21）,转引
+INTC,Phase A 盈亏平衡,T=21 可达性（删失）,不可达,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:43（x=0.10，T=21）,转引
+INTC,Phase A 盈亏平衡,T=42 起点数,2153,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:48（x=0.10，T=42）,转引
+INTC,Phase A 盈亏平衡,T=42 被行权概率,29.91%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:48（x=0.10，T=42）,转引
+INTC,Phase A 盈亏平衡,T=42 R0 BE（cc，非重叠）,0.65%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:48（x=0.10，T=42）,转引
+INTC,Phase A 盈亏平衡,T=42 R0 BE（删失，非重叠）,7.49%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:48（x=0.10，T=42）,转引
+INTC,Phase A 盈亏平衡,T=42 R1 BE（cc）,1.01%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:48（x=0.10，T=42）,转引
+INTC,Phase A 盈亏平衡,T=42 R1 BE（删失）,4.24%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:48（x=0.10，T=42）,转引
+INTC,Phase A 盈亏平衡,T=42 BS(RV63) 参考权利金,1.80%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:48（x=0.10，T=42）,转引
+INTC,Phase A 盈亏平衡,T=42 一年内回到 K（cc）,96.49%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:48（x=0.10，T=42）,转引
+INTC,Phase A 盈亏平衡,T=42 一年内回到 K（KM）,84.08%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:48（x=0.10，T=42）,转引
+INTC,Phase A 盈亏平衡,T=42 可达性（cc）,可达,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:48（x=0.10，T=42）,转引
+INTC,Phase A 盈亏平衡,T=42 可达性（删失）,不可达,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:48（x=0.10，T=42）,转引
+NBIS,Phase A 盈亏平衡,T=21 起点数,403,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:63（x=0.10，T=21）,转引
+NBIS,Phase A 盈亏平衡,T=21 被行权概率,50.62%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:63（x=0.10，T=21）,转引
+NBIS,Phase A 盈亏平衡,T=21 R0 BE（cc，非重叠）,250.56%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:63（x=0.10，T=21）,转引
+NBIS,Phase A 盈亏平衡,T=21 R0 BE（删失，非重叠）,104.02%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:63（x=0.10，T=21）,转引
+NBIS,Phase A 盈亏平衡,T=21 R1 BE（cc）,79.05%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:63（x=0.10，T=21）,转引
+NBIS,Phase A 盈亏平衡,T=21 R1 BE（删失）,40.41%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:63（x=0.10，T=21）,转引
+NBIS,Phase A 盈亏平衡,T=21 BS(RV63) 参考权利金,8.67%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:63（x=0.10，T=21）,转引
+NBIS,Phase A 盈亏平衡,T=21 一年内回到 K（cc）,18.52%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:63（x=0.10，T=21）,转引
+NBIS,Phase A 盈亏平衡,T=21 一年内回到 K（KM）,49.58%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:63（x=0.10，T=21）,转引
+NBIS,Phase A 盈亏平衡,T=21 可达性（cc）,不可达,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:63（x=0.10，T=21）,转引
+NBIS,Phase A 盈亏平衡,T=21 可达性（删失）,不可达,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:63（x=0.10，T=21）,转引
+NBIS,Phase A 盈亏平衡,T=42 起点数,382,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:68（x=0.10，T=42）,转引
+NBIS,Phase A 盈亏平衡,T=42 被行权概率,61.52%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:68（x=0.10，T=42）,转引
+NBIS,Phase A 盈亏平衡,T=42 R0 BE（cc，非重叠）,216.64%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:68（x=0.10，T=42）,转引
+NBIS,Phase A 盈亏平衡,T=42 R0 BE（删失，非重叠）,87.20%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:68（x=0.10，T=42）,转引
+NBIS,Phase A 盈亏平衡,T=42 R1 BE（cc）,88.08%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:68（x=0.10，T=42）,转引
+NBIS,Phase A 盈亏平衡,T=42 R1 BE（删失）,43.20%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:68（x=0.10，T=42）,转引
+NBIS,Phase A 盈亏平衡,T=42 BS(RV63) 参考权利金,6.79%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:68（x=0.10，T=42）,转引
+NBIS,Phase A 盈亏平衡,T=42 一年内回到 K（cc）,0.00%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:68（x=0.10，T=42）,转引
+NBIS,Phase A 盈亏平衡,T=42 一年内回到 K（KM）,30.40%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:68（x=0.10，T=42）,转引
+NBIS,Phase A 盈亏平衡,T=42 可达性（cc）,不可达,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:68（x=0.10，T=42）,转引
+NBIS,Phase A 盈亏平衡,T=42 可达性（删失）,不可达,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:68（x=0.10，T=42）,转引
+LITE,Phase A 盈亏平衡,T=21 起点数,2174,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:73（x=0.10，T=21）,转引
+LITE,Phase A 盈亏平衡,T=21 被行权概率,31.09%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:73（x=0.10，T=21）,转引
+LITE,Phase A 盈亏平衡,T=21 R0 BE（cc，非重叠）,50.14%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:73（x=0.10，T=21）,转引
+LITE,Phase A 盈亏平衡,T=21 R0 BE（删失，非重叠）,55.37%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:73（x=0.10，T=21）,转引
+LITE,Phase A 盈亏平衡,T=21 R1 BE（cc）,9.63%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:73（x=0.10，T=21）,转引
+LITE,Phase A 盈亏平衡,T=21 R1 BE（删失）,12.38%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:73（x=0.10，T=21）,转引
+LITE,Phase A 盈亏平衡,T=21 BS(RV63) 参考权利金,2.92%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:73（x=0.10，T=21）,转引
+LITE,Phase A 盈亏平衡,T=21 一年内回到 K（cc）,74.72%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:73（x=0.10，T=21）,转引
+LITE,Phase A 盈亏平衡,T=21 一年内回到 K（KM）,68.24%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:73（x=0.10，T=21）,转引
+LITE,Phase A 盈亏平衡,T=21 可达性（cc）,不可达,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:73（x=0.10，T=21）,转引
+LITE,Phase A 盈亏平衡,T=21 可达性（删失）,不可达,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:73（x=0.10，T=21）,转引
+LITE,Phase A 盈亏平衡,T=42 起点数,2153,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:78（x=0.10，T=42）,转引
+LITE,Phase A 盈亏平衡,T=42 被行权概率,39.90%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:78（x=0.10，T=42）,转引
+LITE,Phase A 盈亏平衡,T=42 R0 BE（cc，非重叠）,24.93%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:78（x=0.10，T=42）,转引
+LITE,Phase A 盈亏平衡,T=42 R0 BE（删失，非重叠）,33.66%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:78（x=0.10，T=42）,转引
+LITE,Phase A 盈亏平衡,T=42 R1 BE（cc）,9.78%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:78（x=0.10，T=42）,转引
+LITE,Phase A 盈亏平衡,T=42 R1 BE（删失）,13.72%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:78（x=0.10，T=42）,转引
+LITE,Phase A 盈亏平衡,T=42 BS(RV63) 参考权利金,2.61%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:78（x=0.10，T=42）,转引
+LITE,Phase A 盈亏平衡,T=42 一年内回到 K（cc）,80.06%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:78（x=0.10，T=42）,转引
+LITE,Phase A 盈亏平衡,T=42 一年内回到 K（KM）,68.94%,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:78（x=0.10，T=42）,转引
+LITE,Phase A 盈亏平衡,T=42 可达性（cc）,不可达,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:78（x=0.10，T=42）,转引
+LITE,Phase A 盈亏平衡,T=42 可达性（删失）,不可达,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:78（x=0.10，T=42）,转引
+CBRS,Phase A 盈亏平衡,T=21 起点数,12（complete-case 无样本）,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:83（x=0.10，T=21）,转引
+CBRS,Phase A 盈亏平衡,T=21 行权事件,3,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:83（x=0.10，T=21）,转引
+CBRS,Phase A 盈亏平衡,T=42 起点数,0（complete-case 无样本）,Phase A 无条件卖 call，x=10%，BE 为月化盈亏平衡权利金（占股价）；R0 等回落买回，R1 到期立即买回；cc = complete-case，删失 = 计入未满一年起点并按 2026-09-25 盯市,research/phaseA/B_breach_reentry_censor.csv:88（x=0.10，T=42）,转引
+CBRS,Phase A 盈亏平衡,分级,删失口径下 CBRS 有少量起点，事件太少，不分级,上市 2026-05-14，complete-case 无样本,research/RESEARCH_FINDINGS.md:191,转引
+NBIS,Phase A 盈亏平衡,样本性质,CRWV/NBIS/CBRS 为单一路径（CBRS 无样本），不可外推,Phase A 口径说明,research/RESEARCH_FINDINGS.md:180,转引
+INTC,B-1 真实 bid 无条件,约 30 天,"n（起点） 950 (1185)；P(行权) 22%；E[权 bid] 1.25%；R0 E[tot] −5.19%；R0 95% CI [−21.2%, 2.5%]；R0 删失 −14.71%；R1 E[tot] −0.87%；R1 95% CI [−2.6%, 0.3%]；R1 删失 −4.62%",x=10%，DoltHub 真实 bid，相对持有的每期总超额（含权利金），终点为到期后 252 个交易日；删失列计入 2025-08 之后未满一年的起点,research/phaseB/PHASE_B1_SUMMARY.md:47,转引
+INTC,B-1 真实 bid 无条件,约 60 天,"n（起点） 692 (867)；P(行权) 33%；E[权 bid] 2.40%；R0 E[tot] −8.45%；R0 95% CI [−31.4%, 3.5%]；R0 删失 −28.08%；R1 E[tot] −2.35%；R1 95% CI [−7.9%, 0.4%]；R1 删失 −10.28%",x=10%，DoltHub 真实 bid，相对持有的每期总超额（含权利金），终点为到期后 252 个交易日；删失列计入 2025-08 之后未满一年的起点,research/phaseB/PHASE_B1_SUMMARY.md:59,转引
+LITE,B-1 真实 bid 无条件,约 30 天,"n（起点） 876 (1088)；P(行权) 34%；E[权 bid] 1.81%；R0 E[tot] −93.47%；R0 95% CI [−240.3%, 4.0%]；R0 删失 −90.96%；R1 E[tot] −18.33%；R1 95% CI [−44.3%, −0.2%]；R1 删失 −20.08%",x=10%，DoltHub 真实 bid，相对持有的每期总超额（含权利金），终点为到期后 252 个交易日；删失列计入 2025-08 之后未满一年的起点,research/phaseB/PHASE_B1_SUMMARY.md:48,转引
+LITE,B-1 真实 bid 无条件,约 60 天,"n（起点） 582 (728)；P(行权) 44%；E[权 bid] 3.42%；R0 E[tot] −95.99%；R0 95% CI [−254.4%, 4.6%]；R0 删失 −112.10%；R1 E[tot] −34.09%；R1 95% CI [−78.8%, −2.4%]；R1 删失 −42.26%",x=10%，DoltHub 真实 bid，相对持有的每期总超额（含权利金），终点为到期后 252 个交易日；删失列计入 2025-08 之后未满一年的起点,research/phaseB/PHASE_B1_SUMMARY.md:60,转引
+INTC,B-1 事前“期权贵”定义,IV30/RV63 ≥ 1.2（R0 / R1）,"+2.8% [1.5, 4.4] / −1.3%",x=10%，30 天，bid,research/RESEARCH_FINDINGS.md:468,转引
+LITE,B-1 事前“期权贵”定义,IV30/RV63 ≥ 1.2（R0 / R1）,−96.8% / −20.5%,x=10%，30 天，bid,research/RESEARCH_FINDINGS.md:468,转引
+INTC,B-1 事前“期权贵”定义,IV 百分位 ≥ 80（R0 / R1）,"+2.9% [2.0, 3.7] / −0.4%",x=10%，30 天，bid,research/RESEARCH_FINDINGS.md:469,转引
+LITE,B-1 事前“期权贵”定义,IV 百分位 ≥ 80（R0 / R1）,−139.8% / −40.2%,x=10%，30 天，bid,research/RESEARCH_FINDINGS.md:469,转引
+INTC,B-1 事前“期权贵”定义,IV 百分位 ≥ 80，60 天（R0）,"+5.5% [3.5, 7.3]，含 2025–26 截尾 −2.1% / —",x=10%，60 天，bid,research/RESEARCH_FINDINGS.md:470,转引
+INTC,B-1 逐只判定,R0 / R1 / 说明,有条件通过，唯一候选 / 不通过 / R0 + IV 百分位 ≥80/90 + 60 天；约 30% 收益来自回落买回；含 2025-04 后 6.8 倍行情转负,用户标准：slice 总回报 ≥ 持有不动,research/RESEARCH_FINDINGS.md:498,转引
+LITE,B-1 逐只判定,R0 / R1 / 说明,不通过，无可执行触发 / 不通过 / 触发把被行权率从 35% 抬到 51%,用户标准：slice 总回报 ≥ 持有不动,research/RESEARCH_FINDINGS.md:499,转引
+INTC,B-1 稳健层,稳健层通过数,INTC R0 35/200,n≥100、≥12 个季度、含 2025–26 截尾均值 ≥0,research/RESEARCH_FINDINGS.md:478,转引
+LITE,B-1 稳健层,稳健层通过数,LITE 0/169,同上,research/RESEARCH_FINDINGS.md:478,转引
+INTC,B-1 样本外,≤2022 选最优、2023 起测,"只有 INTC R0 通过（+6.92% [3.9, 9.3]，截尾 −1.31%）",样本外,research/RESEARCH_FINDINGS.md:479,转引
+LITE,B-1 样本外,≤2022 选最优、2023 起测,LITE −391%/−155%,样本外，R0/R1,research/RESEARCH_FINDINGS.md:479,转引
+INTC,B-1 财报分层,跨财报 / 不跨（R0）,INTC 跨财报起点 R0 +2.4%、不跨 −9.0%,x=10%，30 天,research/RESEARCH_FINDINGS.md:488,转引
+LITE,B-1 财报分层,跨财报 / 不跨（R0）,LITE 跨财报 −140%（不跨 −67%）,x=10%，30 天,research/RESEARCH_FINDINGS.md:488,转引
+INTC、LITE,B-1 权利金水平,中间价 ÷ BS(RV63) 中位,INTC 0.81、LITE 1.05,同日同合约,research/RESEARCH_FINDINGS.md:449,转引
+INTC、LITE,B-1 信号层,30 天 IV 减未来 21 日 RV 均值（NVDA/GOOGL/MU/INTC/LITE）,+0.0/+0.4/−1.8/−3.6/+0.3,2019–26，波动率点,research/RESEARCH_FINDINGS.md:482,转引
+INTC、LITE,定价项,财报窗口外事后溢价,INTC −3.8、LITE −1.2 个点,ATM 30 天 IV 与随后已实现波动,research/STRATEGY_OPTION_SELLING.md:151,转引
+INTC,B-2 预注册,判定,不通过（0/4）,预注册写定后未改；SHA-256 见 PREREGISTRATION.sha256,research/RESEARCH_FINDINGS.md:515,转引
+INTC,B-2 预注册,C1：全期 slice 超额总回报 > 0（H1，扣成本、计利息股息、末日盯市）,−34.27% V0，年化 −3.00 pp，末日相对财富 W 0.835；22 笔，被行权 7 笔（含提前行权 2 笔）,通过：否,research/RESEARCH_FINDINGS.md:519,转引
+INTC,B-2 预注册,C2：交易级块 bootstrap P(累计超额 > 0) ≥ 0.90,0.348（块长 1–6 笔：0.332–0.374）,通过：否,research/RESEARCH_FINDINGS.md:520,转引
+INTC,B-2 预注册,C3：全网格 SPA p < 0.10 且 PBO < 0.5,460 个规格；SPA p 0.453、White RC p 0.660；所有变体最小 p 约 0.11–0.13；PBO 0.194,通过：否,research/RESEARCH_FINDINGS.md:521,转引
+INTC,B-2 预注册,C4：同业至少一半超额 > 0 且中位 > 0,11 只可检验（MRVL 无数据）：1/11 为正（NXPI +57.2%），中位 −279.04% V0,通过：否,research/RESEARCH_FINDINGS.md:522,转引
+INTC,B-2 预注册,H1 规格与结果,IV 百分位 ≥80，+10%，60 天，等回落；笔数 22；被行权 7；累计超额 −34.27 % V0；年化 −3.00 pp；P(>0) 0.348；2025-04-08 后段 −57.67,2020-02-05 → 2026-09-25，顺序执行，按 bid，计成本利息股息，末日盯市,research/RESEARCH_FINDINGS.md:528,转引
+INTC,B-2 预注册,H1-R1（立即买回）,累计超额 −79.34 % V0；年化 −7.84 pp,同上,research/RESEARCH_FINDINGS.md:529,转引
+INTC,B-2 预注册,最大单笔,第 22 笔 2026-03-06 在股价 43.42 时卖出 K=49 的 call（bid 0.83），04-24 在 82.54 被行权,H1 逐笔,research/RESEARCH_FINDINGS.md:538,转引
+INTC,B-2 当前状态,信号日 2026-09-25,IV30 0.7279；252 观测百分位 63.5；H1 触发 False；次日需 IV30 > 0.8166 才到 80 分位,F_intc_status.json 字段 iv30、iv30_pct_252obs、H1_trigger、iv30_needed_next_day_for_pct80,research/phaseB2/F_intc_status.json,转引
+INTC,B-2 组合层,按当前 13F 股数 25% 回测,全期少赚约 785 万美元，约为 13F 申报总市值（06-30）的 0.5%,H1，2020-02 至 2026-09,research/STRATEGY_OPTION_SELLING.md:86,转引
+ALL,删失口径,定义,删失盯市 BE：终点截到 2026-09-25；到那天仍未回补的，现金按 K 计，与持有的差额按当天收盘盯市,B_censoring.md §2,research/phaseA/B_censoring.md:13,转引（意译）
+ALL,删失口径,方向,所以不能写“删失口径一律更负”。风险表述按格子取最不利值：BE 取两者较大，回补概率取两者较小。,B_censoring.md §4,research/phaseA/B_censoring.md:57,转引
+INTC,删失口径,KM 尾部样本,252 日时仍在风险集的事件很少（INTC T21 21 个、T42 17 个）,局限,research/phaseA/B_censoring.md:18,转引
+INTC,删失口径（B-1 真实 bid）,30d：P(回K) cc / KM；未回补/行权；R0 cc→删失；R1 cc→删失,88.3% [162] / 71.3%；88/265；-5.19% → -14.71%；-0.87% → -4.62%,x=10%，按 bid,research/phaseA/B_censoring.md:90,转引
+INTC,删失口径（B-1 真实 bid）,60d：P(回K) cc / KM；未回补/行权；R0 cc→删失；R1 cc→删失,87.4% [182] / 67.4%；110/287；-8.45% → -28.08%；-2.35% → -10.28%,x=10%，按 bid,research/phaseA/B_censoring.md:91,转引
+LITE,删失口径（B-1 真实 bid）,30d：P(回K) cc / KM；未回补/行权；R0 cc→删失；R1 cc→删失,63.4% [257] / 56.9%；157/372；-93.47% → -90.96%；-18.33% → -20.08%,x=10%，按 bid,research/phaseA/B_censoring.md:92,转引
+LITE,删失口径（B-1 真实 bid）,60d：P(回K) cc / KM；未回补/行权；R0 cc→删失；R1 cc→删失,70.4% [213] / 54.7%；149/321；-95.99% → -112.10%；-34.09% → -42.26%,x=10%，按 bid,research/phaseA/B_censoring.md:93,转引
+INTC,执行研究,INTC 结论,INTC 一律 LMT：6 个组合 CC−LMT 全为负（-0.59% ~ -1.56%），非重叠多相位 6/6 为负,"CC = 备兑 call，LMT = GTD 限价单（期内触及 K 即卖）；到期时点；x ∈ {8,10,15}%，30/60 天",research/strategy/T_trim_execution.md:14,转引
+INTC,执行研究（执行概率）,30 天 x=10%,n 1185；实际虚值 10.0%；bid 权利金 1.78%；P(LMT) 45.1%；P(CC) 22.4%；回落占比 22.7%,T_trim_execution.md §1,research/strategy/T_trim_execution.md:43,转引
+INTC,执行研究（执行概率）,60 天 x=10%,n 867；实际虚值 10.0%；bid 权利金 3.19%；P(LMT) 63.3%；P(CC) 33.1%；回落占比 30.2%,T_trim_execution.md §1,research/strategy/T_trim_execution.md:44,转引
+LITE,执行研究（执行概率）,30 天 x=10%,n 1088；实际虚值 9.9%；bid 权利金 2.65%；P(LMT) 56.9%；P(CC) 34.2%；回落占比 22.7%,T_trim_execution.md §1,research/strategy/T_trim_execution.md:45,转引
+LITE,执行研究（执行概率）,60 天 x=10%,n 728；实际虚值 9.9%；bid 权利金 4.69%；P(LMT) 68.4%；P(CC) 44.1%；回落占比 24.3%,T_trim_execution.md §1,research/strategy/T_trim_execution.md:46,转引
+INTC,执行研究（CC − LMT，到期时点）,30 天 x=10% 全样本,"-0.65% [-1.35, -0.01]",每 1 元初始持仓的差，季度块 bootstrap 95% CI,research/strategy/T_trim_execution.md:70,转引
+INTC,执行研究（CC − LMT，到期时点）,60 天 x=10% 全样本,"-1.56% [-2.69, -0.48]",每 1 元初始持仓的差，季度块 bootstrap 95% CI,research/strategy/T_trim_execution.md:71,转引
+LITE,执行研究（CC − LMT，到期时点）,30 天 x=10% 全样本,"+0.08% [-1.12, +1.15]",每 1 元初始持仓的差，季度块 bootstrap 95% CI,research/strategy/T_trim_execution.md:72,转引
+LITE,执行研究（CC − LMT，到期时点）,60 天 x=10% 全样本,"+0.64% [-1.31, +2.47]",每 1 元初始持仓的差，季度块 bootstrap 95% CI,research/strategy/T_trim_execution.md:73,转引
+INTC,执行研究（分 regime）,INTC 60 天,INTC 60 天三档×五个 regime 共 15 格中 15 格为负,到期时点 CC−LMT,research/strategy/T_trim_execution.md:190,转引
+LITE,执行研究（合格区）,60 天 x=8–10% 不跨财报,NVDA/MU/LITE（+1.11% ~ +1.51%，CI 下限 -1.35% ~ -0.12%），MU/LITE 的正值集中在 2025–26,CC − LMT,research/strategy/T_trim_execution.md:14,转引
+INTC,策略文档 §4.2,备兑 call 替代资格,否：条件③，限价单在 6/6 个组合里占优；B-2 未通过,仅当保留 call 替代,research/STRATEGY_OPTION_SELLING.md:344,转引
+NBIS,策略文档 §4.2,备兑 call 替代资格,否：条件⑤（无历史证据）,仅当保留 call 替代,research/STRATEGY_OPTION_SELLING.md:347,转引
+LITE,策略文档 §4.2,备兑 call 替代资格,否：条件⑤；按合规合约单日上限 1–2 张,仅当保留 call 替代,research/STRATEGY_OPTION_SELLING.md:349,转引
+CBRS,策略文档 §4.2,备兑 call 替代资格,否：条件⑤；当前价差为中间价的 16.6%；解禁期内（§12.4），下单前须合规核对锁定协议,仅当保留 call 替代,research/STRATEGY_OPTION_SELLING.md:351,转引
+INTC,容量研究 T1（x=10%）,汇总,"需要合约 20/25/30%：2,721 / 3,402 / 4,082；30d 周度 10-30 单行权价 OI/量/上限/天数：2,970 / 823 / 164 / 21；60d 月度 11-20 单行权价 OI/量/spread/上限/天数：9,257 / 784 / 2% / 156 / 22；30–60d ±5% 区间 OI/量/上限/天数：90,554 / 13,230 / 2,646 / 2；25% 占区间 OI：3.8%；25% 股数 ÷ 63 日股票量中位：0.34%","单日上限 = floor(min(20% × 当日量, 10% × OI))；成交量只有 09-25 一天",research/strategy/K_capacity_state.md:33,转引
+NBIS,容量研究 T1（x=10%）,汇总,"需要合约 20/25/30%：341 / 426 / 512；30d 周度 10-30 单行权价 OI/量/上限/天数：157 / 22 / 4 / 107；60d 月度 11-20 单行权价 OI/量/spread/上限/天数：1,262 / 870 / 4% / 126 / 4；30–60d ±5% 区间 OI/量/上限/天数：2,793 / 1,044 / 208 / 3；25% 占区间 OI：15.3%；25% 股数 ÷ 63 日股票量中位：0.24%","单日上限 = floor(min(20% × 当日量, 10% × OI))；成交量只有 09-25 一天",research/strategy/K_capacity_state.md:36,转引
+LITE,容量研究 T1（x=10%）,汇总,需要合约 20/25/30%：34 / 43 / 52；30d 周度 10-30 单行权价 OI/量/上限/天数：2 / 0 / 0 / ∞；60d 月度 11-20 单行权价 OI/量/spread/上限/天数：111 / 6 / 7% / 1 / 43；30–60d ±5% 区间 OI/量/上限/天数：800 / 98 / 19 / 3；25% 占区间 OI：5.4%；25% 股数 ÷ 63 日股票量中位：0.10%,"单日上限 = floor(min(20% × 当日量, 10% × OI))；成交量只有 09-25 一天",research/strategy/K_capacity_state.md:38,转引
+CBRS,容量研究 T1（x=10%）,汇总,"需要合约 20/25/30%：42 / 52 / 63；30d 周度 10-30 单行权价 OI/量/上限/天数：0 / 0 / 0 / ∞；60d 月度 11-20 单行权价 OI/量/spread/上限/天数：615 / 120 / 17% / 24 / 3；30–60d ±5% 区间 OI/量/上限/天数：1,180 / 180 / 36 / 2；25% 占区间 OI：4.4%；25% 股数 ÷ 63 日股票量中位：0.10%","单日上限 = floor(min(20% × 当日量, 10% × OI))；成交量只有 09-25 一天",research/strategy/K_capacity_state.md:40,转引
+INTC,容量研究 T4,09-25 股票量 ÷ 63 日中位；全链 call 当日量；全链 call OI,"0.97 / 237,820 / 2,928,782",快照当日活跃度代理,research/strategy/K_capacity_state.md:155,转引
+NBIS,容量研究 T4,09-25 股票量 ÷ 63 日中位；全链 call 当日量；全链 call OI,"0.63 / 57,095 / 640,125",快照当日活跃度代理,research/strategy/K_capacity_state.md:158,转引
+LITE,容量研究 T4,09-25 股票量 ÷ 63 日中位；全链 call 当日量；全链 call OI,"0.91 / 19,921 / 90,083",快照当日活跃度代理,research/strategy/K_capacity_state.md:160,转引
+CBRS,容量研究 T4,09-25 股票量 ÷ 63 日中位；全链 call 当日量；全链 call OI,"1.06 / 24,209 / 92,202",快照当日活跃度代理,research/strategy/K_capacity_state.md:162,转引
+NBIS、LITE、CBRS,容量研究结论,10-30 周度 10% 虚值 OI,TSM 131、MU 121、NBIS 157、CRWV 62、LITE 2、CBRS 0,OI < 200,research/strategy/K_capacity_state.md:12,转引
+CBRS,容量研究结论,11-20 月度 10% 虚值价差,9 只里有 8 只 spread/mid 在 2%–10%（CBRS 为 17%）,,research/strategy/K_capacity_state.md:12,转引
+CBRS,容量研究结论,半价差占现价,0.02%（NVDA）到 0.70%（CBRS）,60 天、10% 价外、按 bid,research/strategy/K_capacity_state.md:15,转引
+LITE,策略文档 §6.5 按合规行权价的容量,P*=+8% 合规行权价；单日上限；减 10%；减 20%；P*=+10%,1020、1040；2 张；17 张，9 天；34 张，17 天；K1040，1 张/日,11-20 到期，按 13F 股数,research/STRATEGY_OPTION_SELLING.md:518,转引
+NBIS,策略文档 §6.5 按合规行权价的容量,P*=+8% 合规行权价；单日上限；减 10%；减 20%；P*=+10%,+8% 时有 K260；—；—；—；无；按条件⑤不用,11-20 到期，按 13F 股数,research/STRATEGY_OPTION_SELLING.md:521,转引
+INTC、NBIS、CBRS,E 报告,估值过滤器,四只名字的估值过滤器没有统计意义：CBRS、CRWV、NBIS、INTC。,E_valuation_methods.md §0 第 2 条,research/phaseA/E_valuation_methods.md:12,转引
+CBRS,E 报告,进入正式回测的前提,CBRS 在 2026-11-09 解禁完成且一致预期历史 ≥120 个交易日之前不进正式回测。,同上,research/phaseA/E_valuation_methods.md:12,转引
+INTC,E 报告（RF §5 摘要）,主指标；窗口；同业；陷阱；可行性,EV / NTM Sales（自建 EV）；252 日，仅 2026-01 起有效；对 TSM 及同业池，作否决；反转股上估值腿无效；低，只作否决,RF §5 表,research/RESEARCH_FINDINGS.md:317,转引
+NBIS,E 报告（RF §5 摘要）,主指标；窗口；同业；陷阱；可行性,EV / NTM Sales；252 日，去趋势；CRWV/IREN；有效样本 <20 个不重叠月；低，只作否决,RF §5 表,research/RESEARCH_FINDINGS.md:319,转引
+LITE,E 报告（RF §5 摘要）,主指标；窗口；同业；陷阱；可行性,P / NTM 非 GAAP EPS；252 日，仅 NTM EPS ≥ 2 美元的日期；COHR/FN/CIEN/CRDO；2023–24 盈利归零段方向反；中,RF §5 表,research/RESEARCH_FINDINGS.md:316,转引
+CBRS,E 报告（RF §5 摘要）,主指标；窗口；同业；陷阱；可行性,EV / NTM Sales；IPO 锚（M > M_IPO）；8 家截面回归残差；95 个交易日含发行价发现；极低,RF §5 表,research/RESEARCH_FINDINGS.md:320,转引
+INTC、NBIS、CBRS,E 报告,为何不做分位回测,权重不小，但分位法对它们没有统计意义，所以 Phase B 不在它们上面做分位回测,E_valuation_methods.md,research/phaseA/E_valuation_methods.md:145,转引
+INTC,策略文档 §12.1（09-25 快照）,期权贵不贵,IV30 73.3%；RV63 75.4%；IV/RV63 0.97；RV20 70.4%；IV/RV20 1.04；IV30 含财报 是；IV 自身百分位 63；25Δ put−call −6.9,单日快照,research/STRATEGY_OPTION_SELLING.md:874,转引
+INTC,策略文档 §12.2（09-25 快照）,事件与可卖性,现价 123.00；下一次财报 10-22（估算）；下一次除息 无（2024-08 起停派）；11-20 最接近 10% 虚值 call bid/现价 7.81%；现在能否用 call（现行草案口径） 否（条件②③）,单日快照,research/STRATEGY_OPTION_SELLING.md:892,转引
+NBIS,策略文档 §12.1（09-25 快照）,期权贵不贵,IV30 75.4%；RV63 133.0%；IV/RV63 0.57；RV20 66.9%；IV/RV20 1.13；IV30 含财报 否；IV 自身百分位 无历史；25Δ put−call −3.9,单日快照,research/STRATEGY_OPTION_SELLING.md:877,转引
+NBIS,策略文档 §12.2（09-25 快照）,事件与可卖性,现价 237.33；下一次财报 11-10（估算）；下一次除息 无；11-20 最接近 10% 虚值 call bid/现价 9.59%；现在能否用 call（现行草案口径） 否（条件②⑤）,单日快照,research/STRATEGY_OPTION_SELLING.md:895,转引
+LITE,策略文档 §12.1（09-25 快照）,期权贵不贵,IV30 68.4%；RV63 96.6%；IV/RV63 0.71；RV20 78.8%；IV/RV20 0.87；IV30 含财报 否；IV 自身百分位 4；25Δ put−call −0.6,单日快照,research/STRATEGY_OPTION_SELLING.md:879,转引
+LITE,策略文档 §12.2（09-25 快照）,事件与可卖性,现价 941.65；下一次财报 11-05（估算，另有 11-03）；下一次除息 无；11-20 最接近 10% 虚值 call bid/现价 7.92%；现在能否用 call（现行草案口径） 否（条件②⑤）,单日快照,research/STRATEGY_OPTION_SELLING.md:897,转引
+CBRS,策略文档 §12.1（09-25 快照）,期权贵不贵,IV30 70.9%；RV63 111.4%；IV/RV63 0.64；RV20 67.5%；IV/RV20 1.05；IV30 含财报 否；IV 自身百分位 无历史；25Δ put−call −4.3,单日快照,research/STRATEGY_OPTION_SELLING.md:881,转引
+CBRS,策略文档 §12.2（09-25 快照）,事件与可卖性,现价 206.75；下一次财报 11-10（估算，另有 12-02）；下一次除息 无；11-20 最接近 10% 虚值 call bid/现价 7.75%；现在能否用 call（现行草案口径） 否（条件②⑤）,单日快照,research/STRATEGY_OPTION_SELLING.md:899,转引
+INTC,DoltHub 报价面板,覆盖,"12,310 行；2019-02-08 → 2026-09-25；1,231 个报价日；x ∈ {8%、10%、12%、15%、20%}；目标期限 30、60 天",按 x 与目标期限每日挑一张 call；只读,data/options/premium_panel_dolthub.csv,计算（计数）
+LITE,DoltHub 报价面板,覆盖,"12,170 行；2019-05-24 → 2026-09-25；1,217 个报价日；x ∈ {8%、10%、12%、15%、20%}；目标期限 30、60 天",按 x 与目标期限每日挑一张 call；只读,data/options/premium_panel_dolthub.csv,计算（计数）
+NBIS,DoltHub 报价面板,覆盖,无（面板不含该代码）,,data/options/premium_panel_dolthub.csv,计算（计数）
+CBRS,DoltHub 报价面板,覆盖,无（面板不含该代码）,,data/options/premium_panel_dolthub.csv,计算（计数）

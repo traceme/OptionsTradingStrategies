@@ -1,0 +1,43 @@
+{
+  "schema": "cc14-sell-runtime/1",
+  "asof": "2026-11-20",
+  "base_manifest_sha256": "7b4b032af72826fb40c1322f7befeb8562dc4ebe4a281759b4bf38e310d02663",
+  "files": {
+    "data/cc14/dividend_policy.csv": {
+      "path": "runtime_inputs/data/cc14/dividend_policy.csv",
+      "sha256": "dec8183a0af41bd6f424dff98086a463b87805d88bffe7d04c95b8e58dcaead7"
+    },
+    "data/cc14/dividends.csv": {
+      "path": "runtime_inputs/data/cc14/dividends.csv",
+      "sha256": "851d66fc029d295128ea3121f8277ee251324b94f470e8a09a227e6121808089"
+    },
+    "data/cc14/earnings_dates.csv": {
+      "path": "runtime_inputs/data/cc14/earnings_dates.csv",
+      "sha256": "7e05bc71fae7cc3f31566b7cee09ed6464862f3bfd8c0273ba796f4c81fe0ae3"
+    },
+    "data/cc14/event_calendar.csv": {
+      "path": "runtime_inputs/data/cc14/event_calendar.csv",
+      "sha256": "f57d40ea341f9c36f32743139e97e43b8b2c2cebfacb113e0dcceb114749f6e8"
+    },
+    "data/cc14/index_membership.csv": {
+      "path": "runtime_inputs/data/cc14/index_membership.csv",
+      "sha256": "5474eab7840ed41890c708faef2b0caa2cf349ececb0a017a6c5217f2b7ee194"
+    },
+    "data/cc14/positions.csv": {
+      "path": "runtime_inputs/data/cc14/positions.csv",
+      "sha256": "a93a92b34b877d2ea2bb145a88720382e0f6f7e8586e96ec6fc22d1988114ce1"
+    },
+    "data/cc14/prices_daily.csv": {
+      "path": "runtime_inputs/data/cc14/prices_daily.csv",
+      "sha256": "5e12830acb6658db5f22c1cd8eadcc611473db1ca6a8999518411ce98e10bfc5"
+    },
+    "data/cc14/ticker_meta.csv": {
+      "path": "runtime_inputs/data/cc14/ticker_meta.csv",
+      "sha256": "1d373253298e1c39b221922c5e517716257f4185cd9b385230d65b6759d0208c"
+    },
+    "data/cc14/trading_calendar.csv": {
+      "path": "runtime_inputs/data/cc14/trading_calendar.csv",
+      "sha256": "62a938eb98a5602fbe38703142295bf1e010e91fe7756a20144409b689a5cd55"
+    }
+  }
+}

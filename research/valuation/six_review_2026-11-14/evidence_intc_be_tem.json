@@ -1,0 +1,3110 @@
+{
+  "asof": "2026-11-13",
+  "review_date": "2026-11-14",
+  "units": "USD million except EPS, shares, rates or explicitly stated",
+  "scope": "Independent local primary-evidence review; no final valuation or investment recommendation.",
+  "sources": {
+    "INTC_earnings_estimate": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/INTC_earnings_estimate.csv",
+      "sha256": "fdca3f4cc9b745ff6c59a2db4028d4a1c48f0bdd47ade44f9c3cd29fa167eed6",
+      "bytes": 217
+    },
+    "INTC_revenue_estimate": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/INTC_revenue_estimate.csv",
+      "sha256": "1c404a1705167a2bdf144c75eeb3959fac2fb1f21d88f7c1c3b21aa1af5ef6da",
+      "bytes": 309
+    },
+    "INTC_eps_trend": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/INTC_eps_trend.csv",
+      "sha256": "37b96d03c0a6bd14511ed8ccf5dacc0cd1802b95ce3322a2346f81e7a49ed8b5",
+      "bytes": 226
+    },
+    "INTC_info": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/INTC_info.json",
+      "sha256": "a59be32cfedd001b3ba3913457aa47a82ddc247fba406a7e75ca9869e1a2fbf9",
+      "bytes": 9141
+    },
+    "BE_earnings_estimate": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/BE_earnings_estimate.csv",
+      "sha256": "a32c92f0797c687b78e2343334209ccb9217c3a273837b8578f607a6786a812f",
+      "bytes": 206
+    },
+    "BE_revenue_estimate": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/BE_revenue_estimate.csv",
+      "sha256": "0ffdb3156e95ac802b0c265f76c8ae21d8ea59fa911a5f2c6cdaccff61901915",
+      "bytes": 292
+    },
+    "BE_eps_trend": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/BE_eps_trend.csv",
+      "sha256": "ae2ceecd454dae73a277ddec1173d940edd7edbe3c4522b2a8577cdf72336ff5",
+      "bytes": 223
+    },
+    "BE_info": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/BE_info.json",
+      "sha256": "b58293a12569d02920d33c4c772f129559306836fcad21355a2887f1eb6dea61",
+      "bytes": 8404
+    },
+    "TEM_earnings_estimate": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/TEM_earnings_estimate.csv",
+      "sha256": "5cd51fca74fa6d1831d4a7c8fb3139e9ae119f549c2595de2d4c5876138d5ca6",
+      "bytes": 223
+    },
+    "TEM_revenue_estimate": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/TEM_revenue_estimate.csv",
+      "sha256": "d9364b29f871bd78b6ef8776f4a15f4808fbb6f6ce34b3392a35b28c83618f4b",
+      "bytes": 285
+    },
+    "TEM_eps_trend": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/TEM_eps_trend.csv",
+      "sha256": "8eec922585fff11dbd0d1324a559ecb551dfe99171f80451f436f5d926646671",
+      "bytes": 244
+    },
+    "TEM_info": {
+      "path": "data/cc14/valuation/raw/yf/20261113T233518Z/TEM_info.json",
+      "sha256": "7cb77c01732a02aa7d117ec249c3a6cbc48c9b21341429f7a5c3de18dfc71abc",
+      "bytes": 9499
+    },
+    "snapshot": {
+      "path": "data/cc14/valuation/snapshot.csv",
+      "sha256": "54b2737a9cc39b3750028aec83bfd386d3af75858220fa3fa117148f99b66682",
+      "bytes": 52834
+    },
+    "INTC_xbrl": {
+      "path": "data/cc14/valuation/raw/sec/filings/INTC_0000050863-26-000191_intc-20260926_htm.xml",
+      "sha256": "0c9ec261a3fbaf1172ce4bea311da48ecd85998966b9382111290e538805243a",
+      "bytes": 1530485
+    },
+    "BE_xbrl": {
+      "path": "data/cc14/valuation/raw/sec/filings/BE_0001628280-26-066931_be-20260930_htm.xml",
+      "sha256": "e5f2468b0555cc79f509bd1eaccca0e5da1172cab482af9cff21d232d71a1bc3",
+      "bytes": 2548895
+    },
+    "TEM_xbrl": {
+      "path": "data/cc14/valuation/raw/sec/filings/TEM_0001193125-26-442624_tem-20260930_htm.xml",
+      "sha256": "95ebaf7d69aae1f46da8b28d5b4476116099f376d1af2f7b3a4c6d25b31978a9",
+      "bytes": 2877597
+    },
+    "INTC_release": {
+      "path": "data/valuation/six_review_2026-11-14/intc_release/q326earningsrelease.htm",
+      "sha256": "64e9edc51a3743369282f10e1671072200d15f7b29f05cb45051bd870b1762dc",
+      "bytes": 422969
+    },
+    "BE_release": {
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/BE_000162828026066890_ex991_q326financialresults.htm",
+      "sha256": "0960a3d379eb036170f5cd296fe91bad8644352f5e91d85ff1941998f84cc0a9",
+      "bytes": 528583
+    },
+    "TEM_release": {
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/TEM_000119312526442619_tem-ex99_1.htm",
+      "sha256": "695e5824ccfb38c630048e3f2a4f989c107c50bce76c1270c75859535cd49d10",
+      "bytes": 1437857
+    },
+    "TEM_fy2025": {
+      "path": "data/cc14/valuation/raw/sec/filings/TEM_0001193125-26-066961_tem-20251231_htm.xml",
+      "sha256": "0b15ef7da6570f89a3f0cc45e14102c67d555d42ce0eece1af32d85cec478adb",
+      "bytes": 3746450
+    },
+    "TEM_s4a": {
+      "path": "data/cc14/refresh/2026-11-13/raw/sec/filings/TEM_000119312526426683_d864810ds4a.htm",
+      "sha256": "8b206bc6f8317c64b9f3e7c3ecc7606cd84ced2d3ca6b747ed719186b27e46f7",
+      "bytes": 2475007
+    },
+    "PSNL_release": {
+      "path": "../OptionsTradingStrategies-codex/work/raw/2026-11-07-six-stock-valuation/Personalis-Q3-release.txt",
+      "sha256": "42f747408db5d335fcdc8e5fd1cdbe816e89898b32e01ed7057e1976f33dbebc",
+      "bytes": 13815
+    }
+  },
+  "evidence": {
+    "INTC_earnings_estimate_0y": {
+      "kind": "third_party_consensus",
+      "source": "INTC_earnings_estimate",
+      "selector": {
+        "period": "0y"
+      },
+      "excerpt": "0y,1.48664,1.45,1.52,0.42,39,2.5396001",
+      "row": {
+        "period": "0y",
+        "avg": "1.48664",
+        "low": "1.45",
+        "high": "1.52",
+        "yearAgoEps": "0.42",
+        "numberOfAnalysts": "39",
+        "growth": "2.5396001"
+      }
+    },
+    "INTC_earnings_estimate_+1y": {
+      "kind": "third_party_consensus",
+      "source": "INTC_earnings_estimate",
+      "selector": {
+        "period": "+1y"
+      },
+      "excerpt": "+1y,1.79046,1.27,2.84,1.48664,46,0.2044",
+      "row": {
+        "period": "+1y",
+        "avg": "1.79046",
+        "low": "1.27",
+        "high": "2.84",
+        "yearAgoEps": "1.48664",
+        "numberOfAnalysts": "46",
+        "growth": "0.2044"
+      }
+    },
+    "INTC_revenue_estimate_0y": {
+      "kind": "third_party_consensus",
+      "source": "INTC_revenue_estimate",
+      "selector": {
+        "period": "0y"
+      },
+      "excerpt": "0y,61741235210,58655000000,64365000000,46,52853000000,0.1682",
+      "row": {
+        "period": "0y",
+        "avg": "61741235210",
+        "low": "58655000000",
+        "high": "64365000000",
+        "numberOfAnalysts": "46",
+        "yearAgoRevenue": "52853000000",
+        "growth": "0.1682"
+      }
+    },
+    "INTC_revenue_estimate_+1y": {
+      "kind": "third_party_consensus",
+      "source": "INTC_revenue_estimate",
+      "selector": {
+        "period": "+1y"
+      },
+      "excerpt": "+1y,69132470610,62300000000,78815000000,47,61741235210,0.1197",
+      "row": {
+        "period": "+1y",
+        "avg": "69132470610",
+        "low": "62300000000",
+        "high": "78815000000",
+        "numberOfAnalysts": "47",
+        "yearAgoRevenue": "61741235210",
+        "growth": "0.1197"
+      }
+    },
+    "INTC_eps_trend_0y": {
+      "kind": "third_party_consensus",
+      "source": "INTC_eps_trend",
+      "selector": {
+        "period": "0y"
+      },
+      "excerpt": "0y,1.48664,1.48664,1.52366,1.51462,1.5129",
+      "row": {
+        "period": "0y",
+        "current": "1.48664",
+        "7daysAgo": "1.48664",
+        "30daysAgo": "1.52366",
+        "60daysAgo": "1.51462",
+        "90daysAgo": "1.5129"
+      }
+    },
+    "INTC_eps_trend_+1y": {
+      "kind": "third_party_consensus",
+      "source": "INTC_eps_trend",
+      "selector": {
+        "period": "+1y"
+      },
+      "excerpt": "+1y,1.79046,1.79046,2.09056,2.04479,2.03513",
+      "row": {
+        "period": "+1y",
+        "current": "1.79046",
+        "7daysAgo": "1.79046",
+        "30daysAgo": "2.09056",
+        "60daysAgo": "2.04479",
+        "90daysAgo": "2.03513"
+      }
+    },
+    "BE_earnings_estimate_0y": {
+      "kind": "third_party_consensus",
+      "source": "BE_earnings_estimate",
+      "selector": {
+        "period": "0y"
+      },
+      "excerpt": "0y,3.27299,2.98,3.57,0.76,23,3.3066",
+      "row": {
+        "period": "0y",
+        "avg": "3.27299",
+        "low": "2.98",
+        "high": "3.57",
+        "yearAgoEps": "0.76",
+        "numberOfAnalysts": "23",
+        "growth": "3.3066"
+      }
+    },
+    "BE_earnings_estimate_+1y": {
+      "kind": "third_party_consensus",
+      "source": "BE_earnings_estimate",
+      "selector": {
+        "period": "+1y"
+      },
+      "excerpt": "+1y,5.32391,2.96,7.49,3.27299,27,0.6266",
+      "row": {
+        "period": "+1y",
+        "avg": "5.32391",
+        "low": "2.96",
+        "high": "7.49",
+        "yearAgoEps": "3.27299",
+        "numberOfAnalysts": "27",
+        "growth": "0.6266"
+      }
+    },
+    "BE_revenue_estimate_0y": {
+      "kind": "third_party_consensus",
+      "source": "BE_revenue_estimate",
+      "selector": {
+        "period": "0y"
+      },
+      "excerpt": "0y,4529418780,4449100000,4637000000,25,2023994000,1.2379",
+      "row": {
+        "period": "0y",
+        "avg": "4529418780",
+        "low": "4449100000",
+        "high": "4637000000",
+        "numberOfAnalysts": "25",
+        "yearAgoRevenue": "2023994000",
+        "growth": "1.2379"
+      }
+    },
+    "BE_revenue_estimate_+1y": {
+      "kind": "third_party_consensus",
+      "source": "BE_revenue_estimate",
+      "selector": {
+        "period": "+1y"
+      },
+      "excerpt": "+1y,7085941230,5318000000,8861646060,27,4529418780,0.56439996",
+      "row": {
+        "period": "+1y",
+        "avg": "7085941230",
+        "low": "5318000000",
+        "high": "8861646060",
+        "numberOfAnalysts": "27",
+        "yearAgoRevenue": "4529418780",
+        "growth": "0.56439996"
+      }
+    },
+    "BE_eps_trend_0y": {
+      "kind": "third_party_consensus",
+      "source": "BE_eps_trend",
+      "selector": {
+        "period": "0y"
+      },
+      "excerpt": "0y,3.27299,3.27299,2.7033,2.69125,2.71126",
+      "row": {
+        "period": "0y",
+        "current": "3.27299",
+        "7daysAgo": "3.27299",
+        "30daysAgo": "2.7033",
+        "60daysAgo": "2.69125",
+        "90daysAgo": "2.71126"
+      }
+    },
+    "BE_eps_trend_+1y": {
+      "kind": "third_party_consensus",
+      "source": "BE_eps_trend",
+      "selector": {
+        "period": "+1y"
+      },
+      "excerpt": "+1y,5.32391,5.32391,4.8838,4.94236,4.88517",
+      "row": {
+        "period": "+1y",
+        "current": "5.32391",
+        "7daysAgo": "5.32391",
+        "30daysAgo": "4.8838",
+        "60daysAgo": "4.94236",
+        "90daysAgo": "4.88517"
+      }
+    },
+    "TEM_earnings_estimate_0y": {
+      "kind": "third_party_consensus",
+      "source": "TEM_earnings_estimate",
+      "selector": {
+        "period": "0y"
+      },
+      "excerpt": "0y,-0.10279,-0.58278,0.01,-0.61,13,0.8315",
+      "row": {
+        "period": "0y",
+        "avg": "-0.10279",
+        "low": "-0.58278",
+        "high": "0.01",
+        "yearAgoEps": "-0.61",
+        "numberOfAnalysts": "13",
+        "growth": "0.8315"
+      }
+    },
+    "TEM_earnings_estimate_+1y": {
+      "kind": "third_party_consensus",
+      "source": "TEM_earnings_estimate",
+      "selector": {
+        "period": "+1y"
+      },
+      "excerpt": "+1y,-0.03955,-0.42,0.50974,-0.10279,14,0.6152",
+      "row": {
+        "period": "+1y",
+        "avg": "-0.03955",
+        "low": "-0.42",
+        "high": "0.50974",
+        "yearAgoEps": "-0.10279",
+        "numberOfAnalysts": "14",
+        "growth": "0.6152"
+      }
+    },
+    "TEM_revenue_estimate_0y": {
+      "kind": "third_party_consensus",
+      "source": "TEM_revenue_estimate",
+      "selector": {
+        "period": "0y"
+      },
+      "excerpt": "0y,1601363300,1595900000,1604163000,20,1271789000,0.2591",
+      "row": {
+        "period": "0y",
+        "avg": "1601363300",
+        "low": "1595900000",
+        "high": "1604163000",
+        "numberOfAnalysts": "20",
+        "yearAgoRevenue": "1271789000",
+        "growth": "0.2591"
+      }
+    },
+    "TEM_revenue_estimate_+1y": {
+      "kind": "third_party_consensus",
+      "source": "TEM_revenue_estimate",
+      "selector": {
+        "period": "+1y"
+      },
+      "excerpt": "+1y,1987534700,1937557090,2072800000,19,1601363300,0.24120001",
+      "row": {
+        "period": "+1y",
+        "avg": "1987534700",
+        "low": "1937557090",
+        "high": "2072800000",
+        "numberOfAnalysts": "19",
+        "yearAgoRevenue": "1601363300",
+        "growth": "0.24120001"
+      }
+    },
+    "TEM_eps_trend_0y": {
+      "kind": "third_party_consensus",
+      "source": "TEM_eps_trend",
+      "selector": {
+        "period": "0y"
+      },
+      "excerpt": "0y,-0.10279,-0.25628,-0.26045,-0.25538,-0.25666",
+      "row": {
+        "period": "0y",
+        "current": "-0.10279",
+        "7daysAgo": "-0.25628",
+        "30daysAgo": "-0.26045",
+        "60daysAgo": "-0.25538",
+        "90daysAgo": "-0.25666"
+      }
+    },
+    "TEM_eps_trend_+1y": {
+      "kind": "third_party_consensus",
+      "source": "TEM_eps_trend",
+      "selector": {
+        "period": "+1y"
+      },
+      "excerpt": "+1y,-0.03955,-0.04639,-0.00812,-0.02403,-0.0152",
+      "row": {
+        "period": "+1y",
+        "current": "-0.03955",
+        "7daysAgo": "-0.04639",
+        "30daysAgo": "-0.00812",
+        "60daysAgo": "-0.02403",
+        "90daysAgo": "-0.0152"
+      }
+    },
+    "INTC_q3_revenue": {
+      "value": 16513.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "context": "c-3",
+        "period": [
+          "2026-06-28",
+          "2026-09-26"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "w.xbrl.org/2003/linkbase\" xmlns:srt=\"http://fasb.org/srt/2026\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-3\" decimals=\"-6\" id=\"f-30\" unitRef=\"usd\">16513000000"
+    },
+    "INTC_q3_op_income": {
+      "value": 2522.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "tag": "OperatingIncomeLoss",
+        "context": "c-3",
+        "period": [
+          "2026-06-28",
+          "2026-09-26"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "w.xbrl.org/2003/linkbase\" xmlns:srt=\"http://fasb.org/srt/2026\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-3\" decimals=\"-6\" id=\"f-58\" unitRef=\"usd\">2522000000"
+    },
+    "INTC_cash": {
+      "value": 21846.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "tag": "CashAndCashEquivalentsAtCarryingValue",
+        "context": "c-9",
+        "period": [
+          null,
+          "2026-09-26"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": ".xbrl.org/2003/linkbase\" xmlns:srt=\"http://fasb.org/srt/2026\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-9\" decimals=\"-6\" id=\"f-144\" unitRef=\"usd\">21846000000"
+    },
+    "INTC_9m_ocf": {
+      "value": 13184.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "context": "c-1",
+        "period": [
+          "2025-12-28",
+          "2026-09-26"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": ".xbrl.org/2003/linkbase\" xmlns:srt=\"http://fasb.org/srt/2026\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-1\" decimals=\"-6\" id=\"f-241\" unitRef=\"usd\">13184000000"
+    },
+    "INTC_9m_capex": {
+      "value": 10216.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "context": "c-1",
+        "period": [
+          "2025-12-28",
+          "2026-09-26"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": ".xbrl.org/2003/linkbase\" xmlns:srt=\"http://fasb.org/srt/2026\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-1\" decimals=\"-6\" id=\"f-243\" unitRef=\"usd\">10216000000"
+    },
+    "BE_q3_op_income": {
+      "value": 225.449,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "tag": "OperatingIncomeLoss",
+        "context": "c-25",
+        "period": [
+          "2026-07-01",
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "/fasb.org/srt/2026\" xmlns:utr=\"http://www.xbrl.org/2009/utr\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-25\" decimals=\"-3\" id=\"f-205\" unitRef=\"usd\">225449000"
+    },
+    "BE_cash": {
+      "value": 2486.702,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "tag": "CashAndCashEquivalentsAtCarryingValue",
+        "context": "c-3",
+        "period": [
+          null,
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "://fasb.org/srt/2026\" xmlns:utr=\"http://www.xbrl.org/2009/utr\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-3\" decimals=\"-3\" id=\"f-30\" unitRef=\"usd\">2486702000"
+    },
+    "BE_9m_ocf": {
+      "value": 272.895,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "context": "c-1",
+        "period": [
+          "2026-01-01",
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "//fasb.org/srt/2026\" xmlns:utr=\"http://www.xbrl.org/2009/utr\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-1\" decimals=\"-3\" id=\"f-555\" unitRef=\"usd\">272895000"
+    },
+    "BE_9m_capex": {
+      "value": 231.31,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "context": "c-1",
+        "period": [
+          "2026-01-01",
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "//fasb.org/srt/2026\" xmlns:utr=\"http://www.xbrl.org/2009/utr\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-1\" decimals=\"-3\" id=\"f-557\" unitRef=\"usd\">231310000"
+    },
+    "TEM_q3_revenue": {
+      "value": 411.537,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "context": "C_ed27b6e2-7da2-482d-bad6-daf59363f4b2",
+        "period": [
+          "2026-07-01",
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "rldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"C_ed27b6e2-7da2-482d-bad6-daf59363f4b2\" decimals=\"-3\" id=\"F_428b753d-5b3f-4bf1-b721-0dabe35a25eb\" unitRef=\"U_USD\">411537000"
+    },
+    "TEM_q3_op_income": {
+      "value": -56.864,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "tag": "OperatingIncomeLoss",
+        "context": "C_ed27b6e2-7da2-482d-bad6-daf59363f4b2",
+        "period": [
+          "2026-07-01",
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "rldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"C_ed27b6e2-7da2-482d-bad6-daf59363f4b2\" decimals=\"-3\" id=\"F_8f2a6cf2-5365-4218-a4dc-29a92512de2c\" unitRef=\"U_USD\">-56864000"
+    },
+    "TEM_cash": {
+      "value": 590.479,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "tag": "CashAndCashEquivalentsAtCarryingValue",
+        "context": "C_1a9d5b11-7977-4007-8148-74118618582b",
+        "period": [
+          null,
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "rldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"C_1a9d5b11-7977-4007-8148-74118618582b\" decimals=\"-3\" id=\"F_a96f5861-ef2a-4e73-b2dc-c4cab73d80fb\" unitRef=\"U_USD\">590479000"
+    },
+    "TEM_9m_ocf": {
+      "value": -71.586,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "context": "C_5d9f8dd0-9bbe-4c34-b451-6447a646669b",
+        "period": [
+          "2026-01-01",
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "rldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"C_5d9f8dd0-9bbe-4c34-b451-6447a646669b\" decimals=\"-3\" id=\"F_1ec57a63-1b27-4074-b743-646b6f7f3004\" unitRef=\"U_USD\">-71586000"
+    },
+    "TEM_9m_capex": {
+      "value": 23.665,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "context": "C_5d9f8dd0-9bbe-4c34-b451-6447a646669b",
+        "period": [
+          "2026-01-01",
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "rldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"C_5d9f8dd0-9bbe-4c34-b451-6447a646669b\" decimals=\"-3\" id=\"F_b50faab2-bfa8-4269-a72c-c28e40e7a117\" unitRef=\"U_USD\">23665000"
+    },
+    "INTC_cover_shares": {
+      "value": 5315000000.0,
+      "unit": "shares",
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "tag": "EntityCommonStockSharesOutstanding",
+        "date": "2026-10-23"
+      },
+      "excerpt": "[{\"shares\": 5315000000.0, \"context\": \"c-2\", \"dimensions\": []}]"
+    },
+    "BE_cover_shares": {
+      "value": 295656689.0,
+      "unit": "shares",
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "tag": "EntityCommonStockSharesOutstanding",
+        "date": "2026-10-19"
+      },
+      "excerpt": "[{\"shares\": 295656689.0, \"context\": \"c-2\", \"dimensions\": []}]"
+    },
+    "TEM_cover_shares": {
+      "value": 182401637.0,
+      "unit": "shares",
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "tag": "EntityCommonStockSharesOutstanding",
+        "date": "2026-10-29"
+      },
+      "excerpt": "[{\"shares\": 177357848.0, \"context\": \"C_bc0df659-47c0-48bb-a08f-a0645d031c06\", \"dimensions\": [\"us-gaap:CommonClassAMember\"]}, {\"shares\": 5043789.0, \"context\": \"C_7c2103a7-a8ab-4c50-947a-1e0149da64b4\", \"dimensions\": [\"us-gaap:CommonClassBMember\"]}]"
+    },
+    "INTC_short_investments": {
+      "value": 32159.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "tag": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+        "context": "c-9",
+        "period": [
+          null,
+          "2026-09-26"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": ".xbrl.org/2003/linkbase\" xmlns:srt=\"http://fasb.org/srt/2026\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-9\" decimals=\"-6\" id=\"f-146\" unitRef=\"usd\">32159000000"
+    },
+    "INTC_current_debt": {
+      "value": 3817.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "tag": "DebtCurrent",
+        "context": "c-9",
+        "period": [
+          null,
+          "2026-09-26"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": ".xbrl.org/2003/linkbase\" xmlns:srt=\"http://fasb.org/srt/2026\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-9\" decimals=\"-6\" id=\"f-174\" unitRef=\"usd\">3817000000"
+    },
+    "INTC_long_debt": {
+      "value": 46317.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "tag": "LongTermDebtNoncurrent",
+        "context": "c-9",
+        "period": [
+          null,
+          "2026-09-26"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": ".xbrl.org/2003/linkbase\" xmlns:srt=\"http://fasb.org/srt/2026\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-9\" decimals=\"-6\" id=\"f-180\" unitRef=\"usd\">46317000000"
+    },
+    "INTC_nci": {
+      "value": 16642.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "tag": "MinorityInterest",
+        "context": "c-9",
+        "period": [
+          null,
+          "2026-09-26"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": ".xbrl.org/2003/linkbase\" xmlns:srt=\"http://fasb.org/srt/2026\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-9\" decimals=\"-6\" id=\"f-199\" unitRef=\"usd\">16642000000"
+    },
+    "INTC_q3_sbc": {
+      "value": 586.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "note": "SegmentReportingDisclosureTextBlock"
+      },
+      "excerpt": "Share-based compensation 586 548 1,894 1,896"
+    },
+    "INTC_q3_nongaap_op": {
+      "value": 3234.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_release",
+      "selector": {
+        "table_zero_based": 11,
+        "row": "Non-GAAP operating income (loss)",
+        "column_zero_based": 0,
+        "divisor": 1
+      },
+      "excerpt": "Non-GAAP operating income (loss) $ 3,234 $ 1,524"
+    },
+    "INTC_q3_nongaap_net": {
+      "value": 2756.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_release",
+      "selector": {
+        "table_zero_based": 11,
+        "row": "Non-GAAP net income (loss) attributable to Intel",
+        "column_zero_based": 0,
+        "divisor": 1
+      },
+      "excerpt": "Non-GAAP net income (loss) attributable to Intel $ 2,756 $ 1,023"
+    },
+    "INTC_q3_gaap_eps": {
+      "value": 0.6,
+      "unit": "USD_per_share",
+      "kind": "disclosed_fact",
+      "source": "INTC_release",
+      "selector": {
+        "table_zero_based": 12,
+        "row": "GAAP earnings (loss) per share attributable to Intel—diluted",
+        "column_zero_based": 0,
+        "divisor": 1
+      },
+      "excerpt": "GAAP earnings (loss) per share attributable to Intel—diluted $ 0.60 $ 0.90"
+    },
+    "INTC_q3_nongaap_eps": {
+      "value": 0.52,
+      "unit": "USD_per_share",
+      "kind": "disclosed_fact",
+      "source": "INTC_release",
+      "selector": {
+        "table_zero_based": 12,
+        "row": "Non-GAAP earnings (loss) per share attributable to Intel—diluted",
+        "column_zero_based": 0,
+        "divisor": 1
+      },
+      "excerpt": "Non-GAAP earnings (loss) per share attributable to Intel—diluted $ 0.52 $ 0.23"
+    },
+    "INTC_q3_ocf": {
+      "value": 5082.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_release",
+      "selector": {
+        "table_zero_based": 12,
+        "row": "GAAP net cash provided by (used for) operating activities",
+        "column_zero_based": 0,
+        "divisor": 1
+      },
+      "excerpt": "GAAP net cash provided by (used for) operating activities $ 5,082 $ 2,546"
+    },
+    "INTC_q3_gross_capex": {
+      "value": -4219.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_release",
+      "selector": {
+        "table_zero_based": 12,
+        "row": "Additions to property, plant, and equipment (gross capital expenditures)",
+        "column_zero_based": 0,
+        "divisor": 1
+      },
+      "excerpt": "Additions to property, plant, and equipment (gross capital expenditures) (4,219) (2,956)"
+    },
+    "INTC_q3_partner_contribution_net": {
+      "value": 847.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_release",
+      "selector": {
+        "table_zero_based": 12,
+        "row": "Partner contributions, net",
+        "column_zero_based": 0,
+        "divisor": 1
+      },
+      "excerpt": "Partner contributions, net 847 1,346"
+    },
+    "INTC_q3_adjusted_fcf": {
+      "value": 1639.0,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_release",
+      "selector": {
+        "table_zero_based": 12,
+        "row": "Adjusted free cash flow",
+        "column_zero_based": 0,
+        "divisor": 1
+      },
+      "excerpt": "Adjusted free cash flow $ 1,639 $ 896"
+    },
+    "INTC_segments": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "note": "SegmentReportingDisclosureTextBlock",
+        "contains": "Net revenue, cost of sales"
+      },
+      "excerpt": "ctivity within the intersegment eliminations for Intel on a consolidated basis. Net revenue, cost of sales and operating expenses and operating income (loss) for each period were as follows: Three Months Ended (In Millions) Sep 26, 2026 Intel Products CCPG DCAI Total Intel Products Intel Foundry All Other Corporate Unallocated Intersegment Eliminations Total Consolidated Revenue $ 8,097 $ 7,318 $ 15,415 $ 6,697 $ 692 $ — $ (6,291) $ 16,513 Cost of sales and operating expenses 5,812 4,279 10,091 8,550 513 1,058 (6,221) 13,991 Operating income (loss) $ 2,285 $ 3,039 $ 5,324 $ (1,853) $ 179 $ (1,058) $ (70) $ 2,522 Three Months Ended (In Millions) Sep 27, 2025 Intel Products CCPG DCAI Total Intel Products Intel Foundry All Other Corporate Unallocated Intersegment Eliminations Total Consolidated Revenue $ 8,535 $ 4,117 $ 12,652 $ 4,235 $ 993 $ — $ (4,227) $ 13,653 Cost of sales and operating expenses 5,841 3,153 8,994 6,556 893 782 (4,255) 12,970 Operating income (loss) $ 2,694 $ 964 $ 3,658 $ (2,321) $ 100 $ (782) $ 28 $ 683 Nine Months Ended (In Millions) Sep 26, 2026 Intel Products CCPG DCAI Total Intel Products I"
+    },
+    "INTC_segment_cost_scope": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "note": "SegmentReportingDisclosureTextBlock",
+        "contains": "We do not allocate"
+      },
+      "excerpt": "a component of each Intel Products operating segment's operating income (loss). We do not allocate the following corporate operating expenses to our operating segments: ▪ restructuring and other charges; ▪ share-based compensation; and ▪ certain acquisition-related costs, including amortization and any impairment of acquisition-related intangibles and goodwill. We do not allocate the following non-operating items to our operating segments: ▪ gains and losses from equity investments; ▪ interest and other, net; and ▪ income taxes. Our CEO is our CODM. The CODM uses segment revenue and segment operating income (loss) to evaluate each segment's performance and allocate resources. These financial measures are utilized during our budgeting and forecasting process to assess profitability and enable decision-making regarding strategic initiatives, capital investments and personnel across all operating segments. Segment operating results regularly reviewed by our CODM also include total cost of sales and operating expenses directly attributable to each segment. We centrally manage all procurement, treasury and asset manag"
+    },
+    "INTC_external_foundry": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "note": "SegmentReportingDisclosureTextBlock",
+        "contains": "totaled $411 million"
+      },
+      "excerpt": "third-party foundry and assembly and test revenues from external customers that totaled $411 million in the three months ended September 26, 2026 and $878 million in the first nine months of 2026 ($32 million in the three months ended September 27, 2025 and $85 million in the first nine months of 2025). ▪ Segment expenses: consist of direct expenses for technology development, product manufacturing and services provided by Intel Foundry to internal and external customers, allocated expenses as described below and direct operating expenses. Direct expenses for product manufacturing include excess capacity charges, if any. All Other Our \"All Other\" category includes the results of operations from non-reportable segments, including our Mobileye business, our IMS business, start-up businesses that support our initiatives and historical results of operations from divested businesses, including Altera. Altera, which was previously a wholly owned subsidiary, was deconsolidated from our Consolidated Condensed Financial Statements effective September 12, 2025, following the closing of the sale of 51% of Altera's issued an"
+    },
+    "INTC_nci_economics": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "note": "MinorityInterestDisclosureTextBlock",
+        "contains": "On April 8, 2026"
+      },
+      "excerpt": "reduction in the fair value of the delay-related liquidated damages liability. On April 8, 2026, we reacquired Apollo's 49% minority ownership interest in Ireland SCIP for aggregate cash consideration of $14.2 billion, inclusive of transaction costs. As of September 26, 2026, we continue to own 100% of Ireland SCIP and the related operating and other ancillary agreements between Ireland SCIP, ourselves and Apollo have been substantially terminated. As a result of this equity transaction, in the second quarter of 2026 we eliminated the $142 million non-controlling interest balance related to Ireland SCIP, extinguished the $532 million derivative liability associated with the delay-related liquidated damages provisions and recognized the residual consideration of $13.5 billion as a reduction to our capital in excess of par value. Refer to \"Note 13: Derivative Financial Instruments\" within Notes to Consolidated Condensed Financial Statements. Cash consideration paid to Apollo has been included within partner distributions in the Consolidated Condensed Statements of Cash Flows for the nine months ended September 26,"
+    },
+    "INTC_escrow": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "note": "EarningsPerShareTextBlock",
+        "contains": "The fair value of the Escrowed Shares derivative liability"
+      },
+      "excerpt": "oss of $1.7 billion during the three and nine months ended September 27, 2025). The fair value of the Escrowed Shares derivative liability was $13.7 billion at September 26, 2026 and $2.7 billion at December 27, 2025, which we have recognized within other accrued liabilities and other long-term liabilities . Of the 132 million Escrowed Shares not yet released as of September 26, 2026, 66 million are considered not contingently issuable based on the terms of the U.S. Government Agreement and, as such, have been included in our computation of basic earnings (loss) per share for the three and nine months ended September 26, 2026. The remaining 66 million Escrowed Shares not yet released are considered contingently issuable based on the DOC's disbursements under Secure Enclave and, therefore, are excluded from basic and diluted earnings (loss) per share until the contingencies are met. Of the 158 million Escrowed Shares that remained outstanding as of September 27, 2025, 79 million were considered not contingently issuable and 79 million were considered contingently issuable. We also issued warrants to the DOC to pur"
+    },
+    "INTC_foundry_sale_warrant": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "note": "EarningsPerShareTextBlock",
+        "contains": "We also issued warrants"
+      },
+      "excerpt": "not contingently issuable and 79 million were considered contingently issuable. We also issued warrants to the DOC to purchase up to 241 million shares of our common stock at $20.00 per share (Warrants) that become exercisable if we cease to directly or indirectly own at least 51% of our foundry business. Potentially dilutive shares issuable under the Warrants have been excluded from all basic and diluted earnings (loss) per share calculations for the three and nine months ended September 26, 2026 as the Warrants are neither currently nor expected to become exercisable. If exercised, we can elect to settle the Warrants in net cash or net shares. Private Placement Share Sale to NVIDIA On September 15, 2025, we entered into an agreement to issue and sell 215 million shares of our common stock to NVIDIA at a price of $23.28 per share, representing an aggregate cash purchase price of $5.0 billion. The issuance and sale of the shares were completed the following quarter on December 26, 2025."
+    },
+    "INTC_eps_numerator": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "note": "EarningsPerShareTextBlock",
+        "contains": "adjusting net income attributable to Intel"
+      },
+      "excerpt": ", 2025, earnings per share attributable to Intel-diluted has been calculated by adjusting net income attributable to Intel for the gain of $120 million and loss of $2 million, respectively, related to the mark-to-market of that portion of the derivative liability that is attributable to 5 million and 342 thousand, respectively, contingent Escrowed Shares that were included in the weighted average shares of common stock outstanding-diluted during the period. Potentially dilutive shares of common stock from employee equity incentive plans, the stock purchase plan, and other contractual share issuance arrangements are determined by applying the treasury stock method. These potential shares include outstanding stock options, outstanding RSUs, shares issuable under the stock purchase plan, and Escrowed Shares under Secure Enclave. The dilutive impact of Escrowed Shares is determined from the beginning of the period through the date the shares are released. Due to our net loss in the nine months ended September 26, 2026, potentially dilutive shares of common stock from employee equity incentive plans, the stock purchas"
+    },
+    "INTC_tax": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "note": "IncomeTaxDisclosureTextBlock",
+        "contains": "In all periods presented"
+      },
+      "excerpt": "year-to-date ordinary income (loss) before taxes, adjusted for discrete items. In all periods presented, we were not able to benefit from our current year domestic loss before taxes due to the domestic valuation allowance. Our provision for taxes increased in the three months ended September 26, 2026 compared to the three months ended September 27, 2025 primarily due to increased profitability in the U.S. Our provision for taxes decreased in the nine months ended September 26, 2026 compared to the nine months ended September 27, 2025 primarily due to increased share-based compensation deductions. Additionally, our Consolidated Condensed Balance Sheets as of September 26, 2026 and December 27, 2025 contain certain tax receivables of $7.4 billion and $7.6 billion, respectively, within other current assets , and $2.5 billion and $182 million, respectively, within other long-term assets , primarily associated with AMIC claims."
+    },
+    "INTC_altera": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "note": "InvestmentsInDebtAndMarketableEquitySecuritiesAndCertainTradingAssetsDisclosureTextBlock",
+        "contains": "Altera In the third quarter"
+      },
+      "excerpt": "n equity investments, net , of which $396 million related to a single investee. Altera In the third quarter of 2025, we closed the sale of Altera and retained a 49% interest in the business. Refer to \"Note 9: Acquisitions and Divestitures\" within Notes to Consolidated Condensed Financial Statements. The carrying value of our non-marketable equity investment in Altera is classified within equity investments in the Consolidated Condensed Balance Sheets and was $3.1 billion as of September 26, 2026 ($3.2 billion as of December 27, 2025). We provide semiconductor wafer manufacturing services to Altera, a related party, in accordance with a wafer manufacturing and sale agreement, for which we recognized revenue of $126 million in the third quarter of 2026 and $446 million in the first nine months of 2026. Additionally, and in connection with the divestiture, we have been and will be reimbursed for costs that we incur on behalf of Altera for certain corporate services delivered under a transition services agreement, which may include information technology, finance, supply chain, and other services provided on an inter"
+    },
+    "INTC_classiq": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "note": "MergersAcquisitionsAndDispositionsDisclosuresTextBlock",
+        "contains": "Agreement to Acquire Classiq"
+      },
+      "excerpt": "ent and recorded net proceeds of $1.9 billion within cash and cash equivalents. Agreement to Acquire Classiq Technologies Ltd. In October 2026, we entered into a definitive agreement to acquire 100% of Classiq Technologies Ltd. for approximately $1.9 billion, subject to customary purchase price adjustments. The agreement also provides for up to $350 million of contingent consideration based on the achievement of specified performance milestones. The transaction is expected to close in the first half of 2027, subject to regulatory approvals and other customary closing conditions. We may elect to settle the purchase price in cash or shares of Intel common stock. We have not yet completed our assessment of the accounting for the transaction."
+    },
+    "INTC_q4_guidance": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "INTC_release",
+      "selector": {
+        "note": null,
+        "contains": "Intel's guidance for the fourth quarter"
+      },
+      "excerpt": "go-to-market execution across the company's product portfolio. Business Outlook Intel's guidance for the fourth quarter of 2026 includes both GAAP and non-GAAP estimates as follows: Q4 2026 GAAP Non-GAAP Revenue ($B) $15.0 - $16.0 Gross margin 37.1% 38.0% Tax Rate 31% 11% Earnings (Loss) Per Share Attributable to Intel—Diluted $0.10 $0.25 Reconciliations between GAAP and non-GAAP financial measures are included below. Actual results may differ materially from Intel’s business outlook as a result of, among other things, the factors described under “Forward-Looking Statements” below. The gross margin and EPS outlooks are based on the midpoint of the revenue range. Earnings Webcast Intel will hold a public webcast at 2 p.m. PT today to discuss the results for its third qua"
+    },
+    "INTC_fy_end": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "note": "CurrentFiscalYearEndDate",
+        "contains": "--12-26"
+      },
+      "excerpt": "--12-26"
+    },
+    "INTC_cash_minus_debt": {
+      "value": 3871.0,
+      "unit": "USD_m",
+      "kind": "derived",
+      "formula": "cash + short investments - current debt - long debt",
+      "inputs": [
+        "INTC_cash",
+        "INTC_short_investments",
+        "INTC_current_debt",
+        "INTC_long_debt"
+      ],
+      "caveat": "Before minority claims, leases, escrow-share treatment, working liquidity and committed acquisitions."
+    },
+    "INTC_q3_segment_op_vector": {
+      "value": [
+        2285.0,
+        3039.0,
+        5324.0,
+        -1853.0,
+        179.0,
+        -1058.0,
+        -70.0,
+        2522.0
+      ],
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "INTC_xbrl",
+      "selector": {
+        "note": "ScheduleOfSegmentReportingInformationBySegmentTextBlock"
+      },
+      "excerpt": "Operating income (loss) $ 2,285 $ 3,039 $ 5,324 $ (1,853) $ 179 $ (1,058) $ (70) $ 2,522 Three Months Ended"
+    },
+    "INTC_q3_segment_op_reconciled": {
+      "value": 2522.0,
+      "unit": "USD_m",
+      "kind": "derived",
+      "formula": "CCPG + DCAI + Foundry + AllOther + Corporate + Eliminations",
+      "inputs": [
+        "INTC_q3_segment_op_vector"
+      ],
+      "caveat": null
+    },
+    "INTC_q3_owner_op_before_acq_amort": {
+      "value": 2648.0,
+      "unit": "USD_m",
+      "kind": "derived",
+      "formula": "nonGAAP operating income - recurring SBC",
+      "inputs": [
+        "INTC_q3_nongaap_op",
+        "INTC_q3_sbc"
+      ],
+      "caveat": "Still adds back acquisition amortization/restructuring; not automatically distributable cash."
+    },
+    "BE_q3_revenue": {
+      "value": 1235.837,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_release",
+      "selector": {
+        "table_zero_based": 0,
+        "row": "Revenue",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Revenue $ 1,235,837 $ 1,065,365 $ 519,048"
+    },
+    "BE_q3_sbc": {
+      "value": 60.109,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_release",
+      "selector": {
+        "table_zero_based": 10,
+        "row": "Stock-based compensation expense",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Stock-based compensation expense 60,109 56,402 38,153"
+    },
+    "BE_q3_nongaap_op": {
+      "value": 285.691,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_release",
+      "selector": {
+        "table_zero_based": 10,
+        "row": "Non-GAAP operating income",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Non-GAAP operating income $ 285,691 $ 239,642 $ 46,249"
+    },
+    "BE_q3_da": {
+      "value": 13.805,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_release",
+      "selector": {
+        "table_zero_based": 12,
+        "row": "Depreciation & amortization",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Depreciation & amortization 13,805 13,746 12,800"
+    },
+    "BE_q3_pretax": {
+      "value": 249.793,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_release",
+      "selector": {
+        "table_zero_based": 6,
+        "row": "Profit (loss) before income taxes",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Profit (loss) before income taxes 249,793 200,326 (22,624)"
+    },
+    "BE_q3_tax": {
+      "value": 0.817,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_release",
+      "selector": {
+        "table_zero_based": 6,
+        "row": "Income tax provision",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Income tax provision 817 1,470 336"
+    },
+    "BE_q3_net_parent": {
+      "value": 250.271,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_release",
+      "selector": {
+        "table_zero_based": 6,
+        "row": "Net income (loss) attributable to common stockholders",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Net income (loss) attributable to common stockholders $ 250,271 $ 196,290 $ (23,093)"
+    },
+    "BE_q3_ocf": {
+      "value": -27.147,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_release",
+      "selector": {
+        "table_zero_based": 7,
+        "row": "Net cash (used in) provided by operating activities",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Net cash (used in) provided by operating activities (27,147) 226,432 19,669"
+    },
+    "BE_q3_capex_signed": {
+      "value": -153.487,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_release",
+      "selector": {
+        "table_zero_based": 7,
+        "row": "Purchase of property, plant and equipment",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Purchase of property, plant and equipment (153,487) (51,641) (12,301)"
+    },
+    "BE_q3_contract_asset_cash_change": {
+      "value": -430.348,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_release",
+      "selector": {
+        "table_zero_based": 7,
+        "row": "Contract assets",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Contract assets (430,348) (122,964) (129,086)"
+    },
+    "BE_q3_customer_deposit_cash_change": {
+      "value": 309.333,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_release",
+      "selector": {
+        "table_zero_based": 7,
+        "row": "Deferred revenue and customer deposits",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Deferred revenue and customer deposits 309,333 211,693 (19,293)"
+    },
+    "BE_financing_obligation_current": {
+      "value": 42.783,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_release",
+      "selector": {
+        "table": 4,
+        "row": "Financing obligations",
+        "part": "current"
+      },
+      "excerpt": "Financing obligations 42,783 51,308"
+    },
+    "BE_financing_obligation_long": {
+      "value": 142.212,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_release",
+      "selector": {
+        "table": 4,
+        "row": "Financing obligations",
+        "part": "long"
+      },
+      "excerpt": "Financing obligations 142,212 192,460"
+    },
+    "BE_debt_carrying": {
+      "value": 2476.449,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "tag": "LongTermDebt",
+        "context": "c-3",
+        "period": [
+          null,
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "/fasb.org/srt/2026\" xmlns:utr=\"http://www.xbrl.org/2009/utr\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-3\" decimals=\"-3\" id=\"f-1065\" unitRef=\"usd\">2476449000"
+    },
+    "BE_debt_principal": {
+      "value": 2525.721,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "tag": "DebtInstrumentCarryingAmount",
+        "context": "c-3",
+        "period": [
+          null,
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "/fasb.org/srt/2026\" xmlns:utr=\"http://www.xbrl.org/2009/utr\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-3\" decimals=\"-3\" id=\"f-1062\" unitRef=\"usd\">2525721000"
+    },
+    "BE_nci": {
+      "value": 30.233,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "tag": "MinorityInterest",
+        "context": "c-3",
+        "period": [
+          null,
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "//fasb.org/srt/2026\" xmlns:utr=\"http://www.xbrl.org/2009/utr\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-3\" decimals=\"-3\" id=\"f-118\" unitRef=\"usd\">30233000"
+    },
+    "BE_operating_leases": {
+      "value": 120.531,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "tag": "OperatingLeaseLiability",
+        "context": "c-3",
+        "period": [
+          null,
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "/fasb.org/srt/2026\" xmlns:utr=\"http://www.xbrl.org/2009/utr\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-3\" decimals=\"-3\" id=\"f-1304\" unitRef=\"usd\">120531000"
+    },
+    "BE_finance_leases": {
+      "value": 4.619,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "tag": "FinanceLeaseLiability",
+        "context": "c-3",
+        "period": [
+          null,
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "/fasb.org/srt/2026\" xmlns:utr=\"http://www.xbrl.org/2009/utr\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"c-3\" decimals=\"-3\" id=\"f-1318\" unitRef=\"usd\">4619000"
+    },
+    "BE_guidance": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "BE_release",
+      "selector": {
+        "note": null,
+        "contains": "Revenue: $4.4B"
+      },
+      "excerpt": "om Energy is increasing its financial guidance for full-year 2026 as follows: • Revenue: $4.4B - $4.6B • Non-GAAP Gross Margin: ~34% • Non-GAAP Operating Income: $960M - $1,030M • Non-GAAP EPS: $3.10 - $3.40 Investor Conference Call/ Webcast Details Bloom Energy will host a conference call today, October 22, 2026, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) to discuss its financial results. To participate in the live call, analysts and investors may call toll-free dial-in number: +1 833-461-5787 and toll-dial-in-number +1 585 542 9983. The conference ID is 713 024 124. A simultaneous live webcast will also be available under the Investor Relations section on our website at https://investor.bloomenergy.com. Following the webcast, an archived version will be available on Bloom Energy’s website for one year. A telephonic replay of the conference call will be available for one week following the call, by dialing +1 833 309 1852 or +1 929 828 5978 and entering passcode 713 024 124. Additional Information and Wher"
+    },
+    "BE_debt_terms": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "note": "DebtDisclosureTextBlock",
+        "contains": "Initial conversion rate"
+      },
+      "excerpt": "9 7 Conversion trigger quarter-end date 6 March 31, 2026 8 September 30, 2024 8 Initial conversion rate, shares of common stock per $1,000 principal amount of notes 9 5.1290 47.9795 Initial conversion price, per share of common stock 9 $194.97 $20.84 Incremental shares under Make-Whole Fundamental Change 10 , shares of common stock per $1,000 principal amount 9 2.6926 15.5932 The maximum number of shares into which the notes could have been potentially converted if the conversion features were triggered: as of September 30, 2026 19,554,000 1,447,614 as of December 31, 2025 19,554,000 4,775,899 Effective interest rate 0.5% 1.1% Customary provisions relating to the occurrence of Events of Default See footnote 11 See footnote 11 Classification of net carrying value in condensed consolidated balance sheets. as of September 30, 2026 Long-term liability Long-term liability as of December 31, 2025 Long-term liability Long-term liability 1 Issued pursuant to, and are governed by, an indenture, between us and U.S. Bank Trus"
+    },
+    "BE_tax": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "note": "IncomeTaxDisclosureTextBlock",
+        "contains": "effective tax rates of 0.3%"
+      },
+      "excerpt": "ion and $2.7 million on pre-tax income of $249.8 million and $524.3 million for effective tax rates of 0.3% and 0.5%, respectively. For the three and nine months ended September 30, 2025, we recorded an income tax provision of $0.3 million and $1.8 million on pre-tax losses of $22.6 million and $86.8 million for effective tax rates of (1.5)% and (2.1)%, respectively. The effective tax rate for the three and nine months ended September 30, 2026 and 2025, is lower than the statutory federal tax rate primarily due to a full valuation allowance against U.S. deferred tax assets. For additional information on income taxes, refer to Part II, Item 8, Note 15— Income Taxes in our 2025 Form 10-K."
+    },
+    "BE_contract_balances": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "note": "RevenueFromContractWithCustomerTextBlock",
+        "contains": "Contract Balances"
+      },
+      "excerpt": "Revenue Recognition Contract Balances The following table provides information about accounts receivables, contract assets, customer deposits and deferred revenue from contracts with customers (in thousands): September 30, December 31, 2026 2025 Accounts receivable $ 634,743 $ 371,796 Contract assets 858,646 241,186 Customer deposits 661,354 78,207 Deferred revenue 93,026 65,608 Accounts receivable and contract assets increased by $262.9 million and $617.5 million, respectively, for the nine months ended September 30, 2026, primarily due to higher revenue volume, increased project activity driven by growing demand for our products and installation services, and the timing of billing milestones. The increase in customer deposits of $583.1 million for the nine months ended September 30, 2026, was primarily driven by receipt of new deposits associated with recently executed customer agreements and milestone payments on ongoing projects, partially offset by ce"
+    },
+    "BE_customer_warrant": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "note": "RevenueFromContractWithCustomerTextBlock",
+        "contains": "aggregate fair value of the shares issued"
+      },
+      "excerpt": "d additional consideration with a fair value of $72.3 million. As a result, the aggregate fair value of the shares issued upon exercise of the Warrant, including the incremental shares, was $323.9 million. Prior to the Exercise Date, $12.9 million had been recognized in Additional Paid-in Capital . Following the Exercise Date, we recorded an incremental $311.0 million to Additional Paid-in Capital , with corresponding debits to current and long-term Customer Consideration Asset of $91.0 million and $215.5 million, respectively, as of September 30, 2026, and recorded revenue adjustments resulting in an increase of $0.5 million and a reduction of $1.4 million for the three and nine months ended September 30, 2026, respectively. Customer Consideration Asset represents upfront share‑based consideration payable to a customer’s customer and is amortized as a reduction of revenue as the underlying Energy Server systems sold under the Oracle arrangement are delivered. As of September 30, 2026, $17.3 million has been recogn"
+    },
+    "BE_jv": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "note": "EquityMethodInvestmentsDisclosureTextBlock",
+        "contains": "maximum exposure to loss"
+      },
+      "excerpt": "C 6.2% 9.9% Bolt US JVCo LLC 6.2% 9.9% Other JVs ORC HoldCo LLC 15.0% 15.0% Our maximum exposure to loss from the involvement with the Fund JVs as of September 30, 2026 is $63.4 million. This amount consists of: (i) the carrying amount of our equity investments, totaling $28.2 million, (ii) remaining unfunded capital commitments of $14.5 million, and (iii) deferred profit related to sales to the Fund JVs of $20.7 million. Our total capital commitment to the Fund JVs as of September 30, 2026 is $71.6 million. For details related to our maximum exposure to loss from the involvement with the Fund JVs and our capital commitments, see Part II, Item 8, Note 7— Investments in Unconsolidated Affiliates in our 2025 Form 10-K. Our share of income or loss from each Fund JV for the period represents the change in our calculated liquidation claim from the beginning to the end of the reporting period, adjusted for capital contributions and distributions made during the period. The resulting equity‑method income or loss is presen"
+    },
+    "BE_sbc_note": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "BE_xbrl",
+      "selector": {
+        "note": "ScheduleOfCompensationCostForShareBasedPaymentArrangementsAllocationOfShareBasedCompensationCostsByPlanTableTextBlock",
+        "contains": "The following table summarizes"
+      },
+      "excerpt": "The following table summarizes the components of stock-based compensation expense in the condensed consolidated statements of operations (in thousands): Three Months Ended Nine Months Ended September 30, September 30, 2026 2025 2026 2025 Cost of revenue $ 9,048 $ 5,719 $ 29,128 $ 16,262 Research and development 13,153 8,205 39,345 23,945 Sales and marketing 14,862 7,145 42,750 16,975 General and administrative 23,046 17,084 62,292 43,350 $ 60,109 $ 38,153 $ 173,515 $ 100,532"
+    },
+    "BE_q3_fcf": {
+      "value": -180.634,
+      "unit": "USD_m",
+      "kind": "derived",
+      "formula": "OCF - cash PP&E purchases",
+      "inputs": [
+        "BE_q3_ocf",
+        "BE_q3_capex_signed"
+      ],
+      "caveat": null
+    },
+    "BE_9m_fcf": {
+      "value": 41.58499999999998,
+      "unit": "USD_m",
+      "kind": "derived",
+      "formula": "9m OCF - 9m cash PP&E purchases",
+      "inputs": [
+        "BE_9m_ocf",
+        "BE_9m_capex"
+      ],
+      "caveat": null
+    },
+    "BE_q3_tax_rate": {
+      "value": 0.0032707081463451736,
+      "unit": "fraction",
+      "kind": "derived",
+      "formula": "tax / pretax",
+      "inputs": [
+        "BE_q3_tax",
+        "BE_q3_pretax"
+      ],
+      "caveat": null
+    },
+    "BE_q3_sbc_ratio": {
+      "value": 0.048638291295696766,
+      "unit": "fraction",
+      "kind": "derived",
+      "formula": "SBC / revenue",
+      "inputs": [
+        "BE_q3_sbc",
+        "BE_q3_revenue"
+      ],
+      "caveat": null
+    },
+    "BE_debt_like_less_cash": {
+      "value": 228.6329999999998,
+      "unit": "USD_m",
+      "kind": "derived",
+      "formula": "debt principal + financing obligations + finance leases - cash",
+      "inputs": [
+        "BE_debt_principal",
+        "BE_financing_obligation_current",
+        "BE_financing_obligation_long",
+        "BE_finance_leases",
+        "BE_cash"
+      ],
+      "caveat": "Before NCI and operating leases; operating-lease treatment must match operating-profit definition."
+    },
+    "TEM_q3_diagnostics_revenue": {
+      "value": 303.47,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 7,
+        "row": "Diagnostics revenue",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Diagnostics revenue $ 303,470 $ 252,878 $ 853,901 $ 688,525"
+    },
+    "TEM_q3_data_revenue": {
+      "value": 108.067,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 8,
+        "row": "Data and applications revenue",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Data and applications revenue $ 108,067 $ 81,328 $ 288,238 $ 216,053"
+    },
+    "TEM_q3_diagnostics_gp": {
+      "value": 189.428,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 7,
+        "row": "Gross profit, diagnostics",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Gross profit, diagnostics $ 189,428 $ 154,235 $ 530,666 $ 405,343"
+    },
+    "TEM_q3_data_gp": {
+      "value": 77.273,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 8,
+        "row": "Gross profit, data and applications",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Gross profit, data and applications $ 77,273 $ 55,707 $ 204,574 $ 154,841"
+    },
+    "TEM_q3_sbc": {
+      "value": 48.074,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 11,
+        "row": "Stock-based compensation expense",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Stock-based compensation expense 48,074 33,979 154,901 79,408"
+    },
+    "TEM_q3_sbc_payroll": {
+      "value": 2.749,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 11,
+        "row": "Employer payroll tax related to stock-based compensation",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Employer payroll tax related to stock-based compensation 2,749 1,039 7,800 8,165"
+    },
+    "TEM_q3_acq_amort": {
+      "value": 16.735,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 11,
+        "row": "Amortization of intangibles due to acquisition",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Amortization of intangibles due to acquisition 16,735 16,764 50,207 44,691"
+    },
+    "TEM_q3_nongaap_op": {
+      "value": 14.422,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 11,
+        "row": "Non-GAAP income (loss) from operations",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Non-GAAP income (loss) from operations $ 14,422 $ (8,662 ) $ 134 $ (51,475 )"
+    },
+    "TEM_q3_adjusted_ebitda": {
+      "value": 25.572,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 13,
+        "row": "Adjusted EBITDA",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Adjusted EBITDA $ 25,572 $ 1,476 $ 30,783 $ (20,278 )"
+    },
+    "TEM_q3_net_loss": {
+      "value": -14.851,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 1,
+        "row": "Net loss $",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Net loss $ (14,851 ) $ (79,982 ) $ (135,128 ) $ (190,862 )"
+    },
+    "TEM_q3_equity_fv_adjustment": {
+      "value": -41.49,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 12,
+        "row": "Fair value changes (1)",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Fair value changes (1) (41,490 ) 1,255 (107,750 ) (4,441 )"
+    },
+    "TEM_q3_da_depreciation": {
+      "value": 7.338,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 13,
+        "row": "Depreciation",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Depreciation 7,338 8,120 21,888 24,350"
+    },
+    "TEM_q3_da_amort": {
+      "value": 18.894,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 13,
+        "row": "Amortization ",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Amortization 18,894 18,911 56,504 51,066"
+    },
+    "TEM_marketable_current": {
+      "value": 46.874,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 2,
+        "row": "Marketable equity securities",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Marketable equity securities 46,874 150,211"
+    },
+    "TEM_marketable_long": {
+      "value": 212.276,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 2,
+        "row": "Marketable equity securities, less current portion",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Marketable equity securities, less current portion 212,276 —"
+    },
+    "TEM_notes_carrying": {
+      "value": 1174.877,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "tag": "ConvertibleSeniorNotesNet",
+        "context": "C_1a9d5b11-7977-4007-8148-74118618582b",
+        "period": [
+          null,
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "rldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"C_1a9d5b11-7977-4007-8148-74118618582b\" decimals=\"-3\" id=\"F_7c71330b-dfc9-45d7-8824-63e8c5c5a0be\" unitRef=\"U_USD\">1174877000"
+    },
+    "TEM_google_note": {
+      "value": 175.967,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "tag": "ConvertibleDebtNoncurrent",
+        "context": "C_1a9d5b11-7977-4007-8148-74118618582b",
+        "period": [
+          null,
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "rldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"C_1a9d5b11-7977-4007-8148-74118618582b\" decimals=\"-3\" id=\"F_8f481737-a9ae-491a-874b-df004ff2e986\" unitRef=\"U_USD\">175967000"
+    },
+    "TEM_9m_software_cash": {
+      "value": 12.252,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "tag": "PaymentsToAcquireSoftware",
+        "context": "C_5d9f8dd0-9bbe-4c34-b451-6447a646669b",
+        "period": [
+          "2026-01-01",
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "rldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"C_5d9f8dd0-9bbe-4c34-b451-6447a646669b\" decimals=\"-3\" id=\"F_5d6fa93c-debf-455a-8674-29970c647967\" unitRef=\"U_USD\">12252000"
+    },
+    "TEM_fy25_software_cash": {
+      "value": 6.216,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_fy2025",
+      "selector": {
+        "tag": "PaymentsToAcquireSoftware",
+        "context": "C_21bbf341-8dac-4fe8-a1ec-45ed6fbad523",
+        "period": [
+          "2025-01-01",
+          "2025-12-31"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "rldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"C_21bbf341-8dac-4fe8-a1ec-45ed6fbad523\" decimals=\"-3\" id=\"F_eb6eb5f6-d618-483d-91e8-5b38f064e098\" unitRef=\"U_USD\">6216000"
+    },
+    "TEM_9m25_software_cash": {
+      "value": 4.635,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "tag": "PaymentsToAcquireSoftware",
+        "context": "C_931252e1-e9d1-46ef-90e4-187c37906643",
+        "period": [
+          "2025-01-01",
+          "2025-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "rldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"C_931252e1-e9d1-46ef-90e4-187c37906643\" decimals=\"-3\" id=\"F_798478c2-ca6b-45b3-a37d-afa5230cb5f6\" unitRef=\"U_USD\">4635000"
+    },
+    "TEM_9m_da_raw": {
+      "value": -78.392,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "tag": "DepreciationOfTangibleAssetsAndAmortizationOfIntangibleAssets",
+        "context": "C_5d9f8dd0-9bbe-4c34-b451-6447a646669b",
+        "period": [
+          "2026-01-01",
+          "2026-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "rldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"C_5d9f8dd0-9bbe-4c34-b451-6447a646669b\" decimals=\"-3\" id=\"F_3db5ea49-0a24-4c61-ba51-3c1430b01db0\" unitRef=\"U_USD\">-78392000"
+    },
+    "TEM_9m25_da_raw": {
+      "value": -75.416,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "tag": "DepreciationOfTangibleAssetsAndAmortizationOfIntangibleAssets",
+        "context": "C_931252e1-e9d1-46ef-90e4-187c37906643",
+        "period": [
+          "2025-01-01",
+          "2025-09-30"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "rldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"C_931252e1-e9d1-46ef-90e4-187c37906643\" decimals=\"-3\" id=\"F_fce86648-bba0-49f8-b5b7-9e49596192bc\" unitRef=\"U_USD\">-75416000"
+    },
+    "TEM_fy25_da_raw": {
+      "value": -102.324,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_fy2025",
+      "selector": {
+        "tag": "DepreciationOfTangibleAssetsAndAmortizationOfIntangibleAssets",
+        "context": "C_21bbf341-8dac-4fe8-a1ec-45ed6fbad523",
+        "period": [
+          "2025-01-01",
+          "2025-12-31"
+        ],
+        "scale": 1000000.0
+      },
+      "excerpt": "rldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" contextRef=\"C_21bbf341-8dac-4fe8-a1ec-45ed6fbad523\" decimals=\"-3\" id=\"F_6731c1be-67ec-4f37-9f25-442be3422e83\" unitRef=\"U_USD\">-102324000"
+    },
+    "TEM_9m_da_presentation": {
+      "value": 78.392,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "table_zero_based": 4,
+        "row": "Depreciation and amortization",
+        "column_zero_based": 0,
+        "divisor": 1000
+      },
+      "excerpt": "Depreciation and amortization 78,392 75,416"
+    },
+    "TEM_ttm_da": {
+      "value": 105.3,
+      "unit": "USD_m",
+      "kind": "derived",
+      "formula": "positive cash-flow presentation: FY25 DA - 9m25 DA + 9m26 DA",
+      "inputs": [
+        "TEM_fy25_da_raw",
+        "TEM_9m25_da_raw",
+        "TEM_9m_da_raw",
+        "TEM_9m_da_presentation"
+      ],
+      "caveat": null
+    },
+    "TEM_q3_owner_op_before_acq_amort": {
+      "value": -36.401,
+      "unit": "USD_m",
+      "kind": "derived",
+      "formula": "nonGAAP op - SBC - SBC payroll taxes",
+      "inputs": [
+        "TEM_q3_nongaap_op",
+        "TEM_q3_sbc",
+        "TEM_q3_sbc_payroll"
+      ],
+      "caveat": null
+    },
+    "TEM_q3_ebitda_retaining_sbc": {
+      "value": -25.250999999999998,
+      "unit": "USD_m",
+      "kind": "derived",
+      "formula": "adjusted EBITDA - SBC - SBC payroll taxes",
+      "inputs": [
+        "TEM_q3_adjusted_ebitda",
+        "TEM_q3_sbc",
+        "TEM_q3_sbc_payroll"
+      ],
+      "caveat": null
+    },
+    "TEM_9m_fcf_including_software": {
+      "value": -107.503,
+      "unit": "USD_m",
+      "kind": "derived",
+      "formula": "OCF - physical capex - capitalized software cash",
+      "inputs": [
+        "TEM_9m_ocf",
+        "TEM_9m_capex",
+        "TEM_9m_software_cash"
+      ],
+      "caveat": null
+    },
+    "TEM_debt_carrying_total": {
+      "value": 1350.844,
+      "unit": "USD_m",
+      "kind": "derived",
+      "formula": "senior notes + Google note",
+      "inputs": [
+        "TEM_notes_carrying",
+        "TEM_google_note"
+      ],
+      "caveat": null
+    },
+    "TEM_debt_less_cash": {
+      "value": 760.365,
+      "unit": "USD_m",
+      "kind": "derived",
+      "formula": "carrying debt - unrestricted cash",
+      "inputs": [
+        "TEM_debt_carrying_total",
+        "TEM_cash"
+      ],
+      "caveat": null
+    },
+    "TEM_marketable_equity": {
+      "value": 259.15000000000003,
+      "unit": "USD_m",
+      "kind": "derived",
+      "formula": "current + noncurrent equity securities",
+      "inputs": [
+        "TEM_marketable_current",
+        "TEM_marketable_long"
+      ],
+      "caveat": null
+    },
+    "TEM_guidance": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "TEM_release",
+      "selector": {
+        "note": null,
+        "contains": "Tempus is increasing its full year"
+      },
+      "excerpt": "share, basic and diluted $ 0.07 $ (0.11 ) 164 % Financial Outlook and Guidance Tempus is increasing its full year 2026 revenue guidance to $1.60 to $1.605 billion, which represents ~25% annual growth. We continue to expect 2026 Adjusted EBITDA to be ~$65 million. For additional information on the quarter, including a letter from our CEO and CFO, please visit our investor relations site at investors.tempus.com. Webcast and Conference Call Information A conference call and webcast will begin today, November 2, 2026 at 8:45 a.m. Eastern Time. Interested parties may access details at: Conference ID: 579 261 752 United States (Toll-Free): (833) 461-5787 International (Toll): +1 (585) 542-9983 Live webcast can be accessed here The webcast may be accessed on the company’s investor relations website at investors.tempus.com. For those unable to listen to the live webcast, a recording will be made available on the company’s website after the event and will be accessible for one year. Visit the investor relations website to find the company’s latest deck, and commentary on the quarter by Eric Lefkofsky, Founder and CEO, and Jim Rogers, CFO, which will be discussed on the"
+    },
+    "TEM_awards": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "note": "ScheduleOfAntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareTextBlock",
+        "contains": "The following outstanding shares"
+      },
+      "excerpt": "The following outstanding shares of common stock equivalents were excluded from the calculation of diluted net loss per s hare for the three and nine months ended September 30, 2026 and 2025, as the impact of including them would have been anti-dilutive. As of September 30, 2026 2025 Deep 6 holdback liability — 13,614 Paige holdback liability — 85,966 Unvested RSUs 5,931,276 6,427,465 Unvested RSAs 7,601 20,630 Unvested PSUs 1,929,552 2,569,600 Shares issuable upon conversion of Notes (1) 15,550,198 9,292,529 Total potentially dilutive shares 23,418,627 18,409,804 (1) As disclosed in Note 12 , the Company entered into the Capped Call Transactions in connection with the pricing of the Notes. The Capped Call Transactions are generally expected to reduce the potential dilution to the Company’s Class A common stock upon conversion of the Notes. As such, the impact of the Capped Call Transactions was excluded from the calculation as the effect of the Capped Call Transactions if issued upon conversion of the Notes, would have been anti-dilutive."
+    },
+    "TEM_google_note_terms": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "note": "DebtDisclosureTextBlock",
+        "contains": "Convertible Promissory Note"
+      },
+      "excerpt": "ns 0.0 % 12.8 % 12.9 % 12.7 % Revolving Credit Facility 0.0 % 8.2 % 8.0 % 8.0 % Convertible Promissory Note On February 22, 2025, the Company amended its convertible promissory note (the \"Second Amended Note\") with Google LLC (\"Google\"), originally entered into on June 22, 2020 (the \"Initial Note\"), and subsequently amended on November 19, 2020 (the \"Amended Note\"). The amendment extended the maturity date of the Second Amended Note from March 22, 2026 to December 31, 2030 . In addition, the amendment provides the Company the option upon maturity to repay up to 50 % of the outstanding principal and accrued interest balance (the \"Outstanding Amount\") in shares of the Company's Class A common stock equal to the quotient obtained by dividing (1) the Outstanding Amount on the maturity date, by (2) the average of the last trading price on each trading day during the twenty day period ending immediately prior to the maturity date. The amendment was accounted for as a modification. The principal balance of the Second Amended Note was reset to $ 238.8 million, which is the total of the then-outstanding principal and accrued interest. Consistent with the terms of the Ame"
+    },
+    "TEM_2032_terms": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "note": "DebtDisclosureTextBlock",
+        "contains": "14.4388 shares"
+      },
+      "excerpt": "he Company’s election. The conversion rate for the 2032 Notes will initially be 14.4388 shares of the Company's Class A common stock per $ 1,000 principal amount of 2032 Notes, which is equivalent to an initial conversion price of approximately $ 69.26 per share of the Company's Class A common stock. The conversion rate is subject to adjustment under certain circumstances. On or after May 21, 2029, the Company may redeem for cash all or any portion of the 2032 Notes if the last reported sale price of the Company's Class A common stock has been at least 130 % of the conversion price for the 2032 Notes then in effect for at least 20 trading days (whether or not consecutive) during any 30 consecutive trading day period (including the last trading day of such period) ending on, and including, the trading day immediately preceding the date on which the Company provides notice of redemption at a redemption price equal to 100 % of the principal amount of the 2032 Notes to be redeemed, plus accrued and unpaid special interest, if any, to, but excluding, the redemption date. If the Company redeems less than all the outstanding 2032 Notes, at least $ 75.0 million aggregat"
+    },
+    "TEM_capped_calls": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "note": "DebtDisclosureTextBlock",
+        "contains": "Capped Call Transactions In connection"
+      },
+      "excerpt": "expense 2,624 2,567 7,815 2,567 Effective interest rate 1.4 % 1.4 % 1.4 % 1.4 % Capped Call Transactions In connection with the pricing of the 2032 Notes on May 7, 2026, and the exercise in full by the initial purchasers of their option to purchase additional 2032 Notes on May 8, 2026, the Company entered into capped call transactions (the \"2032 Capped Call\") with one of the initial purchasers or its affiliate and other financial institutions. The 2032 Capped Call is expected generally to reduce the potential dilution to the Company's Class A common stock upon any conversion of the 2032 Notes and/or offset any cash payments the Company is required to make in excess of the principal amount of converted 2032 Notes, with such reduction and/or offset subject to a cap based on a cap price initially equal to $ 98.9400 per share, which is subject to certain adjustments under the terms of the 2032 Capped Call. The 2032 Capped Call have an initial strike price of approximately $ 69.26 per share, subject to certain adjustments, which corresponds to the initial conversion price of the 2032 Notes. The 2032 Capped Call cover, subject to anti-dilution adjustments, approximate"
+    },
+    "TEM_securities": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "note": "FairValueDisclosuresTextBlock",
+        "contains": "Personalis common stock is recorded"
+      },
+      "excerpt": "nding common stock and has no significant influence or control over Personalis. Personalis common stock is recorded in Marketable equity securities, less current portion on the condensed consolidated balance sheet. Changes in fair value of marketable equity securities are recorded in earnings within Other income, net on the condensed consolidated statement of operations and comprehensive loss. The following summarizes the portion of unrealized gains and losses recorded during the three and nine months ended September 30, 2026 and 2025 that relate to marketable equity securities held as of September 30, 2026 and 2025 (in thousands). Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 Net (gain) loss during the period on marketable equity securities $ ( 42,773 ) $ 1,276 $ ( 108,939 ) $ ( 4,731 ) Less: Net gain recognized during the period on marketable equity securities sold during the period — — — ( 3,264 ) Unrealized (gain) loss recognized during the period on marketable equity securities still held at the reporting date $ ( 42,773 ) $ 1,276 $ ( 108,939 ) $ ( 1,467 )"
+    },
+    "TEM_tax": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "note": "IncomeTaxDisclosureTextBlock",
+        "contains": "full valuation allowance"
+      },
+      "excerpt": "ffers from the statutory federal income tax rate primarily due to the Company's full valuation allowance position in the US which prevents the Company from benefiting current year losses. Due to the Company’s history of losses in the United States, a full valuation allowance on all other deferred tax assets, including net operating loss carryforwards and other book versus tax differences, was maintained. The Company will continue to evaluate the realizability of its deferred tax assets on a quarterly basis and adjust the valuation allowance as necessary based on the weight of available evidence. For the three and nine months ended September 30, 2025 , the Company recorded an income tax expense of $ 0.3 million and income tax benefit of $ 45.7 million. This benefit was the result of a discrete tax benefit of $ 46.2 million recorded from the release of a portion of the valuation allowance attributable to net deferred tax liabilities recorded on Ambry's opening balance sheet which offset certain net deferred tax assets of the Company. The effective tax rate for the nine months ended September 30, 2025 differs from the statutory federal income tax rate primarily due"
+    },
+    "TEM_bms": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "note": "SubsequentEventsTextBlock",
+        "contains": "BMS will pay the Company"
+      },
+      "excerpt": "ly licensed from Pathos. The Onco SOW has a term expiring on December 31, 2031. BMS will pay the Company $ 137.5 million in aggregate fixed payments over the term, with payments invoiced quarterly throughout. BMS may terminate the Onco SOW upon 12 month s’ prior written notice and payment of a substantial termination fee. Neurology Data and Agentic Tool License with Pathos, Including Sublicense Rights to BMS On October 22, 2026, the Company and Pathos entered into an Order Form relating to neurology data and an agentic data analysis tool to be used by Pathos and Bristol-Myers Squibb Company (“BMS”) to support therapeutic product development (the “Neuro Order Form”) under the Amended and Restated Master Agreement. Pursuant to the Neuro Order Form, the Company will use commercially reasonable efforts to deliver and license to Pathos 500,000 de-identified records of patients diagnosed with Alzheimer’s disease or other specified neurological conditions, at a rate of 100,000 records during each year of the Neuro Order Form’s five-year term. The Company has also granted Pathos a license to an agentic tool that permits interrogation and analysis of the licensed data (t"
+    },
+    "TEM_pathos": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "TEM_xbrl",
+      "selector": {
+        "note": "SubsequentEventsTextBlock",
+        "contains": "aggregate fees of up to $ 55.0 million"
+      },
+      "excerpt": "e Letter). In connection with the Neuro Order Form, Pathos will pay the Company aggregate fees of up to $ 55.0 million in cash, consisting of (i) $ 50.0 million in data license fees of $ 100 per delivered record, invoiced monthly, and (ii) $ 5.0 million for the availability of record updates, invoiced quarterly. Because the data license fees are based on the number of records delivered, the amount that the Company will earn under the Neuro Order Form will depend on its delivery of records during the five-year term. Side Letter among Tempus, Pathos, and BMS Also on October 22, 2026 , the Company, Pathos, and BMS entered into a side letter agreement relating to the Neuro Order Form (the \"Side Letter\"), which confirms the Company’s consent to the sublicense from Pathos to BMS of the data and Tempus Agent provided under the Neuro Order Form. The Side Letter also establishes that the Company will not license the applicable neurology data records to any third party other than BMS, Pathos, and certain subcontractors during the period beginning when an applicable record is first delivered to Pathos and ending 18 month s after the later of (i) such delivery date and (ii)"
+    },
+    "PSNL_personalis_management_Revenue (2)": {
+      "value": [
+        90.0,
+        143.0,
+        272.0,
+        457.0,
+        758.0,
+        1150.0,
+        1575.0,
+        1940.0,
+        2240.0,
+        2539.0,
+        2825.0,
+        3084.0,
+        3302.0,
+        3467.0
+      ],
+      "unit": "USD_m",
+      "kind": "management_projection_not_fact",
+      "source": "TEM_s4a",
+      "selector": {
+        "table_zero_based": 254,
+        "row": "Revenue (2)"
+      },
+      "excerpt": "Revenue (2) $ 90 $ 143 $ 272 $ 457 $ 758 $ 1,150 $ 1,575 $ 1,940 $ 2,240 $ 2,539 $ 2,825 $ 3,084 $ 3,302 $ 3,467"
+    },
+    "PSNL_personalis_management_EBIT (3)": {
+      "value": [
+        -126.0,
+        -119.0,
+        -85.0,
+        -35.0,
+        46.0,
+        160.0,
+        310.0,
+        441.0,
+        594.0,
+        673.0,
+        749.0,
+        818.0,
+        876.0,
+        919.0
+      ],
+      "unit": "USD_m",
+      "kind": "management_projection_not_fact",
+      "source": "TEM_s4a",
+      "selector": {
+        "table_zero_based": 254,
+        "row": "EBIT (3)"
+      },
+      "excerpt": "EBIT (3) $ (126 ) $ (119 ) $ (85 ) $ (35 ) $ 46 $ 160 $ 310 $ 441 $ 594 $ 673 $ 749 $ 818 $ 876 $ 919"
+    },
+    "PSNL_personalis_management_(Plus): D&A": {
+      "value": [
+        10.0,
+        13.0,
+        16.0,
+        19.0,
+        21.0,
+        27.0,
+        32.0,
+        38.0,
+        45.0,
+        50.0,
+        53.0,
+        57.0,
+        60.0,
+        60.0
+      ],
+      "unit": "USD_m",
+      "kind": "management_projection_not_fact",
+      "source": "TEM_s4a",
+      "selector": {
+        "table_zero_based": 254,
+        "row": "(Plus): D&A"
+      },
+      "excerpt": "(Plus): D&A $ 10 $ 13 $ 16 $ 19 $ 21 $ 27 $ 32 $ 38 $ 45 $ 50 $ 53 $ 57 $ 60 $ 60"
+    },
+    "PSNL_personalis_management_(Plus): SBC": {
+      "value": [
+        10.0,
+        11.0,
+        25.0,
+        33.0,
+        38.0,
+        46.0,
+        51.0,
+        51.0,
+        56.0,
+        64.0,
+        74.0,
+        82.0,
+        89.0,
+        96.0
+      ],
+      "unit": "USD_m",
+      "kind": "management_projection_not_fact",
+      "source": "TEM_s4a",
+      "selector": {
+        "table_zero_based": 254,
+        "row": "(Plus): SBC"
+      },
+      "excerpt": "(Plus): SBC $ 10 $ 11 $ 25 $ 33 $ 38 $ 46 $ 51 $ 51 $ 56 $ 64 $ 74 $ 82 $ 89 $ 96"
+    },
+    "PSNL_personalis_management_NOPAT (5)": {
+      "value": [
+        -126.0,
+        -119.0,
+        -85.0,
+        -35.0,
+        33.0,
+        115.0,
+        223.0,
+        318.0,
+        428.0,
+        485.0,
+        539.0,
+        589.0,
+        631.0,
+        662.0
+      ],
+      "unit": "USD_m",
+      "kind": "management_projection_not_fact",
+      "source": "TEM_s4a",
+      "selector": {
+        "table_zero_based": 254,
+        "row": "NOPAT (5)"
+      },
+      "excerpt": "NOPAT (5) $ (126 ) $ (119 ) $ (85 ) $ (35 ) $ 33 $ 115 $ 223 $ 318 $ 428 $ 485 $ 539 $ 589 $ 631 $ 662"
+    },
+    "PSNL_personalis_management_Unlevered Free Cash Flow (6)": {
+      "value": [
+        -125.0,
+        -124.0,
+        -66.0,
+        -31.0,
+        6.0,
+        103.0,
+        216.0,
+        311.0,
+        415.0,
+        477.0,
+        541.0,
+        604.0,
+        661.0,
+        708.0
+      ],
+      "unit": "USD_m",
+      "kind": "management_projection_not_fact",
+      "source": "TEM_s4a",
+      "selector": {
+        "table_zero_based": 254,
+        "row": "Unlevered Free Cash Flow (6)"
+      },
+      "excerpt": "Unlevered Free Cash Flow (6) $ (125 ) $ (124 ) $ (66 ) $ (31 ) $ 6 $ 103 $ 216 $ 311 $ 415 $ 477 $ 541 $ 604 $ 661 $ 708"
+    },
+    "PSNL_tempus_management_for_personalis_Revenue": {
+      "value": [
+        79.0,
+        115.0,
+        172.0,
+        242.0,
+        333.0,
+        457.0,
+        623.0,
+        843.0,
+        1127.0,
+        1484.0,
+        1915.0,
+        2413.0,
+        2963.0,
+        3539.0,
+        4109.0
+      ],
+      "unit": "USD_m",
+      "kind": "management_projection_not_fact",
+      "source": "TEM_s4a",
+      "selector": {
+        "table_zero_based": 262,
+        "row": "Revenue"
+      },
+      "excerpt": "Revenue 79 115 172 242 333 457 623 843 1,127 1,484 1,915 2,413 2,963 3,539 4,109"
+    },
+    "PSNL_tempus_management_for_personalis_Adj. EBITDA (1)": {
+      "value": [
+        -95.0,
+        -86.0,
+        -73.0,
+        -28.0,
+        0.0,
+        25.0,
+        68.0,
+        137.0,
+        243.0,
+        400.0,
+        561.0,
+        764.0,
+        1008.0,
+        1287.0,
+        1591.0
+      ],
+      "unit": "USD_m",
+      "kind": "management_projection_not_fact",
+      "source": "TEM_s4a",
+      "selector": {
+        "table_zero_based": 262,
+        "row": "Adj. EBITDA (1)"
+      },
+      "excerpt": "Adj. EBITDA (1) (95 ) (86 ) (73 ) (28 ) 0 25 68 137 243 400 561 764 1,008 1,287 1,591"
+    },
+    "PSNL_tempus_management_for_personalis_Unlevered Free Cash Flow (2)": {
+      "value": [
+        -112.0,
+        -113.0,
+        -110.0,
+        -73.0,
+        -56.0,
+        -51.0,
+        -34.0,
+        -7.0,
+        43.0,
+        128.0,
+        210.0,
+        324.0,
+        471.0,
+        653.0,
+        864.0
+      ],
+      "unit": "USD_m",
+      "kind": "management_projection_not_fact",
+      "source": "TEM_s4a",
+      "selector": {
+        "table_zero_based": 262,
+        "row": "Unlevered Free Cash Flow (2)"
+      },
+      "excerpt": "Unlevered Free Cash Flow (2) (112 ) (113 ) (110 ) (73 ) (56 ) (51 ) (34 ) (7 ) 43 128 210 324 471 653 864"
+    },
+    "PSNL_tempus_fcf_definition": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "TEM_s4a",
+      "selector": {
+        "note": null,
+        "contains": "21.0% effective tax rate applied to Adjusted EBIT"
+      },
+      "excerpt": "-GAAP metric that represents net operating profit after tax (calculated using a 21.0% effective tax rate applied to Adjusted EBIT burdened by stock-based compensation expense), plus depreciation, less changes in net working capital and capital expenditures. Opinions of Personalis’ Financial Advisors Opinion of Centerview Partners LLC Personalis retained Centerview as a financial advisor to the Personalis Board in connection with the proposed Mergers and the other transactions contemplated by the Merger Agreement. On July 19, 2026, Centerview rendered to the Personalis Board its oral opinion, which was subsequently confirme"
+    },
+    "PSNL_forecast_revision": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "TEM_s4a",
+      "selector": {
+        "note": null,
+        "contains": "The final Projections reflect updates"
+      },
+      "excerpt": "ented to the Personalis Board in February 2026 (the “Preliminary Projections”). The final Projections reflect updates and revisions to the Preliminary Projections made by Personalis management to reflect Personalis’ actual financial performance through the end of the second quarter of 2026 (the first year of the Projections period) as well as certain adjustments to certain reimbursement and cost assumptions included in the Projections deemed advisable by Personalis management. The revised reimbursement assumptions reflected the updated timing of expected Medicare reimbursement coverages. In addition, the revised cost assumptions were updated to reflect lower projected costs of goods sold resulting from cost reductions associated with materials in the initial years and offset by similar amount of increases in future years, slightly lower research and development expenses resulting from program-timing, higher selling, general and administrative expenses resulting from accelerating commercialization related resources, and higher capital expenditures resulting from increasing laboratory capacity, investing in automation, and expanding the facility space. The Preliminary Projections were not relied upon by the Personalis Board in its evaluation of the Merger or by"
+    },
+    "TEM_merger_terms": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "TEM_s4a",
+      "selector": {
+        "note": null,
+        "contains": "Exchange Ratio,” which will be:"
+      },
+      "excerpt": "alue $0.0001 per share, of Tempus (“Tempus Class A Common Stock”) equal to the “Exchange Ratio,” which will be: (a) 0.3356, if the Tempus Stock Price (as defined in the Merger Agreement) is equal to or less than $48.42 (the “Floor Price”); or (b) the quotient of $16.25 divided by the Tempus Stock Price, if the Tempus Stock Price exceeds the Floor Price (in each case, the “Stock Consideration”); provided , however , that, at any time prior to the third business day prior to the closing of the First Merger, Tempus may elect (a “Tempus Cash Election”) to pay cash for up to 50% of the aggregate number of outstanding shares of Personalis Common Stock (subject to potential reduction to preserve the intended tax treatment of the Mergers). If Tempus makes a Tempus Cash Election, each holder of Personalis Common Stock (“Personalis Stockholder”) will receive (i) $16.25 per share in cash, without interest (the “Cash Consideration”) (which may include a fraction of a share and, in that context, will be rounded to the nearest four decimal places), for such holder’s pro rata portion of shares of Personalis Common Stock subject to the Tempus Cash Election, and (ii) the Stock Consideration for the holder’s remaining shares. Accordingly, Personalis Stockholders may not know th"
+    },
+    "TEM_merger_vwap": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "TEM_s4a",
+      "selector": {
+        "note": null,
+        "contains": "“Tempus Stock Price” means the volume-weighted average"
+      },
+      "excerpt": "mon Stock” means Tempus Class A Common Stock and Tempus Class B Common Stock. • “Tempus Stock Price” means the volume-weighted average price (“VWAP”), rounded to the nearest four decimal places, of Tempus Class A Common Stock on Nasdaq Select as reported by Bloomberg L.P. on the VWAP function for the ticker “TEM” for the 15 consecutive trading days prior to, but not including, the last trading day prior to the Closing Date; provided, however , that in the event Tempus enters into a definitive agreement providing for, or consummates, a Tempus Transaction prior to the Closing Date, the Tempus Stock Price shall be equal to the amount of cash and the fair market value of any securities or other non-cash consideration (which shall be calculated based upon (a) in the case of publicly traded securities, the VWAP, rounded to the nearest four decimal places, of such publicly traded securities for the 15 consecutive trading da"
+    },
+    "TEM_merger_max_shares": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "TEM_s4a",
+      "selector": {
+        "note": null,
+        "contains": "maximum amount of shares of Tempus Class"
+      },
+      "excerpt": "le in shares of Tempus Class A Common Stock in connection with the Mergers, the maximum amount of shares of Tempus Class A Common Stock that Tempus anticipates issuing pursuant to the Merger Agreement, assuming a maximum Exchange Ratio of 0.3356 and no Tempus Cash Election, is approximately 38,874,419 shares. The actual number of shares of Tempus Class A Common Stock to be issued pursuant to the Merger Agreement will be determined at the completion of the Mergers based on the number of shares of Personalis Common Stock outstanding immediately prior to such time, the number of issued and outstanding Personalis Equity Awards payable in shares of Tempus Class A Common Stock in connection with the Mergers, the calculation of the Exchange Ratio and any Tempus Cash Election. Immediately after the completion of the Mergers, based on the maximum Stock Consideration of 0.3356 shares of Tempus Class A Common Stock, no Tempus Cash Election and 177,198,230 shares of Tempus Class A Common Stock outstanding as of October 15, 202"
+    },
+    "TEM_merger_illustrative_base": {
+      "value": null,
+      "unit": null,
+      "kind": "disclosed_fact",
+      "source": "TEM_s4a",
+      "selector": {
+        "note": null,
+        "contains": "using 93,836,923 shares"
+      },
+      "excerpt": "fferent prices for Tempus Class A Common Stock. The values below are calculated using 93,836,923 shares of Personalis Common Stock issued and outstanding as of August 15, 2026 (other than the Cancelled Shares) and excluding all shares of Personalis Common Stock underlying Personalis Equity Awards that will be canceled and converted into the right to receive the Stock Consideration at the Effective Time. This table is illustrative only and the Tempus Cash Election is subject to Tempus election prior to the third business day prior to the Closing Date. Further, the value of the Tempus Class A Common Stock to be received as part of the Merger Consideration will be based on the actual price of Tempus Class A Common Stock at"
+    },
+    "PSNL_cash": {
+      "value": 98.271,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "PSNL_release",
+      "selector": {
+        "line_start": "Cash and cash equivalents"
+      },
+      "excerpt": "Cash and cash equivalents$98,271"
+    },
+    "PSNL_short_investments": {
+      "value": 92.331,
+      "unit": "USD_m",
+      "kind": "disclosed_fact",
+      "source": "PSNL_release",
+      "selector": {
+        "line_start": "Short-term investments"
+      },
+      "excerpt": "Short-term investments 92,331"
+    },
+    "PSNL_cash_and_short_investments": {
+      "value": 190.602,
+      "unit": "USD_m",
+      "kind": "derived",
+      "formula": "cash + short investments",
+      "inputs": [
+        "PSNL_cash",
+        "PSNL_short_investments"
+      ],
+      "caveat": null
+    }
+  },
+  "consensus": {
+    "INTC": {
+      "earnings_estimate": {
+        "0q": {
+          "period": "0q",
+          "avg": "0.24895",
+          "low": "0.21",
+          "high": "0.27",
+          "yearAgoEps": "0.15",
+          "numberOfAnalysts": "35",
+          "growth": "0.65970004"
+        },
+        "+1q": {
+          "period": "+1q",
+          "avg": "0.26978",
+          "low": "0.16",
+          "high": "0.56",
+          "yearAgoEps": "0.29",
+          "numberOfAnalysts": "35",
+          "growth": "-0.069699995"
+        },
+        "0y": {
+          "period": "0y",
+          "avg": "1.48664",
+          "low": "1.45",
+          "high": "1.52",
+          "yearAgoEps": "0.42",
+          "numberOfAnalysts": "39",
+          "growth": "2.5396001"
+        },
+        "+1y": {
+          "period": "+1y",
+          "avg": "1.79046",
+          "low": "1.27",
+          "high": "2.84",
+          "yearAgoEps": "1.48664",
+          "numberOfAnalysts": "46",
+          "growth": "0.2044"
+        }
+      },
+      "revenue_estimate": {
+        "0q": {
+          "period": "0q",
+          "avg": "15618018670",
+          "low": "15187000000",
+          "high": "17940000000",
+          "numberOfAnalysts": "37",
+          "yearAgoRevenue": "13674000000",
+          "growth": "0.14220001"
+        },
+        "+1q": {
+          "period": "+1q",
+          "avg": "15366750890",
+          "low": "13611000000",
+          "high": "18455000000",
+          "numberOfAnalysts": "34",
+          "yearAgoRevenue": "13577000000",
+          "growth": "0.1318"
+        },
+        "0y": {
+          "period": "0y",
+          "avg": "61741235210",
+          "low": "58655000000",
+          "high": "64365000000",
+          "numberOfAnalysts": "46",
+          "yearAgoRevenue": "52853000000",
+          "growth": "0.1682"
+        },
+        "+1y": {
+          "period": "+1y",
+          "avg": "69132470610",
+          "low": "62300000000",
+          "high": "78815000000",
+          "numberOfAnalysts": "47",
+          "yearAgoRevenue": "61741235210",
+          "growth": "0.1197"
+        }
+      },
+      "eps_trend": {
+        "0q": {
+          "period": "0q",
+          "current": "0.24895",
+          "7daysAgo": "0.24895",
+          "30daysAgo": "0.43309",
+          "60daysAgo": "0.42739",
+          "90daysAgo": "0.4261"
+        },
+        "+1q": {
+          "period": "+1q",
+          "current": "0.26978",
+          "7daysAgo": "0.26978",
+          "30daysAgo": "0.39494",
+          "60daysAgo": "0.38464",
+          "90daysAgo": "0.37759"
+        },
+        "0y": {
+          "period": "0y",
+          "current": "1.48664",
+          "7daysAgo": "1.48664",
+          "30daysAgo": "1.52366",
+          "60daysAgo": "1.51462",
+          "90daysAgo": "1.5129"
+        },
+        "+1y": {
+          "period": "+1y",
+          "current": "1.79046",
+          "7daysAgo": "1.79046",
+          "30daysAgo": "2.09056",
+          "60daysAgo": "2.04479",
+          "90daysAgo": "2.03513"
+        }
+      },
+      "price_reference_only": 59.66,
+      "scope": "0y=FY2026; +1y=FY2027, not next twelve months. Fiscal roll validated against reported FY2025 revenue.",
+      "eps_basis_status": "Vendor CSV contains no analyst-by-analyst GAAP/adjusted definition. Treat as likely adjusted consensus, not verified GAAP or owner earnings; no official FY2027 EPS guidance located."
+    },
+    "BE": {
+      "earnings_estimate": {
+        "0q": {
+          "period": "0q",
+          "avg": "1.1176",
+          "low": "0.99",
+          "high": "1.22377",
+          "yearAgoEps": "0.45",
+          "numberOfAnalysts": "17",
+          "growth": "1.4836"
+        },
+        "+1q": {
+          "period": "+1q",
+          "avg": "0.98259",
+          "low": "0.68",
+          "high": "1.21",
+          "yearAgoEps": "0.44",
+          "numberOfAnalysts": "10",
+          "growth": "1.2332"
+        },
+        "0y": {
+          "period": "0y",
+          "avg": "3.27299",
+          "low": "2.98",
+          "high": "3.57",
+          "yearAgoEps": "0.76",
+          "numberOfAnalysts": "23",
+          "growth": "3.3066"
+        },
+        "+1y": {
+          "period": "+1y",
+          "avg": "5.32391",
+          "low": "2.96",
+          "high": "7.49",
+          "yearAgoEps": "3.27299",
+          "numberOfAnalysts": "27",
+          "growth": "0.6266"
+        }
+      },
+      "revenue_estimate": {
+        "0q": {
+          "period": "0q",
+          "avg": "1462074060",
+          "low": "1396900000",
+          "high": "1564700000",
+          "numberOfAnalysts": "16",
+          "yearAgoRevenue": "777683000",
+          "growth": "0.88"
+        },
+        "+1q": {
+          "period": "+1q",
+          "avg": "1434061050",
+          "low": "1155580000",
+          "high": "1568000000",
+          "numberOfAnalysts": "8",
+          "yearAgoRevenue": "751054000",
+          "growth": "0.90940005"
+        },
+        "0y": {
+          "period": "0y",
+          "avg": "4529418780",
+          "low": "4449100000",
+          "high": "4637000000",
+          "numberOfAnalysts": "25",
+          "yearAgoRevenue": "2023994000",
+          "growth": "1.2379"
+        },
+        "+1y": {
+          "period": "+1y",
+          "avg": "7085941230",
+          "low": "5318000000",
+          "high": "8861646060",
+          "numberOfAnalysts": "27",
+          "yearAgoRevenue": "4529418780",
+          "growth": "0.56439996"
+        }
+      },
+      "eps_trend": {
+        "0q": {
+          "period": "0q",
+          "current": "1.1176",
+          "7daysAgo": "1.10913",
+          "30daysAgo": "0.8339",
+          "60daysAgo": "0.8349",
+          "90daysAgo": "0.83303"
+        },
+        "+1q": {
+          "period": "+1q",
+          "current": "0.98259",
+          "7daysAgo": "0.98159",
+          "30daysAgo": "0.89071",
+          "60daysAgo": "0.88653",
+          "90daysAgo": "0.86548"
+        },
+        "0y": {
+          "period": "0y",
+          "current": "3.27299",
+          "7daysAgo": "3.27299",
+          "30daysAgo": "2.7033",
+          "60daysAgo": "2.69125",
+          "90daysAgo": "2.71126"
+        },
+        "+1y": {
+          "period": "+1y",
+          "current": "5.32391",
+          "7daysAgo": "5.32391",
+          "30daysAgo": "4.8838",
+          "60daysAgo": "4.94236",
+          "90daysAgo": "4.88517"
+        }
+      },
+      "price_reference_only": 191.99,
+      "scope": "0y=FY2026; +1y=FY2027, not next twelve months. Fiscal roll validated against reported FY2025 revenue.",
+      "eps_basis_status": "Vendor CSV contains no analyst-by-analyst GAAP/adjusted definition. Treat as likely adjusted consensus, not verified GAAP or owner earnings; no official FY2027 EPS guidance located."
+    },
+    "TEM": {
+      "earnings_estimate": {
+        "0q": {
+          "period": "0q",
+          "avg": "0.03095",
+          "low": "-0.05",
+          "high": "0.1",
+          "yearAgoEps": "-0.04",
+          "numberOfAnalysts": "13",
+          "growth": "1.7738"
+        },
+        "+1q": {
+          "period": "+1q",
+          "avg": "-0.10818",
+          "low": "-0.27",
+          "high": "0.0",
+          "yearAgoEps": "-0.13",
+          "numberOfAnalysts": "11",
+          "growth": "0.16780001"
+        },
+        "0y": {
+          "period": "0y",
+          "avg": "-0.10279",
+          "low": "-0.58278",
+          "high": "0.01",
+          "yearAgoEps": "-0.61",
+          "numberOfAnalysts": "13",
+          "growth": "0.8315"
+        },
+        "+1y": {
+          "period": "+1y",
+          "avg": "-0.03955",
+          "low": "-0.42",
+          "high": "0.50974",
+          "yearAgoEps": "-0.10279",
+          "numberOfAnalysts": "14",
+          "growth": "0.6152"
+        }
+      },
+      "revenue_estimate": {
+        "0q": {
+          "period": "0q",
+          "avg": "459194030",
+          "low": "453800000",
+          "high": "462024000",
+          "numberOfAnalysts": "19",
+          "yearAgoRevenue": "367211000",
+          "growth": "0.2505"
+        },
+        "+1q": {
+          "period": "+1q",
+          "avg": "437396920",
+          "low": "420000000",
+          "high": "455900000",
+          "numberOfAnalysts": "17",
+          "yearAgoRevenue": "348116000",
+          "growth": "0.2565"
+        },
+        "0y": {
+          "period": "0y",
+          "avg": "1601363300",
+          "low": "1595900000",
+          "high": "1604163000",
+          "numberOfAnalysts": "20",
+          "yearAgoRevenue": "1271789000",
+          "growth": "0.2591"
+        },
+        "+1y": {
+          "period": "+1y",
+          "avg": "1987534700",
+          "low": "1937557090",
+          "high": "2072800000",
+          "numberOfAnalysts": "19",
+          "yearAgoRevenue": "1601363300",
+          "growth": "0.24120001"
+        }
+      },
+      "eps_trend": {
+        "0q": {
+          "period": "0q",
+          "current": "0.03095",
+          "7daysAgo": "-0.01312",
+          "30daysAgo": "-0.00176",
+          "60daysAgo": "-0.00157",
+          "90daysAgo": "-0.00254"
+        },
+        "+1q": {
+          "period": "+1q",
+          "current": "-0.10818",
+          "7daysAgo": "-0.07222",
+          "30daysAgo": "-0.06333",
+          "60daysAgo": "-0.05909",
+          "90daysAgo": "-0.056"
+        },
+        "0y": {
+          "period": "0y",
+          "current": "-0.10279",
+          "7daysAgo": "-0.25628",
+          "30daysAgo": "-0.26045",
+          "60daysAgo": "-0.25538",
+          "90daysAgo": "-0.25666"
+        },
+        "+1y": {
+          "period": "+1y",
+          "current": "-0.03955",
+          "7daysAgo": "-0.04639",
+          "30daysAgo": "-0.00812",
+          "60daysAgo": "-0.02403",
+          "90daysAgo": "-0.0152"
+        }
+      },
+      "price_reference_only": 71.6,
+      "scope": "0y=FY2026; +1y=FY2027, not next twelve months. Fiscal roll validated against reported FY2025 revenue.",
+      "eps_basis_status": "Vendor CSV contains no analyst-by-analyst GAAP/adjusted definition. Treat as likely adjusted consensus, not verified GAAP or owner earnings; no official FY2027 EPS guidance located."
+    }
+  },
+  "snapshot_checks": {
+    "BE_snapshot_debt_overstatement_m": 3.0,
+    "TEM_snapshot_ttm_DA_m": 29.592,
+    "TEM_recomputed_ttm_DA_m": 105.3,
+    "TEM_snapshot_ttm_EBITDA_m": -249.309,
+    "TEM_recomputed_ttm_EBITDA_m": -173.601,
+    "TEM_snapshot_latest_diluted_period": "2026-06-30",
+    "INTC_snapshot_fy2026_end": "2026-12-27",
+    "INTC_official_fy2026_end": "2026-12-26",
+    "warnings": [
+      "TEM quarterly loss diluted share count excludes economically dilutive awards; never interpret zero dilution as zero award cost.",
+      "TEM TTM D&A correction is accounting only, not an improvement to cash economics.",
+      "INTC cash funding includes public equity proceeds; do not add issuance cash a second time.",
+      "BE debt carrying total excludes financing obligations; a larger problem than the small duplicate debt error.",
+      "Interpolated FY0/FY1 NTM is not a reported 12-month analyst forecast."
+    ]
+  },
+  "personalis_management_forecasts": {
+    "personalis_management": {
+      "years": [
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039
+      ],
+      "rows": {
+        "Revenue (2)": {
+          "2026": 90.0,
+          "2027": 143.0,
+          "2028": 272.0,
+          "2029": 457.0,
+          "2030": 758.0,
+          "2031": 1150.0,
+          "2032": 1575.0,
+          "2033": 1940.0,
+          "2034": 2240.0,
+          "2035": 2539.0,
+          "2036": 2825.0,
+          "2037": 3084.0,
+          "2038": 3302.0,
+          "2039": 3467.0
+        },
+        "EBIT (3)": {
+          "2026": -126.0,
+          "2027": -119.0,
+          "2028": -85.0,
+          "2029": -35.0,
+          "2030": 46.0,
+          "2031": 160.0,
+          "2032": 310.0,
+          "2033": 441.0,
+          "2034": 594.0,
+          "2035": 673.0,
+          "2036": 749.0,
+          "2037": 818.0,
+          "2038": 876.0,
+          "2039": 919.0
+        },
+        "(Plus): D&A": {
+          "2026": 10.0,
+          "2027": 13.0,
+          "2028": 16.0,
+          "2029": 19.0,
+          "2030": 21.0,
+          "2031": 27.0,
+          "2032": 32.0,
+          "2033": 38.0,
+          "2034": 45.0,
+          "2035": 50.0,
+          "2036": 53.0,
+          "2037": 57.0,
+          "2038": 60.0,
+          "2039": 60.0
+        },
+        "(Plus): SBC": {
+          "2026": 10.0,
+          "2027": 11.0,
+          "2028": 25.0,
+          "2029": 33.0,
+          "2030": 38.0,
+          "2031": 46.0,
+          "2032": 51.0,
+          "2033": 51.0,
+          "2034": 56.0,
+          "2035": 64.0,
+          "2036": 74.0,
+          "2037": 82.0,
+          "2038": 89.0,
+          "2039": 96.0
+        },
+        "NOPAT (5)": {
+          "2026": -126.0,
+          "2027": -119.0,
+          "2028": -85.0,
+          "2029": -35.0,
+          "2030": 33.0,
+          "2031": 115.0,
+          "2032": 223.0,
+          "2033": 318.0,
+          "2034": 428.0,
+          "2035": 485.0,
+          "2036": 539.0,
+          "2037": 589.0,
+          "2038": 631.0,
+          "2039": 662.0
+        },
+        "Unlevered Free Cash Flow (6)": {
+          "2026": -125.0,
+          "2027": -124.0,
+          "2028": -66.0,
+          "2029": -31.0,
+          "2030": 6.0,
+          "2031": 103.0,
+          "2032": 216.0,
+          "2033": 311.0,
+          "2034": 415.0,
+          "2035": 477.0,
+          "2036": 541.0,
+          "2037": 604.0,
+          "2038": 661.0,
+          "2039": 708.0
+        }
+      },
+      "undiscounted_negative_fcf_2027_forward": -221.0,
+      "first_positive_fcf_year": 2030
+    },
+    "tempus_management_for_personalis": {
+      "years": [
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040
+      ],
+      "rows": {
+        "Revenue": {
+          "2026": 79.0,
+          "2027": 115.0,
+          "2028": 172.0,
+          "2029": 242.0,
+          "2030": 333.0,
+          "2031": 457.0,
+          "2032": 623.0,
+          "2033": 843.0,
+          "2034": 1127.0,
+          "2035": 1484.0,
+          "2036": 1915.0,
+          "2037": 2413.0,
+          "2038": 2963.0,
+          "2039": 3539.0,
+          "2040": 4109.0
+        },
+        "Adj. EBITDA (1)": {
+          "2026": -95.0,
+          "2027": -86.0,
+          "2028": -73.0,
+          "2029": -28.0,
+          "2030": 0.0,
+          "2031": 25.0,
+          "2032": 68.0,
+          "2033": 137.0,
+          "2034": 243.0,
+          "2035": 400.0,
+          "2036": 561.0,
+          "2037": 764.0,
+          "2038": 1008.0,
+          "2039": 1287.0,
+          "2040": 1591.0
+        },
+        "Unlevered Free Cash Flow (2)": {
+          "2026": -112.0,
+          "2027": -113.0,
+          "2028": -110.0,
+          "2029": -73.0,
+          "2030": -56.0,
+          "2031": -51.0,
+          "2032": -34.0,
+          "2033": -7.0,
+          "2034": 43.0,
+          "2035": 128.0,
+          "2036": 210.0,
+          "2037": 324.0,
+          "2038": 471.0,
+          "2039": 653.0,
+          "2040": 864.0
+        }
+      },
+      "undiscounted_negative_fcf_2027_forward": -444.0,
+      "first_positive_fcf_year": 2034
+    }
+  },
+  "personalis_merger": {
+    "status": "Pending; shareholder meeting 2026-11-30, not yet closed at review cutoff.",
+    "exchange_ratio_formula": "0.3356 if closing contractual VWAP <= 48.42; otherwise 16.25 / VWAP.",
+    "exchange_ratio_max": 0.3356,
+    "exchange_ratio_min": null,
+    "ratio_min_caveat": "No fixed positive minimum ratio above floor; do not invent a two-sided collar.",
+    "cash_election_max_fraction": 0.5,
+    "cash_election_deadline": "Prior to third business day before closing; subject to tax-treatment limitation.",
+    "anticipated_max_new_TEM_shares_including_awards": 38874419,
+    "registration_cap_verified": false,
+    "illustrative_common_shares_excluding_cancelled_shares": 93836923,
+    "illustrative_common_only_max_new_TEM_shares": 31491671,
+    "target_cash_and_short_investments_2026_09_30_m": 190.602,
+    "source_evidence": [
+      "TEM_merger_terms",
+      "TEM_merger_vwap",
+      "TEM_merger_max_shares",
+      "TEM_merger_illustrative_base",
+      "PSNL_cash_and_short_investments"
+    ],
+    "ownership_warning": "Cancel TEM-owned Personalis shares; do not add their listed stake value after consolidating all Personalis cash flows/assets. Awards are additional to common-share illustration.",
+    "spot_price_used": false
+  },
+  "research_scenarios": {
+    "INTC": {
+      "methods": [
+        "Segment-level FCFF with intersegment elimination and partner claims once",
+        "Mid-cycle consolidated EBIT multiple after recurring SBC, with owner equity bridge"
+      ],
+      "evidence_boundary": "2027 revenue consensus 62.3–78.815bn; Q3 product margin ~34.5%, Foundry loss 1.853bn; Q4 weaker.",
+      "bear_base_bull": {
+        "fy2027_revenue_m": [
+          62300,
+          69132.47061,
+          78815
+        ],
+        "fy2027_ebit_margin_after_sbc": [
+          0.08,
+          0.14,
+          0.2
+        ],
+        "fy2030_ebit_margin_after_sbc": [
+          0.1,
+          0.18,
+          0.24
+        ],
+        "fy2028_to_2030_revenue_growth_per_year": [
+          0.01,
+          0.05,
+          0.09
+        ],
+        "normal_cash_tax_rate": [
+          0.25,
+          0.21,
+          0.18
+        ],
+        "fy2027_gross_capex_to_revenue": [
+          0.25,
+          0.22,
+          0.2
+        ],
+        "fy2027_da_to_revenue": [
+          0.19,
+          0.18,
+          0.17
+        ],
+        "working_capital_to_incremental_revenue": [
+          0.18,
+          0.12,
+          0.08
+        ],
+        "discount_rate": [
+          0.12,
+          0.105,
+          0.095
+        ],
+        "terminal_growth": [
+          0.02,
+          0.025,
+          0.03
+        ],
+        "fy2030_exit_ev_ebit": [
+          12,
+          16,
+          20
+        ]
+      },
+      "guardrails": [
+        "Do not subtract Foundry losses separately from consolidated EBIT/FCFF.",
+        "SOTP products exclude SBC/acquisition charges: allocate centrally once.",
+        "Altera stake is already part of equity investments; Mobileye consolidated earnings must be removed if separately valued.",
+        "SCIP contribution is financing, not costless sustainable free cash flow; book NCI is not fair value.",
+        "Escrow liability vs additional shares are alternative treatments; no double subtraction; foundry separation may trigger 241m government warrants."
+      ],
+      "derived_fy2027_ebit_m": [
+        4984.0,
+        9678.5458854,
+        15763.0
+      ],
+      "classification": "Research sensitivity assumptions, not company guidance or final fair value; no price input."
+    },
+    "BE": {
+      "methods": [
+        "Multi-stage FCFF with explicit capacity capex, working capital, customer consideration amortization and financing obligations",
+        "Mid-term normalized EBIT multiple retaining SBC and normalized taxes; cross-check output against revenue capacity"
+      ],
+      "evidence_boundary": "FY2026 guide 4.4–4.6bn; FY2027 consensus 5.318–8.862bn; Q3 GAAP EBIT margin 18.24%, adjusted 23.12%; low tax not perpetual.",
+      "bear_base_bull": {
+        "fy2027_revenue_m": [
+          5318,
+          7085.94123,
+          8861.64606
+        ],
+        "fy2027_ebit_margin_after_sbc": [
+          0.14,
+          0.19,
+          0.23
+        ],
+        "fy2030_ebit_margin_after_sbc": [
+          0.15,
+          0.22,
+          0.27
+        ],
+        "fy2028_to_2030_revenue_growth_per_year": [
+          0.08,
+          0.2,
+          0.32
+        ],
+        "normal_cash_tax_rate": [
+          0.25,
+          0.23,
+          0.21
+        ],
+        "fy2027_gross_capex_to_revenue": [
+          0.12,
+          0.09,
+          0.07
+        ],
+        "fy2027_da_to_revenue": [
+          0.02,
+          0.02,
+          0.02
+        ],
+        "working_capital_to_incremental_revenue": [
+          0.3,
+          0.2,
+          0.12
+        ],
+        "discount_rate": [
+          0.13,
+          0.115,
+          0.1
+        ],
+        "terminal_growth": [
+          0.02,
+          0.025,
+          0.03
+        ],
+        "fy2030_exit_ev_ebit": [
+          14,
+          20,
+          26
+        ]
+      },
+      "guardrails": [
+        "Keep SBC expense; existing unvested awards/converts need separate diluted ownership bridge, not repeated forecast SBC dilution.",
+        "0% coupon is not zero economic cost; either debt claim or if-converted shares plus removed debt, not both.",
+        "Capacity MW, factory throughput, realized ASP and binding offtake not verified in present primary attachments; bull remains conditional.",
+        "Customer deposits can finance working capital temporarily but are obligations, not distributable cash.",
+        "Oracle customer-consideration asset is prepaid share-based selling cost, not nonoperating surplus asset."
+      ],
+      "derived_fy2027_ebit_m": [
+        744.5200000000001,
+        1346.3288337000001,
+        2038.1785937999998
+      ],
+      "classification": "Research sensitivity assumptions, not company guidance or final fair value; no price input."
+    },
+    "TEM": {
+      "methods": [
+        "Diagnostics/data bottom-up FCFF plus separately modeled Personalis acquisition and its negative cash flows",
+        "FY2030+ consolidated EBIT multiple after SBC with explicit delay-to-profitability and dilution bridge"
+      ],
+      "evidence_boundary": "FY2026 guide 1.600–1.605bn, adj EBITDA65m; FY2027 consensus ~1.988bn, EPS still negative; Q3 SBC-retaining EBITDA negative.",
+      "bear_base_bull": {
+        "fy2027_diagnostics_growth_vs_q3_annualized": [
+          0.12,
+          0.2,
+          0.28
+        ],
+        "fy2027_data_growth_vs_q3_annualized": [
+          0.18,
+          0.3,
+          0.42
+        ],
+        "fy2027_diagnostics_gross_margin": [
+          0.6,
+          0.63,
+          0.65
+        ],
+        "fy2027_data_gross_margin": [
+          0.68,
+          0.72,
+          0.75
+        ],
+        "fy2027_ebit_margin_after_sbc": [
+          -0.14,
+          -0.06,
+          0.02
+        ],
+        "fy2030_ebit_margin_after_sbc": [
+          -0.02,
+          0.1,
+          0.18
+        ],
+        "fy2028_to_2030_standalone_revenue_growth_per_year": [
+          0.12,
+          0.2,
+          0.28
+        ],
+        "normal_cash_tax_rate_when_profitable": [
+          0.25,
+          0.23,
+          0.21
+        ],
+        "physical_and_software_capex_to_revenue": [
+          0.07,
+          0.05,
+          0.04
+        ],
+        "working_capital_to_incremental_revenue": [
+          0.2,
+          0.15,
+          0.1
+        ],
+        "discount_rate": [
+          0.15,
+          0.13,
+          0.115
+        ],
+        "terminal_growth": [
+          0.02,
+          0.025,
+          0.03
+        ],
+        "fy2030_exit_ev_ebit": [
+          null,
+          22,
+          28
+        ],
+        "fy2027_standalone_revenue_m_derived": [
+          1869.62184,
+          2018.6044000000002,
+          2167.58696
+        ]
+      },
+      "guardrails": [
+        "Data revenue is not all recurring SaaS: bookings span years, delivery criteria, related parties and termination rights.",
+        "Do not count Personalis listed shares as saleable surplus after acquiring and consolidating Personalis.",
+        "Management Personalis FCFF is already SBC-burdened; do not subtract SBC twice.",
+        "A pre-acquisition standalone consensus cannot be combined with pro forma share count without pro forma cash flows.",
+        "Loss-period GAAP diluted shares omit 7.868m awards and 15.550m note shares, plus contingent Google note.",
+        "Merger VWAP must be modeled independently of intrinsic-value inputs. Spot is only an explicitly labeled execution sensitivity."
+      ],
+      "derived_fy2027_ebit_m": [
+        -261.7470576,
+        -121.116264,
+        43.351739200000004
+      ],
+      "classification": "Research sensitivity assumptions, not company guidance or final fair value; no price input."
+    }
+  },
+  "remaining_gaps": [
+    "YF lacks GAAP/non-GAAP definitions and post-Personalis analyst consolidation scope.",
+    "BE latest quantified MW capacity/ASP/capacity investment schedule absent in reviewed official attachments.",
+    "TEM 38,874,419 is disclosed anticipated maximum issuance including estimated awards, not a verified legal registration cap; original fee exhibit not present.",
+    "Personalis closing-date VWAP, final share/award count, cash election, target closing net cash and elimination entries remain unknown.",
+    "SCIP partner claim fair value, Intel escrow-share cover-count reconciliation and required operating liquidity need separate equity bridge."
+  ]
+}

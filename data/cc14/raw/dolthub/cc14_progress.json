@@ -1,0 +1,87 @@
+{
+ "started": "2026-09-28 18:07:02",
+ "n_requests": 1024,
+ "n_retries": 0,
+ "errors": [],
+ "phase": "volhist_done",
+ "chains_per_ticker_first": {
+  "FORM": {
+   "decision_days": 397,
+   "todo_at_start": 397
+  },
+  "WDC": {
+   "decision_days": 397,
+   "todo_at_start": 397
+  },
+  "MXL": {
+   "decision_days": 397,
+   "todo_at_start": 397
+  },
+  "ENTG": {
+   "decision_days": 397,
+   "todo_at_start": 397
+  }
+ },
+ "chain_stamps_total": 344,
+ "chain_stamps_done": 344,
+ "updated": "2026-09-28 20:32:26",
+ "chain_last_stamp": "2026-09-25",
+ "chain_files_present_first": {
+  "FORM": 397,
+  "WDC": 397,
+  "MXL": 397,
+  "ENTG": 397
+ },
+ "chains_per_ticker_last": {
+  "FORM": {
+   "decision_days": 344,
+   "todo_at_start": 344
+  },
+  "WDC": {
+   "decision_days": 344,
+   "todo_at_start": 344
+  },
+  "MXL": {
+   "decision_days": 344,
+   "todo_at_start": 344
+  },
+  "ENTG": {
+   "decision_days": 344,
+   "todo_at_start": 344
+  }
+ },
+ "chain_files_present_last": {
+  "FORM": 344,
+  "WDC": 344,
+  "MXL": 344,
+  "ENTG": 344
+ },
+ "volhist_rows": 4143,
+ "volhist_last": "2026-09-30",
+ "volhist": {
+  "FORM": {
+   "rows_raw": 1242,
+   "rows": 1197,
+   "first": "2019-11-08",
+   "last": "2026-09-25"
+  },
+  "WDC": {
+   "rows_raw": 1279,
+   "rows": 1233,
+   "first": "2019-02-08",
+   "last": "2026-09-25"
+  },
+  "MXL": {
+   "rows_raw": 1238,
+   "rows": 1193,
+   "first": "2019-11-08",
+   "last": "2026-09-25"
+  },
+  "ENTG": {
+   "rows_raw": 384,
+   "rows": 370,
+   "first": "2025-04-01",
+   "last": "2026-09-25"
+  }
+ }
+}

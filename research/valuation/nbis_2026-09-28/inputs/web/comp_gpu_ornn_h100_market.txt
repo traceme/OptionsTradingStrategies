@@ -1,0 +1,49 @@
+https://data.ornn.com/markets/h100-sxm | published live page, settled 2026-09-27 | retrieved 2026-09-28T06:52:38Z
+New Ornn Research: The Economics of Open-Weight Inference↗
+Compute Price IndexSettled $/hr index across tracked GPU typesForward CurvesPublished forward marks by tenorMemory IndexDRAM, flash, and module spot pricesToken Price IndexSettled $/token by labCoding Activity IndexPR, commit, and merge share by coding toolDatacenter SitesNeocloud GPU datacenter locations and capacity
+HomeHomeAnalyticsAnalyticsMapMapNewsNews
+DocumentationDocumentationGet Full Access
+Get Access
+Compute Price IndexSettled $/hr index across tracked GPU typesForward CurvesPublished forward marks by tenorMemory IndexDRAM, flash, and module spot pricesToken Price IndexSettled $/token by labCoding Activity IndexPR, commit, and merge share by coding toolDatacenter SitesNeocloud GPU datacenter locations and capacity
+HomeAnalyticsMapNews
+Get Full Access
+Markets
+/
+H100 SXM
+H100 SXM Price Index (OCPI-H100)
+The settled, transaction-based benchmark for NVIDIA H100 SXM rental compute (Hopper, 80 GB HBM3).
+Settled index value
+$2.49per GPU-hour
+As of September 27, 2026 · settled daily at 4:00 PM ET · OCPI methodology
+1 day-2.0%
+7 days-6.0%
+30 days-15.0%
+The OCPI-H100 settled index for the NVIDIA H100 SXM is $2.49 per GPU-hour as of September 27, 2026, built exclusively from transacted rental prices across the neocloud market. Unlike scraped listings or survey-based estimates, every input is a real trade between a buyer and a seller, following the published OCPI methodology. Ornn’s indices are listed on Bloomberg and used for pricing, hedging, and settlement across the compute market.
+Rent H100 SXM capacity
+Ornn Compute reserves dedicated NVIDIA H100 SXM capacity across verified neocloud providers, priced against this same settled index, with access in minutes. Reservations you no longer need can be resold on the secondary market rather than written off.
+Reserve H100 SXM capacity on Ornn Compute
+What is the price of H100 SXM per hour?
+NVIDIA H100 SXM rental compute settles at $2.49 per GPU-hour on the Ornn Compute Price Index (OCPI-H100), as of September 27, 2026. That is $59.76 per GPU-day and roughly $1792.80 per GPU-month at current levels. The value settles once per trading day at 4:00 PM ET; regional and term pricing varies around it.
+Is H100 SXM getting cheaper or more expensive?
+The OCPI-H100 has moved -6.0% over the last seven days and -15.0% over thirty days (from $2.93 per GPU-hour). The three-month public window spans $2.45 (low) to $3.17 (high). Daily settled values and 1/7/30-day deltas are published on this page.
+Where can I rent H100 SXM GPUs?
+Ornn Compute (compute.ornn.com) reserves dedicated NVIDIA H100 SXM capacity across verified neocloud providers, priced against the same settled OCPI-H100 index published on this page, with access in minutes. Reservations can be resold on a secondary market if requirements change, so unused capacity is recoverable rather than sunk. Ornn both prices compute and rents it.
+How is the OCPI-H100 calculated?
+The OCPI-H100 is a volume-weighted, winsorized average of transacted H100 SXM rental prices across the neocloud market — real trades between buyers and sellers, not scraped listings, surveys, or provider rate cards. It is the settled benchmark used for pricing, hedging, and settlement in the compute market, and it is listed on Bloomberg. The universe, calculation, governance, and revision policy are published in full in the OCPI methodology.
+Where can I see H100 SXM price history?
+The trailing three months of daily settled values are published in the table on this page and via the free tier of the Ornn Data API. Full history back to inception, hourly grain, and CSV exports require a Premium or Full subscription.
+OCPI-H100 recent settled values
+Daily settled index values in USD per GPU-hour, most recent first. The public window covers the trailing three months.
+NVIDIA H100 SXM price index, last 14 settled daily values in USD per GPU-hour | Date | Index value ($/GPU-hr) | Day change | Sep 27 | $2.49 | -2.0% | Sep 26 | $2.54 | -10.9% | Sep 25 | $2.85 | -2.4% | Sep 24 | $2.92 | -4.3% | Sep 23 | $3.05 | +7.0% | Sep 22 | $2.85 | +2.2% | Sep 21 | $2.79 | +5.3% | Sep 20 | $2.65 | -7.0% | Sep 19 | $2.85 | -5.6% | Sep 18 | $3.02 | +6.0% | Sep 17 | $2.85 | +8.8% | Sep 16 | $2.62 | +3.6% | Sep 15 | $2.53 | -8.0% | Sep 14 | $2.75 | —
+Cite the OCPI-H100
+Ornn Data. OCPI-H100 — NVIDIA H100 SXM Price Index.
+https://data.ornn.com/markets/h100-sxm
+Settled September 27, 2026.
+OCPI methodology
+Free JSON (OCPI-H100 daily history)
+Citation identifies the source. Redistribution and commercial use remain subject to Ornn's terms and any applicable data license.
+Compare cloud GPU prices
+Every free-tier GPU index, settled on the same transaction-based methodology, so the cross-GPU comparison is apples to apples:
+Latest settled Ornn Compute Price Index values across tracked GPUs, USD per GPU-hour | GPU | Index ($/GPU-hr) | Market page | H100 SXM | $2.49 | You are here | H200 | $4.62 | OCPI-H200 | B200 | $8.08 | OCPI-B200 | A100 SXM4 | $0.91 | OCPI-A100
+Memory spot prices, token prices per million, forward curves, utilization, and the neocloud datacenter map are on the analytics hub.
+MarketsMethodologyGlossaryPlansFAQRegulatoryPrivacy PolicyTerms of UsePremium Data Use AddendumRisk Disclosure StatementAbout Ornn

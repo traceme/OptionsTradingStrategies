@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/"
+  xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0" version="2.0" xml:base="https://www.nasdaq.com/feed/rssoutbound">
+ <channel>
+  <title>MRVL Feed</title>
+  <link>https://www.nasdaq.com/feed/rssoutbound</link>
+  <description>This feed is responsible for generating the rss feed related to the topic MRVL</description>
+  <language>en</language>
+  <item>
+   <title>Stocks Sharply Lower on Inflation Woes and Slumping Chipmakers</title>
+   <link>https://www.nasdaq.com/articles/stocks-sharply-lower-inflation-woes-and-slumping-chipmakers</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) closed down by -1.11% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down by -0.09%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -2.02%.  December E-mini S&amp;P futures (ESZ26 ) fell -1.16%, and December E-mini...
+    </description>
+   <pubDate>Thu, 15 Oct 2026 03:47:41 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-sharply-lower-inflation-woes-and-slumping-chipmakers?time=1792036061</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,GOOGL,AAPL,SNDK,GLXY,LITE,AMGN,COIN,PFE,STT,TSLA,STX,WDC,AMD,SPY,META,UHS,HCA,CAH,QQQ,IREN,FTNT,ZS,CNC,MCHP,PGR,HPE,HOOD,MRVL,AMAT,CVS,MRK,UNH,MSFT,BMNR,NTAP,S,LRCX,LLY,DIA,DELL,PANW,MARA,NVDA,HUM,LQDA,CRWD,BAC,CI,VRTX,OKTA,INTC,SOXX,RIOT,GILD,NET,REGN,AMZN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks and Bonds Fall on a Strong CPI Report</title>
+   <link>https://www.nasdaq.com/articles/stocks-and-bonds-fall-strong-cpi-report</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -0.75% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down by -0.14%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.11%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.80%, and December E-mini...
+    </description>
+   <pubDate>Wed, 14 Oct 2026 23:04:21 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-and-bonds-fall-strong-cpi-report?time=1792019061</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>MSTR,SNDK,GLXY,LITE,AMGN,COIN,PFE,STT,JAZZ,WDC,AMD,SPY,QQQ,TOL,IREN,GEN,FTNT,ZS,MCHP,PGR,HPE,HOOD,MRVL,BLK,AMAT,DHI,BLDR,MRK,IONS,KBH,BMNR,NTAP,S,PHM,LRCX,LLY,DIA,DELL,PANW,MARA,NVDA,LQDA,CRWD,BAC,NXPI,VRTX,OKTA,ACN,LEN,INTC,ALB,RIOT,GILD,NET,REGN</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Broadcom vs. Marvell Technology: Which Technology Stock Is a Better Buy in 2026?</title>
+   <link>https://www.nasdaq.com/articles/broadcom-vs-marvell-technology-which-technology-stock-better-buy-2026</link>
+   <description>
+        Key PointsBroadcom provides a massive, high-margin portfolio of semiconductors and infrastructure software with billions in free cash flow.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 22:22:09 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/broadcom-vs-marvell-technology-which-technology-stock-better-buy-2026?time=1792016529</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>AVGO,AVGO,MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Retreat on Sticky US Price Pressures</title>
+   <link>https://www.nasdaq.com/articles/stocks-retreat-sticky-us-price-pressures</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -0.42% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down by -0.07%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.70%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.61%, and December E-mini...
+    </description>
+   <pubDate>Wed, 14 Oct 2026 21:49:54 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-retreat-sticky-us-price-pressures?time=1792014594</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>BLK,AMAT,SNDK,DHI,BLDR,TXN,LITE,SHC,KBH,NTAP,PHM,AMD,LRCX,SPY,DIA,DELL,LQDA,BAC,NXPI,ACN,QQQ,TOL,LEN,ALB,PGR,HPE,MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Why Marvell Technology (MRVL) Dipped More Than Broader Market Today</title>
+   <link>https://www.nasdaq.com/articles/why-marvell-technology-mrvl-dipped-more-broader-market-today</link>
+   <description>
+        Marvell Technology (MRVL) closed the most recent trading day at $245.28, moving 8.72% from the previous trading session.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 20:50:02 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/why-marvell-technology-mrvl-dipped-more-broader-market-today?time=1792011002</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Technology</category>
+   <nasdaq:tickers>MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Marvell's New $18 Billion Revenue Target Could be a Game-Changer</title>
+   <link>https://www.nasdaq.com/articles/marvells-new-18-billion-revenue-target-could-be-game-changer</link>
+   <description>
+        Marvell (NASDAQ: MRVL) is turning custom AI chip wins into a larger growth platform, with hyperscalers, optical connectivity, and a $18 billion fiscal 2028 revenue target strengthening the long-term story. The key question is whether that opportunity can grow fast enough to justi
+    </description>
+   <pubDate>Wed, 14 Oct 2026 15:50:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/marvells-new-18-billion-revenue-target-could-be-game-changer?time=1791993000</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>MRVL,MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>SOXX, MRVL, ADI, TXN: ETF Outflow Alert</title>
+   <link>https://www.nasdaq.com/articles/soxx-mrvl-adi-txn-etf-outflow-alert</link>
+   <description>
+        Looking today at week-over-week shares outstanding changes among the universe of ETFs covered at ETF Channel, one standout is the iShares Semiconductor ETF (Symbol: SOXX) where we have detected an approximate $625.5 million dollar outflow -- that's a 1.4% decrease week over wee
+    </description>
+   <pubDate>Wed, 14 Oct 2026 14:50:07 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/soxx-mrvl-adi-txn-etf-outflow-alert?time=1791989407</guid>
+   <dc:creator>BNK Invest</dc:creator>
+   <category>Markets,Stocks,ETFs</category>
+   <nasdaq:tickers>SOXX,SOXX,MRVL,ADI,TXN</nasdaq:tickers>
+   <nasdaq:partnerlink url="https://www.ytdreturn.com/soxx/">SOXX YTD Return</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.sharesoutstandinghistory.com/soxx/">SOXX shares outstanding history</nasdaq:partnerlink>
+   <nasdaq:partnerlink url="https://www.dividendchannel.com/slideshows/top-twenty-five-dividend-ranked-stocks/">The DividendRank Top 25</nasdaq:partnerlink>
+  </item>
+  <item>
+   <title>Not Nvidia. Not Micron. This Under-the-Radar Artificial Intelligence (AI) Chip Stock Could Be the Biggest Winner in 2027.</title>
+   <link>https://www.nasdaq.com/articles/not-nvidia-not-micron-under-radar-artificial-intelligence-ai-chip-stock-could-be-biggest</link>
+   <description>
+        Key PointsMany semiconductor stocks have become multibaggers thanks to AI-driven growth.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 14:50:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/not-nvidia-not-micron-under-radar-artificial-intelligence-ai-chip-stock-could-be-biggest?time=1791989400</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>MRVL,MRVL,NVDA,MU</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Does Credo's $525M-$535M Revenue Outlook Signal Further Upside? </title>
+   <link>https://www.nasdaq.com/articles/does-credos-525m-535m-revenue-outlook-signal-further-upside</link>
+   <description>
+        CRDO's surging AI connectivity demand, record revenues and expanding optical business fuel growth, with fiscal 2027 revenues projected to rise more than 85%.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 12:57:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/does-credos-525m-535m-revenue-outlook-signal-further-upside?time=1791982620</guid>
+   <dc:creator>Zacks</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>CRDO,MRVL,AVGO</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Intel vs. Marvell Technology: Which Tech Stock Is a Better Buy in 2026?</title>
+   <link>https://www.nasdaq.com/articles/intel-vs-marvell-technology-which-tech-stock-better-buy-2026</link>
+   <description>
+        Key PointsIntel is aggressively expanding its foundry services while defending its dominant position in the x86 processor market.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 11:25:01 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/intel-vs-marvell-technology-which-tech-stock-better-buy-2026?time=1791977101</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>INTC,INTC,MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>As Big Tech Designs Its Own AI Chips, the Companies Behind the Scenes Win</title>
+   <link>https://www.nasdaq.com/articles/big-tech-designs-its-own-ai-chips-companies-behind-scenes-win</link>
+   <description>
+        Key PointsBig tech companies, including Alphabet, are increasingly turning to custom processors to give them an edge in AI processing.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 09:27:00 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/big-tech-designs-its-own-ai-chips-companies-behind-scenes-win?time=1791970020</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>INTC,INTC,GOOGL,MRVL,AMD,NVDA,TSM,AVGO,GOOG</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Intel vs. Marvell Technology: What Revenue Trends Tell Investors About These Artificial Intelligence Companies</title>
+   <link>https://www.nasdaq.com/articles/intel-vs-marvell-technology-what-revenue-trends-tell-investors-about-these-artificial</link>
+   <description>
+        Key PointsIntel generated a higher absolute revenue figure than Marvell Technology in all eight comparable quarters, maintaining a wide gap in size between the two organizations throughout the charted period.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 04:57:53 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/intel-vs-marvell-technology-what-revenue-trends-tell-investors-about-these-artificial?time=1791953873</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>INTC,INTC,MRVL</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Best Semiconductor Stocks to Buy in October: Marvell vs. Qualcomm</title>
+   <link>https://www.nasdaq.com/articles/best-semiconductor-stocks-buy-october-marvell-vs-qualcomm</link>
+   <description>
+        Semiconductor stocks are soaring in 2026.
+    </description>
+   <pubDate>Wed, 14 Oct 2026 03:55:14 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/best-semiconductor-stocks-buy-october-marvell-vs-qualcomm?time=1791950114</guid>
+   <dc:creator>The Motley Fool</dc:creator>
+   <category>Markets</category>
+   <nasdaq:tickers>MRVL,MRVL,QCOM</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Decline as Chipmakers Retreat</title>
+   <link>https://www.nasdaq.com/articles/stocks-decline-chipmakers-retreat</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is down by -0.13% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down by -0.12%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.59%.  December E-mini S&amp;P futures (ESZ26 ) are down -0.19%, and December E-mini...
+    </description>
+   <pubDate>Tue, 13 Oct 2026 23:03:33 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-decline-chipmakers-retreat?time=1791932613</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AMAT,SNDK,INTU,JNJ,SNDX,LITE,ASML,MSFT,S,IBM,STX,WDC,LRCX,SPY,DIA,KLAC,META,MU,YETI,ORCL,ASTS,QQQ,NOW,SOXX,TEAM,ARM,MRVL,CRM,OLLI</nasdaq:tickers>
+  </item>
+  <item>
+   <title>Stocks Mixed on Lower Crude Prices and Weakness in Chipmakers</title>
+   <link>https://www.nasdaq.com/articles/stocks-mixed-lower-crude-prices-and-weakness-chipmakers</link>
+   <description>
+        The S&amp;P 500 Index ($SPX ) (SPY ) is up by +0.04% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up by +0.39%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.37%.  December E-mini S&amp;P futures (ESZ26 ) are up +0.04%, and December E-mini...
+    </description>
+   <pubDate>Tue, 13 Oct 2026 23:03:33 +0000</pubDate>
+   <guid isPermaLink="true">https://www.nasdaq.com/articles/stocks-mixed-lower-crude-prices-and-weakness-chipmakers?time=1791932613</guid>
+   <dc:creator>Barchart</dc:creator>
+   <category>Stocks</category>
+   <nasdaq:tickers>AMAT,SNDK,INTU,DDOG,JNJ,SNDX,TRI,LITE,MSFT,VFC,S,IBM,STX,WDC,AMD,LRCX,SPY,DIA,KLAC,META,MU,ORCL,GS,ASTS,QQQ,NOW,ADBE,SOXX,TEAM,ARM,MRVL,CRM,OLLI</nasdaq:tickers>
+  </item>
+ </channel>
+</rss>

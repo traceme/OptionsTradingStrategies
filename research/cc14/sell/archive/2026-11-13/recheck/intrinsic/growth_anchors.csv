@@ -1,0 +1,20 @@
+anchor,label,value,start,end,years,source,used_for
+WSTS20,全球半导体营收 20 年 CAGR（WSTS，2005 至 2025）,0.06460446398139297,227484137000.0,795640305000.0,20.0,data/cc14/valuation/recheck/raw/intrinsic/web/WSTS_Historical_Billings_Jul_2026.xlsx,"ENTG,FORM"
+WSTS10,全球半导体营收 10 年 CAGR（WSTS，2015 至 2025）,0.09029856563872896,335167861000.0,795640305000.0,10.0,data/cc14/valuation/recheck/raw/intrinsic/web/WSTS_Historical_Billings_Jul_2026.xlsx,"ENTG,FORM"
+WFE10,设备代理（AMAT+LRCX+KLAC 营收）10 年 CAGR（各自财年 2015 至 2025，SEC companyfacts）,0.1276619047588916,17732361000.0,58959753000.0,10.0,"data/cc14/valuation/raw/sec/{AMAT,LRCX,KLAC}_companyfacts.json",ENTG
+PEER_TPRO.MI,探针卡同业 TPRO.MI 营收 CAGR（yfinance，2022 至 2025）,0.04608921888323869,548929000.0,628380000.0,3.0,data/cc14/valuation/recheck/raw/intrinsic/yf/2026-11-13/20261113T235824Z/TPRO.MI_income_stmt.csv,参考
+PEER_6871.T,探针卡同业 6871.T 营收 CAGR（yfinance，2022 至 2025）,0.1655211648257353,44321000000.0,70173000000.0,3.0,data/cc14/valuation/recheck/raw/intrinsic/yf/2026-11-13/20261113T235824Z/6871.T_income_stmt.csv,参考
+PEER_6223.TWO,探针卡同业 6223.TWO 营收 CAGR（yfinance，2022 至 2025）,0.21734265318758328,7411929000.0,13371181000.0,3.0,data/cc14/valuation/recheck/raw/intrinsic/yf/2026-11-13/20261113T235824Z/6223.TWO_income_stmt.csv,参考
+PROBE_PEERS,探针卡同业（Technoprobe、MJC、MPI）营收 CAGR 中位数,0.1655211648257353,,,,见上三行,FORM
+CONS_AMAT_0y,AMAT 一致预期营收增速（本财年，32 家）,0.3834,34446000000.0,47653658480.0,1.0,data/cc14/valuation/recheck/raw/intrinsic/yf/2026-11-13/20261113T235824Z/AMAT_revenue_estimate.csv,背景
+CONS_AMAT_+1y,AMAT 一致预期营收增速（下一财年，26 家）,0.2042,47653658480.0,57385255800.0,1.0,data/cc14/valuation/recheck/raw/intrinsic/yf/2026-11-13/20261113T235824Z/AMAT_revenue_estimate.csv,背景
+CONS_LRCX_0y,LRCX 一致预期营收增速（本财年，30 家）,0.52349997,23232690000.0,35394647410.0,1.0,data/cc14/valuation/recheck/raw/intrinsic/yf/2026-11-13/20261113T235824Z/LRCX_revenue_estimate.csv,背景
+CONS_LRCX_+1y,LRCX 一致预期营收增速（下一财年，28 家）,0.2036,35394647410.0,42599859720.0,1.0,data/cc14/valuation/recheck/raw/intrinsic/yf/2026-11-13/20261113T235824Z/LRCX_revenue_estimate.csv,背景
+CONS_KLAC_0y,KLAC 一致预期营收增速（本财年，24 家）,0.38990003,13579476000.0,18873844290.0,1.0,data/cc14/valuation/recheck/raw/intrinsic/yf/2026-11-13/20261113T235824Z/KLAC_revenue_estimate.csv,背景
+CONS_KLAC_+1y,KLAC 一致预期营收增速（下一财年，22 家）,0.19549999,18873844290.0,22562801320.0,1.0,data/cc14/valuation/recheck/raw/intrinsic/yf/2026-11-13/20261113T235824Z/KLAC_revenue_estimate.csv,背景
+CONS_TPRO.MI_0y,TPRO.MI 一致预期营收增速（本财年，8 家）,0.688,628380000.0,1060695180.0,1.0,data/cc14/valuation/recheck/raw/intrinsic/yf/2026-11-13/20261113T235824Z/TPRO.MI_revenue_estimate.csv,背景
+CONS_TPRO.MI_+1y,TPRO.MI 一致预期营收增速（下一财年，11 家）,0.55509996,1060695180.0,1649460270.0,1.0,data/cc14/valuation/recheck/raw/intrinsic/yf/2026-11-13/20261113T235824Z/TPRO.MI_revenue_estimate.csv,背景
+CONS_6871.T_0y,6871.T 一致预期营收增速（本财年，3 家）,0.8006,58091000000.0,104600000000.0,1.0,data/cc14/valuation/recheck/raw/intrinsic/yf/2026-11-13/20261113T235824Z/6871.T_revenue_estimate.csv,背景
+CONS_6871.T_+1y,6871.T 一致预期营收增速（下一财年，4 家）,0.1496,104600000000.0,120250000000.0,1.0,data/cc14/valuation/recheck/raw/intrinsic/yf/2026-11-13/20261113T235824Z/6871.T_revenue_estimate.csv,背景
+CONS_6223.TWO_0y,6223.TWO 一致预期营收增速（本财年，3 家）,0.6159,13371181000.0,21606247430.0,1.0,data/cc14/valuation/recheck/raw/intrinsic/yf/2026-11-13/20261113T235824Z/6223.TWO_revenue_estimate.csv,背景
+CONS_6223.TWO_+1y,6223.TWO 一致预期营收增速（下一财年，14 家）,0.90970004,21606247430.0,41261836240.0,1.0,data/cc14/valuation/recheck/raw/intrinsic/yf/2026-11-13/20261113T235824Z/6223.TWO_revenue_estimate.csv,背景

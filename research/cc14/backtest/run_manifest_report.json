@@ -1,0 +1,38 @@
+{
+ "script": "src/cc14/backtest/report.py",
+ "run_utc": "2026-09-28T23:18:07+00:00",
+ "inputs_sha256": {
+  "research/cc14/backtest/panel_qc.csv": "3591aade6afe345c9c2bef79b86c7678248888f4c55a325e42d2f5f37b092556",
+  "research/cc14/backtest/metrics_by_name.csv": "4d4280692f0c6d9a9cbd60874f351b695cbdb8d80c280fce901a3c2df8e683d5",
+  "research/cc14/backtest/metrics_pooled.csv": "6c3298c67ba43e470ddadd3f1c13e84a5c28fc01ac5b9b6c5059080e772e12a6",
+  "research/cc14/backtest/coverage.csv": "11edaacb0ece92117bc0c669f84f340c4928afa63cacf9e90a7e4a76e59d8f11",
+  "research/cc14/backtest/direction_checks.csv": "16a14af6bc98fee50e0558ead88323bb0576406ceaae600cef417802a1e1dc0c",
+  "research/cc14/backtest/wording_checks.csv": "cacc83571d4593a0eb3ec70b323c709bdd40f5ced24fd748cc3890c65f60484a",
+  "research/cc14/backtest/evidence.csv": "d5a2f36e926b8cff9685f2c5c336d8ff33e031fb0164bc0510042f3fe0813922",
+  "research/cc14/backtest/split_events.csv": "3ba0d6d9c4ac4ff242807ba1fb59d709345fab81b4275f25ae53a62171c5de67",
+  "research/cc14/backtest/ghat.csv": "634ec704f999255afad0c5584c72e1a297ac541533f56991f3fbbf77bb56eefd",
+  "research/cc14/backtest/parity_dropped.csv": "38beafd75287350878cd64a0dc7dbc14a216e70b7ac1681c211650c98250e5f7",
+  "research/cc14/backtest/rule_sensitivity.csv": "6521f6a5b2d120cfe8ffa67c86af64c8939fbde986e2400cb79b71c5a282175d",
+  "research/cc14/backtest/run_manifest_panel.json": "39a2ba8537817fb3451fbe0d6313b429c13538bbf0e34e9b5dadc235b18ed80f",
+  "research/cc14/backtest/run_manifest_strategies.json": "432b8ac5082e1fa403f43b331a184e7b0118e3c0319bc4e06c2900e8823c174a",
+  "data/cc14/backtest/stamps.parquet": "18e4de68171b0a2d6a7007c038011a25043f361668ca57fe33acaf6cdf8f7c21",
+  "data/cc14/backtest/panel.parquet": "9ab176a8e44c6e7a8f419d4be77355ad4c87e82de6073dba48344b9f67717204",
+  "data/cc14/backtest/trades.parquet": "24cbc9d3bc24001a008da153d3665b6246b56e2fa09d4eb1215a53928546866a",
+  "data/cc14/chains/2026-09-25/ENTG.parquet": "f0aa39e04311c231bc8fad2bad96c52903fe7d543f165e0adad57a775b2c48ea",
+  "data/cc14/chains/2026-09-25/FORM.parquet": "f89bd57aab439dd4a154611c97ef0a600fc27a795db05a8d09d0efd8c05734bb",
+  "data/cc14/chains/2026-09-25/MXL.parquet": "f5968c2a0b1be2f33d90818d023d1d5c04649c6820324e419f4914b27bc7c968",
+  "data/forward/2026-09-25/cboe/chains/HBM.parquet": "e69899c0e7af0dc0b49da40f6476ce03d4e35c7f804ba92a6219260429d09580"
+ },
+ "outputs": {
+  "research/cc14/backtest/BACKTEST.md": "091493f3658a39365dfd0232788eb8652f489f0a8b9a97a7eb4de396c7e6b8cf",
+  "research/cc14/backtest/parity_desync_by_date.csv": "32d86ff1ae1b0898577be159fec32764f4ba0181d1109f1a6b0dd246eecab424"
+ },
+ "parameters": {
+  "desync_dev": 0.01,
+  "wide_share": 0.5,
+  "wide_min_names": 5,
+  "n_null": 2000,
+  "seed": 20260928,
+  "sign_eps": 0.0005
+ }
+}

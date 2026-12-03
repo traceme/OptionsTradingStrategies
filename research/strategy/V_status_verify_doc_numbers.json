@@ -1,0 +1,26 @@
+{
+ "status": "passed",
+ "script": "verify_doc_numbers",
+ "n_checks": 125,
+ "n_failures": 0,
+ "failures": [],
+ "caveat": "只证明所列核查项与当前输入、输出文件一致（算术、口径、独立复算）；不证明策略有效，也不预测未来收益。范围：正本文档 §0.2、§0.6、§0.8、§2.3、§3.2、§6.3、§6.5、§12.1，RESEARCH_FINDINGS §2、§4.2.4、§10.6，以及汇报讲稿 BRIEFING.md 的数字对上游 CSV（或按文档规则从冻结数据重算）；讲稿的草案参数与门槛核对正本原文，旁注逐行对账并要求讲稿每个数字都被登记。只证明文档转录与数据一致，不证明数据或结论正确。口径差异写在 V_doc_numbers.csv 的 basis 列。",
+ "inputs_manifest": "research/manifests/inputs_2026-09-28_snapshot-first.json",
+ "inputs_manifest_sha256": "8ef275120f35322450777df2d4f696b32927ddd50f5374887ea783175eaf309b",
+ "generated_at": "2026-11-28T08:43:35+08:00",
+ "outputs": [
+  "research/strategy/V_doc_numbers.csv"
+ ],
+ "extra": {
+  "n_anchors": 117,
+  "n_numbers_checked": 2204,
+  "strategy": "/Users/mac/projects/InvestmentAround/OptionsTradingStrategies/research/STRATEGY_OPTION_SELLING.md",
+  "strategy_sha256": "6077aec760bd2b7bad9882aa3694ddc1a1e2ef07aeedb4438f48c5b5b9e8bb75",
+  "findings": "/Users/mac/projects/InvestmentAround/OptionsTradingStrategies/research/RESEARCH_FINDINGS.md",
+  "findings_sha256": "380d5b81e72388bb828eb6bff86bdb9e8874e92f39012bbf1e7dddee26a163b0",
+  "briefing": "/Users/mac/projects/InvestmentAround/OptionsTradingStrategies/research/BRIEFING.md",
+  "briefing_sha256": "6e652c2b211e6eb1c37ef0081027d8c8935d89519df406cff42eb25a398463ee",
+  "briefing_numbers": "/Users/mac/projects/InvestmentAround/OptionsTradingStrategies/research/strategy/briefing_numbers.md",
+  "briefing_numbers_sha256": "f7e2d1582dfbf31443029987fd36944d7ab56f39e65dc932c39e4a0a029413ad"
+ }
+}

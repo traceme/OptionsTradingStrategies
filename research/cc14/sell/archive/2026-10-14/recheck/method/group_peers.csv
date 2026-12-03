@@ -1,0 +1,45 @@
+ticker,source,in_pool29,target18,industry,ev_ntm_sales,ntm_rev_growth,gross_margin_ttm,pe_ntm,group_n
+BE,snapshot（SEC + yfinance 一致预期）,True,True,Electrical Equipment & Parts,12.09438724,0.9926777392,0.3124443088,54.21031383,1
+TEM,snapshot（SEC + yfinance 一致预期）,True,True,Health Information Services,6.927946711,0.3192684961,0.6397917905,,1
+AXTI,snapshot（SEC + yfinance 一致预期）,True,True,Semiconductor Equipment & Materials,9.145392421,2.257318765,0.3218414616,31.50917929,21
+FORM,snapshot（SEC + yfinance 一致预期）,True,True,Semiconductor Equipment & Materials,7.849249535,0.2999399148,0.4312737953,32.89783567,21
+WDC,snapshot（SEC + yfinance 一致预期）,True,True,Computer Hardware,6.427033719,0.6486568539,0.4885053023,15.12418389,1
+ENTG,snapshot（SEC + yfinance 一致预期）,True,True,Semiconductor Equipment & Materials,6.756618422,0.1843218402,0.4547969093,31.80645351,21
+MRVL,snapshot（SEC + yfinance 一致预期）,True,True,Semiconductors,13.04754876,0.8434299169,0.5221104092,38.4592065,15
+MXL,snapshot（SEC + yfinance 一致预期）,True,True,Semiconductors,8.538599392,0.6019684678,0.5747719403,32.45467981,15
+MU,snapshot（SEC + yfinance 一致预期）,True,True,Semiconductors,3.6101677,1.101858965,0.8071598042,5.09147262,15
+HBM,snapshot（SEC + yfinance 一致预期）,True,True,Copper,3.389621828,0.3433164377,0.3939553539,12.64936356,1
+INTC,snapshot（SEC + yfinance 一致预期）,True,True,Semiconductors,7.563503677,0.2382453904,0.3860464301,49.66124116,15
+NBIS,snapshot（SEC + yfinance 一致预期）,True,True,Internet Content & Information,4.583455912,6.658504583,0.742602022,,2
+LITE,snapshot（SEC + yfinance 一致预期）,True,True,Communication Equipment,11.9782864,1.46032482,0.4166887857,34.42063168,1
+CBRS,snapshot（SEC + yfinance 一致预期）,True,True,Semiconductors,10.59874867,2.688136577,0.348336132,156.9942014,15
+TSM,snapshot（SEC + yfinance 一致预期）,True,True,Semiconductors,8.863600516,0.5785726486,0.6423017854,18.29882648,15
+NVDA,snapshot（SEC + yfinance 一致预期）,True,True,Semiconductors,8.696272323,1.023430227,0.7467463668,15.7491869,15
+GOOGL,snapshot（SEC + yfinance 一致预期）,True,True,Internet Content & Information,7.030615809,0.3327163642,0.6089641081,21.38755575,2
+CRWV,snapshot（SEC + yfinance 一致预期）,True,True,Software - Infrastructure,2.809139352,2.086702526,0.6741665547,,1
+AMD,snapshot（SEC + yfinance 一致预期）,True,False,Semiconductors,11.53843776,0.9668192444,0.5320421257,40.56255793,15
+QCOM,snapshot（SEC + yfinance 一致预期）,True,False,Semiconductors,4.237035041,0.0191007992,0.542263269,16.92908897,15
+TXN,snapshot（SEC + yfinance 一致预期）,True,False,Semiconductors,10.93747462,0.2483117204,0.5832519406,28.68380567,15
+AVGO,snapshot（SEC + yfinance 一致预期）,True,False,Semiconductors,10.15435687,0.912269472,0.6877020111,18.23221492,15
+AMAT,snapshot（SEC + yfinance 一致预期）,True,False,Semiconductor Equipment & Materials,7.745287995,0.4889970568,0.4939844991,24.43213173,21
+LRCX,snapshot（SEC + yfinance 一致预期）,True,False,Semiconductor Equipment & Materials,9.728769849,0.587874184,0.5046900725,28.25732384,21
+KLAC,snapshot（SEC + yfinance 一致预期）,True,False,Semiconductor Equipment & Materials,12.35910063,0.4094025875,0.6130145228,30.74505359,21
+ADI,snapshot（SEC + yfinance 一致预期）,True,False,Semiconductors,11.26482946,0.3012858016,0.6579962143,24.96631313,15
+MCHP,snapshot（SEC + yfinance 一致预期）,True,False,Semiconductors,6.585591279,0.3579841542,0.60193663,17.1600741,15
+ON,snapshot（SEC + yfinance 一致预期）,True,False,Semiconductors,4.064042319,0.1670648906,0.3771660912,17.2806393,15
+NXPI,snapshot（SEC + yfinance 一致预期）,True,False,Semiconductors,4.124801857,0.179653645,0.5600303375,12.60870766,15
+TER,yfinance（本次抓取）,False,False,Semiconductor Equipment & Materials,9.291669924,0.3495384428,0.59242,32.36696679,21
+ONTO,yfinance（本次抓取）,False,False,Semiconductor Equipment & Materials,6.4113784,0.5924808272,0.55492,22.14756703,21
+NVMI,yfinance（本次抓取）,False,False,Semiconductor Equipment & Materials,7.939807663,0.3864860016,0.5712,25.44782553,21
+CAMT,yfinance（本次抓取）,False,False,Semiconductor Equipment & Materials,9.454636126,0.4772069662,0.50969005,29.90077963,21
+UCTT,yfinance（本次抓取）,False,False,Semiconductor Equipment & Materials,0.8751401236,0.6493518641,0.1583,10.10913379,21
+ICHR,yfinance（本次抓取）,False,False,Semiconductor Equipment & Materials,1.072563748,0.5545119633,0.12667,16.25541309,21
+ACMR,yfinance（本次抓取）,False,False,Semiconductor Equipment & Materials,2.579904766,0.3863960889,0.43835,22.07307283,21
+COHU,yfinance（本次抓取）,False,False,Semiconductor Equipment & Materials,3.509750022,0.4121005203,0.43951,34.98855049,21
+PLAB,yfinance（本次抓取）,False,False,Semiconductor Equipment & Materials,1.646288589,0.02817519845,0.33655,13.67692956,21
+KLIC,yfinance（本次抓取）,False,False,Semiconductor Equipment & Materials,2.599788003,0.5964841702,0.52641,14.31564896,21
+VECO,yfinance（本次抓取）,False,False,Semiconductor Equipment & Materials,2.708997359,0.4235025796,0.3786,17.5669006,21
+AEHR,yfinance（本次抓取）,False,False,Semiconductor Equipment & Materials,13.81933608,2.220871886,0.35301,72.25220334,21
+ACLS,yfinance（本次抓取）,False,False,Semiconductor Equipment & Materials,3.446660148,0.1157065416,0.43011,23.62898595,21
+AMKR,yfinance（本次抓取）,False,False,Semiconductor Equipment & Materials,1.344110373,0.1306858925,0.15511,16.26090639,21
+AMBA,yfinance（本次抓取）,False,False,Semiconductor Equipment & Materials,5.086287635,0.1544231913,0.58522,59.89307092,21

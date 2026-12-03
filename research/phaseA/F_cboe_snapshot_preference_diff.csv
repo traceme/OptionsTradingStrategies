@@ -1,0 +1,13 @@
+date,ticker,iv30_old,iv30_new,source_used_old,source_used_new,iv30_adj_old,iv30_adj_new,iv60_old,iv60_new,iv60_source_old,iv60_source_new,iv_call_25d_old,iv_call_25d_new,iv_call_25d_source_old,iv_call_25d_source_new,iv_put_25d_old,iv_put_25d_new,iv_put_25d_source_old,iv_put_25d_source_new,n_sources_available_old,n_sources_available_new,n_real_sources_old,n_real_sources_new
+2026-09-25,CBRS,0.7508,0.7089443768731084,proxy,cboe_snapshot,0.7508,0.7089443768731084,0.88644,0.7733906463008939,proxy,cboe_snapshot,,0.7364,,cboe_snapshot,,0.6933,,cboe_snapshot,1,2,0,1
+2026-09-25,CRWV,0.71962,0.686888133281437,proxy,cboe_snapshot,0.71962,0.686888133281437,0.85758,0.771125779530903,proxy,cboe_snapshot,,0.7101,,cboe_snapshot,,0.6795,,cboe_snapshot,1,2,0,1
+2026-09-25,GOOGL,0.3128,0.3128,dolthub,dolthub,0.3128,0.3128,0.34265,0.3439305744934994,proxy,cboe_snapshot,0.3112,0.3112,dolthub,dolthub,0.3065,0.3065,dolthub,dolthub,4,5,2,3
+2026-09-25,INTC,0.7279,0.7279,dolthub,dolthub,0.7279,0.7279,0.66556,0.7094128900013024,proxy,cboe_snapshot,0.7615,0.7615,dolthub,dolthub,0.7105,0.7105,dolthub,dolthub,3,4,2,3
+2026-09-25,LITE,0.6816,0.6816,dolthub,dolthub,0.6816,0.6816,0.81871,0.7506717179466668,proxy,cboe_snapshot,0.704,0.704,dolthub,dolthub,0.6908,0.6908,dolthub,dolthub,3,4,2,3
+2026-09-25,MU,0.6025,0.6025,dolthub,dolthub,0.6025,0.6025,0.66483,0.5938602107188189,proxy,cboe_snapshot,0.6437,0.6437,dolthub,dolthub,0.6103,0.6103,dolthub,dolthub,3,4,2,3
+2026-09-25,NBIS,0.79246,0.7540252838693711,proxy,cboe_snapshot,0.79246,0.7540252838693711,0.89878,0.8449503163331135,proxy,cboe_snapshot,,0.7854,,cboe_snapshot,,0.7463,,cboe_snapshot,1,2,0,1
+2026-09-25,NVDA,0.2999,0.2999,dolthub,dolthub,0.2999,0.2999,0.40672,0.3584885850693157,proxy,cboe_snapshot,0.3005,0.3005,dolthub,dolthub,0.3155,0.3155,dolthub,dolthub,3,4,2,3
+2026-09-25,QQQ,0.2087,0.1831752390861977,cboe_indices,cboe_snapshot,0.1903344,0.1831752390861977,0.1847,0.1977997556452821,proxy,cboe_snapshot,,0.1638,,cboe_snapshot,,0.2015,,cboe_snapshot,2,3,0,1
+2026-09-25,SMH,0.3722,0.3326469922133243,cboe_indices,cboe_snapshot,0.3722,0.3326469922133243,0.39568,0.3601555472490819,proxy,cboe_snapshot,,0.3297,,cboe_snapshot,,0.357,,cboe_snapshot,2,3,0,1
+2026-09-25,SOXX,0.3722,0.3861959454547837,cboe_indices,cboe_snapshot,0.3722,0.3861959454547837,0.4733,0.4063977655075428,proxy,cboe_snapshot,,0.3395,,cboe_snapshot,,0.3772,,cboe_snapshot,2,3,0,1
+2026-09-25,TSM,0.3494,0.3191428676940783,proxy,cboe_snapshot,0.33168542,0.3191428676940783,0.36049,0.3313053547549235,proxy,cboe_snapshot,,0.336,,cboe_snapshot,,0.3223,,cboe_snapshot,1,2,0,1

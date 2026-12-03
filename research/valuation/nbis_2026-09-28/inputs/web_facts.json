@@ -1,0 +1,1199 @@
+{
+ "_readme": "网页与申报原文里的文字性事实（手工转录）。每条的 snippet 必须能在 file 里找到（空白、弯引号、破折号归一后逐字匹配），由 src/valuation/nbis/check_web_facts.py 校验。",
+ "facts": [
+  {
+   "key": "q2_rev",
+   "value": 582.3,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 业绩新闻稿（6-K 附件 99.1，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094568_ex99-1.txt",
+   "snippet": "Revenues | 105.1 | 582.3 | 454 | %"
+  },
+  {
+   "key": "q2_adj_ebitda",
+   "value": 236.2,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 业绩新闻稿（6-K 附件 99.1，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094568_ex99-1.txt",
+   "snippet": "Adjusted EBITDA / (loss) | (21.0 | ) | 236.2"
+  },
+  {
+   "key": "shares_0630",
+   "value": 271855218,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 业绩新闻稿（6-K 附件 99.1，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094568_ex99-1.txt",
+   "snippet": "as of June 30, 2026 was 271,855,218, including 238,400,165 Class A shares and 33,455,053 Class B shares"
+  },
+  {
+   "key": "nvda_warrant",
+   "value": 21065936,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 中期报表（6-K 附件 99.2，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094844_ex99-2.txt",
+   "snippet": "Pre-Funded Warrants to purchase 21,065,936 Class A ordinary shares"
+  },
+  {
+   "key": "rpo_0630",
+   "value": 37490.6,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 中期报表（6-K 附件 99.2，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094844_ex99-2.txt",
+   "snippet": "As of June 30, 2026, the amount of unsatisfied RPO was $37,490.6, of which 36% is expected to be recognized as revenue during the 24 months ending June 30, 2028, 40% between months 25 and 48"
+  },
+  {
+   "key": "useful_life_5y",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 股东信（6-K 附件 99.2，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094568_ex99-2.txt",
+   "snippet": "We use a five-year useful life for our server and network equipment"
+  },
+  {
+   "key": "deal_yield_q2",
+   "value": [
+    20,
+    25
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 股东信（6-K 附件 99.2，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094568_ex99-2.txt",
+   "snippet": "We closed four landmark deals for our AI cloud business, for an average total contract value (TCV) of more than $1 billion each, and a yield of $20-25 million per megawatt."
+  },
+  {
+   "key": "prepay_capex",
+   "value": {
+    "share": 0.7,
+    "cover": [
+     0.5,
+     0.6
+    ]
+   },
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 股东信（6-K 附件 99.2，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094568_ex99-2.txt",
+   "snippet": "70% of deals including prepayments, covering 50-60% of the associat-ed capex"
+  },
+  {
+   "key": "payback",
+   "value": {
+    "years": 1,
+    "months": 10
+   },
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 股东信（6-K 附件 99.2，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094568_ex99-2.txt",
+   "snippet": "is 1 year and 10 months, down from our two-to-three year payback period previously"
+  },
+  {
+   "key": "contracted_5gw",
+   "value": 5,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 股东信（6-K 附件 99.2，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094568_ex99-2.txt",
+   "snippet": "We now anticipate ending 2026 with 5 GW of contracted power"
+  },
+  {
+   "key": "deploy_1gw",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 股东信（6-K 附件 99.2，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094568_ex99-2.txt",
+   "snippet": "we plan to deploy more than 1 GW per year, starting in 2027"
+  },
+  {
+   "key": "arr_def",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 股东信（6-K 附件 99.2，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094568_ex99-2.txt",
+   "snippet": "Annualized run-rate (ARR) is calculated by taking Nebius AI cloud revenue from the last month of the quarter multiplied by 12."
+  },
+  {
+   "key": "msft_delivered",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 股东信（6-K 附件 99.2，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094568_ex99-2.txt",
+   "snippet": "we’ve delivered all capacity tranches to Microsoft under the contract"
+  },
+  {
+   "key": "ai_cloud_rev_q2",
+   "value": 574.9,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 经营与财务回顾（6-K 附件 99.1，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094844_ex99-1.txt",
+   "snippet": "Nebius AI cloud | 93.7 | 574.9 | 514 | %"
+  },
+  {
+   "key": "ai_cloud_ebitda_q2",
+   "value": 285.7,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 经营与财务回顾（6-K 附件 99.1，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094844_ex99-1.txt",
+   "snippet": "Nebius AI cloud | 9.5 | 285.7"
+  },
+  {
+   "key": "avride_ebitda_q2",
+   "value": -40.1,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 经营与财务回顾（6-K 附件 99.1，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094844_ex99-1.txt",
+   "snippet": "Avride | (17.3) | (40.1)"
+  },
+  {
+   "key": "clickhouse_series_d",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 经营与财务回顾（6-K 附件 99.1，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094844_ex99-1.txt",
+   "snippet": "ClickHouse’s January 2026 Series D preferred stock financing, which raised $400 million at a reported valuation of approximately $15 billion"
+  },
+  {
+   "key": "conv_mar26",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 中期报表（6-K 附件 99.2，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094844_ex99-2.txt",
+   "snippet": "at an initial conversion rate of 5.4579 shares per $1,000 principal amount (approximately $183.22 per share)"
+  },
+  {
+   "key": "conv_fv_total",
+   "value": 20823.7,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 中期报表（6-K 附件 99.2，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094844_ex99-2.txt",
+   "snippet": "Total fair value of convertible debt | 20,823.7"
+  },
+  {
+   "key": "power_commitments",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 中期报表（6-K 附件 99.2，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094844_ex99-2.txt",
+   "snippet": "expected future fixed or minimum guaranteed commitments under these agreements amounted to $81.7 in 2026, $541.8 in 2027, $542.0 in 2028, $540.5 in 2029, $535.8 in 2030, and $3,082.3 thereafter"
+  },
+  {
+   "key": "tax_rate",
+   "value": 0.258,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 中期报表（6-K 附件 99.2，2026-08-12）",
+   "file": "sec/6k_2026-08-12_094844_ex99-2.txt",
+   "snippet": "subject to income tax at the rate of 25.8%"
+  },
+  {
+   "key": "aug_notes",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius 6-K（2026-08-24，可转债发行完成）",
+   "file": "sec/6k_2026-08-24_100347_ex99-1.txt",
+   "snippet": "the aggregate original principal amount of the 2030 Notes is $3.45 billion, the aggregate original principal amount of the 2034 Notes is $2.3 billion"
+  },
+  {
+   "key": "aug_exchange",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius 6-K（2026-08-24）",
+   "file": "sec/6k_2026-08-24_100347_ex99-1.txt",
+   "snippet": "exchange $400 million aggregate original principal amount of the 2029 Notes and $400 million aggregate original principal amount of the 2031 Notes for an aggregate of approximately 15.8 million of its Class A ordinary shares"
+  },
+  {
+   "key": "aug_conv_2030",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius 6-K（2026-08-20，定价）",
+   "file": "sec/6k_2026-08-20_098924_ex99-1.txt",
+   "snippet": "represents an initial conversion price of approximately $313"
+  },
+  {
+   "key": "secured_775",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius 6-K（2026-07-17）",
+   "file": "sec/6k_2026-07-17_084452_ex99-1.txt",
+   "snippet": "The facility matures October 31, 2030, and is priced at SOFR + 2.50%."
+  },
+  {
+   "key": "sep25_conv",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius 6-K（2025-09-12，定价）",
+   "file": "sec/6k_2025-09-12_002149_ex99-2.txt",
+   "snippet": "which represents an initial conversion price of approximately $138"
+  },
+  {
+   "key": "jun25_conv",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius 6-K（2025-06-02）",
+   "file": "sec/6k_2025-06-02_055197_ex99-1.txt",
+   "snippet": "The Notes will have an initial conversion rate of 19.4363 Class A ordinary shares"
+  },
+  {
+   "key": "fy25_op_loss_20f",
+   "value": -611.7,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius 20-F FY2025（2026-04-30）",
+   "file": "sec/20f_fy2025.txt",
+   "snippet": "Loss from operations | (285.7) | (399.6) | (611.7)"
+  },
+  {
+   "key": "fy25_da_20f",
+   "value": 417.9,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius 20-F FY2025",
+   "file": "sec/20f_fy2025.txt",
+   "snippet": "Depreciation and amortization | 29.3 | 77.1 | 417.9"
+  },
+  {
+   "key": "dam_beta_compsvc",
+   "value": 0.96,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Damodaran Betas.html（2026-01，美国 Computer Services 64 家；现金修正无杠杆 β）",
+   "file": "web/bench_damodaran_betas.txt",
+   "snippet": "Computer Services\t64\t1.09\t25.10%\t10.53%\t0.92\t4.80%\t0.96"
+  },
+  {
+   "key": "dam_beta_software",
+   "value": 1.25,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Damodaran Betas.html（2026-01，美国 Software (System & Application) 309 家；现金修正无杠杆 β）",
+   "file": "web/bench_damodaran_betas.txt",
+   "snippet": "Software (System & Application)\t309\t1.28\t5.58%\t5.51%\t1.23\t1.83%\t1.25"
+  },
+  {
+   "key": "dam_spread_b2",
+   "value": 0.0321,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Damodaran ratings.html（2026-01，大型非金融企业 B2/B 利差）",
+   "file": "web/bench_damodaran_ratings.txt",
+   "snippet": "1.5\t1.749999\tB2/B\t3.21%"
+  },
+  {
+   "key": "botz_pe",
+   "value": [
+    35.4,
+    28.55
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Global X BOTZ 产品页（2026-09-25；按日历年 2025/2026）",
+   "file": "web/bench_globalx_botz.txt",
+   "snippet": "2025 2026 Price-to-earnings ? 35.40 28.55"
+  },
+  {
+   "key": "qqq_fwd_pe",
+   "value": 25.74,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Invesco QQQ 产品页（2026-08-31，未来 12 个月 EPS）",
+   "file": "web/bench_invesco_qqq.txt",
+   "snippet": "25.74"
+  },
+  {
+   "key": "ndx_fwd_pe_wsj",
+   "value": 24.15,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "WSJ 市场数据（Birinyi，2026-09-25）纳指 100 远期 12 个月 P/E",
+   "file": "web/bench_wsj_peyields.txt",
+   "snippet": "| NASDAQ 100 Index | 35.22 | 32.67 | 24.15 |"
+  },
+  {
+   "key": "spx_fwd_pe_wsj",
+   "value": 19.94,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "WSJ 市场数据（Birinyi，2026-09-25）S&P 500 远期 12 个月 P/E",
+   "file": "web/bench_wsj_peyields.txt",
+   "snippet": "| S&P 500 Index | 23.48 | 25.27 | 19.94 |"
+  },
+  {
+   "key": "smh_pe_ltm",
+   "value": 37.21,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "VanEck SMH 产品页（2026-08-31，LTM）",
+   "file": "web/bench_vaneck_smh.txt",
+   "snippet": "37.21"
+  },
+  {
+   "key": "zacks_rev",
+   "value": [
+    3.37,
+    12.47
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Zacks（FY2026、FY2027 收入一致预期，十亿美元）",
+   "file": "web/cons_zacks.txt",
+   "snippet": "| Zacks Consensus Estimate | 920.02M | 1.46B | 3.37B | 12.47B |"
+  },
+  {
+   "key": "zacks_rev_range27",
+   "value": [
+    8.5,
+    17.99
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Zacks FY2027 收入高/低",
+   "file": "web/cons_zacks.txt",
+   "snippet": "| High Estimate | 942.60M | 1.52B | 3.40B | 17.99B |"
+  },
+  {
+   "key": "zacks_eps",
+   "value": [
+    -2.86,
+    -2.96
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Zacks EPS 一致预期（FY2026、FY2027）",
+   "file": "web/cons_zacks.txt",
+   "snippet": "| Zacks Consensus Estimate | -0.51 | -0.80 | -2.86 | -2.96 |"
+  },
+  {
+   "key": "sa_pt",
+   "value": {
+    "avg": 276.26,
+    "median": 275,
+    "low": 84,
+    "high": 415,
+    "n": 19
+   },
+   "unit": "",
+   "as_of": "见来源",
+   "source": "stockanalysis.com（S&P Global）",
+   "file": "web/cons_stockanalysis.txt",
+   "snippet": "priceTargets:{source:\"spg\",currency:\"USD\",avg:276.26,median:275,low:84,high:415,numPriceTargets:19}"
+  },
+  {
+   "key": "sa_ratings",
+   "value": {
+    "strongBuy": 4,
+    "buy": 1,
+    "hold": 3,
+    "sell": 0,
+    "strongSell": 1,
+    "n": 9
+   },
+   "unit": "",
+   "as_of": "见来源",
+   "source": "stockanalysis.com（S&P Global）",
+   "file": "web/cons_stockanalysis.txt",
+   "snippet": "currentRatings:{source:\"spg\",consensus:\"Buy\",score:3.8888999999999996,count:9,strongBuy:4,buy:1,hold:3,sell:0,strongSell:1}"
+  },
+  {
+   "key": "meta_27b",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius 新闻稿（2026-03-16）",
+   "file": "web/news_nbis_ir_meta_27b_agreement_2026-03-16.txt",
+   "snippet": "The agreement has a contract value of up to approximately $27 billion."
+  },
+  {
+   "key": "meta_12b_rubin",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius 新闻稿（2026-03-16）",
+   "file": "web/news_nbis_ir_meta_27b_agreement_2026-03-16.txt",
+   "snippet": "Under the five-year agreement, Nebius will provide $12 billion of dedicated capacity across multiple locations"
+  },
+  {
+   "key": "call_arr_3b",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 电话会实录（Motley Fool，2026-08-19 发布）",
+   "file": "web/news_nbis_q2_2026_call_transcript_fool.txt",
+   "snippet": "Annualized run rate revenue reached $3 billion at the end of June"
+  },
+  {
+   "key": "call_guidance",
+   "value": {
+    "arr": [
+     7,
+     9
+    ],
+    "rev": [
+     3.0,
+     3.4
+    ],
+    "adj_ebitda_margin": 0.4
+   },
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 电话会实录",
+   "file": "web/news_nbis_q2_2026_call_transcript_fool.txt",
+   "snippet": "annualized run rate revenue of $7 billion to $9 billion, group revenue of between $3 billion and $3.4 billion, group adjusted EBITDA margin of approximately 40%"
+  },
+  {
+   "key": "call_capex_guide",
+   "value": [
+    20,
+    25
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 电话会实录",
+   "file": "web/news_nbis_q2_2026_call_transcript_fool.txt",
+   "snippet": "capital expenditures of $20 billion to $25 billion"
+  },
+  {
+   "key": "call_backlog_40b",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 电话会实录",
+   "file": "web/news_nbis_q2_2026_call_transcript_fool.txt",
+   "snippet": "approximately $40 billion of committed backlog that we can borrow against"
+  },
+  {
+   "key": "call_prepay_9b",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 电话会实录",
+   "file": "web/news_nbis_q2_2026_call_transcript_fool.txt",
+   "snippet": "customers' prepayments will bring in more than $9 billion of upfront funding this year"
+  },
+  {
+   "key": "call_short_term_price",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 电话会实录",
+   "file": "web/news_nbis_q2_2026_call_transcript_fool.txt",
+   "snippet": "negotiating deals for $40 million to $50 million per megawatt range"
+  },
+  {
+   "key": "call_sell_2027",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 电话会实录",
+   "file": "web/news_nbis_q2_2026_call_transcript_fool.txt",
+   "snippet": "we could sell today our entire 2027 capacity on these terms if we wanted to"
+  },
+  {
+   "key": "call_connected",
+   "value": [
+    0.8,
+    1.0
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 电话会实录",
+   "file": "web/news_nbis_q2_2026_call_transcript_fool.txt",
+   "snippet": "from 800 megawatts to 1 gigawatt of connected power this year"
+  },
+  {
+   "key": "call_atm",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 电话会实录",
+   "file": "web/news_nbis_q2_2026_call_transcript_fool.txt",
+   "snippet": "We issued 12.7 million Class A shares at a weighted average price of $224 per share"
+  },
+  {
+   "key": "call_margin_2h27",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 电话会实录",
+   "file": "web/news_nbis_q2_2026_call_transcript_fool.txt",
+   "snippet": "begin improving margins in the second half of next year"
+  },
+  {
+   "key": "arr_2025q1",
+   "value": 0.249,
+   "unit": "USD bn",
+   "as_of": "见来源",
+   "source": "Nebius Q1 2025 股东信",
+   "file": "sec/6k_2025-05-20_050975_ex99-2.txt",
+   "snippet": "annualized run-rate revenue (ARR) 1 as of the end of Q1 of $249 million"
+  },
+  {
+   "key": "arr_2025q2",
+   "value": 0.43,
+   "unit": "USD bn",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2025 股东信",
+   "file": "sec/6k_2025-08-07_075028_ex99-2.txt",
+   "snippet": "ended the quarter with annualized run-rate revenue of $430 million"
+  },
+  {
+   "key": "arr_2025q3",
+   "value": 0.551,
+   "unit": "USD bn",
+   "as_of": "见来源",
+   "source": "Nebius Q3 2025 股东信",
+   "file": "sec/6k_2025-11-12_109806_ex99-2.txt",
+   "snippet": "Annualized run-rate revenue (ARR)1 at the end of September was approx-imately $551 million"
+  },
+  {
+   "key": "arr_2025q4",
+   "value": 1.25,
+   "unit": "USD bn",
+   "as_of": "见来源",
+   "source": "Nebius Q4 2025 股东信",
+   "file": "sec/6k_2026-02-12_013946_ex99-2.txt",
+   "snippet": "Annualized run-rate revenue (ARR) 1 of $1.25 billion as of the end of December 2025"
+  },
+  {
+   "key": "arr_2026q1",
+   "value": 1.92,
+   "unit": "USD bn",
+   "as_of": "见来源",
+   "source": "Nebius Q1 2026 股东信",
+   "file": "sec/6k_2026-05-13_059872_ex99-2.txt",
+   "snippet": "Annualized run-rate revenue (ARR)1 of $1.92 billion as of the end of March"
+  },
+  {
+   "key": "arr_2026q2",
+   "value": 3.0,
+   "unit": "USD bn",
+   "as_of": "见来源",
+   "source": "Nebius Q2 2026 股东信",
+   "file": "sec/6k_2026-08-12_094568_ex99-2.txt",
+   "snippet": "Annualized run-rate revenue (ARR)1 of $3.0 billion as of the end of June"
+  },
+  {
+   "key": "power_2025q3",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q3 2025 股东信",
+   "file": "sec/6k_2025-11-12_109806_ex99-2.txt",
+   "snippet": "We now expect to have over 2.5GW of contracted power by the end of 2026, with 800MW to 1GW of connected power"
+  },
+  {
+   "key": "power_2025q4",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q4 2025 股东信",
+   "file": "sec/6k_2026-02-12_013946_ex99-2.txt",
+   "snippet": "our increased target for greater than 3 GW of contracted power by the end of 2026"
+  },
+  {
+   "key": "q1call_capex_raise",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q1 2026 电话会实录（2026-05-13）",
+   "file": "web/news_nbis_q1_2026_call_transcript_fool.txt",
+   "snippet": "raise our 2026 CapEx guidance to between $20 billion and $25 billion, which is up from our prior range of $16 billion to $20 billion"
+  },
+  {
+   "key": "q1call_demand",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q1 2026 电话会实录",
+   "file": "web/news_nbis_q1_2026_call_transcript_fool.txt",
+   "snippet": "4 or more customers competing for every GPU"
+  },
+  {
+   "key": "q1call_nvidia_5gw",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q1 2026 电话会实录",
+   "file": "web/news_nbis_q1_2026_call_transcript_fool.txt",
+   "snippet": "line of sight to 5 gigawatts of capacity commitment by the end of 2030"
+  },
+  {
+   "key": "q1call_meta_structure",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius Q1 2026 电话会实录",
+   "file": "web/news_nbis_q1_2026_call_transcript_fool.txt",
+   "snippet": "a 5-year contract for a total of $27 billion, and it is structured in 2 parts"
+  },
+  {
+   "key": "nvidia_13g",
+   "value": 0.093,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Yahoo Finance（Blockspace，2026-07-21）",
+   "file": "web/news_nbis_blockspace_yahoo_nvidia_13g_warrant_2026-07-21.txt",
+   "snippet": "beneficially owns 22,256,412 Class A ordinary shares of Nebius Group (NASDAQ: NBIS), representing 9.3% of the class"
+  },
+  {
+   "key": "redburn_84",
+   "value": 84,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Yahoo Finance（Blockspace，2026-09-22）",
+   "file": "web/news_nbis_blockspace_yahoo_redburn_sell_84_2026-09-22.txt",
+   "snippet": "Rothschild & Co Redburn initiated coverage of Nebius (NASDAQ: NBIS) at Sell on Monday, with analyst Alex Haissl setting an $84 price target"
+  },
+  {
+   "key": "burry_short",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Yahoo Finance（Business Insider，2026-08-07）",
+   "file": "web/news_nbis_businessinsider_yahoo_burry_short_2026-08-07.txt",
+   "snippet": "Michael Burry said on his Substack that he's shorting Oracle and Nebius"
+  },
+  {
+   "key": "asset_light",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius 新闻稿（2026-07-15）",
+   "file": "web/news_nbis_ir_asset_light_model_2026-07-15.txt",
+   "snippet": "this asset-light approach expands the capacity it can offer its customers, such as AI natives and enterprises, with minimal incremental capital requirements"
+  },
+  {
+   "key": "crwv_q2_margins",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CoreWeave Q2 2026 新闻稿（8-K，2026-08-11）",
+   "file": "web/comp_crwv_q2_2026_press.txt",
+   "snippet": "Adjusted EBITDA margin | 59 % | 62 % | Adjusted operating income | $128 | $200 | Adjusted operating income margin | 5 % | 16 %"
+  },
+  {
+   "key": "crwv_backlog",
+   "value": 104,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CoreWeave Q2 2026 新闻稿",
+   "file": "web/comp_crwv_q2_2026_press.txt",
+   "snippet": "Revenue backlog1 was approximately $104 billion as of June 30, 2026"
+  },
+  {
+   "key": "crwv_power",
+   "value": 1.5,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CoreWeave Q2 2026 新闻稿",
+   "file": "web/comp_crwv_q2_2026_press.txt",
+   "snippet": "Expanded active power by nearly 500 MWs to reach 1.5 GW"
+  },
+  {
+   "key": "sd_h100_neo",
+   "value": 2.7,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Silicon Data H100 租价指数（neocloud，2026-09-27）",
+   "file": "web/comp_gpu_silicondata_h100_index.txt",
+   "snippet": "h100-neo 2.70 up 3.8% 7D"
+  },
+  {
+   "key": "synergy_neocloud",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Synergy Research（2026-04-02）",
+   "file": "web/comp_mkt_synergy_neocloud_forecast.txt",
+   "snippet": "exceeding $25 billion for full-year 2025. Driven by surging demand for AI infrastructure, Synergy forecasts the market will approach $400 billion by 2031"
+  },
+  {
+   "key": "price_hike_oct1",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius 官网价格页（2026-10-01 生效列）",
+   "file": "web/news_nbis_ir_pricing_page_oct1_2026.txt",
+   "snippet": "NVIDIA HGX B300 24 346 $7.85 $9.50 NVIDIA GB200 NVL72 112 800 Contact us Contact us NVIDIA HGX B200 20 224 $7.15 $8.50 NVIDIA HGX H200 16 200 $4.50 $5.40"
+  },
+  {
+   "key": "clickhouse_28pct",
+   "value": 0.28,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Motley Fool（经 Yahoo，2025-10-14）",
+   "file": "web/news_nbis_fool_yahoo_clickhouse_28pct_2025-10-14.txt",
+   "snippet": "the company owns a 28% stake in one of the hottest AI startups"
+  },
+  {
+   "key": "short_interest",
+   "value": 0.1652,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "stockanalysis.com 统计页（取回 2026-09-28）",
+   "file": "web/news_nbis_stockanalysis_statistics.txt",
+   "snippet": "The latest short interest is 45.27 million, so 16.52% of the outstanding shares have been sold short."
+  },
+  {
+   "key": "ndx_inclusion",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Yahoo Finance（Barchart，2026-06-15）",
+   "file": "web/news_nbis_barchart_yahoo_nasdaq100_june22_2026-06-15.txt",
+   "snippet": "inclusion in the Nasdaq-100 before market open on June 22"
+  },
+  {
+   "key": "class_b_votes",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius 2026 年股东大会结果（2026-08-26）",
+   "file": "web/news_nbis_ir_agm_results_2026-08-26_via_yahoo_businesswire.txt",
+   "snippet": "Each Class A share carries one vote; each Class B share carries ten votes."
+  },
+  {
+   "key": "fool_da_vs_ebitda",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Motley Fool（2026-08-12）",
+   "file": "web/news_nbis_fool_burry_short_2026-08-12.txt",
+   "snippet": "precisely the move Burry says flatters the industry's profits"
+  },
+  {
+   "key": "ms_sales",
+   "value": [
+    3335,
+    12341,
+    23022
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "MarketScreener 财务预测页（S&P Global 数据；FY2026/27 收入与 S&P 一致，逐美元相同），取回 2026-09-28：收入一致预期 FY2026–FY2028（百万美元）",
+   "file": "web/cons_marketscreener.txt",
+   "snippet": "| Net sales 1 | 4,704 | 6,992 | - | 117.5 | 529.8 | 3,335 | 12,341 | 23,022 |"
+  },
+  {
+   "key": "ms_ebitda",
+   "value": [
+    1388,
+    6790,
+    14162
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "MarketScreener 财务预测页（S&P Global 数据；FY2026/27 收入与 S&P 一致，逐美元相同），取回 2026-09-28：EBITDA 一致预期（FY2025 实际 −64.9 与公司调整后 EBITDA 相同，故为不含 SBC 口径）",
+   "file": "web/cons_marketscreener.txt",
+   "snippet": "| EBITDA 1 | 424.5 | 859.6 | - | -266.4 | -64.9 | 1,388 | 6,790 | 14,162 |"
+  },
+  {
+   "key": "ms_capex",
+   "value": [
+    23265,
+    29344,
+    39874
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "MarketScreener 财务预测页（S&P Global 数据；FY2026/27 收入与 S&P 一致，逐美元相同），取回 2026-09-28：资本开支一致预期",
+   "file": "web/cons_marketscreener.txt",
+   "snippet": "| CAPEX 1 | 589.3 | 677.4 | 4,066 | 23,265 | 29,344 | 39,874 |"
+  },
+  {
+   "key": "ms_fcf",
+   "value": [
+    -18270,
+    -24300,
+    -27824
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "MarketScreener 财务预测页（S&P Global 数据；FY2026/27 收入与 S&P 一致，逐美元相同），取回 2026-09-28：自由现金流一致预期",
+   "file": "web/cons_marketscreener.txt",
+   "snippet": "| Free Cash Flow (FCF) 1 | -466.5 | -118.7 | -3,664 | -18,270 | -24,300 | -27,824 |"
+  },
+  {
+   "key": "ms_netdebt",
+   "value": [
+    13659,
+    34316,
+    50728
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "MarketScreener 财务预测页（S&P Global 数据；FY2026/27 收入与 S&P 一致，逐美元相同），取回 2026-09-28：年末净债务一致预期",
+   "file": "web/cons_marketscreener.txt",
+   "snippet": "| Net Debt 1 | -1,416 | - | - | - | 450 | 13,659 | 34,316 | 50,728 |"
+  },
+  {
+   "key": "ms_eps",
+   "value": [
+    -2.34,
+    -5.229,
+    3.434
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "MarketScreener 财务预测页（S&P Global 数据；FY2026/27 收入与 S&P 一致，逐美元相同），取回 2026-09-28：EPS 一致预期",
+   "file": "web/cons_marketscreener.txt",
+   "snippet": "| EPS 1 | -0.5346 | 1.106 | 0.5762 | - | - | -2.34 | -5.229 | 3.434 |"
+  },
+  {
+   "key": "ms_ni",
+   "value": [
+    -521.1,
+    -990.8,
+    -414.7
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "MarketScreener 财务预测页（S&P Global 数据；FY2026/27 收入与 S&P 一致，逐美元相同），取回 2026-09-28：净利润一致预期（FY2028 为负，与同表 EPS +3.434 矛盾）",
+   "file": "web/cons_marketscreener.txt",
+   "snippet": "| Net income 1 | -193.7 | 528.9 | 215 | - | 101.7 | -521.1 | -990.8 | -414.7 |"
+  },
+  {
+   "key": "nq_eps28",
+   "value": {
+    "avg": -0.88,
+    "high": 6.74,
+    "low": -5.82,
+    "n": 3
+   },
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nasdaq.com 盈利预测接口（FY2028 EPS），取回 2026-09-28",
+   "file": "web/cons_nasdaq.txt",
+   "snippet": "{\"fiscalEnd\":\"Dec 2028\",\"consensusEPSForecast\":-0.88,\"highEPSForecast\":6.74,\"lowEPSForecast\":-5.82,\"noOfEstimates\":3"
+  },
+  {
+   "key": "tr_pt",
+   "value": {
+    "avg": 299.8,
+    "n": 12
+   },
+   "unit": "",
+   "as_of": "见来源",
+   "source": "TipRanks（近 3 个月 12 位分析师），取回 2026-09-28",
+   "file": "web/cons_tipranks.txt",
+   "snippet": "Based on 12  Wall Street analysts offering 12 month price targets for Nebius Group in the last 3 months"
+  },
+  {
+   "key": "tr_pt_avg",
+   "value": 299.8,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "TipRanks 平均目标价",
+   "file": "web/cons_tipranks.txt",
+   "snippet": "### Average Price Target $299.80"
+  },
+  {
+   "key": "zacks_pt",
+   "value": {
+    "avg": 289.69,
+    "n": 16
+   },
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Zacks 目标价（16 位分析师），取回 2026-09-28",
+   "file": "web/cons_zacks.txt",
+   "snippet": "Based on short-term price targets offered by 16 analysts, the average price target for Nebius Group comes to $289.69"
+  },
+  {
+   "key": "cust_a_b_2025",
+   "value": {
+    "A": 0.25,
+    "B": 0.15
+   },
+   "unit": "",
+   "as_of": "见来源",
+   "source": "20-F FY2025 Note（Significant Customers）：占收入 10% 以上的客户",
+   "file": "sec/20f_fy2025.txt",
+   "snippet": "Customer A | * | 27 % | 25 %"
+  },
+  {
+   "key": "cust_b_2025",
+   "value": 0.15,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "20-F FY2025：Customer B 占 2025 年收入",
+   "file": "sec/20f_fy2025.txt",
+   "snippet": "Customer B | * | * | 15 %"
+  },
+  {
+   "key": "ar_conc_2025",
+   "value": 0.83,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "20-F FY2025：2025-12-31 应收账款 83% 来自 Customer D（该客户占全年收入不足 10%）",
+   "file": "sec/20f_fy2025.txt",
+   "snippet": "$ 597.0 ( 83 %) attributable to Customer D in 2025"
+  },
+  {
+   "key": "msft_17_4b",
+   "value": 17.4,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "20-F FY2025：Microsoft 合同",
+   "file": "sec/20f_fy2025.txt",
+   "snippet": "the total contract value is estimated to be up to about $17.4 billion through 2031"
+  },
+  {
+   "key": "ppe_mix_2025",
+   "value": {
+    "server": 3123.6,
+    "land_bldg": 381.4,
+    "infra": 199.1,
+    "other": 68.8,
+    "not_in_use": 2417.4,
+    "gross": 6190.3,
+    "acc_dep": 637.0
+   },
+   "unit": "",
+   "as_of": "见来源",
+   "source": "20-F FY2025 Note 7：2025-12-31 PP&E 原值构成（百万美元）",
+   "file": "sec/20f_fy2025.txt",
+   "snippet": "Server and network equipment | 794.9 | 3,123.6 Land, land rights and buildings | 48.5 | 381.4 Infrastructure systems | 63.1 | 199.1 Other equipment | 12.7 | 68.8 Assets not yet in use | 163.8 | 2,417.4 Total | 1,083.0 | 6,190.3"
+  },
+  {
+   "key": "ppe_lives",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "20-F FY2025 折旧年限政策",
+   "file": "sec/20f_fy2025.txt",
+   "snippet": "Server and network equipment | 4.0 years Infrastructure systems and equipment | 3.0 - 10.0 years Office furniture and equipment | 3.0 years Buildings | 20.0 years Other property and equipment | 2.0 - 10.0 years"
+  },
+  {
+   "key": "life_4to5",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "20-F FY2025：服务器与网络设备折旧年限自 2026-01-01 起由 4 年延长到 5 年",
+   "file": "sec/20f_fy2025.txt",
+   "snippet": "the estimated useful lives of such assets should be extended from four to five years"
+  },
+  {
+   "key": "acv_base_12m",
+   "value": 12,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Q2 2026 股东信：每 MW 年合同价值（ACV）——Q2 新合同 >$20M，Q3 短期合同 >$40M，2026 年存量基准 $12M（按收入确认口径，不含预付款）",
+   "file": "sec/6k_2026-08-12_094568_ex99-2.txt",
+   "snippet": "ACV per MW is stepping up(1) Q2 deals >$20M Q3 short-term capacity deals >$40M 2026 base $12M"
+  },
+  {
+   "key": "payback_def",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Q2 2026 股东信脚注 (3)：回本期口径",
+   "file": "sec/6k_2026-08-12_094568_ex99-2.txt",
+   "snippet": "(3) Estimated payback period for new deals signed in Q2, based on forecast costs and contracted future capacity, including capacity not yet built."
+  },
+  {
+   "key": "payback_full",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Q2 2026 股东信：回本期覆盖资本开支与相关营业成本",
+   "file": "sec/6k_2026-08-12_094568_ex99-2.txt",
+   "snippet": "Together, the expected payback period for the associat-ed capex and related operating costs for Q2 deals is 1 year and 10 months"
+  },
+  {
+   "key": "crwv_capex_guide",
+   "value": [
+    35,
+    39
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CoreWeave Q2 2026 电话会（FactSet 更正稿，2026-08-11）",
+   "file": "web/comp_crwv_q2_2026_call.txt",
+   "snippet": "we now expect 2026 CapEx in the range of $35 billion to $39 billion"
+  },
+  {
+   "key": "crwv_price_up",
+   "value": 0.25,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CoreWeave Q2 2026 电话会：7 月提价",
+   "file": "web/comp_crwv_q2_2026_call.txt",
+   "snippet": "approximately 25% increase across SKUs"
+  },
+  {
+   "key": "crwv_contracted_42",
+   "value": 4.2,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CoreWeave Q2 2026 电话会：合同电力",
+   "file": "web/comp_crwv_q2_2026_call.txt",
+   "snippet": "bringing contracted power to 4.2 gigawatts as of today"
+  },
+  {
+   "key": "crwv_life_6y",
+   "value": 6,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CoreWeave FY2025 10-K：技术设备折旧年限",
+   "file": "web/comp_crwv_fy2025_10k.txt",
+   "snippet": "Technology equipment | 6 years"
+  },
+  {
+   "key": "crwv_msft_67",
+   "value": 0.67,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CoreWeave FY2025 10-K：最大客户 Microsoft 占收入",
+   "file": "web/comp_crwv_fy2025_10k.txt",
+   "snippet": "approximately 67% of our revenue from our top customer, Microsoft"
+  },
+  {
+   "key": "crwv_top3_q2",
+   "value": [
+    0.36,
+    0.26,
+    0.1
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CoreWeave Q2 2026 10-Q：前三大客户占收入",
+   "file": "web/comp_crwv_q2_2026_10q.txt",
+   "snippet": "approximately 36%, 26%, and 10%"
+  },
+  {
+   "key": "crwv_debt",
+   "value": 35.6,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CoreWeave Q2 2026 10-Q：总债务",
+   "file": "web/comp_crwv_q2_2026_10q.txt",
+   "snippet": "our total indebtedness was $35.6 billion"
+  },
+  {
+   "key": "iren_20m",
+   "value": 20,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "IREN FY2026 业绩（2026-08-27）",
+   "file": "web/comp_iren_fy26_press.txt",
+   "snippet": "Recent 3-year contracts >$20m revenue per MW (IT)"
+  },
+  {
+   "key": "nscale_tcv",
+   "value": [
+    2.6,
+    103.4
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nscale S-1（2026-09-18）",
+   "file": "web/comp_nscale_s1_2026.txt",
+   "snippet": "$2.6 billion of active and $103.4 billion of active and contracted TCV"
+  },
+  {
+   "key": "crusoe_30b",
+   "value": 30,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "TechCrunch（2026-09-03，转引 Bloomberg）",
+   "file": "web/comp_pvt_techcrunch_crusoe.txt",
+   "snippet": "$3 billion round at a $30 billion valuation, Bloomberg reported"
+  },
+  {
+   "key": "ornn_h100",
+   "value": 2.49,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Ornn Compute Price Index（成交价加权，2026-09-27 结算）",
+   "file": "web/comp_gpu_ornn_ocpi_preview.txt",
+   "snippet": "H100 SXM | $2.49 | September 27, 2026"
+  },
+  {
+   "key": "gartner_neocloud",
+   "value": [
+    0.2,
+    267
+   ],
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CIO Dive（2026-06-23，转引 Gartner）：2030 年 neocloud 占 AI 云市场份额",
+   "file": "web/comp_mkt_ciodive_gartner_neocloud.txt",
+   "snippet": "will earn 20% of the competitive $267 billion AI cloud market"
+  },
+  {
+   "key": "ms_neocloud_500b",
+   "value": 500,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Morgan Stanley（2026-08-14 报告，经 GuruFocus/Yahoo）",
+   "file": "web/comp_mkt_ms_neocloud_500b_gurufocus.txt",
+   "snippet": "roughly $500 billion in annual revenue at $20 million per megawatt"
+  },
+  {
+   "key": "burry_depr",
+   "value": null,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Michael Burry Substack（2026-07-09）",
+   "file": "web/comp_crit_burry_substack_2026-07.txt",
+   "snippet": "Depreciation is not a bet on when a chip stops working."
+  },
+  {
+   "key": "sd_b200_ytd",
+   "value": 5.62,
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Silicon Data 博客（2026-09-24）：B200 租价",
+   "file": "web/comp_gpu_silicondata_b200_aug2026.txt",
+   "snippet": "entered September at 5.62 dollars per GPU-hour, up 27.6% year to date"
+  },
+  {
+   "key": "crwv_q2_rev",
+   "value": {
+    "rev": 2575,
+    "op_margin": -0.02,
+    "interest": -640
+   },
+   "unit": "",
+   "as_of": "见来源",
+   "source": "CoreWeave Q2 2026 业绩新闻稿（2026-08-11）：收入、GAAP 营业利润率、净利息费用（百万美元）",
+   "file": "web/comp_crwv_q2_2026_press.txt",
+   "snippet": "Revenue | $2,575 | $1,212 | Operating expenses | 2,624 | 1,193 | Operating income (loss) | $(49) | $19 | Operating income (loss) margin | (2) % | 2 % | Interest expense, net | $(640) | $(267)"
+  },
+  {
+   "key": "agm_votes",
+   "value": {
+    "a_votes": 238402543,
+    "b_votes": 334550530
+   },
+   "unit": "",
+   "as_of": "见来源",
+   "source": "Nebius 2026 年股东大会结果（2026-08-26，经 Yahoo/Business Wire）：A、B 类股的表决权数",
+   "file": "web/news_nbis_ir_agm_results_2026-08-26_via_yahoo_businesswire.txt",
+   "snippet": "The total number of Class A shares eligible to vote at the AGM was 238,402,543, with a total of 238,402,543 voting rights; the total number of Class B shares eligible to vote at the AGM was 33,455,053, with a total of 334,550,530 voting rights."
+  }
+ ]
+}
